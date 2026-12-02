@@ -124,7 +124,7 @@ A wholly untracked folder with hundreds of files, such as a build output nobody 
 
 To open the Changes overlay, click a file, or choose **Open changes** from the worktree's menu. The overlay opens over the page at a width for one column of code, or two if you last used **Split**. Drag its edges to resize it. At that default width, **Maximize** in its header fills the window, and **Restore** returns it to the default width.
 
-In the desktop app, you can review on a second screen: click **Open in new window** in the overlay's header. The review moves to a window of its own, on the same files and view, and your comments still go to the same session. **Close window** closes it.
+In the desktop app, you can review on a second screen: click **Open in new window** in the overlay's header. The review moves to a window of its own, on the same files and view, and your comments still go to the same session. **Close window** closes it. A file in the file overlay offers **Open in new window** too. See [Files that open in an overlay](/kepler/task-view#files-that-open-in-an-overlay).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/changes-overlay-maximize-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
@@ -241,7 +241,7 @@ An unsaved edit shows **Unsaved** with **Save** and **Discard** beside it. Keple
 
 **Editing a file from a commit.** A file shown from a commit you picked in the list is read-only, but you can switch it to the file on disk: click **Edit** in its header, choose **Edit working copy** from its row menu, or press **Ctrl/⌘ + E**.
 
-The file opens in **File** view, marked **Working**, ready to edit. Switch the file to **Changes** to see the diff counted from where the commit view started. **Stop editing** returns to the file as committed.
+The working copy opens marked **Working**, ready to edit. It stays in **File** or **Changes**, whichever you were in. In **Changes**, the diff counts from where the commit view started. **Stop editing** returns to the file as committed.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/changes-edit-working-copy-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
@@ -256,7 +256,7 @@ When you edit a file through a symbolic link, Kepler saves the file the link poi
 
 **Stacked** shows removals and additions in one column. **Split** shows the old and new file side by side. To switch, open the diff layout button on a file's header and pick **Stacked** or **Split**. **Diff layout**, in **Settings → Appearance**, sets which layout the overlay starts with.
 
-**Split** needs room for 2 columns of code. When the viewer is narrower than 640 pixels, the diff shows as **Stacked** and **Split** is unavailable.
+**Split** needs room for 2 columns of code. When the viewer is too narrow, the diff shows as **Stacked** and **Split** is unavailable.
 
 ### Diffs that are not code
 
@@ -276,12 +276,7 @@ If Kepler cannot read the changes, the view says so instead of showing an empty 
 
 In a repository you have not trusted, Kepler runs no git, so the view reads **Trust this repository to see its changes**. To show the changes, click **Trust**. See [Trust a repository](/kepler/settings-repositories#trust-a-repository).
 
-An empty view shows one of these messages:
-
-- **No changes on this branch yet**, in **Changes**, when the branch has no commits and nothing uncommitted.
-- **No working changes** or **No changes in this scope**, when what you picked has nothing to show.
-- **No base branch to compare against yet**, when the branch has nothing to measure its commits against, such as a detached HEAD or a default branch with no upstream.
-- **No commits**, when the branch is level with its base or has no commit yet.
+An empty view says why, such as **No changes on this branch yet** when the branch has no commits and nothing uncommitted, or **No base branch to compare against yet** when the branch has nothing to measure its commits against, such as a detached HEAD.
 
 ### On a phone
 
@@ -620,7 +615,7 @@ AI conflict resolution runs the rebase or merge on a copy and resolves each conf
 
 AI conflict resolution needs both of the following:
 
-- **AI Sync** turned on in **Settings → Agents → Agent tools**.
+- **AI Sync** turned on in **Settings → Agent tools → Built-in tools**.
 - A GitKraken sign-in.
 
 To resolve conflicts with AI, follow these steps:
@@ -709,7 +704,7 @@ A branch's **merge target** is the branch it will merge into: what its commits, 
 
 Kepler and GitLens share a branch's merge target, so a change you make in GitLens shows up in Kepler while it is running.
 
-A branch that landed in its merge target without a pull request counts as merged. That includes rebase-merged and squash-merged branches, which Git itself does not see as merged; Kepler checks their content. The Dashboard says **Merged into {target}**.
+A branch that landed in its merge target without a pull request counts as merged. That includes rebase-merged and squash-merged branches. The Dashboard says **Merged into {target}**.
 
 ### What's new on the merge target
 
@@ -754,13 +749,18 @@ Keep each repository's default way to update and push, or choose another for thi
 
 ## Opening a pull request
 
-**Kepler does not have a button that creates a pull request.** You open the pull request outside Kepler: the agent opens it, you run a command in the worktree's terminal, or you use your host's website. Once the pull request exists, Kepler tracks it as a task resource. A pull request gets attached to the task in one of 3 ways:
+The agent can open the pull request, or you can open it yourself:
+
+- Run a command in the worktree's terminal, or use your host's website.
+- For a GitHub.com repository, click **Create pull request** above the **Todo** list. See [Create and manage GitHub pull requests](/kepler/pull-request-integrations#create-and-manage-github-pull-requests).
+
+Once the pull request exists, Kepler tracks it as a task resource. A pull request gets attached to the task in one of 3 ways:
 
 | Path | What happens |
 |---|---|
 | **The agent publishes it** | When an agent publishes a pull request on one of the worktree's remotes, Kepler attaches it to the task. You do not need to do anything |
-| **The agent attaches it** | Agents can attach links to the task, or detach them, themselves, including a link you attached. Kepler shows each one as a pull request, an issue, or a plain link, with its title and status where it can |
-| **You attach an existing one** | **Manage resources**, at the bottom of the task's context panel, opens the **Resources** screen. On its **Pull requests** tab, click **Add pull requests**, then **Add** on a result |
+| **The agent attaches it** | Agents can attach and detach the task's links themselves, including a link you attached. Kepler shows each one as a pull request, an issue, or a plain link, with its title and status where it can |
+| **You attach an existing one** | **Manage resources**, at the bottom of the task's context panel, opens the **Resources** screen. On its **Pull requests** tab, tick the pull request, then click **Save changes** |
 
 Only the task's own pull request is attached, not every link the agent reads along the way. Anything the agent attaches shows up in the task right away.
 
@@ -770,7 +770,7 @@ Attaching a pull request also unlocks the **Address Feedback** Action on that ta
 
 ## Agent tools: AI Sync and AI Compose
 
-AI Sync and AI Compose give agents Git tools they do not otherwise have. Both are off until you turn them on. Turn them on in **Settings → Agents → Agent tools**. With a tool turned on, the agents in your sessions gain the matching tools, and you ask for the work in the chat. AI Sync also powers the Sync view's **Sync** button when the branch has conflicts. See [Resolve update conflicts with AI](#resolve-update-conflicts-with-ai).
+AI Sync and AI Compose give agents Git tools they do not otherwise have. Both are off until you turn them on. Turn them on in **Settings → Agent tools → Built-in tools**. With a tool turned on, the agents in your sessions gain the matching tools, and you ask for the work in the chat. AI Sync also powers the Sync view's **Sync** button when the branch has conflicts. See [Resolve update conflicts with AI](#resolve-update-conflicts-with-ai).
 
 | Tool | How an agent uses it |
 |---|---|
@@ -784,10 +784,10 @@ A running session keeps the tools it started with. To use a tool you just turned
 Both sets of tools work on the session's own worktree by default. Each can also name another worktree attached to the same task, so one session can clean up a branch it is not working in.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/agent-features-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/agent-features-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Agent tools section of Settings › Agents, with AI Sync (lets agents rebase or merge your branch and resolve conflicts) and AI Compose (lets agents turn messy changes into focused commits), both off.">
+  <a href="/wp-content/uploads/agent-features-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/agent-features-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The AI Sync and AI Compose checkboxes, both off. AI Sync lets agents rebase or merge your branch and resolve conflicts, AI Compose lets them turn messy changes into clean, focused commits, and every change can be undone.">
   </a>
-  <figcaption style="text-align:center; color:#888">AI Sync and Compose, in the agent settings.</figcaption>
+  <figcaption style="text-align:center; color:#888">The AI Sync and AI Compose settings, both off.</figcaption>
 </figure>
 
 ***
@@ -798,6 +798,6 @@ Both sets of tools work on the session's own worktree by default. Each can also 
 - [Tasks and Resources](/kepler/tasks-and-resources): worktrees, and detaching or deleting one safely
 - [Agent Sessions](/kepler/agent-sessions): directing the agent that produced these changes
 - [Actions](/kepler/actions): **Review** on a task reviews exactly this uncommitted work
-- [Settings](/kepler/settings): [**Diff layout**](/kepler/settings-app#code), [**Agent tools**](/kepler/settings-agents#agent-tools), and [**Worktrees and branches**](/kepler/settings-repositories#worktrees-and-branches)
+- [Settings](/kepler/settings): [**Diff layout**](/kepler/settings-app#code), [**Agent tools**](/kepler/settings-agent-tools), and [**Worktrees and branches**](/kepler/settings-repositories#worktrees-and-branches)
 
 ---

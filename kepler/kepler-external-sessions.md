@@ -34,7 +34,7 @@ Kepler takes over a conversation only when you ask. It binds the conversation to
 
 ## Turning detection on
 
-Detection is off by default. To turn it on, or off again, use **Settings → Integrations → Your terminal → Show sessions started outside Kepler**.
+Detection is on by default. To turn it off, or on again, use **Settings → General → Sessions outside Kepler → Show them in Kepler**.
 
 The switch installs GitKraken hooks, so each agent's own CLI reports what it is doing to Kepler. The one switch covers every agent that Kepler can track this way: **Claude Code**, **Codex**, **Cursor**, **GitHub Copilot**, **OpenCode**, **Auggie**, **Grok Build**, **Pi**, and **Google Antigravity**. Turning the switch off stops reporting from all of them.
 
@@ -46,25 +46,17 @@ To find these sessions in Kepler, see [The Kepler Interface](/kepler/kepler-inte
 
 ## Reading one
 
-An outside session opens read-only, marked **(external)** and **External**, with its transcript labeled **Session transcript (read-only)**. Its context card shows a badge for its state and one sentence that says where the conversation lives and what you can do about it in Kepler.
-
-| Badge | What it means |
-|---|---|
-| **Running** | Working on a turn, outside Kepler |
-| **Waiting on you** | Blocked on a question or a permission request in its own interface |
-| **Idle** | Connected and doing nothing |
-| **Ended** | The process finished |
-| **Not running** | Found on disk, with nothing running it anywhere |
+An outside session opens read-only, marked **(external)**, with its transcript labeled **Session transcript (read-only)**. In place of the composer, a bar says whether the session is running outside Kepler, waiting on you, or when it was last active, and offers the buttons to take it over. See [Taking one over](#taking-one-over).
 
 For a waiting session, answer in your terminal. Kepler does not answer a prompt it does not own, but it notifies you that the session is waiting, whatever the agent.
 
 Kepler reads the transcripts of **Claude Code**, **Codex**, **GitHub Copilot**, **Cursor**, **OpenCode**, **Auggie**, **Grok Build**, **Pi**, and the **Google Antigravity** CLI from each agent's own store on disk, without starting the agent. For Cursor, that includes chats from its terminal CLI.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/external-past-session-preview-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/external-past-session-preview-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="The preview of a past Pi session started outside Kepler, marked Not running, with its folder, Import session and Create new task, and the replayed conversation: the prompt, the agent's replies, and its Read products.js call.">
+  <a href="/wp-content/uploads/external-past-session-preview-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/external-past-session-preview-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The preview of a past session started outside Kepler: the replayed conversation (the question, the agent's replies and its Read products.js call) above a bar reading Outside Kepler, last active 1h ago, with Continue here to pick this conversation up, Import session and Create new task.">
   </a>
-  <figcaption style="text-align:center; color:#888">A past Pi session, previewed read-only from its transcript on disk.</figcaption>
+  <figcaption style="text-align:center; color:#888">A past session started outside Kepler, previewed read-only from its transcript on disk.</figcaption>
 </figure>
 
 Kepler replays an Antigravity transcript but does not update it live.
@@ -89,6 +81,8 @@ You can take over an outside session in 2 ways. They differ in what happens to t
 | **Continue here** | Carries on the same conversation in Kepler |
 
 Both buttons work even while the session looks busy. **Fork** runs right away.
+
+Before you take a session over, you can pick the Chat / Terminal mode and the agent settings in the same bar. When the agent has other accounts, the buttons name the account, and their menu picks another. A session that is not on a task offers **Start task** instead.
 
 If a terminal still owns the session, **Continue here** asks you to confirm, and warns you when Kepler thinks the terminal is still in the middle of a turn. Close the conversation in your terminal first, because 2 programs writing the same conversation corrupt it.
 

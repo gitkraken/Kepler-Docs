@@ -32,13 +32,13 @@ Sign in to your agents, run more than one account of the same agent, and track h
 
 ## Several accounts for one agent
 
-Claude Code, Codex, GitHub Copilot, Auggie, and Grok Build can each have more than one signed-in account. To manage an agent's accounts, open **Settings → Agents**, expand the agent, and find **Accounts**:
+Claude Code, Codex, GitHub Copilot, Auggie, and Grok Build can each have more than one signed-in account. To manage an agent's accounts, open **Settings → Agents → Your agents**, click the agent to open its own page, and find **Accounts**:
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/agent-accounts-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/agent-accounts-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Accounts section of the Claude Code card in Settings › Agents, with Add account above its priority-order help text. Two accounts are listed in order, Claude Code CLI and Personal, each with a drag handle and Check usage, and Personal reads New sessions only.">
+  <a href="/wp-content/uploads/agent-accounts-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/agent-accounts-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="Claude Code's page in Settings › Agents: the title line with 2.1.145, Update and the Enabled switch, New sessions start in set to Chat, then Accounts with Add account and its priority-order help text. Two accounts are listed in order, Claude Code CLI and Personal, each with a drag handle and Turn on usage checks, and Personal reads New sessions only.">
   </a>
-  <figcaption style="text-align:center; color:#888">The Accounts section, in Settings → Agents.</figcaption>
+  <figcaption style="text-align:center; color:#888">The Accounts section, on an agent's own page in Settings → Agents.</figcaption>
 </figure>
 
 Each account keeps its own credentials but shares your skills, agents, commands, and settings. An account keeps its own conversation history unless it shares history with the CLI, which Claude Code, Codex, and GitHub Copilot accounts can do. A Copilot account shares history unless you choose otherwise.
@@ -49,7 +49,7 @@ Each account keeps its own credentials but shares your skills, agents, commands,
 | **Add account** | Adds an account with its own credentials. For Claude Code, Codex, and GitHub Copilot, you choose **Keep separate** or **Share with the CLI** for its history |
 | **Account name** | Rename a row in place. The name is what you pick from later |
 | **Sign in** / **Sign out** | Authenticates or clears that account alone |
-| **Check usage** | Reads that account's plan usage. Grayed out only when **Check plan usage with each agent's provider** is turned off in **Settings → Agents → Usage and recovery** |
+| **Check usage** | Reads that account's plan usage. If usage checks are off, the row offers **Turn on usage checks** instead |
 | **Switch account…** | On a signed-in Claude Code account's row menu. Signs that account in with a different Claude login, after a confirmation that counts the running sessions using it |
 | **Remove account** | Signs the account out and deletes its local data, but leaves your shared skills, agents, and settings alone. Sessions whose conversations are stored only in that account are deleted with it; see below |
 | Color swatch | At the left of each added account's row: pick a color, or **No color**. The default account's ⊘ **No color** mark means it stays uncolored, not that it is off |
@@ -85,10 +85,10 @@ Expand the warning to see which file the account copied, with the paths of **Thi
 If 2 or more accounts are signed in, the **Agent** list shows one row per account, labeled with the account name. You pick the agent and the account in one click, in the **New task** composer or in a draft session tab.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/account-multiple-selector-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/account-multiple-selector-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Agent list open, with two rows under Claude Code: CLI, checked, with alex.lee@example.com and an Acme badge, and Personal. Other agents follow, then Add another account and Install another agent.">
+  <a href="/wp-content/uploads/account-multiple-selector-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/account-multiple-selector-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Agent list open in the New task composer, with Search options at the top. Under a Claude Code heading sit two account rows, CLI with the login alex.lee@example.com and an Acme badge (checked) and Personal, then Codex CLI, GitHub Copilot CLI, OpenCode, Pi and Auggie CLI, three of them Not signed in, with more agents further down, above Add another Claude Code account and Install another agent.">
   </a>
-  <figcaption style="text-align:center; color:#888">The Agent list, with one row per account.</figcaption>
+  <figcaption style="text-align:center; color:#888">The Agent list, with one row per account and Add another Claude Code account.</figcaption>
 </figure>
 
 With one account, the agent keeps a single row, with that account shown beside its name.
@@ -99,23 +99,23 @@ A session starts on the account you picked, or, if you did not pick one, on the 
 
 To move a session to another account, use any of these:
 
-- **Continue as** on the session's row or tab menu.
-- The **Account** row in the composer's **Agent settings**: **Restart conversation as** on a live session, or **Resume as** on a dormant one.
-- **Continue as** at the foot of the plan usage card on a Terminal session's status bar.
+- **Switch account** on the session's row menu.
+- The **Agent** list in the composer's **Agent settings**: **Restart conversation as** on a live session, or **Resume on** on a stopped one.
+- The account badge beside the plan usage chip, or **Switch account** at the foot of the plan usage card. The badge shows only when the agent has 2 or more accounts.
 - **Continue on {account}** on the usage-limit bar. See [When you hit a usage limit](#when-you-hit-a-usage-limit).
-- The **Resume** or **Restart** split button on a dormant session, when another account could take the conversation.
+- The menu beside **Resume** on a stopped session, when another account could take the conversation.
 
-Each list shows the agent's other accounts with their login, color, and usage, and checks the current one. When you pick an account, Kepler restarts the agent with this conversation as that account and confirms **Continued as {login}**.
+Each list shows the agent's accounts with their login, color, and usage, and checks the current one. When you pick another account of the same agent, Kepler restarts the agent with this conversation as that account and confirms **Switched to {login}**. When you pick another agent in the **Agent** list, Kepler opens a new session in this task that reads this conversation first. Nothing starts until you send.
 
 Some accounts look different in the list:
 
-- An account that keeps its own history is grayed out as **Separate history**, because it cannot read this conversation. To change that, open **Settings → Agents**.
+- An account that keeps its own history is marked **Separate history**, because it cannot read this conversation. In the **Agent** list, picking it opens a new session as that account that reads this conversation first. To change that, open **Settings → Agents**.
 - A signed-out account offers **Sign in…**.
-- An account signed in with an API key or a token has no login name. It reads **Signed in**, and you can pick it like any other.
+- An account signed in with an API key or a token has no login name. It shows its account name or, without one, the agent's name, such as **Claude Code**, and you can pick it like any other.
 
-If the session is busy, with a turn running or work still going in the background, Kepler asks first: **Stop this session and continue as {login}?** **Stop and switch** stops the session and resumes the conversation on the new account.
+If the session is busy, with a turn running or work still going in the background, Kepler asks first: **Stop this session and switch to {login}?** **Stop and switch** stops the session and resumes the conversation on the new account.
 
-<!-- TODO(screenshot): Replace — ade-continue-as-01: a live session's Agent settings with the Account row open on Restart conversation as, listing the agent's other signed-in account (needs two signed-in accounts of one agent). -->
+<!-- TODO(screenshot): New — a live session's Agent list open in Agent settings, showing Restart conversation as on the agent's other signed-in account (needs two signed-in accounts of one agent). -->
 
 ***
 
@@ -149,8 +149,8 @@ Before a login expires, Kepler warns you how many days are left. To renew it, si
 Kepler shows 2 usage readouts, and they measure different things.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/usage-indicators-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/usage-indicators-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Context window card open above the composer's context ring, which sits between the Agent settings pill (Docs Model, Build) and Send: 68%, with 136K tokens Used, 64K Available and 200K Total, and the Estimated cost at API rates, $0.42.">
+  <a href="/wp-content/uploads/usage-indicators-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/usage-indicators-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The session composer, from Type a message... with its attach and microphone buttons to the Agent settings pill (Docs Model, Build), the context ring and Send, with the Context window card open above the ring. The card reads 68%, 136K tokens Used, 64K Available and 200K Total, and the Estimated cost at API rates, <$1.">
   </a>
   <figcaption style="text-align:center; color:#888">The Context window card, from the context ring.</figcaption>
 </figure>
@@ -158,40 +158,33 @@ Kepler shows 2 usage readouts, and they measure different things.
 | Readout | What it shows | Availability |
 |---|---|---|
 | **Context window** | How much of *this session's* context window is used, as a ring. Hover to see tokens used, available, and total, the **Estimated cost at API rates**, and the **Prompt cache**: when it expires, and how much of the session's input came from it (*{percent}% cached*) | Whenever the agent reports it |
-| **Plan usage** | Your provider plan's windows (**5h** and **7d**) as **Used** and **Resets** columns, plus whatever else the provider reports about the plan | Claude Code and Codex sessions report their own 5-hour and 7-day limits. The full readout, Auggie, GitHub Copilot, and Google Antigravity need **Check plan usage with each agent's provider**, which is on by default |
+| **Plan usage** | Your provider plan's windows (**5h** and **7d**), each with how much is used and when it resets, plus whatever else the provider reports about the plan | Claude Code and Codex sessions report their own 5-hour and 7-day limits. The full readout, Auggie, GitHub Copilot, and Google Antigravity need Kepler's usage checks, which are on by default |
 
 While a session is idle, the context ring warns about the prompt cache on its own. It shows an hourglass with the time the cache has left, or **Expiring** or **Expired**. The context card then warns that the next message re-reads most of the context. If there is no context reading, the ring is a dashed circle, and its card still shows the cost when the agent reports one.
 
-**Check plan usage with each agent's provider** fetches the full readout, including per-model limits and extra usage, from each agent's provider. It is on by default, in **Settings → Agents → Usage and recovery**:
+Kepler checks plan usage with each agent's provider, which adds per-model limits and extra usage to the readout. It asks with the agent's own sign-in, which goes nowhere else and is never changed. If usage checks are off, Kepler makes no request to any provider, and a Claude Code or Codex session shows only its own **5h** and **7d** readings, marked **Reported by the agent**. To see the full readout, click **Turn on usage checks** in that note, or on the account's row in **Settings → Agents**.
 
-<figure style="text-align:center">
-  <a href="/wp-content/uploads/show-token-usage-aug-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/show-token-usage-aug-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Usage and recovery section of Settings › Agents: Check plan usage with each agent's provider, ticked, with its help text; When a usage limit is reached, a dropdown set to Wait for the reset (Continues on its own when the limit resets), which applies to every agent in chat and in the terminal; and Retry automatically when the model is overloaded, ticked, with its help text.">
-  </a>
-  <figcaption style="text-align:center; color:#888">The Usage and recovery section of Settings → Agents.</figcaption>
-</figure>
+The meter shows the shortest window. If the provider reports a balance that cannot be shown as a percentage, the meter shows the remaining plan balance instead. A spent window reads **Limit reached until {time}** on the meter. Hover the meter to open the detail, where each window shows its percentage used and **Resets in {duration}**, or **Limit reached** once it is spent. Every reading says how old it is (**Updated {when}**), with **Refresh** to fetch it again.
 
-Kepler asks with the agent's own sign-in, which goes nowhere else and is never changed. With the setting off, Kepler makes no request to any provider. A Claude Code or Codex session still reports its own **5h** and **7d** readings as it runs, and Kepler shows those, marked as reported by the agent.
+When the agent has 2 or more accounts, a badge beside the plan usage meter names the session's account. Click it, or **Switch account** at the foot of the detail, to move the session to another account; see [Moving a session to another account](#moving-a-session-to-another-account). With one account, the detail ends with **Switch agent** instead.
 
-The meter shows the shortest window. If the provider reports a balance that cannot be shown as a percentage, the meter shows the remaining plan balance instead. Hover the meter to open the detail. A spent window reads **Limit reached until {time}**. Every reading says how old it is (**Updated {when}**), with **Refresh** to fetch it again.
-
-Kepler judges a usage bar by pace: the share of the window you have used, compared with the share of the window that has passed. The detail reads **On pace** or **Ahead of pace**. When you are ahead, it estimates when you will use up the window. The bar turns amber, then red, as you get ahead of pace or near the limit.
+Kepler judges a usage bar by pace: the share of the window you have used, compared with the share of the window that has passed. The detail says whether the window lasts until the reset at this rate. If it may run out first, the detail estimates when. The bar turns amber, then red, as you get ahead of pace or near the limit.
 
 | Provider | What its popover shows |
 |---|---|
-| **Claude Code** | The **5h** and **7d** windows, an **Extra usage** pool with credits used against any monthly limit, and **Usage limit resets** |
-| **Codex** | The same 2 windows, plus **Usage limit resets**: earned resets that clear an active limit early, each with its expiry |
+| **Claude Code** | The **5h** and **7d** windows, an **Extra usage** pool with credits used against any monthly limit, and any earned limit resets |
+| **Codex** | The same 2 windows, plus any earned limit resets, which clear an active limit early |
 | **Auggie** | No windows, only the plan's name and the credits left on it |
 | **GitHub Copilot** | The plan's monthly **Premium**, **Chat**, and **Completions** quotas, each with when it resets, and the credits used on token-based billing. A spent premium quota reads **Premium quota exhausted** |
 | **Google Antigravity** | Every limit on the selected model, including its 5-hour and weekly windows, as a percentage used. Antigravity reports no token counts |
 
-**You can spend an earned usage reset from Kepler.** Claude Code and Codex accounts list their earned resets under **Usage limit resets** in the plan usage popover. A Claude Code reset is named by what it refills, such as **Five-hour reset** or **Weekly reset**. To use one, click **Redeem reset**. Kepler warns you first when redeeming now may waste usage: for Codex, when more than 3% of your 7-day allowance is left, and for Claude Code, when the limit the reset refills is not reached yet (**Limit not reached yet**). The confirmation lists your current usage and the reset's expiry. Redeeming uses up the reset and cannot be undone.
+**You can spend an earned usage reset from Kepler.** For a Claude Code or Codex account, the plan usage popover says how many earned resets are left and warns when one expires within a day. To use one, click **Redeem…** and confirm. Kepler warns you first when redeeming now may waste usage. Redeeming uses up the reset and cannot be undone. A reset that works only once you reach the limit it refills cannot be redeemed before then.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/usage-reset-redeem-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/usage-reset-redeem-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Plan usage popover open under the Codex usage chip in the New task composer, which reads Limit reached until Mar 5, 02:30 PM. The popover shows the account (alex.lee@example.com, Plus), the 5h window at 41% used and the 7d window at 100% used, each with its reset time, then Usage limit resets: 1 available, Expires Mar 16, 02:30 PM, the hint Earned resets that clear an active limit early, and a Redeem reset button, above Updated just now and a refresh button.">
+  <a href="/wp-content/uploads/usage-reset-redeem-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/usage-reset-redeem-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Plan usage popover open under the Codex usage chip, which reads Limit reached until Mar 5, 02:30 PM: the account alex.lee@example.com (Plus), the 5h window at 41% with Resets in 2h 0m and the 7d window at 100% with Limit reached and Resets in 3d 0h. Below them, 1 limit reset available has a Redeem… button, above Updated just now and a refresh button.">
   </a>
-  <figcaption style="text-align:center; color:#888">Redeem reset, in the Codex plan usage popover.</figcaption>
+  <figcaption style="text-align:center; color:#888">An earned limit reset, with Redeem…, in the Codex plan usage popover.</figcaption>
 </figure>
 
 An account on a third-party Claude provider shows no usage. If Kepler cannot fetch the figures, the meter says which problem it hit instead of showing an old number, such as an agent you need to sign in to. Kepler shows GitHub Copilot usage only for github.com accounts. If Copilot is signed in somewhere Kepler cannot read, such as the macOS keychain, set `COPILOT_GITHUB_TOKEN` to see its usage.
@@ -200,7 +193,7 @@ An account on a third-party Claude provider shows no usage. If Kepler cannot fet
 
 Kepler does not keep sending prompts into a spent limit. As soon as the account's usage reading or the agent's own report shows the limit is spent, Kepler holds the prompts you queue until the limit resets. The queue banner says when the queue will be sent.
 
-The prompts go out on their own shortly after the reset, even with no Kepler window open and across a restart. To release one session's queue early, click **Send now**. A spent limit on one model does not hold prompts for the account's other models. With **Check plan usage with each agent's provider** off, a queued prompt waits only if the agent itself says when its limit resets.
+The prompts go out on their own shortly after the reset, even with no Kepler window open and across a restart. To release one session's queue early, click **Send now**. A spent limit on one model does not hold prompts for the account's other models. With usage checks off, a queued prompt waits only if the agent itself says when its limit resets.
 
 <!-- TODO(screenshot): New: The queue banner holding a prompt until the quota resets (*Sending at {time}, when the quota resets.*) with **Send now**. -->
 
@@ -209,8 +202,9 @@ Kepler holds queued prompts this way for every agent whose plan usage it reads. 
 When a usage limit cuts off a turn, a limit bar docks on the composer. In a Terminal session with the composer hidden, the bar sits on the status bar. It names the limit the account reached, such as **{account} reached its weekly limit**, and when it resets. Then it offers what can keep the work going:
 
 - **Continue on {account}**: moves this conversation to another of the agent's accounts, which picks up where it stopped. Kepler suggests the first account in your order with usage left; see [Several accounts for one agent](#several-accounts-for-one-agent).
-- **New session as {account}** or **Continue in {agent}**: starts a new session, on an account that keeps its own history or on another agent, that reads this conversation first.
-- **Wait**: sends a continue message when the account resets.
+- **New session as {account}** or **Continue in {agent}**: opens a draft for a new session, on an account that keeps its own history or on another agent, that reads this conversation first. Nothing starts until you send it.
+- **Wait**: continues this session when the limit resets.
+- **Add account**: opens the agent's add-account dialog in Settings.
 - **Manage accounts…**, in the bar's account menu, and **Dismiss**.
 
 <figure style="text-align:center">
@@ -220,15 +214,28 @@ When a usage limit cuts off a turn, a limit bar docks on the composer. In a Term
   <figcaption style="text-align:center; color:#888">The limit bar, offering to continue in another agent.</figcaption>
 </figure>
 
-To choose what Kepler does on its own when a limit is reached, open **Settings → Agents → Usage and recovery → When a usage limit is reached**. The choice applies to every agent, in Chat and in the terminal.
+Kepler also notifies you when an agent reaches an account's usage limit, and says what happens next. See [Notifications](/kepler/kepler-agent-requests#notifications).
+
+To choose what Kepler does on its own when a limit is reached, open **Settings → Agents → Keep agents running → When a usage limit is reached**. The choice applies to every agent in both Chat and Terminal sessions.
+
+<figure style="text-align:center">
+  <a href="/wp-content/uploads/show-token-usage-aug-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/show-token-usage-aug-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Keep agents running section of Settings › Agents: Keep this machine awake while agents work and Keep agents and terminals running after Kepler quits or restarts, both ticked; When a usage limit is reached, set to Wait for the reset (The session continues when the limit resets), which applies to every agent in chat and in the terminal; and Retry automatically when the model is overloaded, ticked, each with its help text.">
+  </a>
+  <figcaption style="text-align:center; color:#888">The Keep agents running section of Settings → Agents.</figcaption>
+</figure>
 
 | Choice | What happens |
 |---|---|
-| **Manual** | The limit bar offers to wait for the reset or switch accounts |
+| **Ask me** | The session stops, and the limit bar offers to switch accounts or wait for the reset |
 | **Wait for the reset** (the default) | The session continues on its own when the limit resets |
-| **Switch accounts** | The session continues on an account with usage left, or after the reset if none has any |
+| **Switch accounts** | The session continues on the agent's next account with usage left, or after the reset if none has any |
 
-While a session waits for the reset, the bar reads **Waiting for {account}**, with **Cancel**. When Kepler moves the conversation for you, the bar reads **Switched to {account} automatically**.
+With **Wait for the reset**, a session that another session started as its delegate or reviewer does not continue on its own while the starting session is live. The bar says that the starting session decides, and Kepler tells that session it can send a prompt to continue.
+
+While a session waits for the reset, the bar still names the limit, and it says when the session continues, with **Stop waiting**. When Kepler moves the conversation for you, the bar reads **Switched to {account} automatically**.
+
+If background work is still running, Kepler switches accounts once the work ends. To stop that work and switch at once, click **Switch now** on the bar, or click **Wait for the reset instead**.
 
 A Claude Code account can read 100% while the agent still answers, for example on extra usage. Until a turn is refused, the bar only warns, such as **{account} is at its weekly limit**.
 

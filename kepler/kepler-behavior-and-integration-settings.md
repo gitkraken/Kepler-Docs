@@ -1,6 +1,6 @@
 ---
 title: Behavior and Integration settings
-description: The Settings pages for your agents, tasks, repositories, integrations, and Actions.
+description: The Settings pages for your agents, tasks, repositories, integrations, Actions, agent tools, and approvals.
 product: Kepler
 feature: Settings
 content_type: overview
@@ -13,7 +13,7 @@ hosted_variant: both
 status: preview
 last_verified: 2026-11
 llms_include: true
-tags: [settings, agents, tasks, repositories, integrations, actions]
+tags: [settings, agents, tasks, repositories, integrations, actions, agent-tools, mcp-servers, approvals]
 taxonomy:
   category: kepler
 custom_fields:
@@ -24,8 +24,8 @@ custom_fields:
     page_type: "index"
     card_icon: "adjustments"
     card_color: "amber"
-    card_description: "Agent, task, repository, integration and Action settings"
+    card_description: "Agent, task, repository, integration, Action, agent tool and approval settings"
 ---
 <kbd>Last updated: November 2026</kbd>
 
-The Settings pages for your agents, tasks, repositories, integrations, and Actions.
+The Settings pages for your agents, tasks, repositories, integrations, Actions, agent tools, and approvals.

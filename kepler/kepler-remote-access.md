@@ -45,8 +45,8 @@ Configure it in **Settings → Remote Access**, or from the **Remote Access** bu
 </figure>
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/remote-access-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/remote-access-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="Settings › Remote Access while it is off: the Inactive badge and Turn on Remote Access, Your agents, wherever you are, the three steps of How it works, a note that only you can connect, Machines on your account with Manage machines on gitkraken.dev, and This machine stays awake while Remote Access is on, with Change in General.">
+  <a href="/wp-content/uploads/remote-access-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/remote-access-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="Settings › Remote Access while it is off: the Inactive badge and Turn on Remote Access, Your agents, wherever you are, the three steps of How it works, a note that only you can connect, and Machines on your account with Manage machines on gitkraken.dev. The last line reads This machine stays awake while Remote Access is on, with a Change in Agents link.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Remote Access, before you turn it on.</figcaption>
 </figure>
@@ -72,7 +72,7 @@ If Kepler on the computer is not signed in, a paired device shows **Sign in**. O
 
 This machine stays awake while Remote Access is on, except while it waits to reconnect.
 
-To turn it off, click **Turn off Remote Access** in Settings or in the popover, and confirm. Every paired device is disconnected.
+To turn it off, click **Turn off Remote Access** in Settings or in the popover, and confirm. Every paired device is disconnected, and phones stop getting notifications.
 
 ## Pairing another device
 
@@ -86,8 +86,8 @@ A pairing link works once and expires after 5 minutes. To pair after that, open 
 You can bookmark the address a paired browser opens on. If that browser's connection has ended, opening the address again takes you to gitkraken.dev to sign in and pair it again.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/remote-access-phone-sep-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/remote-access-phone-sep-2026-v4@2x.png" class="help-center-img img-bordered" alt="Kepler's Dashboard in a phone's browser, on the Tasks view: one bar with Menu, the view picker showing Tasks with a chevron and an orange dot, Search, Options, the Tasks that need you button with an orange mark, Ask Kepler and New task, over the task list grouped into Needs attention (Add product search, In Development, Approval needed), Unread (Fix the cart total, In Review with its pull request and issue chips and Changes requested; Update checkout copy, On Hold, and Upgrade the payment SDK, In Review, each with New reply) and a folded Not started (1).">
+  <a href="/wp-content/uploads/remote-access-phone-sep-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/remote-access-phone-sep-2026-v5@2x.png" class="help-center-img img-bordered" alt="Kepler's Dashboard in a phone's browser, on the Tasks view: one bar with Menu, the view picker showing Tasks with a chevron and an orange dot, the Search Kepler chip with an orange mark and 1, Ask Kepler and New task (+), over the task list grouped into Needs attention (Add product search, In Development, Approval needed), Unread (Fix the cart total, In Review with its pull request and issue chips and Changes requested; Update checkout copy, On Hold, and Upgrade the payment SDK, In Review, each with New reply) and a folded Not started (1).">
   </a>
   <figcaption style="text-align:center; color:#888">Once paired, a phone opens this Kepler in its browser, in the phone layout.</figcaption>
 </figure>
@@ -97,6 +97,8 @@ You can bookmark the address a paired browser opens on. If that browser's connec
 When you open Kepler in a phone's browser, it uses a phone layout: one bar at the top of each screen in place of the desktop top bar and headers. The phone layout applies to any browser window as narrow as a phone. The desktop app never uses it, at any window width. On a touch screen, Kepler also keeps the phone awake while you watch a working agent or a terminal printing output, so the connection does not drop. When the on-screen keyboard is open, Kepler fits the screen above it. In the composer, **Enter** starts a new line. To send, tap **Send**.
 
 To open Kepler like an app, add it to your phone's home screen from the browser's menu, such as **Add to Home Screen**. The Kepler icon then opens Kepler full screen, without the browser's address bar and toolbars.
+
+To get a notification on the phone when a session needs you and you are away from your computer, turn on **Notify this phone** in **Settings → Notifications** in Kepler on the phone. You can answer some requests from the notification itself. See [How to get notifications on your phone](/kepler/kepler-approve-agent-requests-from-your-phone#how-to-get-notifications-on-your-phone).
 
 ### The menu
 
@@ -116,11 +118,11 @@ To open Kepler like an app, add it to your phone's home screen from the browser'
 
 ### The Dashboard
 
-The Dashboard's bar holds **Menu**, a view picker, **Search**, **Options**, **Tasks that need you** (while a task waits on you), **Ask Kepler**, and **New task**. The view picker switches between your Dashboard views and has **New view**. **Search** expands in the bar. **Options** opens a sheet with **Refresh** and the view's settings, such as its grouping, sort, and filters.
+The Dashboard's bar holds **Menu**, a view picker, the **Search Kepler** chip, **Ask Kepler**, and **New task** (+). The view picker switches between your Dashboard views and has **New view** and **View options**, a sheet with the view's search box, **Refresh**, and the view's settings, such as its grouping, sort, and filters. The **Search Kepler** chip shows a count while something waits on you. Tap it to search your tasks, files, and chats, with what needs you listed first.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/phone-dashboard-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/phone-dashboard-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="Kepler's Dashboard in a phone-width browser: one bar with Menu, the view picker showing the Todo view with a chevron and an orange dot, Search, Options, the Tasks that need you button with an orange mark, Ask Kepler and New task, above the Todo list grouped into PR (two pull requests marked Changes requested, #51 with a Task badge) and Issue (three issues, one marked Mentioned and #38 with a Task badge) for acme-web.">
+  <a href="/wp-content/uploads/phone-dashboard-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/phone-dashboard-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="Kepler's Dashboard in a phone-width browser: one bar with Menu, the view picker showing Todo with a chevron and an orange dot, the Search Kepler chip with an orange mark and 1, Ask Kepler and New task (+), above the Todo list grouped into PR (two pull requests marked Changes requested, #51 with a Task badge) and Issue (three issues, #42 marked Mentioned and #38 with a Task badge) for acme-web.">
   </a>
   <figcaption style="text-align:center; color:#888">The Dashboard's one bar on a phone, over the Todo list.</figcaption>
 </figure>
@@ -136,7 +138,7 @@ Tapping an item opens it full screen, with a **Back to list** arrow at the left 
 
 ### A task
 
-A task's bar has **Back**, the task's name, and one icon each for **Sessions**, **Changes**, and **Terminal**, plus **Resources** when the bar has room. While a task waits on you, the bar also shows **Tasks that need you**. Tap it to see those tasks, or to go to the next one.
+A task's bar has **Back**, the **Search Kepler** chip, the task's name, and one icon each for **Sessions**, **Changes**, and **Terminal**, plus **Resources** when the bar has room. The chip works as it does on the Dashboard.
 
 - **Tap an icon** to go to what is waiting there first, or else the last thing you had open. Its list offers each row, an action to add one (**New session**, **New terminal**, or **Add resource**), and **Show everything in this task**.
 - **Tap the task's name** to open **Switch task**, a sheet of every task in the Dashboard's order. Swipe sideways on the name to go back to the previous task.
@@ -144,7 +146,7 @@ A task's bar has **Back**, the task's name, and one icon each for **Sessions**, 
 
 Under the bar, a details row shows the task's stage and a summary. Expand it to see the checkout and the task's pull request and issue.
 
-**Add resource** opens a sheet of resource kinds. Pick a kind to see what the task already holds, add more with its add control, such as **Add issues**, or use **Select** to archive or remove several at once.
+**Add resource** opens a sheet of resource kinds. Pick a kind to see what the task already holds. For repositories and folders, issues, and pull requests, select what to add or remove, then tap **Save changes**. Other kinds offer **Select** to archive or remove several at once.
 
 **Changes** opens with one bar: **Close**, the file's name, and **Previous** and **Next**. Tap the name for the list of changed files. Everything else, from which changes to show to saving an edit, is in the bar's overflow menu.
 

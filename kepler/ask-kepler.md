@@ -33,10 +33,10 @@ custom_fields:
 For the agent sessions that run inside a task, see [Agent Sessions](/kepler/agent-sessions).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ask-kepler-chat-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ask-kepler-chat-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Ask Kepler panel under the top bar's highlighted Ask button, its header holding New chat with a chevron for past chats, Archive (unavailable on a new chat), the New chat button, Terminal, Dock panel and Close. Kep, the planet mascot, sits over Ask Kepler anything and the starters What needs me right now?, Find or change a setting and What changed across my tasks today?, above the Ask anything composer with the attach and microphone buttons and the Default agent pill.">
+  <a href="/wp-content/uploads/ask-kepler-chat-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ask-kepler-chat-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Ask Kepler panel under the top bar's pressed Ask button, its header holding New chat with a chevron for past chats, Archive (unavailable on a new chat), the New chat button, Terminal, Dock panel and Close. Kep, the planet mascot, sits over Ask Kepler anything and the starters What needs me right now?, Find or change a setting and What changed across my tasks today?, above the Ask anything composer with the attach and microphone buttons and the agent pill.">
   </a>
-  <figcaption style="text-align:center; color:#888">Ask Kepler, open on a new chat.</figcaption>
+  <figcaption style="text-align:center; color:#888">Ask Kepler, open on a new chat under the top bar's Ask button.</figcaption>
 </figure>
 
 ***
@@ -47,29 +47,29 @@ You can open **Ask Kepler** from anywhere in Kepler in one of these ways:
 
 | How | Opens |
 |---|---|
-| The **Ask Kepler** button (Kep, the planet mascot, with the word **Ask**) in the top bar | The panel, on the section you used last |
+| The **Ask Kepler** button (Kep, the planet mascot, with the word **Ask**) in the top bar | The **Chat** section, on the chat you had open |
 | **Ctrl/⌘ + K** or **Ctrl/⌘ + L** (**Toggle Ask Kepler chat**) | The **Chat** section |
 | **Ctrl + &#96;** on every platform, macOS included (**Toggle Ask Kepler terminal**) | The **Terminal** section, starting a shell if none is open |
 | **Ctrl/⌘ + Shift + K** or **Ctrl/⌘ + Shift + L** (**New Ask Kepler chat**) | A new chat, from anywhere in the desktop app |
 
 To close the panel, press the same shortcut again while focus is inside it. On Windows and Linux, a focused shell uses **Ctrl + L** to clear its screen, so press **Ctrl + K** to open or close the chat from inside a terminal.
 
-On a phone, tap Kep in the Dashboard bar. The panel opens full screen, so it has no **Dock panel** and no controls to move it to the other side.
+On a phone, tap Kep in the Dashboard bar. The panel opens full screen, so it has no **Dock panel**.
 
 **The top bar button shows the state of your chats.** When a chat needs something from you, the button becomes a pill that reads **Needs you**, **New reply**, or **Failed**. Click the pill to open the panel on that chat.
 
-**Floating or docked.** By default, the panel floats as a card over the left or right edge of the page, and you can still use the page behind it. To make the panel a column of the window, with the page narrowed beside it, click **Dock panel** in the panel's header. Click it again to float the panel. **Close Ask Kepler** beside it puts the panel away.
+**Floating or docked.** By default, the panel floats as a card over the right edge of the page, and you can still use the page behind it. To make the panel a column of the window, with the page narrowed beside it, click **Dock panel** in the panel's header. Click it again to float the panel. **Close Ask Kepler** beside it puts the panel away.
 
-Right-click the panel's header, or press the keyboard's context-menu key on it, for the panel's menu: **Dock panel**, and **Move to the left** or **Move to the right** to move the panel to the other edge of the window.
+Right-click the panel's header, or press the keyboard's context-menu key on it, for the panel's menu: **Dock panel** and **Auto-hide panel**. With **Auto-hide panel** on, the floating panel closes when you click or move focus elsewhere in Kepler. A docked panel stays open. **Auto-hide panel** is off by default. You can also set it in [Settings → Chat and terminal](/kepler/settings-app#ask-kepler-panel).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ask-kepler-docked-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ask-kepler-docked-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Ask Kepler panel docked on the right of the window, with the Dashboard's Tasks view narrowed beside it rather than covered. The panel's header menu is open, with Dock panel checked above Move to the left.">
+  <a href="/wp-content/uploads/ask-kepler-docked-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ask-kepler-docked-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Ask Kepler panel docked on the right of the window, with the Dashboard's Tasks view narrowed beside it rather than covered: Needs attention (Add product search, Approval needed for Run npm test), Unread (Fix the cart total, Update checkout copy and Upgrade the payment SDK, each with New reply) and a folded Not started. The panel's Dock panel button is pressed and its header's right-click menu is open: Dock panel, checked, and Auto-hide panel. The panel shows Ask Kepler anything, three starters and the Ask anything composer.">
   </a>
   <figcaption style="text-align:center; color:#888">Ask Kepler docked beside the Dashboard, with the header's menu open.</figcaption>
 </figure>
 
-**Resize.** Drag the panel's inner edge (**Resize Ask Kepler**) to change its width, or focus the edge and use the arrow keys. Double-click the edge to return to the default width. Kepler remembers the width, the side, and whether the panel is docked on this computer, for every window.
+**Resize.** Drag the panel's inner edge (**Resize Ask Kepler**) to change its width, or focus the edge and use the arrow keys. Double-click the edge to return to the default width. Kepler remembers the width and whether the panel is docked on this computer, for every window.
 
 **Escape** also closes the panel, except in a shell, a find bar, or a text field that holds a draft. In a chat whose agent is still answering, **Escape** stops the turn instead.
 
@@ -110,13 +110,13 @@ The agent can read your tasks and sessions and act on them through Kepler's own 
 
 ### Ask how your agent work is going
 
-The chat can answer questions about your own usage, from the usage insights Kepler keeps on your computer. For example, you can ask how many tokens or how much cost your agents used this week, how long agents worked or waited on you, how often you hit a usage limit, or how quickly your pull requests merged. These answers need **Collect usage insights** on. See [Insights](/kepler/settings-app#insights).
+The chat can answer questions about your own usage, from the usage insights Kepler keeps on your computer. For example, you can ask how many tokens or how much cost your agents used this week, how long agents worked or waited on you, how often you hit a usage limit, or how quickly your pull requests merged.
 
 ### Finding and changing settings
 
 The chat can look up Kepler's settings for you. Ask where something is set, or what a setting is set to, and the agent finds the setting, tells you its current value and what it can be set to, and links to it. Click the link to open **Settings** at that setting. Only **Ask Kepler** can find and change settings; agents in tasks cannot.
 
-The agent changes a setting only when you ask it to. It can find and link to some settings but not change them, such as secrets and settings that take a list.
+The agent changes a setting only when you ask it to. It can find and link to some settings but not change them: secrets, for example, and settings that take a list.
 
 The agent can also list your [Actions](/kepler/actions) and read an Action's prompt. When you ask, it can change the prompt of an Action you created, and Kepler asks for your approval every time. To change a built-in Action, edit it in **Settings → Actions**.
 
@@ -145,16 +145,16 @@ The chat creates the automation paused and shows an **Automation created** card 
 
 The agent pill lists only agents that run in **Chat**. An agent that runs only in a terminal, such as Pi, cannot answer in the panel. See [Agent Integrations](/kepler/agent-integrations) for which agents run in **Chat**.
 
-**Ask Kepler keeps its own agent, separate from tasks.** A new chat opens on the agent you picked last in the panel, and picking an agent here never changes a task's agent, or the reverse. Your first chat uses the agent and settings set in **Settings → Agents** under **New Ask Kepler chats start with**. To start every chat there instead of on your last pick, clear **Start each chat on the agent you used last**. See [Settings: Agents](/kepler/settings-agents).
+**Ask Kepler keeps its own agent, separate from tasks.** A new chat opens on the agent you picked last in the panel, and picking an agent here never changes a task's agent, or the reverse. Your first chat uses the agent and settings in **New Ask Kepler chats start with**, under **Settings → Agents → Defaults**. To start every chat there instead of on your last pick, clear **Start each chat on the agent you used last**. See [Defaults](/kepler/settings-agents#defaults).
 
 ### Past chats and new chats
 
-To switch chats, open the chat's title in the panel header. To find a chat, type in **Search chats** at the top. The search also finds archived chats, and picking one restores it. The picker lists:
+To switch chats, open the chat's title in the panel header. To find a chat, type in **Search chats** at the top. The search also finds archived chats. The picker lists:
 
 - **New chat**, which returns the section to a fresh chat
 - **Continue in a new task**, for the chat that's open
-- Your open chats, grouped by state, such as **Unread** and **Running**. Click one to open it, or click **Archive** beside it to put it away.
-- **Show archived**, which lists your archived chats. Click one to restore and open it.
+- Your open chats, grouped by state (for example **Unread** or **Running**). Click one to open it, or click **Archive** beside it to put it away.
+- **Show archived**, which lists your archived chats. Click one to read it without restoring it, or click **Restore** beside it to restore and open it. Sending a message in an archived chat also restores it.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/ask-kepler-chat-picker-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
@@ -164,6 +164,8 @@ To switch chats, open the chat's title in the panel header. To find a chat, type
 </figure>
 
 The **New chat** button beside the title starts a new chat. The **Archive** button before it archives the chat that's open.
+
+When a chat reaches a usage limit, **New session as *account*** or **Continue in *agent*** on the limit bar opens a new chat rather than sending anything. The new chat holds your draft and a **Continues from** card naming the chat it picks up from. Choose **Include** or **Don't send that conversation**, then send the message yourself.
 
 ### Continue in a new task
 

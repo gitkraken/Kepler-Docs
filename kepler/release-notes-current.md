@@ -45,6 +45,370 @@ New to Kepler? [Getting Started with Kepler](/kepler/kepler-getting-started) tak
 
 ***
 
+<a id="v0-25-0"></a>
+## Version 0.25.0
+
+<kbd>Wednesday, November 25th, 2026</kbd>
+
+### Highlights
+
+- **Create, merge and close GitHub pull requests in Kepler.** Finish the work where you started it. The last steps of a task, opening the pull request, getting it through CI and merging it, no longer need a browser tab.
+- **Type into a stopped session to resume it.** Pick a conversation back up by answering it. A stopped session no longer needs a separate Resume before you can type.
+- **Have each reply read aloud as it arrives.** Listen to an agent while you do something else, and stop looking for the model setting.
+
+### Features
+
+#### Pull requests and issues
+
+Finish the work where you started it. The last steps of a task, opening the pull request, getting it through CI and merging it, no longer need a browser tab.
+
+- Create a GitHub.com pull request from the Todo, then edit, close, reopen, merge or add it to the merge queue from its preview or its task. Kepler shows whether a merge completed, was queued or is blocked.
+- Close a GitHub issue with a reason, reopen it or delete it from its preview, its link card or its task, on GitHub.com and GitHub Enterprise. Deleting asks you to confirm.
+- An agent can stop polling CI: it watches its pull request and is woken when checks pass or fail, a review or comment arrives, a conflict appears, the merge queue moves, or it merges. A failure report names the failed checks and quotes their logs.
+- Agents can create, edit, close and reopen GitHub issues on the account you name, and deleting one always asks for your approval.
+- `#1234` in a terminal or a chat opens the pull request or issue when the task links one with that number, and shows its state card on hover.
+- A pull request or issue link in a chat shows the same card as a task's link chips, with the link's own right-click menu.
+
+#### Resuming sessions
+
+Pick a conversation back up by answering it. A stopped session no longer needs a separate Resume before you can type.
+
+- Type a reply into a stopped or archived chat or terminal session and send it: Kepler resumes the session with the agent, model and account the bar shows, then delivers the reply.
+- Stopped chats, terminals, external conversations and archived sessions share one resume bar that says what happened and leads with the fix: Sign in, Resume anyway, Open agent settings, a missing folder that Resume recreates, or another account when this one is at its limit.
+- Every composer and the terminal bar have the same agent, account and usage controls, and the terminal's agent button opens the settings popover chat has. The account shows once, as a badge on the usage chip.
+- Switch account or agent from a session's settings popover or its usage card. A choice that can't carry the conversation is marked New session and asks first.
+- Continuing in a new session opens a filled-in draft with a Continues from card instead of launching at once, so you can change the prompt or the agent before it starts.
+- Draft session tabs follow you to every window, remote ones included.
+- An archived Ask Kepler chat picked from search or the panel's history opens read-only, and a reply restores it, instead of opening a blank chat.
+
+#### Voice
+
+Listen to an agent while you do something else, and stop looking for the model setting.
+
+- Continuous reading, next to the chat mic and in a terminal's status bar, reads the latest reply and then each new one, and says when the agent is waiting for you or a turn fails.
+- Pause a read, resume from the same sentence or skip to the next reply, from a bar above the chat input or the terminal's status bar.
+- Every mic and read-aloud button opens a menu that shows the model in use and downloads or switches to another, so setting up dictation no longer means leaving for Settings.
+- The title bar shows dictation and read aloud while they run, with the words being heard or read, and a click stops them. On the phone the status chip does the same.
+- Dictation pauses a read so it isn't spoken into the mic, and the reply to a dictated prompt is still read.
+
+#### Agents & terminals
+
+- Reading view replaces a terminal session's Transcript button: read a running terminal session as a conversation without restarting it, opening on the latest turn, and Escape returns to the terminal.
+- A Claude plan in a terminal session opens in Kepler's plan review, where Approve picks the mode to continue in and Request changes sends your feedback back in the same turn.
+- A terminal's status bar shows how many tasks an idle agent still runs in the background, such as a dev server, with their descriptions on hover.
+- With only Claude Desktop, the Codex or ChatGPT app, the GitHub Copilot app or OpenCode Desktop installed, Kepler runs the CLI that app keeps instead of finding no agents, and Settings offers to install the standalone CLI.
+- A coordinating agent can compare the usage left on each of your accounts before choosing where to start a session.
+- Send anyway delivers a message that is waiting for a terminal's input line to clear, without you finding and emptying the line first.
+
+#### Chat
+
+- Run a shell command an agent suggests without copying it to a terminal: a shell code block gets a Run button, shows its output under the block, and the agent is told the result.
+- Prompts from other sessions and automations fold into one line naming the sender and the first sentence, so a supervised session's transcript reads as your conversation, not other agents' traffic.
+- A failed tool call shows its error's first line without being opened.
+- Links to a Kepler task, session or note show the record's name instead of a long address, in the transcript and in the composer, with a hover card in the transcript.
+- A session's first line says how it was started (delegate of, reviewing for, follow-up to, started by) and links to that session.
+- A fork's Continues from notice names an archived source and opens it, where it can be restored.
+
+#### Profiles
+
+- A profile made on two computers can share one server on a host, so tasks made from one show on the other. Settings → Profiles and the account menu list a host's profiles from other computers, to open here or remove.
+- Adding a profile a host already has, or first connecting one, offers the host's existing profile instead of quietly starting a second server.
+- Opening a host's profile asks which of this computer's accounts to sign in with, so it opens straight onto the host.
+- The tray menu marks a profile that is still running after its last window closed.
+
+#### Dashboard
+
+- `is:archived` finds archived tasks in a Dashboard search.
+- Quick look and Archive appear right after a task row's title on hover, and the star keeps one place before the title on every row.
+- Right-click anywhere blank in a panel header for the task menu, not only on the task's name.
+- List titles with nothing happening on them are dimmed, so active sections stand out.
+
+#### Everything else
+
+- Import workspaces and conversations from T3 Code, next to Conductor, Orca, herdr and Vibe Kanban.
+- Take a file off another machine: file menus in a remote window or a browser tab offer Download, and the desktop app saves a large file straight to disk.
+- Markdown file previews show local images, and reload them when the file changes.
+- The phone palette lists commands and todos like the desktop one, and a pasted pull request or issue link offers to open it as a todo or start a task from it.
+- In the palette, the left and right arrows switch tabs while the search field is empty.
+- Auto-hide closes the floating Ask Kepler panel when you click outside it, for using it as a quick popover. It is off by default, in the panel's right-click menu and Settings.
+- Time fields take typed times such as "9p" or "21:30" and list every 15 minutes, in the automation schedule and Hold until.
+
+### Improvements
+
+#### Performance
+
+- A long chat stays responsive while a reply streams in.
+- A session that links other sessions starts sooner, without reading their whole history first.
+- With reduced motion on, dragging a split and other live changes no longer make the whole window do extra work.
+
+#### Agents & terminals
+
+- Kepler's own prompts to Claude, Pi and OpenCode terminals (another agent's message, a retry, a usage-limit continue) are handed to the agent instead of typed into its input box, so a half-typed draft neither delays them nor gets mixed in.
+- A retry or continuation Kepler sends shows as From: Kepler with its reason, so it doesn't read as something you typed.
+- Claude Code's file and URL links are clickable in Kepler terminals.
+- A new task's first message carries snapshots of the tasks and sessions it links, so an agent without Kepler's tools, such as Cursor or Grok, can read them.
+- The MCP server list groups servers by where they apply: all repos, this repo shared with your team, or this repo for you only.
+- Turning off artifact comments applies to terminal sessions too, and Settings lists the running ones that need a restart.
+- A terminal session started before 0.24 offers a restart when idle, to move onto the current background process.
+- An exited terminal keeps its whole final screen after a restart, however long its output was.
+- The text Kepler adds around another agent's message is shorter, so less of a terminal fills with framing.
+- The resources dialog is rebuilt around picking: select repositories, folders, issues and pull requests from one list per tab, and nothing changes until Save changes.
+
+#### Usage limits and accounts
+
+- When a usage limit stops a delegate or reviewer, its banner names the session that decides whether to continue and links to it, and your own Continue and Wait stay available.
+- A worker its planner already replaced no longer wakes at the reset and spends the new window. The session that started it is told when the limit resets instead.
+- Coordinating agents can see that a session's prompt is held for a usage limit and when it will go out, so they don't start the same work twice.
+- Redeeming a usage-limit reset says what it refills before you confirm and what was refilled after.
+- The session menu groups Switch account, Continue in Chat or Terminal, and Continue in new session together.
+
+#### Remote and SSH
+
+- Remote windows use this app's interface by default. When the server runs another version, the window offers to update the server or this app.
+- A server shared by two computers signed in to different GitKraken accounts asks before switching accounts, instead of flipping on every connect.
+
+#### Everything else
+
+- The title bar's search field narrows to fit the room it has before any label collapses, and its counts stay visible.
+- Its tooltip lists what needs you, what is unread and what is working as separate counts, for this machine and each other one.
+- Settings grows taller on tall displays and keeps its margins in short windows.
+- Worktree cleanup filters show their counts while checks are still running.
+- Dragging a Dashboard preview panel highlights the panel whose place it will take.
+
+### Fixes
+
+#### Security
+
+- Updated Electron to pick up Chromium and V8 security fixes.
+
+#### Agents & terminals
+
+- Kepler no longer deletes files an agent wrote into a task's attachments folder when it starts.
+- A task started from its prompt no longer gives Claude that prompt twice, and the prompt card no longer shows a second copy.
+- A resumed Claude chat stays on its conversation's model, without stray "Set model" messages in the conversation.
+- A switch between Chat and Terminal that can't carry the conversation puts the session back, instead of starting a fresh conversation and saying it continued.
+- A permission request left unanswered when Kepler quit no longer comes back as a live prompt.
+- Agent questions with optional fields, yes or no fields or no fields at all are shown, instead of being declined with nothing on screen.
+- The Other field under an agent question no longer sends on Shift+Enter or on the Enter that confirms an input method's conversion.
+- Messages from other agents are no longer held back after a one-key menu choice in Claude Code.
+- A prompt from another session or an automation that is resent after a usage limit keeps its sender, instead of reaching the agent as your words.
+- A Claude session moved to another account no longer asks again to trust its task's attachments folder.
+- Claude terminal sessions start on machines whose managed policy forbids extra MCP servers or plugins, instead of exiting at launch.
+- Antigravity CLI sessions can call Kepler's session and task tools, which it used to refuse.
+- Antigravity Chat launches on Windows when the CLI's version can't be read.
+- Auggie signs in on 1.2.2 and other newer releases.
+- Installing Claude Code or OpenCode works with npm 12, and agent installs work under Windows' default PowerShell policy.
+- Updating OpenCode no longer fails when your default Node differs from the one that installed it.
+- A slow first launch of a newly installed agent on Windows no longer fails before the agent has started.
+- A session's MCP menu no longer shows every server on while the agent starts.
+- Recreating a worktree no longer breaks its setup command by updating the branch under it.
+- The working icon on a terminal's status bar and tab spins again.
+- With "Open links with a click" on, a click opens a link in an unfocused terminal.
+- A terminal restored after a restart shows at its own size, with the cursor under its last line.
+- A file path Claude Code wraps beside an `[image]` label is linked.
+- Picking the current account in the Resume menu resumes the session.
+
+#### Voice
+
+- The dictation shortcut works in every composer, including Ask Kepler's new chat and the new-task launcher.
+- A mic hidden behind another tab stops recording, and no longer shows as recording when you come back.
+- Installing Parakeet no longer fails when a Qwen model is removed during the download.
+
+#### Remote and phone
+
+- Kepler added to an iPhone's Home Screen keeps your sign-in.
+- Scrolling a long changes list on a phone no longer opens files.
+- A remote browser recovers from a dropped connection instead of showing a "Failed to load" error.
+
+#### Everything else
+
+- Arrowing through the Dashboard list no longer pulls keyboard focus into a task that was still loading.
+- A dragged Dashboard preview panel lands on the panel under the pointer.
+- The Changes overlay stays open when you start a line comment from the gutter.
+- The title bar's Ask button opens Ask Kepler's chat, not the terminal tab you used last.
+- Opening a file in an editor works on Windows when the editor's path has a space, such as VS Code under Program Files.
+- The Windows file-watching helper no longer crashes when a folder stops being watched.
+- When a worktree's folder can't be fully removed because of files you lack permission to delete, Kepler names the file and says you can delete the folder yourself.
+- A deleted task's folder is removed with it.
+- Issues and pull requests on a self-hosted provider open when their link uses http and the connection uses https.
+- Providers no longer show as unavailable when Kepler starts offline or wakes from sleep.
+- A Jira connection whose credential is refused is marked for reconnecting.
+- A focused Dashboard row shows its keyboard focus in forced-colors mode.
+
+### Breaking changes
+
+- "Continue as" is now Switch account, and "New session from this one" is now Continue in new session.
+- A terminal session's Transcript button is now Reading view, and its Read last reply button is replaced by the reading bar.
+- Switching tabs, closing Ask Kepler or leaving the page stops dictation and read aloud, and keeps the dictated text in the draft without sending it.
+- In the palette, the right arrow no longer jumps from a task to its files. Use the Files tab.
+- Deleting a profile no longer removes its servers on other machines, since another computer may use them. Remove one from Settings → Profiles.
+- With remote windows on this app's interface by default, connecting updates an outdated server even while other devices use it. Turning off "Always use this app's interface" restores the old behavior.
+
+***
+
+<a id="v0-24-0"></a>
+## Version 0.24.0
+
+<kbd>Friday, November 20th, 2026</kbd>
+
+### Highlights
+
+- **See everything that needs you from the title bar.** Know what needs you without opening a menu, and get to it in one press.
+- **Answer your agents from your phone, even when locked.** Step away from your desk without leaving agents stuck on a question until you get back.
+- **Dictate to terminal agents as you speak.** Talk to a terminal agent instead of typing, without leaving your machine.
+
+### Features
+
+#### Search Kepler
+
+Know what needs you without opening a menu, and get to it in one press.
+
+- A Search Kepler field in the middle of the title bar opens the palette and shows at a glance what needs you, what is unread and what is running, on this machine and your others.
+- The palette's first screen lists every task waiting on you, so clearing your queue starts from one place. The phone gets a chip with the same states.
+
+#### Phone notifications and approvals
+
+Step away from your desk without leaving agents stuck on a question until you get back.
+
+- Your phone gets a notification when a session needs you, and it clears once you answer anywhere.
+- Answer an approval from a sheet on the session, from the palette, or straight from the lock screen, where buttons appear only for requests that are safe to answer there.
+
+#### Voice
+
+Talk to a terminal agent instead of typing, without leaving your machine.
+
+- Dictate into an agent terminal from the mic in its status bar and watch your words appear as you speak: each phrase goes in when you pause, and saying "send" submits it.
+- Toggle dictation (Ctrl/⌘ + Shift + Space) acts on the focused session.
+- Parakeet joins Qwen and Whisper as a local dictation engine, faster and covering English and 24 other European languages, on GPUs that support it.
+- Settings → Voice picks your microphone and speaker and checks both, so dictation and read-aloud use the devices you mean.
+- Right-click a terminal's read-aloud button to change engine, voice and speed without opening Settings.
+
+#### Agents & terminals
+
+- Pick the tools a task needs: switch MCP servers on or off for one session from the composer, and save the switches in a preset.
+- Agents can list, start, read and stop terminals, and a Run command can be set to ask you before an agent starts it, so a deploy stays behind your approval while the rest run freely.
+- Always approve is offered for destructive requests too, after a confirmation that names what is at risk, so an agent working overnight stops waiting on you for the same rebase.
+- A shell or Run command that failed or was killed stays after Kepler restarts, with its final screen and exit code, so you can still read what went wrong.
+- A new session's composer shows the task's saved prompt and whether it goes out as the first message, as context or not at all.
+
+#### Dashboard
+
+- Work the task list from the keyboard: I stars, E archives, U toggles read, H holds, R renames, O opens, S sets progress, X selects, and J and K move.
+- Quick look opens a task's preview over the grid, so you can check on a task without rearranging your panels, and Open as panel adds it.
+- A Smart sort lists what needs you first, then unread, starred and recent, and keeps on-hold, Done, Later and archived tasks below active work.
+- Find where a dev server or shell is still going with `has:terminal`, or the rest with `no:terminal`.
+- Delete task groups together with their tasks, and the dialog lists the worktrees it would remove and keeps any with unsaved or unpushed work.
+- Move a task to another group or a new one from its group chip, and turn grouping by your groups on or off from a toggle beside View (Shift+G).
+
+#### Settings
+
+- Settings opens over the page you are on, so you can check or change a setting without losing your place, and it can pop out into its own window.
+- Settings is reorganized around agents, their tools and the app: each agent opens its own page, Agent tools, Approvals and Chat and terminal get pages of their own, and one default applies to every agent unless its page overrides it.
+- Settings search finds a setting by its own name and opens right on its control.
+- Drag Settings' top or bottom edge to resize it; Kepler remembers the height per window.
+
+#### Everything else
+
+- Open in new window works for a file or folder you open, not only a task's Changes, so a file can sit on a second screen at the line you were reading.
+- A daily or weekly automation can run at several times of day, so one automation covers 9:00 and 15:00, and Ask Kepler can set that up.
+- A self-hosted provider token can stay on this device only, never uploaded to your GitKraken account, and can be moved either way later from its Settings row.
+- An "Open links with a click" setting under Appearance → Terminal opens terminal links without holding Ctrl/Cmd.
+
+### Improvements
+
+#### Performance
+
+- Waking a session with a very long history no longer freezes Kepler while it loads.
+- Switching Dashboard views and picking a tab respond sooner, and a hidden draft keeps its undo history.
+- Opening a dialog or maximizing a panel no longer lags in a window with many tasks.
+- Remote windows and the phone recover faster after a dropped connection.
+- Terminals restore more faithfully after a restart or in a new window, and use less CPU on heavy output.
+- Resizing one window on macOS no longer makes your other Kepler windows redraw.
+
+#### Agents & terminals
+
+- Quiet terminal sessions nobody is watching now sleep like chat sessions and wake on your next send, while a running dev server keeps a session awake. Task agents and Ask Kepler chats get separate idle-sleep settings.
+- Agent CLI updates gather in one title-bar chip with Update all, Skip these versions and an Agent updates section in Settings, and Cursor and Antigravity updates are now found too.
+- A session still running an older agent version offers a restart once a newer one is installed, and stays quiet while it is working or waiting on you.
+- A retry, a usage-limit continue or another agent's message waits for you to finish a half-typed terminal line, instead of landing in the middle of it.
+- "Unable to resume" offers Resume anyway, after a warning, when Kepler can't prove the earlier process has ended.
+- Antigravity, Codex, Grok, Cursor and Pi terminals no longer stop on a "trust this folder?" question in a folder you trust in Kepler, so automations there don't time out.
+- Sub-agents show as summary cards with their prompt, result and step count, and long sub-agent transcripts load in pages.
+- New Antigravity sessions start in Chat by default and need no separate download.
+- Auggie 1.2 is supported, so you can update the Auggie CLI without losing it in Kepler.
+- A file dropped onto an agent terminal in a remote or browser window shows that it is uploading.
+
+#### Usage limits and accounts
+
+- Usage-limit notices say what Kepler did about the limit (switched accounts, waiting, or needs you), with Switch account and Stop waiting on the bar.
+- Each usage limit leads with its reset countdown, so you can see when you can work again at a glance.
+- Codex terminals show the retrying banner while a model request is retried, so a stall explains itself.
+- Estimated cost reads in whole dollars, and the session hover card shows the context share instead of a bare figure that looked like a charge.
+
+#### Dashboard
+
+- An automation marks its task Done when its run finishes, so finished automation work leaves your active list on its own.
+- The side pane opens on its own only when a worktree has changes, by default; Always and Never are in Settings.
+- Opening a task that another view already shows switches to that view instead of adding a duplicate panel.
+- An unread task you open stays in the Inbox's Unread section until you move on, so its row doesn't jump away under your cursor.
+- Click a focused row again to close its lone preview.
+
+#### Remote and SSH
+
+- A failed remote connect says why (a server that isn't responding, port forwarding refused, a full disk, an unwritable home folder), and offers Restart server.
+- An SSH connect, install or update asks for your sign-in once instead of several times when your SSH client doesn't share connections.
+- A WSL server that Windows' localhost relay can't reach connects through `wsl.exe` instead of failing until `wsl --shutdown`.
+- A repository's settings warn when WSL reaches it on a Windows drive, where git, file watching and agents run much slower, and suggest cloning it into Linux.
+
+### Fixes
+
+#### Agents & terminals
+
+- A session that showed "Unable to resume" or stayed stuck after a restart resumes, including on Windows machines that restrict process lookups.
+- Hook installers an agent runs, such as lefthook, no longer write one repo's git hooks into every session's repos.
+- Kepler no longer replaces a symlinked agent config, such as `~/.claude.json` from a dotfiles repo, with a plain file when it saves MCP changes.
+- A Claude session with a scheduled wake or loop is no longer put to sleep, so the wake still fires.
+- Stop ends a session's background tasks even when no turn is running.
+- A question, permission or plan review stays answerable when an answer is refused, instead of saying it was already answered.
+- A Claude plan that arrives with its approval request is shown instead of "No plan provided".
+- When Codex refuses a turn, Kepler shows the provider's reason instead of "Internal error" and a Reconnect that fails again.
+- Codex skills from plugins no longer go missing from the `$` and `/` menu until a restart.
+- A large Copilot session no longer fails to wake after a short stall.
+- A session you are looking at no longer flashes as unread when a turn ends.
+- A session whose folder was removed while Kepler was closed shows "Folder missing" instead of "Ended" with a Resume that can't work.
+- Idle agents are woken for their reports, and an orchestrator is no longer woken each time a child you drive yourself goes idle.
+- A finished task whose agent still has a stuck background shell offers Ready to archive.
+
+#### Usage limits and accounts
+
+- Continue as no longer refuses a session whose first prompt was held by a usage limit; it starts over on the new account.
+- Account pickers show the account or login name instead of "Signed in".
+- "Add another account" opens the add-account dialog for that agent.
+- Provider settings no longer stay locked after you cancel a sign-in.
+
+#### Remote and SSH
+
+- Connecting to a Windows host over SSH no longer fails on a too-long install check, and Kepler's SSH key works for Windows administrator accounts.
+- A machine's Remote Access address survives restarts and relay drops, so a phone's home-screen app keeps working.
+- A remote window that loses its connection says the connection dropped, instead of claiming the server restarted.
+
+#### Everything else
+
+- Typing in the palette's All view finds todos.
+- The palette closes when you click outside it.
+- Detaching a pull request or issue that Kepler found by branch now sticks, and you can restore it from the task's archive.
+- A deleted detached worktree no longer breaks launching tasks on other branches or reviewing pull requests.
+- A damaged saved-connection file no longer stops self-hosted integrations from saving or connecting.
+- Dashboard search suggestions open only when you type, click or press Down, so F6 moves between regions.
+- A preview pane you dismissed stays dismissed when you come back to a view.
+
+### Breaking changes
+
+- The title bar's What needs you menu is replaced by the Search Kepler field, and Dashboard view tabs can no longer sit in the title bar.
+- The Dashboard's Search box setting is gone; search always fills the free toolbar space.
+
+***
+
 <a id="v0-22-0"></a>
 ## Version 0.22.0
 
