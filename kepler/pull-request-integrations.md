@@ -34,7 +34,7 @@ You manage providers in the **Issues and pull requests** section of **Settings �
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations. Azure DevOps and GitHub read Connected, each with Disconnect and Reconnect and a visibility line, Everything visible, with Choose what's visible…; Azure DevOps lists two accounts, Alex Lee (primary) and Alex Lee (Contoso). Azure DevOps Server, Bitbucket, Bitbucket Data Center, GitHub Enterprise, GitLab, GitLab Self-Hosted, Jira, Jira Server / Data Center, Linear and Trello each offer Connect.">
+    <img src="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations: Azure DevOps and GitHub read Connected, each with Disconnect, Reconnect and the visibility line Everything visible with Choose what's visible…, and Azure DevOps lists two accounts, Alex Lee (primary) and Alex Lee (Contoso). Azure DevOps Server, Bitbucket, Bitbucket Data Center, GitHub Enterprise, GitLab, GitLab Self-Hosted, Jira, Jira Server / Data Center, Linear and Trello each offer Connect.">
   </a>
   <figcaption style="text-align:center; color:#888">Issues and pull requests, in Settings → Integrations.</figcaption>
 </figure>
@@ -93,9 +93,10 @@ If your browser did not open, copy the **Connection link** from the dialog Keple
 2. Find the provider in **Issues and pull requests** and click **Connect**. The **Connect *provider*** dialog opens.
 3. In **Server URL**, enter the server's address, including the port and installation path when your server uses them.
 4. In **Personal access token**, paste a token with access to the repositories you need.
-5. Click **Save connection**.
+5. To keep the server URL and the token on this device, tick **Keep PAT on this device only**. Kepler then never sends them to GitKraken, and the connection is not available on your other devices or in other GitKraken products.
+6. Click **Save connection**.
 
-The address must be `http` or `https`, without credentials, a query, or a fragment. Kepler checks the token against the server from your machine, saves it on this device, and adds the connection to your GitKraken account. The dialog reports how the check went:
+The address must be `http` or `https`, without credentials, a query, or a fragment. Kepler checks the token against the server from your machine and saves it on this device. Unless you kept it on this device only, Kepler also adds the connection to your GitKraken account. The dialog reports how the check went:
 
 | Message | What it means |
 |---|---|
@@ -106,15 +107,16 @@ The address must be `http` or `https`, without credentials, a query, or a fragme
 
 Until Kepler finishes syncing the connection to your account, the provider's row shows **Cloud sync pending**, and you cannot make that connection the primary. If Kepler cannot reach GitKraken, it retries when you refresh your providers.
 
-Once connected, a self-hosted provider lists each server on its own row, with **Set as primary**, **Replace token**, and **Disconnect**. Each server keeps its own repositories and pull requests:
+Once connected, a self-hosted provider lists each server on its own row, with a storage chip, **Set as primary**, **Replace PAT**, and **Disconnect**. Each server keeps its own repositories and pull requests:
 
 - To connect another server, click **Add connection** on the provider's row.
-- To renew an expired or rejected token, click **Replace token** on that server's row.
+- To renew an expired or rejected token, click **Replace PAT** on that server's row.
+- To move a server's token between your GitKraken account and this device, click its storage chip (**GitKraken account** or **This device only**) and choose **Keep PAT on this device only** or **Store PAT in GitKraken account**. A connection kept on this device only cannot be set as primary.
 - To make a server the provider's default connection, click **Set as primary**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/self-hosted-installations-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/self-hosted-installations-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="GitHub Enterprise in Settings › Integrations with Add connection beside its name and one row per server below it: github.acme.example and ghe.contoso.example, each signed in as alex-lee and marked Connected, with Replace token and Disconnect, the primary server marked Primary and the other offering Set as primary. Below them, Everything visible with Choose what's visible…, and a notice that agents' GitKraken MCP server acts as alex-lee (https://github.acme.example), the primary connection on your GitKraken account.">
+  <a href="/wp-content/uploads/self-hosted-installations-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/self-hosted-installations-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="GitHub Enterprise in Settings › Integrations with Add connection beside its name and one row per server: github.acme.example and ghe.contoso.example, each signed in as alex-lee, marked Connected, with a GitKraken account storage chip, Replace PAT and Disconnect; the first is marked Primary and the second offers Set as primary. Below them, Everything visible with Choose what's visible…, and a notice that agents' GitKraken MCP server acts as alex-lee (https://github.acme.example), the primary connection on your GitKraken account.">
   </a>
   <figcaption style="text-align:center; color:#888">A self-hosted provider with 2 servers connected.</figcaption>
 </figure>
@@ -189,6 +191,8 @@ Disconnecting affects more than Kepler: it removes the connection from your GitK
 
 - **With another account connected**, Kepler promotes it to primary and the provider stays connected under it. Nothing else changes.
 - **With no other account connected**, Kepler removes the provider entirely, with its saved filters and its rows in your lists.
+
+Disconnecting a self-hosted server whose token is kept on this device only removes the token from this device alone. Your GitKraken account and your other devices are not affected.
 
 You can reconnect at any time.
 
@@ -291,5 +295,36 @@ A row with task history carries a badge that says how many tasks it belongs to, 
 When nothing you have connected can list issues or pull requests, **Add issue** and **Add PR** in the **New task** composer open on a connect view, **Connect where your work lives**. Connect each provider you use, then click **Continue**. On the **Resources** screen, an empty list offers **Connect your code host** or **Connect your issue tracker** instead.
 
 You can also start work on a pull request from GitLens or GitKraken Desktop. See [Create a task](/kepler/create-task).
+
+### Create and manage GitHub pull requests
+
+With GitHub connected, you can open and manage GitHub.com pull requests from Kepler.
+
+To open a pull request, follow these steps:
+
+1. Push your branch. Both branches must already exist in the repository.
+2. Click **Create pull request** at the top right of the **Todo** list.
+3. Choose the **Repository**, and type the **Head branch** and the **Base branch**.
+4. Add a **Title** and a **Description**, and click **Create pull request**.
+
+<figure style="text-align:center">
+  <a href="/wp-content/uploads/github-pr-create-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/github-pr-create-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Create pull request dialog, which asks you to choose a GitHub repository and name two branches that already exist in it: Repository acme/acme-web, Head branch kepler/fix-cart-total, Base branch main, a Title and a Description, with Cancel and Create pull request.">
+  </a>
+  <figcaption style="text-align:center; color:#888">Opening a pull request between two pushed branches.</figcaption>
+</figure>
+
+To change a pull request, click **Manage pull request**, the **…** button in the pull request's panel header. The dialog offers one button for each action GitHub allows you:
+
+- **Edit title and description**
+- **Close pull request**, or **Reopen pull request** on a closed one
+- **Merge pull request**, which then asks for the **Merge method**. When the base branch uses a merge queue, **Add to merge queue** takes its place
+
+<figure style="text-align:center">
+  <a href="/wp-content/uploads/github-pr-manage-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/github-pr-manage-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Manage pull request dialog for acme/acme-web #51, offering Edit title and description, Close pull request and Merge pull request.">
+  </a>
+  <figcaption style="text-align:center; color:#888">The actions GitHub allows on an open pull request.</figcaption>
+</figure>
 
 ---

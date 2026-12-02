@@ -77,11 +77,13 @@ A session in **Terminal** mode and a session that Kepler **detected outside itse
 | **this project (shared)** | This project, committed for your team |
 | **all projects** | Everywhere |
 
-When the hook suggests a change instead of a rule, the button names it, such as **Allow and switch to {mode} mode** or **Allow and add {folders}**.
+When the hook suggests a change instead of a rule, the button names the change, such as **Allow and switch to {mode} mode** or **Allow and add {folders}**.
+
+A Claude Code Terminal session's plan also comes to Kepler for review; see [Reviewing a plan](#reviewing-a-plan).
 
 Above the buttons, Kepler shows the rule each button would write. A rule with no command pattern is marked **(this tool)**, which means it covers every call to that tool, not one command.
 
-Kepler never approves a hook request for you. If Kepler stops holding a request before you answer, because the turn ended or the conversation moved elsewhere, the CLI asks in its own dialog. Quitting or restarting Kepler does the same, except for Claude Code: a Claude Code request waits, and shows in Kepler again when Kepler is back. You can also answer a Claude Code request in its terminal, and the card in Kepler closes.
+Kepler never approves a hook request for you, with one exception: a Claude Code Terminal session can read a file attached or linked to its task without asking. If Kepler stops holding a request before you answer, because the turn ended or the conversation moved elsewhere, the CLI asks in its own dialog. Quitting or restarting Kepler does the same, except for Claude Code: a Claude Code request waits, and shows in Kepler again when Kepler is back. You can also answer a Claude Code request in its terminal, and the card in Kepler closes.
 
 A Codex question asked through its hooks shows in Kepler as a question you can answer, with its options and their descriptions. Cursor has no permission or notification hook, so a Cursor Terminal or outside session cannot tell Kepler that it is waiting on you. The session reads **Running** until it stops, and you answer in the terminal.
 
@@ -106,7 +108,7 @@ Both kinds work the same way otherwise:
 - Options show a label and, when the agent supplied one, a description.
 - Press **1** to **9** to pick an option by the number shown on it.
 - **Other...** opens a free-text field (*Type your answer...*). For a single-choice question, your text is the whole answer. On a multi-select, it joins the ticked options. For Codex, this field replaces Codex's own **None of the above** option.
-- Several questions arrive as steps, with a **{current}/{total}** counter and a tab strip. You can submit only once every question has an answer. Until then, you see **{count} questions still unanswered**.
+- Several questions arrive as steps, with a **{current}/{total}** counter and a tab strip. You can submit only once every question has an answer. Until then, you see **{count} questions still unanswered**. A question marked **Optional** can stay unanswered.
 - **Chat about this** declines the form so you can answer in your own words in the chat. It does not cancel the session.
 - If the agent set a deadline, the form counts down (**{count} seconds remaining**). A form that was never answered is recorded as **Left unanswered** instead of staying on screen as if you had submitted it.
 
@@ -115,6 +117,8 @@ A restored session shows the question and the answers you gave as a read-only re
 ## Reviewing a plan
 
 When an agent in plan mode proposes a plan, Kepler opens it for review in a **Plan** panel beside the chat, with **Preview** and **Edit** tabs. The transcript shows the plan with **Open plan**. Claude Code, Codex, GitHub Copilot, Cursor, OpenCode, and Grok Build Chat sessions offer plan review. Cursor holds its plan request open while you review it, so the session waits with the reason **Plan review**.
+
+A Claude Code **Terminal** session's plan shows as a **Plan ready for review** row above the terminal. Click **Review plan** to open the same **Plan** panel, or click **Approve & implement**, whose chevron picks the mode the agent continues in.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/plan-review-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -140,10 +144,14 @@ Auggie shows its plan as a task checklist instead. **Hide these tasks** clears t
 Some actions that an agent asks Kepler itself to do, through Kepler's workspace tools, wait for your approval. For example:
 
 - Sending a prompt or a message to another session, or stopping, renaming, or archiving one.
-- Editing or deleting a task note, changing another task or its links, detaching files, archiving or restoring another task's resources, or archiving a task.
+- Editing or deleting a task note, or detaching files.
+- Changing another task or its links.
+- Archiving or restoring another task's resources, or archiving a task.
 - Adopting another task into a session's work, or dropping it.
 - Deleting a worktree.
+- Deleting a GitHub issue. Agents can create, edit, close, and reopen GitHub issues as one of your GitHub accounts without asking.
 - Changing a repository's sync settings, or adding, replacing, or deleting one of its Run commands.
+- Starting a Run command in a new terminal, when the repository is not trusted or the command is set to ask first, or stopping a terminal you opened.
 - Changing the prompt of one of your custom Actions.
 - Starting a session in a more permissive mode than the asking session's own.
 - Syncing a branch with its target, or rewriting its commits.
@@ -155,8 +163,8 @@ Kepler tells the agent that the request is waiting, and the agent can keep worki
 The request is pinned above that session's composer as a card. The card names the action, such as deleting a worktree and its branch, and shows what is at risk, with **Approve** and **Deny**. A card for an action that can lose work is amber; other cards are blue. If several requests are waiting, page through them. A setting change names the setting and its old and new values. A card for an action that would stop agents names them.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/approval-card-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/approval-card-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="An amber approval card pinned above the session composer, Delete worktree acme-web@kepler/cart-total-spike and its branch, At risk: 2 uncommitted files, with the Approve menu open on Approve all worktree deletes from this session and a grayed-out Always approve worktree deletes.">
+  <a href="/wp-content/uploads/approval-card-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/approval-card-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="An amber approval card pinned above the session composer, Delete worktree acme-web@kepler/cart-total-spike and its branch, At risk: 2 uncommitted files, with the Approve menu open on Approve all worktree deletes from this session and Always approve worktree deletes….">
   </a>
   <figcaption style="text-align:center; color:#888">An approval card for deleting a worktree, with the Approve menu open.</figcaption>
 </figure>
@@ -164,19 +172,27 @@ The request is pinned above that session's composer as a card. The card names th
 The **Approve** chevron offers 2 broader answers:
 
 - **Approve all {label} from this session**: approves this kind of request for the rest of the session.
-- **Always approve {label}**: adds a standing rule. It is not offered for an action that can lose work or for starting a session.
+- **Always approve {label}**: adds a standing rule for every session. For an action that can lose work, the item reads **Always approve {label}…** and asks you to confirm first, naming what is at risk.
 
-A setting change, an Action's prompt, adopting a task, and adding or replacing a Run command offer neither answer. Each of these asks on its own.
+These requests offer neither answer, and each one asks on its own:
+
+- A setting change, including an Action's prompt.
+- Adopting a task.
+- Deleting a GitHub issue.
+- Adding, replacing, or starting a Run command.
+- Starting a session in a more permissive mode.
+
+A card for a Run command that is set to ask first also offers **Always allow**, which lets agents start that command without asking from then on.
 
 An approved request shows **Running** while Kepler carries it out. A request that fails says what was not done, with **Dismiss**. A waiting request expires when its session is archived. The agent that asked can also withdraw a request that is still waiting, and its card goes away.
 
-To review your standing rules, open **Settings → Agents → Approvals**. Anything a rule does not cover still asks. Each rule under **Always approved** says when and where it was added and how often it has been used, with **Remove**.
+To review your standing rules, open **Settings → Approvals**. Anything a rule does not cover still asks. Each rule under **Always approved** says when and where it was added and how often it has been used, with **Remove**. See [Approval Settings](/kepler/settings-approvals).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-approvals-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-approvals-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Approvals section of Settings › Agents, with one Always approved rule, Changes to other tasks, added from the Discount codes break the cart total session on Fix the cart total and not used yet, and Remove.">
+  <a href="/wp-content/uploads/settings-approvals-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-approvals-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="Settings › Approvals, which explains that these rules approve agent actions for you and anything not covered still asks. Under Always approved, one rule, Changes to other tasks, added from the Discount codes break the cart total session on Fix the cart total and not used yet, with Remove.">
   </a>
-  <figcaption style="text-align:center; color:#888">Standing approval rules, in Settings → Agents → Approvals.</figcaption>
+  <figcaption style="text-align:center; color:#888">Standing approval rules, in Settings → Approvals.</figcaption>
 </figure>
 
 ## Reports from other agents
@@ -200,7 +216,7 @@ When a session has unread reports, the band above its composer says how many, su
 
 To stop agents from waking each other without end, Kepler pauses wakes after 20 turns in a row that agents started without a prompt from you. The band then reads **Reports from other agents are paused**, and the session's tab and its row in the context panel show a reports badge with the count. To let reports wake the session again, click **Resume reports** or send your next prompt.
 
-In Terminal mode, only some agents can be woken to read their inbox. See [Kepler's tools in Terminal mode](/kepler/agent-integrations#supported-agents).
+In Terminal mode, Kepler wakes an idle Claude Code, Codex, GitHub Copilot, OpenCode, Pi, or Auggie session that has Kepler's tools. For Codex, GitHub Copilot, and Auggie, and for the others when their own wake does not answer, it types a one-line note into the agent's input and sends it, only once the input is empty. To turn this off, clear **Settings → Agents → Idle agents → Wake idle terminal agents to read new reports**. See [Kepler's tools in Terminal mode](/kepler/agent-integrations#supported-agents).
 
 ### Offers to show you something
 
@@ -210,22 +226,25 @@ A task's agent can offer to show you a task, session, note, or setting. The offe
 
 ## Notifications
 
-Kepler notifies you when a session replies, needs you, or fails. Each notification has one of these statuses:
+Kepler notifies you when a session replies, needs you, fails, or reaches a usage limit. Each notification has one of these statuses:
 
 | Status | When |
 |---|---|
-| **Replied** | An agent finished replying, and it is your turn |
-| **Asked a question** | The agent asks you something and waits for your answer |
-| **Needs permission** | The agent wants permission to do something |
-| **Plan ready for review** | The agent proposed a plan and waits for your review. It follows your **Questions** choices in **Settings → Notifications** |
-| **Approval needed** | An agent asks Kepler to do something only you can approve, like deleting a worktree. A destructive request reads **Approval needed for a destructive action** |
+| **Reply** | An agent finished replying, and it is your turn |
+| **Question** | The agent asks you something and waits for your answer |
+| **Permission** | The agent wants permission to do something |
+| **Plan** | The agent proposed a plan and waits for your review. It follows your **Questions** choices in **Settings → Notifications** |
+| **Approval** | An agent asks Kepler to do something only you can approve, like deleting a worktree. A destructive request reads **Destructive approval** |
 | **Error** | The session stopped because something went wrong |
+| **Usage limit** | An agent reached an account's usage limit, such as *{account} reached its weekly limit*. The notification says what happens next |
 
 A Terminal or external session blocked on a prompt in its own CLI also notifies you, for every agent. Sessions started outside Kepler notify you only once they are on a task.
 
-A notification's title reads **{status}: {task}**, with the agent and the repository or branch beneath (*{agent} on {repo}/{branch}*). A permission request for a shell command the agent described is titled with that description instead, and shows the command beneath it. Click the notification to go to the session. An approval notification's title is its status alone. Beneath it are the action, what a destructive action would put at risk, and *Asked by {session}*.
+A notification's title reads **{status}: {task}**, with the agent and the repository or branch beneath (*{agent} on {repo}/{branch}*). A permission request for a shell command the agent described is titled with that description instead, and shows the command beneath it. Click the notification to go to the session. Beneath an approval notification's title are the action, what a destructive action would put at risk, and *Asked by {session}*.
 
 You can answer an approval request from its alert. The in-app alert has **Approve** and **Deny** for every request, destructive ones included, followed by **View**, which opens the request in its session. On macOS, the desktop notification also has **Approve** and **Deny** buttons, which answer the request without opening a window. Windows and Linux notifications have no buttons.
+
+**A paired phone can notify you too.** When a session needs you and you are away from your computer, Kepler can notify a phone paired through Remote Access. To turn it on, open **Settings → Notifications** on the phone and turn on **Notify this phone**. From the phone's notification, even on the lock screen, you can answer a permission request for a short shell command, or an approval that cannot lose work. See [Approve Coding Agent Requests from Your Phone](/kepler/kepler-approve-agent-requests-from-your-phone#how-to-get-notifications-on-your-phone).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/approval-alert-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -238,18 +257,20 @@ By default, Kepler sends no notification for the task open in the window you are
 
 While you are working in any Kepler window on a computer, that computer posts no desktop notifications. The window you are in shows them in Kepler instead, and several windows on one computer post a single alert.
 
-To choose which events notify you, and whether each one appears as a **Desktop** notification, **In Kepler**, or both, open **Settings → Notifications**. The same page has **Play a sound with desktop notifications**. In the desktop app, every event except **Replies** and **Offers** notifies on the desktop until you change it. In a browser, desktop notifications start off. After your first session starts, the desktop app sends a one-time **Notifications are on** notification. Click it to open **Settings → Notifications**. See [Settings](/kepler/settings-app#notifications).
+To choose which events notify you, and whether each one appears as a **Desktop** notification, **In Kepler**, or both, open **Settings → Notifications**. The same page has **Play a sound with desktop notifications**. The **Usage limits** row covers usage-limit notifications.
+
+In the desktop app, every event except **Replies** and **Offers** notifies on the desktop until you change it. In a browser, desktop notifications start off. After your first session starts, the desktop app sends a one-time **Notifications are on** notification. Click it to open **Settings → Notifications**. See [Settings](/kepler/settings-app#notifications).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ade-settings-notifications-01-01-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v4@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: a grid of Replies, Questions, Permission requests, Approval requests, Errors and Offers against Desktop and In Kepler, with every box ticked except both Replies boxes and Offers' Desktop box; below it Play a sound with desktop notifications is ticked, Notify even for the task you're looking at is not, and Show a count on the app icon is ticked.">
+  <a href="/wp-content/uploads/ade-settings-notifications-01-01-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v5@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: Replies, Questions, Permission requests, Approval requests, Errors, Usage limits and Offers against Desktop and In Kepler, with every box ticked except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are ticked, and Notify even for the task you're looking at is not.">
   </a>
   <figcaption style="text-align:center; color:#888">What to notify you about, in Settings → Notifications, at the desktop app's defaults.</figcaption>
 </figure>
 
 ### Notifications from terminal programs
 
-A plain terminal can also notify you. When the program in a terminal waits on you, or finishes or fails after working, Kepler sends a notification that names the terminal and its task. For example:
+A plain terminal can also notify you. When the program in a terminal waits on you, or finishes or fails after working, Kepler sends a notification that names the terminal and its task. Its title leads with the kind, such as **Permission**, **Sign-in**, **Done**, or **Failed**, and the text says what to do. For example:
 
 - *Approve it in {terminal}*
 - *Answer it in {terminal}*
