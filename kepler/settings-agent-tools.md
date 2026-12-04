@@ -1,6 +1,8 @@
 ---
-title: Agent Tool Settings
+title: Agent Tool Settings in Kepler
 description: Manage the MCP servers your Kepler agents load, and let your agents use Kepler's built-in tools for rebasing, merging, and cleaning up commits.
+post_date: "2026-11-23 20:27:41"
+post_excerpt: "Manage the MCP servers your Kepler agents load, and let your agents use Kepler's built-in tools for rebasing, merging, and cleaning up commits."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "tool"
     card_color: "amber"
     card_description: "Manage MCP servers and the built-in tools your agents can use"
+    rank_math_description: "Manage the MCP servers your Kepler agents load, and let your agents use Kepler's built-in tools for rebasing, merging, and cleaning up commits."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use **Settings → Agent tools** to manage the tools your agents can use beyond the ones they come with: [MCP servers](#mcp-servers) and Kepler's [built-in tools](#built-in-tools).
+Use **Settings → Agent tools** in Kepler by GitKraken to manage the tools your agents can use beyond the ones they come with: [MCP servers](#mcp-servers) and Kepler's [built-in tools](#built-in-tools).
 
 ## MCP servers
 

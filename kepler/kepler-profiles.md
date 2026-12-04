@@ -1,6 +1,8 @@
 ---
 title: Use Profiles in Kepler
 description: Keep work, personal, and client work apart in Kepler with profiles, each with its own tasks, repositories, settings, and sign-ins, and switch between them.
+post_date: "2026-11-18 22:58:40"
+post_excerpt: "Keep work, personal, and client work apart in Kepler with profiles, each with its own tasks, repositories, settings, and sign-ins, and switch between them."
 product: Kepler
 feature: Settings
 content_type: how-to
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "user-circle"
     card_color: "amber"
     card_description: "Keep work, personal and client work apart, each with its own tasks, settings and sign-ins"
+    rank_math_description: "Keep work, personal, and client work apart in Kepler with profiles, each with its own tasks, repositories, settings, and sign-ins, and switch between them."
 ---
 <kbd>Last updated: November 2026</kbd>
 

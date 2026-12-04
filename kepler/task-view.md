@@ -1,6 +1,8 @@
 ---
-title: The Task View
-description: Open a task to see its resources, agent sessions, changes, and files side by side. Use the header, the context panel, columns or tabs, the file viewer, and the terminal drawer, and start sessions from a draft tab.
+title: The Task View in Kepler
+description: "Open a task in Kepler to see its resources, agent sessions, changes, and files side by side, and start new sessions from a draft tab."
+post_date: "2026-08-15 00:42:28"
+post_excerpt: "Open a task in Kepler to see its resources, agent sessions, changes, and files side by side, and start new sessions from a draft tab."
 product: Kepler
 feature: Tasks
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "layout-columns"
     card_color: "purple"
     card_description: "A task's resources, sessions, changes and files side by side"
+    rank_math_description: "Open a task in Kepler to see its resources, agent sessions, changes, and files side by side, and start new sessions from a draft tab."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Each task has its own screen, the **task page**. The context panel lists everything attached to the task. Beside it, the content area shows the sessions, working copies, files, and details you open.
+Each task in Kepler by GitKraken has its own screen, the **task page**. The context panel lists everything attached to the task. Beside it, the content area shows the sessions, working copies, files, and details you open.
 
 To open the task page, double-click a task's row in [the Kepler interface](/kepler/kepler-interface), or click **Open task page** in the task's side panel. For what a task is and what you can attach to one, see [Tasks and Resources](/kepler/tasks-and-resources).
 

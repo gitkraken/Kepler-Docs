@@ -1,6 +1,8 @@
 ---
 title: Keep Track of Several Claude Code and Codex Sessions in Kepler
 description: In Kepler, track several Claude Code and Codex sessions at once, with a worktree per task, a Dashboard of who needs you, and each worktree's changes.
+post_date: "2026-11-17 20:09:40"
+post_excerpt: "In Kepler, track several Claude Code and Codex sessions at once, with a worktree per task, a Dashboard of who needs you, and each worktree's changes."
 product: Kepler
 feature: Agent Sessions
 content_type: how-to
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "list-details"
     card_color: "red"
     card_description: "See which session needs you, and each worktree's changes"
+    rank_math_description: "In Kepler, track several Claude Code and Codex sessions at once, with a worktree per task, a Dashboard of who needs you, and each worktree's changes."
 ---
 <kbd>Last updated: November 2026</kbd>
 

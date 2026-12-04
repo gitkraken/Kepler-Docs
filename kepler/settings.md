@@ -1,6 +1,8 @@
 ---
-title: Settings
-description: Open Kepler's Settings over the page you are on or in its own window, find a setting by name, keep or discard unsaved changes, and change settings in a remote window.
+title: Settings in Kepler
+description: "Open Kepler's Settings over the page you are on or in its own window, find a setting by name, and keep or discard unsaved changes."
+post_date: "2026-06-09 17:12:27"
+post_excerpt: "Open Kepler's Settings over the page you are on or in its own window, find a setting by name, and keep or discard unsaved changes."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Open Settings, find a setting by name, and keep or discard changes"
+    rank_math_description: "Open Kepler's Settings over the page you are on or in its own window, find a setting by name, and keep or discard unsaved changes."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use Settings to change how Kepler, your agents, and your tasks work.
+Use Settings to change how Kepler by GitKraken, your agents, and your tasks work.
 
 To open Settings, click the gear icon in the top bar, or press **Ctrl/⌘ + ,**. Settings opens over the page you are on. To close it, click **Close**, click outside it, or press **Escape**. The gear icon and **Ctrl/⌘ + ,** close it too.
 

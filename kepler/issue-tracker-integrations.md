@@ -1,6 +1,8 @@
 ---
-title: Issue Tracker Integrations
-description: Connect your issue trackers to Kepler, cloud or self-hosted, so the issues you're working on appear in one list and reach your agent with their details attached.
+title: Issue Tracker Integrations in Kepler
+description: "Connect issue trackers to Kepler, cloud or self-hosted, so the issues you're working on appear in one list and reach your agent with their details attached."
+post_date: "2026-06-09 17:11:52"
+post_excerpt: "Connect issue trackers to Kepler, cloud or self-hosted, so the issues you're working on appear in one list and reach your agent with their details attached."
 product: Kepler
 feature: Issue Tracker Integrations
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "ticket"
     card_color: "green"
     card_description: "Bring issues from your trackers, cloud or self-hosted, into one list"
+    rank_math_description: "Connect issue trackers to Kepler, cloud or self-hosted, so the issues you're working on appear in one list and reach your agent with their details attached."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Connect an issue tracker to see the issues you are working on in [the Kepler interface](/kepler/kepler-interface), alongside your pull requests and the tasks you already have running. To start work on an issue, you pick its row instead of describing the work from scratch.
+Connect an issue tracker to Kepler by GitKraken to see the issues you are working on in [the Kepler interface](/kepler/kepler-interface), alongside your pull requests and the tasks you already have running. To start work on an issue, you pick its row instead of describing the work from scratch.
 
 You manage providers in the **Issues and pull requests** section of **Settings → Integrations**.
 

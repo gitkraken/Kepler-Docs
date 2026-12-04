@@ -1,6 +1,8 @@
 ---
-title: Environment Settings
+title: Environment Settings in Kepler
 description: Save the machines your Kepler agents run on over SSH or WSL, choose how remote windows load, and open Kepler from a browser or your phone with Remote Access.
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Save the machines your Kepler agents run on over SSH or WSL, choose how remote windows load, and open Kepler from a browser or your phone with Remote Access."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 40
     nav_parent: "settings"
     page_type: "content"
+    rank_math_description: "Save the machines your Kepler agents run on over SSH or WSL, choose how remote windows load, and open Kepler from a browser or your phone with Remote Access."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use **Settings → Remote environments** to save the machines your agents can run on over SSH or WSL, and to choose how remote windows load. Use **Settings → Remote Access** to open this computer's Kepler from a browser or your phone. To learn how to work in a remote environment day to day, see [Remote Environments](/kepler/remote-environments).
+Use **Settings → Remote environments** in Kepler by GitKraken to save the machines your agents can run on over SSH or WSL, and to choose how remote windows load. Use **Settings → Remote Access** to open this computer's Kepler from a browser or your phone. To learn how to work in a remote environment day to day, see [Remote Environments](/kepler/remote-environments).
 
 ***
 

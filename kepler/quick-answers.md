@@ -1,6 +1,8 @@
 ---
-title: "Kepler Quick Answers: Running Coding Agents"
-description: In Kepler, run coding agents on Windows, in WSL or over SSH, use several accounts, answer agents from your phone, prepare each worktree and review the work.
+title: "Quick Answers About Running Coding Agents in Kepler"
+description: In Kepler, run coding agents on Windows, in WSL, or over SSH, use several accounts, answer agents from your phone, prepare each worktree, and review the work.
+post_date: "2026-10-30 15:05:16"
+post_excerpt: "In Kepler, run coding agents on Windows, in WSL, or over SSH, use several accounts, answer agents from your phone, prepare each worktree, and review the work."
 product: Kepler
 feature: Quick Answers
 content_type: how-to
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 20
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "In Kepler, run coding agents on Windows, in WSL, or over SSH, use several accounts, answer agents from your phone, prepare each worktree, and review the work."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-In Kepler, find a short answer to a common question about running coding agents such as Claude Code and Codex, then follow its link for the full details. Start here when you know what you want to do but not where to find it.
+In Kepler by GitKraken, find a short answer to a common question about running coding agents such as Claude Code and Codex, then follow its link for the full details.
 
 ***
 
