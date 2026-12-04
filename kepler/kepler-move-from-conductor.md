@@ -1,6 +1,8 @@
 ---
 title: Move from Conductor to Kepler
 description: In Kepler, import your Conductor workspaces on macOS as tasks, in the same folders and branches, with their Claude Code and Codex chats ready to continue.
+post_date: "2026-11-17 20:08:11"
+post_excerpt: "In Kepler, import your Conductor workspaces on macOS as tasks, in the same folders and branches, with their Claude Code and Codex chats ready to continue."
 product: Kepler
 feature: Tasks
 content_type: how-to
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "transfer-in"
     card_color: "red"
     card_description: "Import your Conductor workspaces on macOS as tasks, with their chats ready to continue"
+    rank_math_description: "In Kepler, import your Conductor workspaces on macOS as tasks, in the same folders and branches, with their Claude Code and Codex chats ready to continue."
 ---
 <kbd>Last updated: November 2026</kbd>
 

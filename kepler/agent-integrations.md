@@ -1,6 +1,8 @@
 ---
-title: Agent Integrations
-description: Kepler runs the coding agent you already have. Connect Claude Code, Codex, GitHub Copilot, Cursor, Auggie, OpenCode, Grok Build, Pi, or Google Antigravity, or add your own custom agent.
+title: Agent Integrations in Kepler
+description: "Kepler supports 9 coding agents, including Claude Code, Codex, GitHub Copilot, and Cursor, and you can add your own as a custom agent."
+post_date: "2026-06-09 17:11:32"
+post_excerpt: "Kepler supports 9 coding agents, including Claude Code, Codex, GitHub Copilot, and Cursor, and you can add your own as a custom agent."
 product: Kepler
 feature: Agent Integrations
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "robot"
     card_color: "green"
     card_description: "Connect Claude Code, Codex, GitHub Copilot, Cursor, Auggie and more, or add a custom agent"
+    rank_math_description: "Kepler supports 9 coding agents, including Claude Code, Codex, GitHub Copilot, and Cursor, and you can add your own as a custom agent."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use **Settings → Agents** to install the coding agents you already use, sign in to them, and choose how they run in Kepler. You sign in with your own agent account, and Kepler adds no markup on the agents you bring.
+Use **Settings → Agents** to install the coding agents you already use, sign in to them, and choose how they run in Kepler by GitKraken. You sign in with your own agent account, and Kepler adds no markup on the agents you bring.
 
 Kepler supports 9 agents. You can also add any other agent that speaks the Agent Client Protocol (ACP), or whose command-line interface you want to run inside a task.
 

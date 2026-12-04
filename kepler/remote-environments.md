@@ -1,6 +1,8 @@
 ---
-title: Remote Environments
-description: "Run your agents on another machine over SSH or in WSL: switch environments from the title bar, manage machines in Settings, and forward a host's ports."
+title: Remote Environments in Kepler
+description: "A remote environment runs your Kepler agents, worktrees, and terminals on another machine over SSH or in WSL, while you work from your desktop."
+post_date: "2026-06-09 17:12:14"
+post_excerpt: "A remote environment runs your Kepler agents, worktrees, and terminals on another machine over SSH or in WSL, while you work from your desktop."
 product: Kepler
 feature: Remote Environments
 content_type: how-to
@@ -36,10 +38,11 @@ custom_fields:
     card_icon: "cloud-computing"
     card_color: "amber"
     card_description: "Run your agents on another machine over SSH or in WSL"
+    rank_math_description: "A remote environment runs your Kepler agents, worktrees, and terminals on another machine over SSH or in WSL, while you work from your desktop."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-A **remote environment** runs your agents, worktrees, and terminals on another machine: a dev server, a cloud VM, or a WSL (Windows Subsystem for Linux) instance on Windows, while you work from this window. Kepler installs itself on the host over SSH (Secure Shell), so you do not need to pre-install anything there.
+A **remote environment** in Kepler by GitKraken runs your agents, worktrees, and terminals on another machine: a dev server, a cloud VM, or a WSL (Windows Subsystem for Linux) instance on Windows, while you work from this window. Kepler installs itself on the host over SSH (Secure Shell), so you do not need to pre-install anything there.
 
 ***
 
@@ -288,7 +291,7 @@ The SSH wizard has 5 steps:
 | Step | What you do |
 |---|---|
 | *Connect to a machine you reach over SSH…* | **Name** (optional, defaults to its address), **Host**, **User** (optional, defaults to the machine's `$USER`), **Port** |
-| *Choose authentication.* | Pick a mode (see below) |
+| *Choose authentication.* | Pick a mode |
 | *Verify the machine's fingerprint.* | Kepler fetches the host key and shows its algorithm and fingerprint. **Trust and continue** pins it |
 | *Verifying the connection.* | Kepler makes a real connection before anything is saved |
 | *Ready to save.* | **Add** saves the host and opens its page. Nothing connects until you press **Connect**; a password the wizard verified is reused for that first connect |
@@ -385,7 +388,7 @@ Forwards belong to the window that made them. Disconnecting, closing, reconnecti
 | Git operations, worktrees, and repositories | The host |
 | Agent and terminal sessions | The host |
 | Provider and issue-tracker data | The host |
-| The interface itself | This computer, unless you turn off **Always use this app's interface** (below) |
+| The interface itself | This computer, unless you turn off **Always use this app's interface** |
 | Themes, and your choice of theme | Your local machine |
 
 **Agent sessions belong to the server, not to your window.** If you close the window, lose the network, or put the laptop to sleep, the sessions keep running. When you reconnect, from this machine or a different one, the sessions are listed and you can resume them. If the server itself goes away, you can still resume the conversation.

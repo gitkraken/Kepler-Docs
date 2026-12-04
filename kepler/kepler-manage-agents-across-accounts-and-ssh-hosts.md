@@ -1,6 +1,8 @@
 ---
 title: Manage Claude Code and Codex Sessions Across Accounts and SSH Hosts in Kepler
 description: In Kepler, run Claude Code and Codex sessions on several accounts and on SSH hosts, pick the account per session, and move a conversation to another account.
+post_date: "2026-11-17 20:09:35"
+post_excerpt: "In Kepler, run Claude Code and Codex sessions on several accounts and on SSH hosts, pick the account per session, and move a conversation to another account."
 product: Kepler
 feature: Agent Accounts and Remote Environments
 content_type: how-to
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "server-2"
     card_color: "red"
     card_description: "Run sessions on several accounts and SSH hosts, and move a conversation between accounts"
+    rank_math_description: "In Kepler, run Claude Code and Codex sessions on several accounts and on SSH hosts, pick the account per session, and move a conversation to another account."
 ---
 <kbd>Last updated: November 2026</kbd>
 

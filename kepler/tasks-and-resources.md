@@ -1,6 +1,8 @@
 ---
-title: Tasks and Resources
-description: A task is the unit of work in Kepler. Learn what you can attach to a task, how worktrees work, and how a task's resources reach your agents.
+title: Tasks and Resources in Kepler
+description: "A task in Kepler holds the repositories, worktrees, issues, notes, and files for one piece of work, and shares them with every agent session on the task."
+post_date: "2026-08-15 00:42:28"
+post_excerpt: "A task in Kepler holds the repositories, worktrees, issues, notes, and files for one piece of work, and shares them with every agent session on the task."
 product: Kepler
 feature: Tasks
 content_type: concept
@@ -29,10 +31,11 @@ custom_fields:
     card_icon: "checklist"
     card_color: "purple"
     card_description: "What a task holds, how worktrees work, and how resources reach your agents"
+    rank_math_description: "A task in Kepler holds the repositories, worktrees, issues, notes, and files for one piece of work, and shares them with every agent session on the task."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-A **task** is the unit of work in Kepler. It is one thing you want to get done, plus everything the agents working on it need: the repositories, the issue or pull request it came from, the branches, the notes, and every agent session you have run on it.
+A **task** is the unit of work in Kepler by GitKraken. It is one thing you want to get done, plus everything the agents working on it need: the repositories, the issue or pull request it came from, the branches, the notes, and every agent session you have run on it.
 
 You can start a task with as much or as little as you have:
 

@@ -1,6 +1,8 @@
 ---
-title: Setup and Account Settings
+title: Setup and Account Settings in Kepler
 description: Reopen Kepler's setup checklist, see who you are signed in as, switch organizations, track your GitKraken AI credits, and manage your profiles.
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Reopen Kepler's setup checklist, see who you are signed in as, switch organizations, track your GitKraken AI credits, and manage your profiles."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 10
     nav_parent: "settings"
     page_type: "content"
+    rank_math_description: "Reopen Kepler's setup checklist, see who you are signed in as, switch organizations, track your GitKraken AI credits, and manage your profiles."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use **Setup** to get back to Kepler's first-run checklist. Use **Account** to see who you are signed in as, which organization you are acting as, and how you are using your GitKraken AI credits. Use **Profiles** to keep separate sets of work on this computer.
+Use **Setup** to get back to the first-run checklist in Kepler by GitKraken. Use **Account** to see who you are signed in as, which organization you are acting as, and how you are using your GitKraken AI credits. Use **Profiles** to keep separate sets of work on this computer.
 
 ## Setup
 

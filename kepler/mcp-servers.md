@@ -1,6 +1,8 @@
 ---
-title: MCP Servers
-description: See the MCP servers each agent loads, turn a server or a single tool on or off for one session, per repository, or for every repository, add and remove servers, and sign in to the ones that need it, from inside Kepler.
+title: MCP Servers in Kepler
+description: "See and control the MCP servers each coding agent loads in Kepler, for one session, for one repository, or as a default for every repository."
+post_date: "2026-10-08 17:52:21"
+post_excerpt: "See and control the MCP servers each coding agent loads in Kepler, for one session, for one repository, or as a default for every repository."
 product: Kepler
 feature: MCP Servers
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "server"
     card_color: "green"
     card_description: "See and control the MCP servers and tools each agent loads"
+    rank_math_description: "See and control the MCP servers each coding agent loads in Kepler, for one session, for one repository, or as a default for every repository."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Your coding agents load **Model Context Protocol** (**MCP**) servers from their own config files. Kepler reads those files and lists exactly the servers each agent loads. From Kepler, without editing the agent's config by hand, you can:
+Your coding agents load **Model Context Protocol** (**MCP**) servers from their own config files. Kepler by GitKraken reads those files and lists exactly the servers each agent loads. From Kepler, without editing the agent's config by hand, you can:
 
 - See the servers each agent loads.
 - Turn a server, or one of its tools, off where you do not want it.

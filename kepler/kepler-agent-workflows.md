@@ -1,6 +1,8 @@
 ---
 title: Agent Workflows in Kepler
-description: "Step-by-step agent workflows in Kepler: move from Conductor, run agents in parallel on Windows, set up worktrees, track sessions, approve from your phone, and go from issue to pull request."
+description: "Follow step-by-step coding agent workflows in Kepler, such as running agents in parallel on Windows or taking an issue to a reviewed pull request."
+post_date: "2026-11-19 19:00:02"
+post_excerpt: "Follow step-by-step coding agent workflows in Kepler, such as running agents in parallel on Windows or taking an issue to a reviewed pull request."
 product: Kepler
 feature: Agent Workflows
 content_type: overview
@@ -25,7 +27,8 @@ custom_fields:
     card_icon: "route"
     card_color: "red"
     card_description: "Move from Conductor, parallel agents, worktree setup, phone approvals and issue to pull request"
+    rank_math_description: "Follow step-by-step coding agent workflows in Kepler, such as running agents in parallel on Windows or taking an issue to a reviewed pull request."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Step-by-step guides to common coding agent workflows in Kepler: move over from Conductor, run agents in parallel on Windows, set up each new worktree automatically, work across accounts and SSH hosts, keep track of several sessions, approve requests from your phone, and take an issue to a reviewed pull request.
+Step-by-step guides to common coding agent workflows in Kepler by GitKraken: move over from Conductor, run agents in parallel on Windows, set up each new worktree automatically, work across accounts and SSH hosts, keep track of several sessions, approve requests from your phone, and take an issue to a reviewed pull request.

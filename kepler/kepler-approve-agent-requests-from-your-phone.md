@@ -1,6 +1,8 @@
 ---
 title: Approve Coding Agent Requests from Your Phone with Kepler
-description: In Kepler, turn on Remote Access and pair your phone to see what Claude Code, Codex, and other agents are doing, get notified, and answer their permission requests.
+description: "In Kepler, turn on Remote Access and pair your phone to see what Claude Code, Codex, and other agents are doing, get notified, and answer permission requests."
+post_date: "2026-11-17 20:12:33"
+post_excerpt: "In Kepler, turn on Remote Access and pair your phone to see what Claude Code, Codex, and other agents are doing, get notified, and answer permission requests."
 product: Kepler
 feature: Remote Access
 content_type: how-to
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "device-mobile-message"
     card_color: "red"
     card_description: "Pair your phone with Remote Access and answer your agents' permission requests"
+    rank_math_description: "In Kepler, turn on Remote Access and pair your phone to see what Claude Code, Codex, and other agents are doing, get notified, and answer permission requests."
 ---
 <kbd>Last updated: November 2026</kbd>
 

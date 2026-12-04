@@ -1,6 +1,8 @@
 ---
-title: Agent Accounts and Usage
-description: Run several accounts of one agent, move a session between accounts, sign agents in through your browser, and read the context and plan usage indicators.
+title: Agent Accounts and Usage in Kepler
+description: "Claude Code, Codex, GitHub Copilot, Auggie, and Grok Build can each hold several accounts in Kepler, and a session can move between them at a usage limit."
+post_date: "2026-11-11 04:08:47"
+post_excerpt: "Claude Code, Codex, GitHub Copilot, Auggie, and Grok Build can each hold several accounts in Kepler, and a session can move between them at a usage limit."
 product: Kepler
 feature: Agent Sessions
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "users"
     card_color: "blue"
     card_description: "Several accounts of one agent, browser sign-in, and usage indicators"
+    rank_math_description: "Claude Code, Codex, GitHub Copilot, Auggie, and Grok Build can each hold several accounts in Kepler, and a session can move between them at a usage limit."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Sign in to your agents, run more than one account of the same agent, and track how much of each account's context window and plan you have used.
+In Kepler by GitKraken, sign in to your agents, run more than one account of the same agent, and track how much of each account's context window and plan you have used.
 
 ## Several accounts for one agent
 

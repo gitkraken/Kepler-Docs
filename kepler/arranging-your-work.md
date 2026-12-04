@@ -1,6 +1,8 @@
 ---
-title: Arranging Your Work
-description: Add and arrange the Dashboard's views, choose a layout for each list, group, sort, and filter it, put tasks in your own groups, set a task's progress or hold it until something happens, and archive tasks in bulk.
+title: Arranging Your Work in Kepler
+description: "Add and arrange the Dashboard's views in Kepler, choose a layout for each list, and group, sort, and filter it."
+post_date: "2026-08-15 00:37:55"
+post_excerpt: "Add and arrange the Dashboard's views in Kepler, choose a layout for each list, and group, sort, and filter it."
 product: Kepler
 feature: Kepler Interface
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "layout-kanban"
     card_color: "purple"
     card_description: "Views, layouts, grouping, sorting, filters, task progress and bulk archive"
+    rank_math_description: "Add and arrange the Dashboard's views in Kepler, choose a layout for each list, and group, sort, and filter it."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Arrange the Dashboard so it shows the work you need to see. The Dashboard is a set of views, such as **Todo** and **Tasks**, and each view keeps its own arrangement. Above a view's list, the toolbar has these controls:
+Arrange the Dashboard in Kepler by GitKraken so it shows the work you need to see. The Dashboard is a set of views, such as **Todo** and **Tasks**, and each view keeps its own arrangement. Above a view's list, the toolbar has these controls:
 
 - **View** opens a menu that sets the layout (**List**, **Board**, or **Graph**), the grouping, the sort, and the filters.
 - **Your groups** (**Shift + G**), the button with 4 colored squares beside **View** on a Tasks view, turns grouping by your own groups on or off. See [Your groups](#your-groups).
@@ -311,7 +314,7 @@ To add an archived task to a group, restore the task first.
 | **Show only this group** | Sets the **Group** filter to this group |
 | **Group by your groups** | Turns on the **Your groups** switch, keeping the current grouping inside each group |
 | **Change group** | Moves this task to another group or a new one, or takes it out of the group |
-| **Edit group…**, **Archive group**, **Delete group…** | Act on the group itself, as from its header (below) |
+| **Edit group…**, **Archive group**, **Delete group…** | Act on the group itself, as from its header |
 
 **Group the list by your groups.** Click the **Your groups** button beside **View**, press **Shift + G** from the list, or turn on the **Your groups** switch in the **View** menu. Before you have any groups, the button explains how to make one instead. With your groups on:
 
@@ -333,7 +336,7 @@ To open the group's menu, right-click the header or click its **⋮**. The menu 
 |---|---|
 | **Edit group…** | Renames the group or changes its color, in the same form |
 | **Move group to top**, **Move group up**, **Move group down**, **Move group to bottom** | Moves the group in your order |
-| **Manage groups…** | Opens **Settings → Tasks → Groups** (below) |
+| **Manage groups…** | Opens **Settings → Tasks → Groups** |
 | **Archive group** | Archives the group. Offered only when every task in it is archived |
 | **Delete group…** | Removes the group after a confirmation. Its tasks stay, ungrouped, unless you tick **Also delete its {count} tasks** |
 

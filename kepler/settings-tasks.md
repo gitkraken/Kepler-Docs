@@ -1,6 +1,8 @@
 ---
-title: Task Settings
-description: Choose how new Kepler tasks start (where they make changes, the tasks folder, and automatic task names), where tasks open, how a task's page and Dashboard panels look, and your task groups.
+title: Task Settings in Kepler
+description: "Task settings in Kepler decide where new tasks make changes and keep their files, whether AI names them, where tasks open, and how you group them."
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Task settings in Kepler decide where new tasks make changes and keep their files, whether AI names them, where tasks open, and how you group them."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "checklist"
     card_color: "amber"
     card_description: "How new tasks start: default agent, branch prefix, folders and task names"
+    rank_math_description: "Task settings in Kepler decide where new tasks make changes and keep their files, whether AI names them, where tasks open, and how you group them."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use **Settings → Tasks** to choose how new tasks start, where tasks open, and how a task's page and Dashboard panels look, and to manage your task groups. A task is one piece of work: its prompt, the agent sessions working on it, and the worktree or folder they work in.
+Use **Settings → Tasks** in Kepler by GitKraken to choose how new tasks start, where tasks open, and how a task's page and Dashboard panels look, and to manage your task groups. A task is one piece of work: its prompt, the agent sessions working on it, and the worktree or folder they work in.
 
 ## New tasks
 
