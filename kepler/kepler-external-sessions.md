@@ -1,6 +1,8 @@
 ---
 title: Sessions Started Outside Kepler
-description: Kepler finds agent conversations you started outside it, in a terminal or in an old transcript. Turn detection on, read one, and take it over into a task.
+description: "Kepler finds agent conversations you started outside it, in a terminal or in an old transcript, so you can read one or take it over into a task."
+post_date: "2026-11-11 04:08:47"
+post_excerpt: "Kepler finds agent conversations you started outside it, in a terminal or in an old transcript, so you can read one or take it over into a task."
 product: Kepler
 feature: Agent Sessions
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "terminal-2"
     card_color: "blue"
     card_description: "Find, read and take over agent conversations started outside Kepler"
+    rank_math_description: "Kepler finds agent conversations you started outside it, in a terminal or in an old transcript, so you can read one or take it over into a task."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Kepler also finds agent conversations that it did not start. For example, you might run `claude` in a terminal, or return a week later to a transcript that is still on disk. Kepler lists both as agent sessions.
+Kepler by GitKraken also finds agent conversations that it did not start. For example, you might run `claude` in a terminal, or return a week later to a transcript that is still on disk. Kepler lists both as agent sessions.
 
 Kepler takes over a conversation only when you ask. It binds the conversation to a task, and it does not take control of the terminal that runs it.
 

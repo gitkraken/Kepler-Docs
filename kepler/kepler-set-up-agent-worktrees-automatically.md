@@ -1,6 +1,8 @@
 ---
 title: Set Up Every New Agent Worktree Automatically in Kepler
-description: In Kepler, copy .env files into each new agent worktree with .worktreeinclude and run installs on worktree creation, for Claude Code, Codex and more.
+description: In Kepler, copy .env files into each new agent worktree with .worktreeinclude and run installs on worktree creation, for Claude Code, Codex, and more.
+post_date: "2026-11-17 20:12:38"
+post_excerpt: "In Kepler, copy .env files into each new agent worktree with .worktreeinclude and run installs on worktree creation, for Claude Code, Codex, and more."
 product: Kepler
 feature: Worktree Setup
 content_type: how-to
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "folder-cog"
     card_color: "red"
     card_description: "Copy .env files and run installs in every new agent worktree"
+    rank_math_description: "In Kepler, copy .env files into each new agent worktree with .worktreeinclude and run installs on worktree creation, for Claude Code, Codex, and more."
 ---
 <kbd>Last updated: November 2026</kbd>
 

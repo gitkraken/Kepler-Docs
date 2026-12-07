@@ -1,6 +1,8 @@
 ---
 title: Ask Kepler
-description: "Ask Kepler is a chat and a terminal in a panel beside whatever you're looking at. Ask what needs you, have it check on your tasks and sessions, set up an automation, hand a chat on to a new task, or open a quick shell that belongs to no task."
+description: "Ask Kepler is a chat and a terminal in a panel beside whatever you're looking at, for questions that do not need a task of their own."
+post_date: "2026-10-29 21:39:35"
+post_excerpt: "Ask Kepler is a chat and a terminal in a panel beside whatever you're looking at, for questions that do not need a task of their own."
 product: Kepler
 feature: Ask Kepler
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "message-question"
     card_color: "blue"
     card_description: "A chat and a terminal beside whatever you're looking at"
+    rank_math_description: "Ask Kepler is a chat and a terminal in a panel beside whatever you're looking at, for questions that do not need a task of their own."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-**Ask Kepler** is a panel with 2 sections: a **Chat** with an agent that can see what's on your screen and check on your tasks and sessions, and a **Terminal** of quick shells that belong to no task. Use it for a question that does not need a task of its own, or to find out what needs you without leaving the page you're on.
+**Ask Kepler** is a panel in Kepler by GitKraken with 2 sections: a **Chat** with an agent that can see what's on your screen and check on your tasks and sessions, and a **Terminal** of quick shells that belong to no task. Use it for a question that does not need a task of its own, or to find out what needs you without leaving the page you're on.
 
 For the agent sessions that run inside a task, see [Agent Sessions](/kepler/agent-sessions).
 

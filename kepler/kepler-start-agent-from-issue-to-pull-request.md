@@ -1,6 +1,8 @@
 ---
 title: Start a Coding Agent from a Jira or GitHub Issue and Take It to a Pull Request in Kepler
 description: In Kepler, start a coding agent from a Jira, GitHub, or Linear issue with the ticket attached, then take the work to a pull request without copying the ticket.
+post_date: "2026-11-17 20:08:06"
+post_excerpt: "In Kepler, start a coding agent from a Jira, GitHub, or Linear issue with the ticket attached, then take the work to a pull request without copying the ticket."
 product: Kepler
 feature: Tasks
 content_type: how-to
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "git-pull-request-draft"
     card_color: "red"
     card_description: "Start an agent from a Jira, GitHub or Linear issue and take the work to a pull request"
+    rank_math_description: "In Kepler, start a coding agent from a Jira, GitHub, or Linear issue with the ticket attached, then take the work to a pull request without copying the ticket."
 ---
 <kbd>Last updated: November 2026</kbd>
 

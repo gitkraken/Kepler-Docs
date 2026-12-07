@@ -1,6 +1,8 @@
 ---
 title: Getting Started with Kepler
 description: Install Kepler on Windows, macOS, or Linux, connect an agent and your trackers, and put an agent on real work in a few minutes.
+post_date: "2026-06-05 21:00:25"
+post_excerpt: "Install Kepler on Windows, macOS, or Linux, connect an agent and your trackers, and put an agent on real work in a few minutes."
 product: Kepler
 feature: Getting Started
 content_type: how-to
@@ -22,6 +24,7 @@ custom_fields:
     nav_order: 10
     nav_parent: ""
     page_type: "main-index"
+    rank_math_description: "Install Kepler on Windows, macOS, or Linux, connect an agent and your trackers, and put an agent on real work in a few minutes."
 ---
 <kbd>Last updated: November 2026</kbd>
 

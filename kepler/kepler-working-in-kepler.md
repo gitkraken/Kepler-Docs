@@ -1,6 +1,8 @@
 ---
 title: Working in Kepler
-description: "Day-to-day work in Kepler: create a task, direct agent sessions, review what the agents changed, ask Kepler, run automations, and dictate with voice input."
+description: "Day-to-day work in Kepler means creating tasks, directing agent sessions, reviewing what the agents changed, and using Ask Kepler, automations, and voice input."
+post_date: "2026-11-10 21:29:47"
+post_excerpt: "Day-to-day work in Kepler means creating tasks, directing agent sessions, reviewing what the agents changed, and using Ask Kepler, automations, and voice input."
 product: Kepler
 feature: Working in Kepler
 content_type: overview
@@ -25,7 +27,8 @@ custom_fields:
     card_icon: "briefcase"
     card_color: "blue"
     card_description: "Create tasks, run agent sessions, review changes, Ask Kepler, automations and voice input"
+    rank_math_description: "Day-to-day work in Kepler means creating tasks, directing agent sessions, reviewing what the agents changed, and using Ask Kepler, automations, and voice input."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Day-to-day work in Kepler: create a task, direct agent sessions, review what the agents changed, ask Kepler, run automations, and dictate with voice input.
+Day-to-day work in Kepler by GitKraken: create a task, direct agent sessions, review what the agents changed, ask Kepler, run automations, and dictate with voice input.

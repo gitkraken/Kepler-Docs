@@ -1,6 +1,8 @@
 ---
-title: Create a task
-description: Start a task from an issue, a pull request, or nothing at all, with the repository, branch, and context already attached.
+title: Create a Task in Kepler
+description: "Start a task in Kepler from an issue, a pull request, or nothing at all, with the repository, branch, and context already attached."
+post_date: "2026-06-09 17:07:50"
+post_excerpt: "Start a task in Kepler from an issue, a pull request, or nothing at all, with the repository, branch, and context already attached."
 product: Kepler
 feature: Tasks
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "circle-plus"
     card_color: "blue"
     card_description: "Start a task from an issue, a pull request, or nothing at all"
+    rank_math_description: "Start a task in Kepler from an issue, a pull request, or nothing at all, with the repository, branch, and context already attached."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-You can start a task in 5 ways. The shortest starts from work that is already assigned to you:
+In Kepler by GitKraken, you can start a task in 5 ways. The shortest starts from work that is already assigned to you:
 
 | Start from | How |
 |---|---|

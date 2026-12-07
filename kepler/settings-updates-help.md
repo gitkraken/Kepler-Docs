@@ -1,6 +1,8 @@
 ---
-title: Update and Help Settings
-description: Check your Kepler version and install updates, choose how Kepler tells you about agent updates, open the docs and release notes, show onboarding tips again, and save Kepler's logs to report a problem.
+title: Update and Help Settings in Kepler
+description: "Kepler's Updates page shows your version and installs new releases and agent updates, and its Help page opens the docs and saves logs to report a problem."
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Kepler's Updates page shows your version and installs new releases and agent updates, and its Help page opens the docs and saves logs to report a problem."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 50
     nav_parent: "settings"
     page_type: "content"
+    rank_math_description: "Kepler's Updates page shows your version and installs new releases and agent updates, and its Help page opens the docs and saves logs to report a problem."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use **Updates** to see which version of Kepler you have, to install a new one, and to keep your agents up to date. Use **Help** to open the docs and release notes, see dismissed tips again, and save Kepler's logs when you need to report a problem.
+Use **Updates** to see which version of Kepler by GitKraken you have, to install a new one, and to keep your agents up to date. Use **Help** to open the docs and release notes, see dismissed tips again, and save Kepler's logs when you need to report a problem.
 
 ## Updates
 

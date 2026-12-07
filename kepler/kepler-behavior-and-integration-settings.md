@@ -1,6 +1,8 @@
 ---
-title: Behavior and Integration settings
-description: The Settings pages for your agents, tasks, repositories, integrations, Actions, agent tools, and approvals.
+title: Behavior and Integration Settings in Kepler
+description: "Kepler's Settings pages cover your agents, tasks, repositories, integrations, Actions, agent tools, and approvals."
+post_date: "2026-11-10 21:29:47"
+post_excerpt: "Kepler's Settings pages cover your agents, tasks, repositories, integrations, Actions, agent tools, and approvals."
 product: Kepler
 feature: Settings
 content_type: overview
@@ -25,7 +27,8 @@ custom_fields:
     card_icon: "adjustments"
     card_color: "amber"
     card_description: "Agent, task, repository, integration, Action, agent tool and approval settings"
+    rank_math_description: "Kepler's Settings pages cover your agents, tasks, repositories, integrations, Actions, agent tools, and approvals."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-The Settings pages for your agents, tasks, repositories, integrations, Actions, agent tools, and approvals.
+The Settings pages in Kepler by GitKraken for your agents, tasks, repositories, integrations, Actions, agent tools, and approvals.

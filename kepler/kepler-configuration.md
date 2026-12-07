@@ -1,6 +1,8 @@
 ---
-title: Configuration
-description: "Configure Kepler: its Settings, and remote environments that run your agents on another machine."
+title: Kepler Configuration
+description: "Configure Kepler through its Settings and set up remote environments that run your agents on another machine."
+post_date: "2026-11-10 21:29:47"
+post_excerpt: "Configure Kepler through its Settings and set up remote environments that run your agents on another machine."
 product: Kepler
 feature: Configuration
 content_type: overview
@@ -25,7 +27,8 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Settings and remote environments"
+    rank_math_description: "Configure Kepler through its Settings and set up remote environments that run your agents on another machine."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Configure Kepler: its Settings, and remote environments that run your agents on another machine.
+Configure Kepler by GitKraken: its Settings, and remote environments that run your agents on another machine.
