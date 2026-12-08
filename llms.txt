@@ -2,11 +2,12 @@
 
 > Kepler is GitKraken's Agentic Development Environment (ADE). It pulls every issue and pull request assigned to you into one place, then hands any of it to the coding agent you already use (Claude Code, Codex, Copilot, Cursor, Auggie, OpenCode, Grok Build, Pi, or Google Antigravity) with the context already attached.
 
-Scope: 54 pages included. Excluded (1): kepler-New-Page-Template.md.
-
-## Getting Started
+## Home
 
 - [Getting Started with Kepler](https://help.gitkraken.com/kepler/kepler-getting-started/): Install Kepler on Windows, macOS, or Linux, connect an agent and your trackers, and put an agent on real work in a few minutes.
+
+## Quick Answers
+
 - [Quick Answers About Running Coding Agents in Kepler](https://help.gitkraken.com/kepler/quick-answers/): In Kepler, run coding agents on Windows, in WSL, or over SSH, use several accounts, answer agents from your phone, prepare each worktree, and review the work.
 
 ## Core Concepts
@@ -28,11 +29,11 @@ Scope: 54 pages included. Excluded (1): kepler-New-Page-Template.md.
 - [Agent Accounts and Usage in Kepler](https://help.gitkraken.com/kepler/kepler-agent-accounts/): Claude Code, Codex, GitHub Copilot, Auggie, and Grok Build can each hold several accounts in Kepler, and a session can move between them at a usage limit.
 - [Task Budgets in Kepler](https://help.gitkraken.com/kepler/kepler-task-budgets/): Give a Kepler task a budget so its agent stops to report before it spends too much, and get an alert when a task spends unusually fast.
 - [Sessions Started Outside Kepler](https://help.gitkraken.com/kepler/kepler-external-sessions/): Kepler finds agent conversations you started outside it, in a terminal or in an old transcript, so you can read one or take it over into a task.
+- [Review What a Coding Agent Changed in Kepler](https://help.gitkraken.com/kepler/review-changes/): Kepler shows what a coding agent changed in the task's worktree as a diff you can comment on, stage, and commit.
+- [Repos and the Commit Graph in Kepler](https://help.gitkraken.com/kepler/kepler-repos/): Browse your repositories in Kepler's Repos view, read each one's commit graph, act on commits and branches, and chat about a repository.
 - [Ask Kepler](https://help.gitkraken.com/kepler/ask-kepler/): Ask Kepler is a chat and a terminal in a panel beside whatever you're looking at, for questions that do not need a task of their own.
 - [Automations in Kepler](https://help.gitkraken.com/kepler/kepler-automations/): Have Kepler run an Action or your own prompt on a schedule, or when new GitHub or Jira activity matches a query.
 - [Insights in Kepler](https://help.gitkraken.com/kepler/kepler-insights/): See what your agent work in Kepler cost, how long agents worked and waited on you, and how your pull requests merged, in the Insights view.
-- [Review What a Coding Agent Changed in Kepler](https://help.gitkraken.com/kepler/review-changes/): Kepler shows what a coding agent changed in the task's worktree as a diff you can comment on, stage, and commit.
-- [Repos and the Commit Graph in Kepler](https://help.gitkraken.com/kepler/kepler-repos/): Browse your repositories in Kepler's Repos view, read each one's commit graph, act on commits and branches, and chat about a repository.
 - [Dictation and Read Aloud in Kepler](https://help.gitkraken.com/kepler/voice-input/): Dictate to an agent in Kepler instead of typing, with transcription on your device, and have its replies read aloud.
 
 ## Agent Workflows in Kepler
