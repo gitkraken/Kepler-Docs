@@ -36,8 +36,8 @@ Connect an issue tracker to Kepler by GitKraken to see the issues you are workin
 You manage providers in the **Issues and pull requests** section of **Settings → Integrations**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, opening with GitKraken MCP connection set to Use account defaults. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile switched on and an Accounts list of ticked accounts, while the other providers each offer Connect.">
+  <a href="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, opening with GitKraken MCP connection set to Use account defaults. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible with Choose what's visible…, and an Accounts list with a checkbox per account: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, under a notice that agents' GitKraken MCP server uses the primary connection, and alex-lee for GitHub. The other providers each offer Connect.">
   </a>
   <figcaption style="text-align:center; color:#888">Issues and pull requests, in Settings → Integrations.</figcaption>
 </figure>
@@ -119,8 +119,8 @@ Once connected, a self-hosted provider lists each server on its own row, with a 
 - To make a server the provider's default connection, click **Set as primary**. With **Use account defaults**, agents' GitKraken MCP server acts through the primary connection. See [More than one account of the same provider](#more-than-one-account-of-the-same-provider).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/self-hosted-installations-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/self-hosted-installations-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="GitHub Enterprise in Settings › Integrations with Add connection and Read issues and PRs in this profile, then one card per server, github.acme.example (Primary) and ghe.contoso.example (Set as primary), each with a GitKraken account storage chip, Replace PAT, Disconnect and a ticked Read issues and pull requests from this account. A notice below says that with account defaults, agents' GitKraken MCP server uses alex-lee (https://github.acme.example), the primary connection.">
+  <a href="/wp-content/uploads/self-hosted-installations-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/self-hosted-installations-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="GitHub Enterprise in Settings › Integrations with Add connection beside its name, Read issues and PRs in this profile turned on, and one card per server: github.acme.example and ghe.contoso.example, each signed in as alex-lee, marked Connected, with a GitKraken account storage chip, Replace PAT, Disconnect and a ticked Read issues and pull requests from this account; the first is marked Primary and the second offers Set as primary. Below them, Everything visible with Choose what's visible…, and a notice that with account defaults, agents' GitKraken MCP server uses alex-lee (https://github.acme.example), the primary connection.">
   </a>
   <figcaption style="text-align:center; color:#888">A self-hosted provider with 2 servers connected.</figcaption>
 </figure>

@@ -95,8 +95,8 @@ To switch servers for one session:
 To add servers, sign in to them, or turn off single tools, click **Manage…** at the foot of the list. The **MCP servers** dialog opens. When you open a server's page, **All servers** takes you back to the list.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/mcp-agent-settings-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/mcp-agent-settings-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Agent settings menu with OpenCode as the Agent and the MCP servers row, reading 2 of 2 enabled, open on its list. The list ticks acme-issues and storybook, with Manage… at its foot.">
+  <a href="/wp-content/uploads/mcp-agent-settings-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/mcp-agent-settings-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Agent settings menu from the New task composer, with Agent (OpenCode), Model (Docs Model), Permission mode (Build), MCP servers reading 2 of 2 enabled, Save as preset… and Open agent settings. The MCP servers flyout beside it lists acme-issues and storybook, both ticked, above Manage….">
   </a>
   <figcaption style="text-align:center; color:#888">The MCP servers row in the Agent settings menu.</figcaption>
 </figure>

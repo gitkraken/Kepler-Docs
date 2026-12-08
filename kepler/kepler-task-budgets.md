@@ -53,7 +53,7 @@ To give a new task a budget, click **Set a budget** (the piggy bank) in the **Ne
 Each size shows what it is worth on the selected account. **Add a priority for the agent…** tells the agent what to do first within the budget, such as *get the tests green first*.
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-budget-menu-dec-2026.png" class="help-center-img img-bordered" alt="The Budget menu from the New task composer, under Limit how much this task can spend: Small about $5, Medium about $25 and Large about $100, each with its description, then Custom… and Add a priority for the agent….">
+  <img src="/wp-content/uploads/ade-budget-menu-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Budget menu from the New task composer, headed Limit how much this task can spend: Small (~$5, A quick fix or a question), Medium (~$25, A feature or a bug hunt), Large (~$100, A long build or a deep investigation), Custom…, and Add a priority for the agent….">
 </figure>
 
 To set, change, or remove the budget of a task that is already running, open the task's **⋮ Task actions** menu and go to **Usage**. The same submenu holds the task's **Priority** for when a usage limit runs low (see [Agent Accounts](/kepler/kepler-agent-accounts#when-you-hit-a-usage-limit)).
@@ -78,7 +78,7 @@ Once the budget is spent, the task stops before the agent's next turn, and the t
 - **Finish here** ends the budget and saves the report as a task note.
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-budget-report-card-dec-2026.png" class="help-center-img img-bordered" alt="A task page whose header gauge reads Spent, above a Stopped to report card: Spent its Small budget, the agent's Done, Left and Next report from OpenCode with open in session, and the Add another Small and Finish here buttons.">
+  <img src="/wp-content/uploads/ade-budget-report-card-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="A task page whose header shows Spent beside the budget gauge, above the Stopped to report card: Spent its Small budget., the agent's report (what is done, what is left, what it would do next), Report from OpenCode with open in session, and the buttons Add another Small, with its menu, and Finish here.">
 </figure>
 
 ***

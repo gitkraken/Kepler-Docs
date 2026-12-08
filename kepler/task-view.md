@@ -110,8 +110,8 @@ At phone width, for example in a phone browser connected through [Remote Access]
 - A segment for each of **Sessions**, **Changes**, and **Terminal**, plus **Resources** when the bar has room. When it has no room, the task's resources are in **Everything in this task**, the sheet you pull down from the bar.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/phone-task-view-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/phone-task-view-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The task page in a phone-width browser: one bar holds Back, the Fix the cart total chip with an orange mark and 1, and the Sessions, Changes and Terminal segments as icons. Below it, the folded details row reads In Review with branch, pull request, issue and attachment icons and Refresh, above the agent's session and the composer.">
+  <a href="/wp-content/uploads/phone-task-view-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/phone-task-view-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The task page in a phone-width browser: one bar holds Back, the Fix the cart total chip with an orange mark and 1, and the Sessions, Changes and Terminal segments as icons with their counts. Below it, the folded details row reads In Review with branch, pull request, issue and attachment icons, above the agent's session and the message box.">
   </a>
   <figcaption style="text-align:center; color:#888">The task page on a phone, with its single bar and details row.</figcaption>
 </figure>
@@ -123,8 +123,8 @@ Below the bar, a details row holds the Status control and **Refresh**. Unfold it
 Pull down on the bar, hold the task's name, or long-press a segment, to open **Everything in this task**. This sheet, headed by the task's name, takes the place of the context panel: it lists every session, checkout, terminal, and resource, each with its own actions menu. The sheet also offers **New session**, **Add resource**, **New terminal**, and the archived sessions. A long press opens it on that segment's group only.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/phone-context-sheet-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/phone-context-sheet-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Everything in this task sheet pulled up over the task page in a phone-width browser, headed Fix the cart total with its actions menu, listing the task's sessions, changes, terminals, pull requests, issues, and notes, each row with an actions menu. Its rows include New session, New terminal, and, at the end, Add resource.">
+  <a href="/wp-content/uploads/phone-context-sheet-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/phone-context-sheet-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The task's sheet, headed Fix the cart total, pulled up over the task page in a phone-width browser: Sessions (1) with the agent's session ticked and New session, Changes (2) with kepler/fix-cart-total and kepler/cart-rounding in acme-web, Terminals (0) with New terminal, and Resources (4) grouped as Pull requests, Issues and Notes (note.md and Coding conventions), each row with an actions menu, ending with Add resource.">
   </a>
   <figcaption style="text-align:center; color:#888">Everything in this task, which takes the place of the context panel on a phone.</figcaption>
 </figure>
@@ -237,8 +237,8 @@ The row whose item is on screen is highlighted. A ring marks the column that has
 Right-click any row for its menu. Every row menu starts with **Open**. When there's somewhere for the item to go, **Open to the side** (tabs off) or **Open beside** (tabs on) follows. See [Columns or tabs](#columns-or-tabs). A worktree row adds **Open changes** and **Open commit graph**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/worktree-row-menu-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the context panel, with its Branch submenu open on Rename branch, Set upstream, and Change merge target… (main). The menu also lists Open, Open changes, Open commit graph, Open in, New session here, New terminal here, Run command here, the copy actions, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session is using the worktree.">
+  <a href="/wp-content/uploads/worktree-row-menu-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the task rail: Open, Open changes, Open commit graph, Open in, Branch, New session here, New terminal here, Run command here, Copy branch name, Copy worktree path, Copy remote URL, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session uses the worktree. Its Branch submenu is open on Rename branch, Set upstream and Change merge target… (main).">
   </a>
   <figcaption style="text-align:center; color:#888">A worktree row's context menu, with its Branch submenu open.</figcaption>
 </figure>
@@ -373,8 +373,8 @@ The close control on a session's strip depends on the session:
 With tabs on, anything you open from the context panel, including sessions, worktrees, files, and every other resource, opens as a tab. Tabs sit in **groups** that you arrange freely, like editor tabs in VS Code.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/tabs-preview-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/tabs-preview-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="Two tab groups side by side on the task page, the left group's tabs ringed: the pinned session tab, shrunk to its icon, beside the Prompt note in an italic preview tab, open below with You, created just now, History, and Copy, Save as… and Edit above its text. The right group holds the kepler/fix-cart-total worktree tab on Changes 2, with the Working changes row above cart.js and cart.test.js.">
+  <a href="/wp-content/uploads/tabs-preview-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/tabs-preview-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="Two tab groups side by side on the task page for Fix the cart total, with the left group's tabs ringed: the pinned session tab, shrunk to its icon, beside the Prompt note in an italic preview tab, the note open below with You, created just now and the History button, then Copy, Save as… and Edit above its text; the right group holds the kepler/fix-cart-total worktree tab on Changes 2, beside Files and Comments, with All changes and Working changes above cart.js and cart.test.js.">
   </a>
   <figcaption style="text-align:center; color:#888">An italic preview tab beside a session tab.</figcaption>
 </figure>
@@ -708,8 +708,8 @@ A pull request's **People** section shows its author, its **Assignees**, and eac
 An issue from GitHub, GitHub Enterprise, GitLab, GitLab Self-Hosted, Jira, or Jira Server also shows its latest comments under **Comments · {count}**. **Show earlier comments** pages back, and **Refresh comments** reads them again. Kepler shows the comments for you to read. It does not pass them to the agent.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/issue-comments-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/issue-comments-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Fix the cart total panel, In Review, with GitHub issue #38 open in its side pane beside the session, under the Resources tab: the issue title, the GITHUB and ISSUE #38 chips, Open, acme-web, the assignee alex-lee, the bug label and the description. Below, Comments · 3 with Refresh comments lists jo-park, sam-ortiz and alex-lee, each with an age and the comment text.">
+  <a href="/wp-content/uploads/issue-comments-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/issue-comments-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Fix the cart total panel with GitHub issue #38 open in its side pane: the back button, the issue title, the GITHUB and ISSUE #38 chips, Open, acme-web and the assignee alex-lee, the bug label and the description. Then Comments · 3 with Refresh comments: jo-park, sam-ortiz and alex-lee, each with an avatar, an age and the comment text.">
   </a>
   <figcaption style="text-align:center; color:#888">An issue's comments, in the same reader the task page uses, here in a Dashboard panel.</figcaption>
 </figure>

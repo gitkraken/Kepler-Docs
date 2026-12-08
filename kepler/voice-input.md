@@ -43,8 +43,8 @@ Dictation has 3 transcription engines:
 - **Whisper** works on any machine. Use it where WebGPU is unavailable.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/start-voice-input-aug-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/start-voice-input-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The New task composer: Add issue, Add PR and Add context above the empty prompt, then the attach button, the microphone button with its Dictate tooltip and the shortcut Ctrl Shift Space below it, and the Chat / Terminal switch; on the right, the agent pill with a warning sign and Start.">
+  <a href="/wp-content/uploads/start-voice-input-aug-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/start-voice-input-aug-2026-v4@2x.png" class="help-center-img img-bordered" alt="The New task composer: Add issue, Add PR, Add context and Add to group above the empty prompt, the Chat / Terminal switch and attach on the left, and on the right the Claude Code agent pill, the usage meter, the microphone with its Dictate tooltip and the shortcut Ctrl Shift Space below it, and Start.">
   </a>
   <figcaption style="text-align:center; color:#888">The composer's microphone, with its Dictate tooltip.</figcaption>
 </figure>
@@ -229,8 +229,8 @@ To have a reply read aloud, use one of these controls:
 While the headphones button reads, the **Read aloud** bar above the composer shows the sentence being read, with buttons to pause, skip to the next reply, or stop, and a **Continuous reading** toggle.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/read-aloud-bar-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/read-aloud-bar-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Above a session's composer, the Read aloud bar shows the pause, skip and stop buttons, Reading aloud, the sentence being read and the Continuous reading toggle; in the composer footer, the headphones Read aloud button is pressed.">
+  <a href="/wp-content/uploads/read-aloud-bar-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/read-aloud-bar-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="Above a session's composer, the Read aloud bar shows Pause reading, Skip to the next reply and Stop reading, the status Reading aloud, the sentence being read and the Continuous reading toggle turned on; in the composer footer, under the branch status row, the Read aloud button (headphones) is pressed.">
   </a>
   <figcaption style="text-align:center; color:#888">The Read aloud bar while the headphones button reads.</figcaption>
 </figure>

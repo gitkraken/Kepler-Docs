@@ -288,8 +288,8 @@ Kepler reads each account's plan usage from its provider, through the agent's ow
 A sleeping session's status reads **Asleep**. Your next message, or a report from another agent, wakes it, and the conversation carries on. Agents in a terminal sleep too, once nothing is typed into them and nothing they started is still running. Typing into the terminal wakes them. Agents that are working or waiting on you stay awake. See [Session status](/kepler/agent-sessions#session-status).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/agents-idle-sleep-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/agents-idle-sleep-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Idle agents section of Settings › Agents at its defaults: Put idle task agents to sleep set to After 1 hour and Put idle Ask Kepler chats to sleep set to After 15 minutes, each with its help text, and Type a note to wake idle terminal agents for new reports ticked.">
+  <a href="/wp-content/uploads/agents-idle-sleep-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/agents-idle-sleep-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Idle agents section of Settings › Agents: Put idle task agents to sleep set to After 1 hour and Put idle Ask Kepler chats to sleep set to After 15 minutes, each with its help line. Below them, Type a note to wake idle terminal agents for new reports is ticked, with help that says Claude Code, Pi and OpenCode wake on their own either way.">
   </a>
   <figcaption style="text-align:center; color:#888">The Idle agents settings, at their defaults.</figcaption>
 </figure>

@@ -50,8 +50,8 @@ To see and manage your profiles, open **Settings → Profiles**, right under **A
 Each profile can also stop reading a provider's issues and pull requests: turn off **Read issues and PRs in this profile** on the provider's row in [Settings → Integrations](/kepler/settings-integrations#issues-and-pull-requests).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/profiles-settings-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/profiles-settings-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Settings › Profiles: This computer's profiles, with Add profile, lists Default, marked This profile, and Client work, each with a row menu, above When Kepler opens set to Continue where you left off.">
+  <a href="/wp-content/uploads/profiles-settings-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/profiles-settings-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Profiles settings page under its description: This computer's profiles, with Add profile beside the title, lists Default, marked This profile, and Client work, each with a row menu; below them, When Kepler opens is set to Continue where you left off, which reopens the profiles that had windows when Kepler last quit.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Profiles, with a second profile added.</figcaption>
 </figure>

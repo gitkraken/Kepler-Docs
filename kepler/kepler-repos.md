@@ -44,7 +44,7 @@ Every desktop profile has a **Repos** view in the Dashboard's tab row. To add an
 The view lists your repositories on the left, with how many active tasks and worktrees each one has. Select a repository to open its commit graph as a panel beside the list.
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-repos-view-dec-2026.png" class="help-center-img img-bordered" alt="The Repos view with acme-web selected in the repository list, and its panel open on the commit graph scoped to Active work, where the kepler/fix-cart-total branch carries the Fix the cart total task chip. The Details pane beside the graph shows the selected commit, Format prices with two decimals, and its changed file.">
+  <img src="/wp-content/uploads/ade-repos-view-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Repos view on the Dashboard, marked Experimental, with acme-api, acme-docs and acme-web listed on the left and acme-web open: its header shows the main branch switcher, 2 tasks and 2 worktrees, Run commands, Fetch and the panel toggles. The commit graph on Active work lists main and the task branches kepler/product-search and kepler/fix-cart-total with their commits above main's history, with Add product search and Fix the cart total as task chips in the scope bar, and the Details tab shows the selected commit, Format prices with two decimals.">
 </figure>
 
 To narrow the list, filter it by **Starred**, **Task**, **Active session**, **Waiting for you**, or **Worktree**, or type a filter such as `has:task` or `is:starred` in the search box. The list groups by **Inbox**, **Project**, or **None**, like the other Dashboard views (see [Arranging Your Work](/kepler/arranging-your-work#group)). **Refresh** fetches every listed repository.
@@ -89,7 +89,7 @@ The graph's view options set its columns (**Choose visible columns**), whether t
 Right-click a commit, a branch, or a working-changes row for what you can do with it.
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-repos-commit-menu-dec-2026.png" class="help-center-img img-bordered" alt="A commit's right-click menu in the commit graph, with Open changes, Start a task for this commit, Ask about this commit, Copy SHA and Copy message.">
+  <img src="/wp-content/uploads/ade-repos-commit-menu-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The right-click menu of a commit on the kepler/fix-cart-total branch in the commit graph, Clamp the discount at the subtotal: Open changes, Start a task for this commit, Ask about this commit, Copy SHA and Copy message.">
 </figure>
 
 | Right-click | What you can do |

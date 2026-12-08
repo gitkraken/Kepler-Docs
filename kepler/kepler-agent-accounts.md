@@ -88,8 +88,8 @@ Expand the warning to see which file the account copied, with the paths of **Thi
 If 2 or more accounts are signed in, the **Agent** list shows one row per account, labeled with the account name. Open it from the **Agent** row of the composer's **Agent settings** menu. You pick the agent and the account in one click, in the **New task** composer or in a draft session tab.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/account-multiple-selector-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/account-multiple-selector-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Agent list with Search agents… at the top and 2 Claude Code account rows, CLI with alex.lee@example.com and an Acme badge (checked) and Personal. Below them are Codex CLI, GitHub Copilot CLI, OpenCode, Pi, and Auggie CLI, then Add another Claude Code account and Install another agent.">
+  <a href="/wp-content/uploads/account-multiple-selector-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/account-multiple-selector-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Agent list, the Agent row's flyout in the New task composer's Agent settings, with Search agents… at the top. Under a Claude Code heading sit two account rows, CLI with the login alex.lee@example.com and an Acme badge (checked) and Personal, then Codex CLI, GitHub Copilot CLI, OpenCode, Pi and Auggie CLI, three of them Not signed in, with more agents further down, above Add another Claude Code account and Install another agent.">
   </a>
   <figcaption style="text-align:center; color:#888">The Agent list, with one row per account and Add another Claude Code account.</figcaption>
 </figure>
@@ -185,8 +185,8 @@ Kepler judges a usage bar by pace: the share of the window you have used, compar
 **You can spend an earned usage reset from Kepler.** For a Claude Code or Codex account, the plan usage popover says how many earned resets are left and warns when one expires within a day. To use one, click **Redeem…** and confirm. Kepler warns you first when redeeming now may waste usage. Redeeming uses up the reset and cannot be undone. A reset that works only once you reach the limit it refills cannot be redeemed before then.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/usage-reset-redeem-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/usage-reset-redeem-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Plan usage card open under the Codex usage chip, which reads Out until Mar 5, 02:30 PM, with the Codex CLI account row (Plus) on top, Updated just now, the 5h window at 41%, and the 7d window at 100% with Limit reached. At the bottom, 1 limit reset available has a Redeem… button.">
+  <a href="/wp-content/uploads/usage-reset-redeem-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/usage-reset-redeem-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Plan usage card open under the Codex usage chip, which reads Out until Mar 5, 02:30 PM: the account row Codex CLI alex.lee@example.com (Plus) with the same reset time, then Plan usage, Updated just now and a refresh button, the 5h window at 41% with Resets in 2h 0m and the 7d window at 100% with Limit reached and Resets in 3d 0h. At the foot, 1 limit reset available has a Redeem… button.">
   </a>
   <figcaption style="text-align:center; color:#888">An earned limit reset, with Redeem…, in the Codex plan usage popover.</figcaption>
 </figure>
@@ -223,8 +223,8 @@ Kepler also notifies you when an agent reaches an account's usage limit, and say
 To choose what Kepler does on its own when a limit is reached, open **Settings → Agents → Usage limits → When a usage limit is reached**. The choice applies to every agent in both Chat and Terminal sessions.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/show-token-usage-aug-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/show-token-usage-aug-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Usage limits section of Settings › Agents, with When a usage limit is reached set to Wait for the reset and Pause low-priority tasks when a usage limit runs low ticked. At the bottom, Alerts for tasks that spend fast are in Tasks, with Change in Tasks.">
+  <a href="/wp-content/uploads/show-token-usage-aug-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/show-token-usage-aug-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Usage limits section of Settings › Agents: When a usage limit is reached, set to Wait for the reset (The session continues when the limit resets), which applies to every agent in chat and in the terminal; Pause low-priority tasks when a usage limit runs low, ticked, with its help text; and the line Alerts for tasks that spend fast are in Tasks with Change in Tasks.">
   </a>
   <figcaption style="text-align:center; color:#888">The Usage limits section of Settings → Agents.</figcaption>
 </figure>

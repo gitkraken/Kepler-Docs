@@ -141,8 +141,8 @@ To give a session your own name, choose **Rename session** on its row menu. Agen
 ## Agent, model, mode, and effort
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/agent-settings-from-composer-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/agent-settings-from-composer-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Agent settings menu open under the Docs Model Build pill, with rows for Agent (OpenCode), Preset (No preset), Model (Docs Model), Permission mode (Build), and MCP servers (No servers). Below them sit Save as preset… and Open agent settings.">
+  <a href="/wp-content/uploads/agent-settings-from-composer-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/agent-settings-from-composer-oct-2026-v7@2x.png" class="help-center-img img-bordered" alt="The Agent settings menu open under the Docs Model Build agent pill of a new session's composer: rows Agent (OpenCode), Preset (No preset), Model (Docs Model), Permission mode (Build) and MCP servers (No servers), each opening a flyout, then Save as preset… and Open agent settings.">
   </a>
   <figcaption style="text-align:center; color:#888">The Agent settings menu, opened from the composer.</figcaption>
 </figure>
@@ -332,8 +332,8 @@ Terminal sessions also differ in these ways:
 To send a prompt, type it in the composer at the bottom of the session.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/sending-a-prompt-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/sending-a-prompt-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A session composer under the branch kepler/gift-card-codes in acme-web, with image.png attached and a draft holding the file chips cart.js and README.md, then Does the check also cover these codes? The footer holds Attach a file, the Docs Model Build pill, the context ring, the plan usage gauge, the crossed-out microphone, and the arrow Send button with its chevron.">
+  <a href="/wp-content/uploads/sending-a-prompt-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/sending-a-prompt-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The session composer, under its branch status row (kepler/gift-card-codes in acme-web), with a pasted image.png attached as a thumbnail chip with its remove button and a draft holding the file chips cart.js and README.md, then Does the check also cover these codes? Its footer holds Attach a file, then the Docs Model Build agent pill, the context usage ring, the usage meter, the crossed-out microphone and Send (an arrow) with its chevron.">
   </a>
   <figcaption style="text-align:center; color:#888">The composer, at the bottom of the session.</figcaption>
 </figure>
@@ -356,7 +356,7 @@ Hover the context ring, the plan usage, or the **Agent settings** pill for a sho
 **The branch status row shows where the session's work stands.** Above a Chat session's message box, the row names the session's branch and repository. Beside them sit a changes chip with uncommitted files and commits not yet on the merge target, the pull request chip, and what is left to push or pull. A stopped session's resume bar shows the same row. To hide the row, clear **Show branch status above the message box** in **Settings → Chat and terminal → Chat**.
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-composer-branch-status-dec-2026.png" class="help-center-img img-bordered" alt="A Chat composer whose branch status row reads kepler/fix-cart-total in acme-web, with 2 changed files, 2 commits, the pull request chip #51 with its status icons, and 1 commit to push. Below it sit the message box, the Docs Model Build pill, and Send.">
+  <img src="/wp-content/uploads/ade-composer-branch-status-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="A Chat session's composer with the branch status row above the message box: the branch kepler/fix-cart-total in acme-web, then the changes chip (2 uncommitted files and 2 commits), the #51 pull request chip with its review and checks marks, and ↑1 for one commit to push. Below it sit the empty Type a message box and the footer with attach, the Docs Model Build agent pill, the usage meter, the microphone and Send.">
 </figure>
 
 **Attaching a file sends a path, not a copy, wherever it can.** If the session's machine can already read the file, including a Windows file in a window connected to a WSL distro on the same computer, Kepler sends its path. Kepler copies any other file into the task when you send, up to 200 MB. A message can carry at most 20 attachments, and Kepler tells you if it left a file out. A folder you paste or drop goes into the prompt as a folder reference.
@@ -494,7 +494,7 @@ To stop every session at once, use one of these commands on the **Window** menu 
 - **Prepare for a Break…** lists every live session with an **Interrupt** box and a **Compact** box. Working sessions are ticked to interrupt, and large idle sessions with a warm prompt cache are ticked to compact. Click the start button, such as **Interrupt 3**, and the dialog shows each session's progress, with **Retry** for one that failed.
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-prepare-break-dec-2026.png" class="help-center-img img-bordered" alt="The Prepare for a break dialog listing 3 working OpenCode sessions with their context size and prompt cache, each ticked to Interrupt, and Show 1 other session below them. The footer reads Interrupt 3 · Compact 0, with Cancel and Interrupt 3.">
+  <img src="/wp-content/uploads/ade-prepare-break-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Prepare for a break dialog listing 4 live sessions, three of them OpenCode sessions marked Working at 96k, 61k and 38k of context with their prompt cache Unknown, each ticked under Interrupt and not under Compact, and Show 1 other session below them. The footer reads Interrupt 3 · Compact 0 beside Cancel and Interrupt 3.">
 </figure>
 
 ***
@@ -627,8 +627,8 @@ Anyone with edit access to a published artifact can comment on it. By default, a
 <!-- TODO(screenshot): New: The Artifact comments can start turns notice under a Claude Code Chat session's first artifact card, with Keep on and Turn off. -->
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/artifact-chip-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/artifact-chip-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="The artifact attached to the task as a link chip, Acme gift cards, under the task's worktree button, with its hover card open showing the artifact's title, its link, Open and Copy link.">
+  <a href="/wp-content/uploads/artifact-chip-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/artifact-chip-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The artifact attached to Draft the gift-card landing page as a link chip, Acme gift cards, in the panel's title row above the kepler/gift-card-page worktree row, with its hover card open: the artifact's title, its link, Open, Copy link, and Ctrl+click to open in a tab.">
   </a>
   <figcaption style="text-align:center; color:#888">The published artifact, attached to the task as a link.</figcaption>
 </figure>
@@ -659,8 +659,8 @@ To change how the transcript scrolls, how wide it and the message box grow, and 
 Every session's composer has a microphone, **Dictate**, beside **Send**. Click it, then speak, and the transcript appears in the prompt. Transcription runs on your device. Dictation works once you download a model in **Settings → Voice**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/start-voice-input-aug-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/start-voice-input-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The New task composer with Add issue, Add PR, Add context, and Add to group above the empty prompt. In the footer, the microphone beside the arrow Start button shows its Dictate tooltip with the shortcut Ctrl Shift Space.">
+  <a href="/wp-content/uploads/start-voice-input-aug-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/start-voice-input-aug-2026-v4@2x.png" class="help-center-img img-bordered" alt="The New task composer: Add issue, Add PR, Add context and Add to group above the empty prompt, the Chat / Terminal switch and attach on the left, and on the right the Claude Code agent pill, the usage meter, the microphone with its Dictate tooltip and the shortcut Ctrl Shift Space below it, and Start.">
   </a>
   <figcaption style="text-align:center; color:#888">The composer's microphone, with its Dictate tooltip.</figcaption>
 </figure>
@@ -757,8 +757,8 @@ A **dormant** session (one restored from disk, or stopped before it ever ran) sh
 **A stopped session's composer becomes a resume bar.** Its status line says what happened, such as **Stopped just now**, beside the session's branch status. In Chat and Terminal alike, type a reply and send it, or click **Resume**. The bar also has the Chat or Terminal menu and **Agent settings**, so you can pick how the session resumes. Opening a session never resumes it on its own.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/session-resume-bar-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/session-resume-bar-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="A stopped session with the agent's last reply above the resume bar, which reads Stopped just now beside the branch kepler/fix-cart-total in acme-web and 2 changed files. Below are the Reply to resume this conversation box, the Chat menu, the Docs Model Build pill, and Resume.">
+  <a href="/wp-content/uploads/session-resume-bar-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/session-resume-bar-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="A stopped session on a task page: the agent's last reply above, and in place of the composer the resume bar, whose status line reads Stopped just now with the branch kepler/fix-cart-total in acme-web and 2 uncommitted files, above the Reply to resume this conversation box and a footer with the Chat / Terminal switch, attach, the Docs Model Build agent pill, the usage meter, the microphone and Resume.">
   </a>
   <figcaption style="text-align:center; color:#888">A stopped session's resume bar.</figcaption>
 </figure>

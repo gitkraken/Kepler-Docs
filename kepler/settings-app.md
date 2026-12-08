@@ -234,8 +234,8 @@ Kepler asks before it updates or replaces your copy, and moves your copy to the 
 With **Left**, the **Settings** button moves to the bottom of the views.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-appearance-dashboard-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-appearance-dashboard-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Dashboard views section of Settings › Appearance at its defaults: Views with Top chosen over Left, Sidebar size at Default and marked Left side only, and Counts on views and Dim quiet items both ticked.">
+  <a href="/wp-content/uploads/settings-appearance-dashboard-nov-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-appearance-dashboard-nov-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Dashboard views section of Settings › Appearance at its defaults: Views, with picture tiles for Top (chosen) and Left; Sidebar size, Default or Compact, marked Left side only; and Counts on views and Dim quiet items, both ticked. Each row has its help line.">
   </a>
   <figcaption style="text-align:center; color:#888">The Dashboard views settings, at their defaults.</figcaption>
 </figure>
@@ -277,8 +277,8 @@ The other **Chat** settings set how wide a session's conversation grows, what sh
 | **Scrolling** › **Return to where I left off when I reopen a session** | Whether a session reopens where you left it | On |
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-send-key-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-send-key-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Chat section of Settings › Chat and terminal at its defaults: Send messages with set to Enter, Conversation width set to Narrow, Widen the message box with the conversation unticked, and Show branch status above the message box ticked. Under Scrolling, While an agent replies is set to Follow new output and Return to where I left off when I reopen a session is ticked.">
+  <a href="/wp-content/uploads/settings-send-key-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-send-key-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Chat section of Settings › Chat and terminal: Send messages with, set to Enter rather than Ctrl+Enter; Conversation width, with Narrow chosen over Wide and Full width; Widen the message box with the conversation, not ticked; Show branch status above the message box, ticked; and Scrolling, with While an agent replies set to Follow new output and Return to where I left off when I reopen a session ticked.">
   </a>
   <figcaption style="text-align:center; color:#888">The Chat settings, at their defaults.</figcaption>
 </figure>
@@ -302,8 +302,8 @@ The grayed text in **Family** is an example, not the value in effect. If Kepler 
 While the message box is hidden, a Terminal session's status bar has a microphone that dictates into the agent's own input. See [Dictation](#dictation).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-terminal-links-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-terminal-links-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Terminal section of Settings › Chat and terminal at its defaults: Font family, Size 13 and Line height 1.2 above a sample terminal, then Show the message box under terminal sessions and Open links with a click unticked, and Show changes next to the branch in the status bar and Show images in terminals ticked.">
+  <a href="/wp-content/uploads/settings-terminal-links-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-terminal-links-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Terminal section of Settings › Chat and terminal: Font family, Size 13 and Line height 1.2 above a sample terminal, then Show the message box under terminal sessions (unticked), Show changes next to the branch in the status bar (ticked), Open links with a click (unticked) and Show images in terminals (ticked), each with its help line.">
   </a>
   <figcaption style="text-align:center; color:#888">The Terminal settings, at their defaults.</figcaption>
 </figure>
@@ -354,8 +354,8 @@ These settings appear under the grid:
 To silence desktop notifications from one remote machine only, use **Mute notifications from *host*** on that machine in [Remote environments](/kepler/settings-environment#remote-environments).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ade-settings-notifications-01-01-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v5@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: each event from Replies through Budgets, Paused tasks, Spending fast and Offers has a Desktop and an In Kepler box, all ticked except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are ticked, and Notify even for the task you're looking at is not.">
+  <a href="/wp-content/uploads/ade-settings-notifications-01-01-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v6@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: Replies, Questions, Permission requests, Approval requests, Budgets, Paused tasks, Spending fast, Errors, Usage limits and Offers against Desktop and In Kepler, with every box ticked except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are ticked, and Notify even for the task you're looking at is not.">
   </a>
   <figcaption style="text-align:center; color:#888">What to notify you about, at the desktop app's defaults.</figcaption>
 </figure>
@@ -435,8 +435,8 @@ If the keys already belong to another command, Kepler names it, and **Replace** 
 A changed row offers **Reset to default**. **Changed only** lists only the shortcuts you changed, and **Reset all shortcuts** puts every shortcut back to its default after you confirm. A row with a lock, such as **Copy** or **Dismiss**, cannot be changed. A command that opens a dialog ends in an ellipsis, such as **New task…**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-shortcuts-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-shortcuts-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Settings › Keyboard shortcuts with new task typed in Search shortcuts, beside Changed only, the count 3 of 146 shortcuts, and Reset all shortcuts, dimmed. The General section lists New task… with its Ctrl+N key and the Change shortcut tooltip on its pencil button, then New task group… and New task terminal, both None.">
+  <a href="/wp-content/uploads/settings-shortcuts-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-shortcuts-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="Settings › Keyboard shortcuts, under its description, with new task typed in Search shortcuts, beside Changed only, the count 3 of 146 shortcuts, and Reset all shortcuts, dimmed. The General section lists New task… with its Ctrl+N keys and a pencil button showing the tooltip Change shortcut, then New task group… and New task terminal, both None.">
   </a>
   <figcaption style="text-align:center; color:#888">Searching the shortcuts, with a row's Change shortcut button.</figcaption>
 </figure>
@@ -645,7 +645,7 @@ Use **Insights** to choose how long Kepler keeps the history behind the [Insight
 | **Clear all** | Deletes the history collected so far, after you confirm. Kepler keeps collecting from that moment, and does not collect anything from before it again | — |
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-settings-insights-dec-2026.png" class="help-center-img img-bordered" alt="Settings › Insights, marked Experimental: Insights history says the record of your agent sessions stays on this device and is not sent to GitKraken, above Keep history for set to 1 year and the space used beside Clear all.">
+  <img src="/wp-content/uploads/ade-settings-insights-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="Settings › Insights, marked Experimental: Insights history explains that Kepler keeps a record of your agent sessions on this computer and doesn't send it to GitKraken. Keep history for is set to 1 year, with a note that a shorter time deletes older history right away, and the space used is shown beside Clear all.">
 </figure>
 
 ***

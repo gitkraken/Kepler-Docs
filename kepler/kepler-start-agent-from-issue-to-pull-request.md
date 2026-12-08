@@ -63,8 +63,8 @@ You connect a tracker once, and its issues appear in **Todo** from then on.
 4. Return to Kepler, where the provider shows a **Connected** badge.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, with GitHub and Azure DevOps Connected and Jira, Jira Server / Data Center, Linear and Trello offering Connect.">
+  <a href="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, opening with GitKraken MCP connection set to Use account defaults. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible with Choose what's visible…, and an Accounts list with a checkbox per account: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, under a notice that agents' GitKraken MCP server uses the primary connection, and alex-lee for GitHub. The other providers each offer Connect.">
   </a>
   <figcaption style="text-align:center; color:#888">Issues and pull requests, in Settings → Integrations.</figcaption>
 </figure>

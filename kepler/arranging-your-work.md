@@ -66,8 +66,8 @@ Kepler starts you with a **Todo** view, a **Tasks** view, an **Agent Graph** vie
 A view keeps its own layout, grouping, sort, filters, and search text, and every window shares the same views. See [What Kepler remembers](#what-kepler-remembers).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/saved-views-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/saved-views-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Tasks view's menu, open from its tab in the row of views (Todo, Tasks, Agent Graph, Repos, New view). The menu runs View options, Rename (F2), Change icon, Duplicate view, Move left and Move right, then a Views group with Position and Show counts ticked, and Delete view.">
+  <a href="/wp-content/uploads/saved-views-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/saved-views-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Tasks view's menu open from its tab in the row of views (Todo, Tasks, Agent Graph, Repos, New view): View options, Rename with F2, Change icon showing Task, Duplicate view highlighted, Move left and Move right, then the Views group with Position and Show counts ticked, and Delete view.">
   </a>
   <figcaption style="text-align:center; color:#888">A view's menu.</figcaption>
 </figure>
@@ -115,8 +115,8 @@ By default, the views sit in a row below the title bar. To move them, choose **P
 Along the left side, the views start as icons. To show their names, click **Expand views** at the foot of the column, or drag the column's edge. **Collapse views** returns to icons. While the names are hidden, the Dashboard toolbar names the view you are on. The tooltip of an **Experimental** view, such as **Repos**, says so.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/dashboard-views-side-rail-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/dashboard-views-side-rail-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Dashboard with its views along the left side, showing their names: Todo, Tasks (selected), Agent Graph, Repos and New view at the top, with Automations, Insights, Settings and the Collapse views button at the foot. The Tasks list fills the rest of the window.">
+  <a href="/wp-content/uploads/dashboard-views-side-rail-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/dashboard-views-side-rail-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Dashboard with its views along the left side, expanded to show names: Todo, Tasks (selected), Agent Graph, Repos and New view at the top, and Automations, Insights, Settings and the Collapse views button at the foot. Tasks and Agent Graph carry the orange mark of a task waiting on you, and the Tasks list fills the rest of the window under its toolbar.">
   </a>
   <figcaption style="text-align:center; color:#888">The views along the left side of the window, with their names shown.</figcaption>
 </figure>
@@ -132,8 +132,8 @@ A view with filters also shows how many tasks match them. To hide the counts, tu
 Hover a view to see its state, its task count, and its filters.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/dashboard-view-status-badges-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/dashboard-view-status-badges-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Dashboard's row of views with the Tasks view filtered: its tab shows a count of 2 and an orange mark on its icon, and Agent Graph has the same mark. Hovering Tasks opens its card: Needs your answer, 2 tasks, and its filter chip, Status In Development.">
+  <a href="/wp-content/uploads/dashboard-view-status-badges-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/dashboard-view-status-badges-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Dashboard's row of views with the Tasks view filtered: its tab shows a count of 2 beside its name and an orange mark on its icon, and Agent Graph has the same mark. Hovering Tasks opens its card: Tasks, Needs your answer, 2 tasks, and its filter chip, Status In Development.">
   </a>
   <figcaption style="text-align:center; color:#888">A filtered view's count and status mark, with its card.</figcaption>
 </figure>
@@ -183,8 +183,8 @@ Each view remembers its own column width. When a column has more tasks to load, 
 > **Note:** Panel layout arranges the panels you open, not the list. Its **Auto columns** are not the **Board** layout's columns.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/columns-progress-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/columns-progress-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Board layout grouped by Status, with the Exploration, In Development, In Review, On hold, Merged and Done columns side by side, each with its count. Task cards show their state, such as New reply or Approval needed for Run npm test, Round cart totals to the cent sits under Merged, and the empty Done column reads Nothing here.">
+  <a href="/wp-content/uploads/columns-progress-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/columns-progress-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Tasks view on the Board layout grouped by Status, with the Exploration, In Development, In Review, On hold, Merged and Done columns side by side, each with its count, and each task a card with its title, age, session and status glyphs, what it waits on, and its repository and branch or pull request chip. Round cart totals to the cent sits in Merged with its #47 chip, Done reads Nothing here, and the toolbar above shows the View button reading Status.">
   </a>
   <figcaption style="text-align:center; color:#888">The Board layout, grouped by Status.</figcaption>
 </figure>
@@ -200,8 +200,8 @@ On the board grouped by **Status**, you can also move a task to another status b
 **Group by** in the **View** menu divides the list into sections.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/group-options-tasks-sep-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/group-options-tasks-sep-2026-v6@2x.png" class="help-center-img img-bordered" alt="The View menu open under the View button, which reads Inbox: the List, Board and Graph switch, the Your groups switch on, and Group by open on its submenu of Inbox (checked), Status, Activity, Repository and None. Below come Sort by, Updated, and the Filters section, from Activity, Status and Starred to Linked work, each Any.">
+  <a href="/wp-content/uploads/group-options-tasks-sep-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/group-options-tasks-sep-2026-v7@2x.png" class="help-center-img img-bordered" alt="The View menu open under the View button, which reads Inbox: the List, Board and Graph switch, the Your groups switch on, and Group by open on its submenu of Inbox (checked), Status, Activity, Repository (highlighted) and None. Below come Sort by, Updated, and the Filters section: Activity, Status, Starred, Group, Repository, Agent, Session, Terminal and Linked work, each Any.">
   </a>
   <figcaption style="text-align:center; color:#888">Group by in the View menu of a Tasks view.</figcaption>
 </figure>
@@ -303,8 +303,8 @@ The other groupings arrange tasks by what Kepler can see. A group is one you mak
 To add an archived task to a group, restore the task first.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/add-to-group-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/add-to-group-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Task actions menu of Fix the cart total with Change group (Checkout) open on its submenu: Remove from group, Checkout with a blue swatch and a check, Payments with a green swatch, New group… and Manage groups…. The rest of the menu runs from Open task page, Mark as read, Star, Rename task, Status (In Development) and Usage to Copy task link, Archive task and Delete task.">
+  <a href="/wp-content/uploads/add-to-group-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/add-to-group-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Task actions menu of Fix the cart total with Change group (Checkout) open on its submenu: Remove from group, Checkout with a blue swatch and a check, Payments with a green swatch, New group… and Manage groups…. The rest of the menu runs from Open task page, Mark as read, Star, Rename task, Status (In Development) and Usage to Copy task link, Archive task and Delete task.">
   </a>
   <figcaption style="text-align:center; color:#888">Change group, in a task's menu.</figcaption>
 </figure>
@@ -347,8 +347,8 @@ To open the group's menu, right-click the header or click its **⋮**. Apart fro
 You can also drag a group's header to move the group before or after another group.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/task-group-menu-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-group-menu-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="Tasks grouped by your groups, with the menu of the Search group's header open from its ⋮ button: New task in this group, Edit group…, Move group up, Move group down, Manage groups… and Delete group…. Behind it, the yellow Search section holds Add product search, the green Payments section Upgrade the payment SDK, and Ungrouped Write the 2.4 release notes.">
+  <a href="/wp-content/uploads/task-group-menu-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/task-group-menu-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="Tasks grouped by your groups, with the Search group's header menu open from its ⋮ button: New task in this group, Edit group…, Move group up and Move group down, Manage groups…, and Delete group…. Behind it, the Search section holds Add product search, Payments holds Upgrade the payment SDK, and Ungrouped holds Write the 2.4 release notes.">
   </a>
   <figcaption style="text-align:center; color:#888">A group header's menu.</figcaption>
 </figure>
@@ -415,8 +415,8 @@ Each type of view has its own sort options:
 </figure>
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/manual-sort-menu-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/manual-sort-menu-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Task actions menu of Update checkout copy, an on-hold task with a New reply, under the Manual sort, with Move up highlighted. Move up, Move down and Move to top of Unread sit between Add to group and Manage resources, below Mark as read, Star, Rename task, Status (On hold) and Usage.">
+  <a href="/wp-content/uploads/manual-sort-menu-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/manual-sort-menu-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Task actions menu of Update checkout copy, an on-hold task with a New reply, under the Manual sort, with Move up highlighted. Move up, Move down and Move to top of Unread sit between Add to group and Manage resources, below Mark as read, Star, Rename task, Status (On hold) and Usage.">
   </a>
   <figcaption style="text-align:center; color:#888">The move rows in a task's menu, under the Manual sort.</figcaption>
 </figure>
@@ -439,8 +439,8 @@ If the view already has a saved **Manual** order, a drop under another sort woul
 By default, Kepler sets a task's status from its Git branches and pull requests (see [Status](/kepler/kepler-interface#status)). Sometimes Git and the pull requests do not show what you know. For example, a review was sent back, or the work was merged somewhere Kepler cannot see. In those cases, set the status yourself. (Earlier versions of Kepler called the status *progress*.)
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/progress-menu-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/progress-menu-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Status menu open from Fix the cart total's In Review control, beside its #51 and #38 chips and Changes requested: Automatic, Updates as you work, checked, then Exploration, In Development, In Review, On hold with its submenu arrow, Later, and Done.">
+  <a href="/wp-content/uploads/progress-menu-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/progress-menu-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Status menu open from Fix the cart total's In Review control, beside its #51 and #38 chips and Changes requested: Automatic, Updates as you work, checked, then Exploration, In Development, In Review (highlighted), On hold with its submenu arrow, Later, and Done.">
   </a>
   <figcaption style="text-align:center; color:#888">The Status menu.</figcaption>
 </figure>
@@ -454,8 +454,8 @@ You can set the status in these ways:
 - **From the keyboard.** When a card has focus on the **Board** grouped by **Status**, press **Ctrl/⌘ + Shift + ←** or **Ctrl/⌘ + Shift + →** to move it 1 column.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/progress-drag-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/progress-drag-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Board grouped by Status while Write the 2.4 release notes is dragged from Exploration into In Review, which is filled and outlined as the drop target, and the other columns have dashed outlines. A Mark as bar over the toolbar offers In Development, In Review, On hold, Later, Done and Archive task.">
+  <a href="/wp-content/uploads/progress-drag-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/progress-drag-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Board grouped by Status while Write the 2.4 release notes is dragged from Exploration into In Review, which is filled and outlined as the drop target while the other columns, including empty Later and Done, have dashed outlines. A Mark as bar over the toolbar offers In Development, In Review, On hold, Later, Done and Archive task.">
   </a>
   <figcaption style="text-align:center; color:#888">Dragging a card to another status, with the Mark as bar over the toolbar.</figcaption>
 </figure>
@@ -507,8 +507,8 @@ Agents can also set the status, put a task on hold until a condition, or set it 
 The pull request rows need an open or draft pull request linked to the task. When the task has several, each pull request row opens a submenu: wait on **All running pull requests** for CI, or **Any pull request** for a review or a merge, or pick one pull request.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/hold-until-menu-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/hold-until-menu-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Fix the cart total's Status menu, opened from its In Review control, with On hold open on its submenu: Indefinitely; Until CI finishes (dimmed), Until a review arrives and Until the pull request merges or closes; Until another task is done; For 1 hour, For 3 hours, Until tomorrow and Until next week, each with its time; and Until a custom date....">
+  <a href="/wp-content/uploads/hold-until-menu-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/hold-until-menu-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="Fix the cart total's Status menu, opened from its In Review control beside the #51 and #38 chips and Changes requested, with On hold open on its submenu: Indefinitely; Until CI finishes (dimmed), Until a review arrives and Until the pull request merges or closes; Until another task is done; For 1 hour, For 3 hours, Until tomorrow and Until next week with their times; and Until a custom date…. The Status menu lists Automatic (checked), Exploration, In Development, In Review, On hold, Later and Done.">
   </a>
   <figcaption style="text-align:center; color:#888">The On hold submenu, with the conditions a hold can wait for.</figcaption>
 </figure>
@@ -522,14 +522,14 @@ While a task waits, its row says what for, such as *On hold until CI finishes on
 The **Filters** section at the end of the **View** menu has a submenu for each facet, such as **Status** or **Provider**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/filter-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/filter-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The View menu's Filters section with Status set to In Development and its flyout open: each status with its count, In Development ticked, and Archived's exclude button hovered with the tooltip Exclude Archived, Shift Enter. Above the menu, the search box reads status:development with a 3 hidden pill.">
+  <a href="/wp-content/uploads/filter-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/filter-oct-2026-v7@2x.png" class="help-center-img img-bordered" alt="The View menu's Filters section, which runs Activity, Status, Starred, Group, Repository, Agent, Session, Terminal and Linked work, with Status set to In Development and its flyout open: each status with its count, In Development ticked, and Archived's exclude button hovered with the tooltip Exclude Archived, Shift Enter. Above the menu, the search box reads status:development with a 3 hidden pill.">
   </a>
   <figcaption style="text-align:center; color:#888">The Filters section, with a facet's flyout open.</figcaption>
 </figure>
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/filter-todo-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/filter-todo-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The View menu on Todo, under the View button reading Type and Mine: the List and Board switch, the Mine and All scope switch with Mine chosen and Your work, in every org under it, Group by Type and Sort by Updated, then Filters: Needs my attention, Review requests, Your role, Type, Linked work, PR/Issue state, Priority, Age and Provider, then a GitHub section with Repository, Assignee, Author, Reviewer, Label and Milestone, each set to Any. The Milestone flyout lists Release 2.4 and Release 2.5 with their counts, and No milestone.">
+  <a href="/wp-content/uploads/filter-todo-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/filter-todo-oct-2026-v7@2x.png" class="help-center-img img-bordered" alt="The View menu on Todo, under the View button reading Type and Mine: the List and Board switch, the Mine and All switch with Mine chosen, Group by Type and Sort by Updated, then Filters: Needs my attention, Review requests, Your role, Type, Linked work, PR/Issue state, Priority, Age and Provider, and a GitHub section with Repository, Assignee, Author, Reviewer, Label and Milestone, each set to Any. The Milestone flyout lists Release 2.4 and Release 2.5 with their counts, and No milestone.">
   </a>
   <figcaption style="text-align:center; color:#888">The View menu on Todo. Each connection gets its own section, here GitHub.</figcaption>
 </figure>
@@ -604,8 +604,8 @@ The search box also takes the view's filters, written as qualifiers such as `act
 A qualifier that can match nothing is underlined. Hover over it to see why, such as a group name that does not exist.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/search-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/search-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The search box holding status:, with a suggestions list under it: Exclude status, then the statuses Exploration, In Development, In Review, On hold, Later, Merged, Done and Archived, each with its count of tasks.">
+  <a href="/wp-content/uploads/search-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/search-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The search box holding status:, with a suggestions list under it: Exclude status, then Exploration, In Development, In Review, On hold, Later, Merged, Done and Archived, each with its count of tasks. The View button, reading Inbox, sits to the left of the box, and the task list shows behind the suggestions.">
   </a>
   <figcaption style="text-align:center; color:#888">The search box suggesting the values of a filter.</figcaption>
 </figure>
@@ -625,8 +625,8 @@ After a restart, each window reopens on the view it was showing, and every view 
 **Archive task** puts a task away. The task moves from its current section to **Archived**, and Kepler stops its running agents. Its sessions and resources are kept, so you can resume them later. With **Also delete worktrees** ticked, archiving ends the task's agents instead, and closes the Kepler terminals open in those worktrees.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/archive-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/archive-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Task actions menu open from Fix the cart total's ⋮ button, with Archive task highlighted: Open task page; Mark as read, Star, Rename task, Status (In Development) and Usage; Add to group; Manage resources and Refresh; Copy task link and Copy task prompt; then Shut down all agents, Archive task and Delete task.">
+  <a href="/wp-content/uploads/archive-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/archive-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Task actions menu open from Fix the cart total's ⋮ button, with Archive task highlighted: Open task page; Mark as read, Star, Rename task, Status (In Development) and Usage; Add to group; Manage resources and Refresh; Copy task link and Copy task prompt; then Shut down all agents, Archive task and Delete task.">
   </a>
   <figcaption style="text-align:center; color:#888">Archive task, in the row's ⋮ menu.</figcaption>
 </figure>

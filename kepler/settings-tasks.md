@@ -151,8 +151,8 @@ See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
 Archived groups are listed under **Archived**, where their menu has **Restore group**. When you delete a group, its tasks stay, ungrouped, unless you tick **Also delete its {count} tasks** in the confirmation. See [Your groups](/kepler/arranging-your-work#your-groups).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/task-groups-settings-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-groups-settings-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Task groups section of Settings › Tasks with New group: Checkout (blue, 2 tasks), Search (yellow, 1 task) and Payments (green, 1 task), each with a drag grip and a menu, then Archived with Holiday sale (pink, 1 task) and its menu.">
+  <a href="/wp-content/uploads/task-groups-settings-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/task-groups-settings-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Task groups section of Settings › Tasks with New group: Checkout (blue, 2 tasks), Search (yellow, 1 task) and Payments (green, 1 task), each with a drag grip and a menu, then Archived with Holiday sale (pink, 1 task) and its menu.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Tasks, with 3 groups and 1 archived group.</figcaption>
 </figure>

@@ -87,8 +87,8 @@ Click **New task** or press **Ctrl/⌘ + N**. To start one without switching to 
 The **New task** composer is a prompt box with buttons above and below it:
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/new-task-composer-add-buttons-sep-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/new-task-composer-add-buttons-sep-2026.png" class="help-center-img img-bordered" alt="The New task composer: Add issue, Add PR, Add context, and Add to group above the empty prompt box, and the piggy-bank Budget button and Add repo or folder below it.">
+  <a href="/wp-content/uploads/new-task-composer-add-buttons-sep-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/new-task-composer-add-buttons-sep-2026-v2@2x.png" class="help-center-img img-bordered" alt="The New task composer: Add issue, Add PR, Add context and Add to group above the empty Describe a task or ask a question… box, whose footer holds the Chat / Terminal switch, attach, the OpenCode agent pill, the usage meter, the microphone and Start; below the box sit the budget button and Add repo or folder.">
   </a>
   <figcaption style="text-align:center; color:#888">The New task composer's buttons, above and below the prompt.</figcaption>
 </figure>
@@ -296,8 +296,8 @@ When you browse for a folder in a window connected to another machine, Kepler op
 You can also attach nothing at all: no repository, no folder, and no issue. Use a task like this to ask a question or explore an idea, and attach the real work later, once it's worth tracking. See [The Task View](/kepler/task-view).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/new-task-composer-sep-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/new-task-composer-sep-2026.png" class="help-center-img img-bordered" alt="The New task composer with a prompt typed in and nothing attached yet: Add issue, Add PR, Add context, and Add to group above the prompt, and the Budget button and Add repo or folder below it.">
+  <a href="/wp-content/uploads/new-task-composer-sep-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/new-task-composer-sep-2026-v2@2x.png" class="help-center-img img-bordered" alt="The New task composer with a prompt typed about benchmarking agent models against git actions and nothing attached yet: Add issue, Add PR, Add context and Add to group above the prompt, the footer with the Chat / Terminal switch, attach, the OpenCode agent pill, the usage meter, the microphone and Start, and the budget button and Add repo or folder below.">
   </a>
   <figcaption style="text-align:center; color:#888">The New task composer, ready to attach a repo, issue, pull request, or other context.</figcaption>
 </figure>

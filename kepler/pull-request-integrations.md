@@ -36,8 +36,8 @@ Connect a Git host to Kepler by GitKraken to see the pull requests you authored,
 You manage providers in the **Issues and pull requests** section of **Settings → Integrations**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, opening with GitKraken MCP connection set to Use account defaults. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile switched on and an Accounts list of ticked accounts, while the other providers each offer Connect.">
+  <a href="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, opening with GitKraken MCP connection set to Use account defaults. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible with Choose what's visible…, and an Accounts list with a checkbox per account: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, under a notice that agents' GitKraken MCP server uses the primary connection, and alex-lee for GitHub. The other providers each offer Connect.">
   </a>
   <figcaption style="text-align:center; color:#888">Issues and pull requests, in Settings → Integrations.</figcaption>
 </figure>
@@ -118,8 +118,8 @@ Once connected, a self-hosted provider lists each server on its own row, with a 
 - To make a server the provider's default connection, click **Set as primary**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/self-hosted-installations-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/self-hosted-installations-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="GitHub Enterprise in Settings › Integrations with Add connection and Read issues and PRs in this profile, then one card per server, github.acme.example (Primary) and ghe.contoso.example (Set as primary), each with a GitKraken account storage chip, Replace PAT, Disconnect and a ticked Read issues and pull requests from this account. A notice below says that with account defaults, agents' GitKraken MCP server uses alex-lee (https://github.acme.example), the primary connection.">
+  <a href="/wp-content/uploads/self-hosted-installations-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/self-hosted-installations-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="GitHub Enterprise in Settings › Integrations with Add connection beside its name, Read issues and PRs in this profile turned on, and one card per server: github.acme.example and ghe.contoso.example, each signed in as alex-lee, marked Connected, with a GitKraken account storage chip, Replace PAT, Disconnect and a ticked Read issues and pull requests from this account; the first is marked Primary and the second offers Set as primary. Below them, Everything visible with Choose what's visible…, and a notice that with account defaults, agents' GitKraken MCP server uses alex-lee (https://github.acme.example), the primary connection.">
   </a>
   <figcaption style="text-align:center; color:#888">A self-hosted provider with 2 servers connected.</figcaption>
 </figure>
@@ -315,8 +315,8 @@ Kepler opens your Git host's page for a new pull request, and on GitLab, Bitbuck
 On Azure DevOps, creating and changing pull requests needs an account connected with **Connect**, not a personal access token.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ade-gitlab-create-mr-dec-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-gitlab-create-mr-dec-2026.png" class="help-center-img img-bordered" alt="The Resources screen on its Pull requests tab, filtered to GitLab, with the Create merge request dialog open over it. The dialog's Project field reads acme/acme-web · alex-lee, with Cancel and Next.">
+  <a href="/wp-content/uploads/ade-gitlab-create-mr-dec-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-gitlab-create-mr-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Pull requests tab with GitLab picked, beside Create merge request, Related to me, Any state and No active task. The Create merge request dialog is open over it, with Project set to acme/acme-web · alex-lee and the Next button enabled.">
   </a>
   <figcaption style="text-align:center; color:#888">Creating a GitLab merge request from the Pull requests tab.</figcaption>
 </figure>
@@ -334,8 +334,8 @@ To change a pull request, open its **Pull request actions** (**…**) menu: in t
 A merge that is not possible yet shows as a locked row that says why, such as **Draft** or **Blocked**. To change a GitHub pull request's title or description, use GitHub.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/github-pr-manage-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/github-pr-manage-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The panel header of pull request #51, Apply discounts before tax in the cart total, with its Pull request actions (…) menu open on Merge pull request and Close pull request.">
+  <a href="/wp-content/uploads/github-pr-manage-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/github-pr-manage-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The panel of pull request #51, Apply discounts before tax in the cart total, with the Pull request actions (…) button beside its title open on a menu of the actions GitHub allows now: Merge pull request and Close pull request.">
   </a>
   <figcaption style="text-align:center; color:#888">The actions GitHub allows on an open pull request.</figcaption>
 </figure>

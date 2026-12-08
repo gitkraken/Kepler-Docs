@@ -157,8 +157,8 @@ The app icon shows how many tasks need you: as a badge on the macOS Dock icon, o
 The Dashboard shows your work in views. To move between them, click a view in the row of views, which sits below the top bar by default.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/todo-task-in-progress-agent-graph-sep-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/todo-task-in-progress-agent-graph-sep-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Dashboard's row of views: Todo, Tasks (selected), Agent Graph and Repos, each with its icon, then New view. Tasks and Agent Graph carry an orange mark for a task waiting on you.">
+  <a href="/wp-content/uploads/todo-task-in-progress-agent-graph-sep-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/todo-task-in-progress-agent-graph-sep-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Dashboard's row of views: Todo, Tasks (selected), Agent Graph and Repos, each with its icon, then New view. Tasks and Agent Graph carry an orange mark for a task waiting on you.">
   </a>
   <figcaption style="text-align:center; color:#888">The Dashboard's row of views.</figcaption>
 </figure>
@@ -294,8 +294,8 @@ The **Your role** grouping and filter sort items by your part in them:
 ### Task rows
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/task-row-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-row-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Unread group of the Tasks view with Fix the cart total, Update checkout copy and Upgrade the payment SDK, each row showing its title, the acme-web repository, its status, New reply, and a session dot with its age. Fix the cart total has a filled Star before its title, and the hovered Update checkout copy row shows an empty Star before its title and the Quick look eye and ⋮ buttons at its end.">
+  <a href="/wp-content/uploads/task-row-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/task-row-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Unread group with Fix the cart total, Update checkout copy and Upgrade the payment SDK, each row showing its title, acme-web, its status, New reply, a session dot and its age. Fix the cart total has a filled Star, and the hovered Update checkout copy row shows an empty Star before its title and the Quick look eye and ⋮ buttons at its end.">
   </a>
   <figcaption style="text-align:center; color:#888">Task rows, with the hovered row showing its Star, Quick look and ⋮ buttons.</figcaption>
 </figure>
@@ -380,8 +380,8 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 The menu shows only the items that apply, and grouping and **Status** leave archived tasks out. **Archive**, **Restore**, and **Delete** ask first, with the same confirmation as a section's **Select** bar. If you right-click a task outside the selection, or use a row's **⋮** menu, the action applies to that task alone.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/task-selection-menu-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-selection-menu-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Tasks list grouped by your groups, with Add product search and Write the 2.4 release notes selected under Ungrouped and the selection's right-click menu open below them. The menu lists Mark 1 task as unread, Star 2 tasks, Status of 2 tasks, New group with 2 tasks…, Add 2 tasks to group, Shut down agents in 1 task, Archive 2 tasks and Delete 2 tasks.">
+  <a href="/wp-content/uploads/task-selection-menu-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/task-selection-menu-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Tasks list grouped by your groups, with Add product search and Write the 2.4 release notes selected under Ungrouped and the selection's right-click menu open below them: Mark 1 task as unread, Star 2 tasks and Status of 2 tasks, then New group with 2 tasks… and Add 2 tasks to group, then Shut down agents in 1 task, Archive 2 tasks and Delete 2 tasks.">
   </a>
   <figcaption style="text-align:center; color:#888">The menu for two selected tasks.</figcaption>
 </figure>
@@ -514,8 +514,8 @@ A new task appears in the list as soon as you press **Start** in the **New task*
 Shift-click selects a range from your last plain click, as it does in Finder or VS Code. You can open up to 16 panels at once. Once they're all open, opening another closes the unpinned panel you opened longest ago. To arrange the panels in rows, see [Lay panels out in a grid](#lay-panels-out-in-a-grid).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/multi-task-panels-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/multi-task-panels-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="Two task panels open side by side beside a narrow Tasks list: Fix the cart total (In Development, pinned, with its Unpin panel button) and Upgrade the payment SDK (In Review, the active panel, outlined), each with its worktree row, session tab, conversation and message box. Both tasks are highlighted in the list's Unread group.">
+  <a href="/wp-content/uploads/multi-task-panels-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/multi-task-panels-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="Two task panels open side by side beside a narrow Tasks list: Fix the cart total (In Development, pinned, with its Unpin panel button) and Upgrade the payment SDK (In Review, the active panel, outlined), each with its worktree row, session tab, conversation and message box. Both tasks are highlighted in the list's Unread group.">
   </a>
   <figcaption style="text-align:center; color:#888">Several panels open side by side, each with its own chat.</figcaption>
 </figure>
@@ -537,8 +537,8 @@ If you start a task from **New task** while you're on the list, the new task ope
 **Quick look.** Hover a task row and click **Quick look** (the eye button at the row's end) to read the task in a card over the panels, without replacing them. To keep it, click **Open as panel**. Press **Escape** or click outside the card to close it.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/quick-look-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/quick-look-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Dashboard with Fix the cart total open as a panel, dimmed behind a Quick look card of Update checkout copy whose header holds Open as panel, ringed, beside its ⋮ menu and Close. The card shows the task's worktree row, its session and its Changes pane, while the task list stays on the left.">
+  <a href="/wp-content/uploads/quick-look-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/quick-look-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Dashboard with Fix the cart total open as a panel, dimmed behind a Quick look card of Update checkout copy whose header holds Open as panel, ringed, beside its ⋮ menu and Close. The card shows the task's worktree row, its session and its Changes pane, while the task list stays on the left.">
   </a>
   <figcaption style="text-align:center; color:#888">A task in Quick look, over the open panel.</figcaption>
 </figure>
@@ -589,8 +589,8 @@ A grid holds up to 16 panels, fewer in smaller windows. In a grid:
 ### Pin a panel
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/pin-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/pin-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="A task panel's Task actions menu, open from the ⋮ beside Close at the right end of its header, with Panel open on its submenu to the left and Pin panel highlighted. Below Panel come Mark as unread, Star, Rename task, Status (In Development), Usage, Add to group, and the copy, archive and delete rows.">
+  <a href="/wp-content/uploads/pin-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/pin-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="A task panel's Task actions menu, open from the ⋮ beside Close at the right end of its header, with Panel open on its submenu to the left and Pin panel highlighted. Below Panel come Mark as unread, Star, Rename task, Status (In Development), Usage, Add to group, and the copy, archive and delete rows.">
   </a>
   <figcaption style="text-align:center; color:#888">Pin panel, in the Panel submenu of a task panel's ⋮ menu.</figcaption>
 </figure>
@@ -604,8 +604,8 @@ An unpinned panel is for browsing: a plain click on another row replaces it. To 
 Kepler always keeps one panel unpinned for browsing, so once every other panel is pinned, you cannot pin another. To release a pinned panel, click **Unpin panel** in its header.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/unpin-panel-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/unpin-panel-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="A pinned panel's header for Fix the cart total, with the Unpin panel button showing its tooltip beside the ⋮ menu and Close, above the task's worktree row.">
+  <a href="/wp-content/uploads/unpin-panel-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/unpin-panel-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A pinned panel's header for Fix the cart total, with the Unpin panel button showing its tooltip beside the ⋮ menu and Close, above the task's worktree row.">
   </a>
   <figcaption style="text-align:center; color:#888">Unpin panel, in a pinned panel's header.</figcaption>
 </figure>
@@ -653,8 +653,8 @@ If you created a task with a prompt but have not started it, a **Task prompt** c
 The side panel's header holds:
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/task-preview-header-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-preview-header-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A task's side panel header: the title Upgrade the payment SDK, Open task page, the In Review status control, the ⋮ Task actions menu and Close. Below it, the worktree row for kepler/payment-sdk-v5 in acme-web, with 1 uncommitted change (+1 −1), its step cells, and the Open in, Run, Terminal and ⋮ buttons.">
+  <a href="/wp-content/uploads/task-preview-header-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/task-preview-header-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="A task's side panel header: the title Upgrade the payment SDK, Open task page and the In Review status control, with the ⋮ Task actions menu and Close at the right end. Below it, the worktree row for kepler/payment-sdk-v5 in acme-web shows 1 uncommitted file (+1 −1), the Remote, Pull request and Merge target cells, then Open in, Run, Terminal and its ⋮ menu.">
   </a>
   <figcaption style="text-align:center; color:#888">The side panel's header, on a task.</figcaption>
 </figure>
@@ -678,8 +678,8 @@ An issue or pull request also has a status line with its provider state, session
 Each pull request, issue, or artifact linked to a task has a chip in the header. While a pull request is open or in draft, its chip ends with its CI status: failing, pending, or passing. Hover a chip to see its card, or click it to read the item in the [side pane](#the-side-pane).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/artifact-chip-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/artifact-chip-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="A task panel's header with the artifact Acme gift cards as a chip beside the notes count, its hover card open with the artifact's title, its link, Open and Copy link, and Ctrl+click to open in a tab.">
+  <a href="/wp-content/uploads/artifact-chip-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/artifact-chip-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The artifact attached to Draft the gift-card landing page as a link chip, Acme gift cards, in the panel's title row above the kepler/gift-card-page worktree row, with its hover card open: the artifact's title, its link, Open, Copy link, and Ctrl+click to open in a tab.">
   </a>
   <figcaption style="text-align:center; color:#888">A linked item's chip in the header, with its hover card.</figcaption>
 </figure>
@@ -697,8 +697,8 @@ An archived task reads **Archived** where its status control would be, in both i
 ### The side pane
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/dashboard-side-pane-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/dashboard-side-pane-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="A wide task panel for Fix the cart total with the Prompt note open in its side pane, beside the session. The Changes and Resources tabs sit at the end of the session tabs, with Resources open, and the pane's title row holds a back arrow, Prompt, and the note's buttons.">
+  <a href="/wp-content/uploads/dashboard-side-pane-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/dashboard-side-pane-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A wide task panel for Fix the cart total with the Prompt note open in its side pane, right of the session, and the Resources side tab selected beside Changes at the end of the session strip. The pane's title row holds Back to Resources, Prompt and the note's actions, over its author chip and text, while the header above shows the worktree row and the #38 Open, pull request and notes chips.">
   </a>
   <figcaption style="text-align:center; color:#888">A note open in a task panel's side pane, beside the session.</figcaption>
 </figure>
@@ -727,8 +727,8 @@ On the focused panel, 2 shortcuts show or hide the pane:
 **The Resources list** holds everything the task carries: pull requests, issues, notes, files, folders, links, and related tasks.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ade-resources-list-dec-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-resources-list-dec-2026.png" class="help-center-img img-bordered" alt="A task panel's Resources list, open from the Resources tab: the All 7 chip and a chip with a count for each kind, then Needs you with pull request #51 marked Changes requested, and the Issues, Notes and Links groups.">
+  <a href="/wp-content/uploads/ade-resources-list-dec-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-resources-list-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Resources side tab open in Fix the cart total's panel: the Resources title with the Show chips All 7, pull requests 1 (with a dot), issues 1, notes 3 and links 2, then Add and the list menu. Needs you leads with pull request #51, Changes requested, above the Issues, Notes and Links groups, each with its add button.">
   </a>
   <figcaption style="text-align:center; color:#888">The Resources list, with Needs you on top and the Show chips.</figcaption>
 </figure>
@@ -744,8 +744,8 @@ To add or change several resources at once, choose **Manage resources** from the
 ### Issue comments
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/issue-comments-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/issue-comments-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Fix the cart total panel with GitHub issue #38 open in its side pane: a back arrow, the issue title, the GITHUB and ISSUE #38 chips, Open, acme-web and the assignee alex-lee. Below the bug label and the description, Comments · 3 with its refresh button lists comments from jo-park, sam-ortiz and alex-lee.">
+  <a href="/wp-content/uploads/issue-comments-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/issue-comments-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Fix the cart total panel with GitHub issue #38 open in its side pane: the back button, the issue title, the GITHUB and ISSUE #38 chips, Open, acme-web and the assignee alex-lee, the bug label and the description. Then Comments · 3 with Refresh comments: jo-park, sam-ortiz and alex-lee, each with an avatar, an age and the comment text.">
   </a>
   <figcaption style="text-align:center; color:#888">An issue's comments, under its summary in the side pane.</figcaption>
 </figure>
@@ -759,8 +759,8 @@ Comments work for GitHub, GitHub Enterprise, GitLab, GitLab Self-Hosted, Jira, a
 Below the title, a task panel's header lists the task's worktrees and folders as rows.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/worktree-button-nov-2026@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/worktree-button-nov-2026@2x.png" class="help-center-img img-bordered" alt="The header of the Upgrade the payment SDK panel, In Review, with 2 worktree rows in acme-web: kepler/payment-sdk-docs, and kepler/payment-sdk-v5 with 1 uncommitted change (+1 −1). Each row has its step cells, then Open in, Run, Terminal and a ⋮ menu.">
+  <a href="/wp-content/uploads/worktree-button-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/worktree-button-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The side panel header for Upgrade the payment SDK, expanded to list the task's two worktrees as rows: kepler/payment-sdk-docs and kepler/payment- sdk-v5, both in acme-web. Each row shows its Changes, Remote, Pull request and Merge target cells, then Open in, Run and Terminal with their menus and the row's ⋮, and the selected kepler/payment-sdk-v5 row has 1 uncommitted file (+1 −1).">
   </a>
   <figcaption style="text-align:center; color:#888">A task's worktree rows, below the title.</figcaption>
 </figure>
@@ -808,8 +808,8 @@ To jump to a task, a pull request or issue, a file, or something said in a chat,
 To switch tabs, click a tab, press **←** or **→** while the search field is empty, or press **Shift + Tab**. In an empty field, you can also type **@** for **Files**, **?** for **Chats**, or **>** to show only commands. Press **Backspace** to return to **All**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/palette-all-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/palette-all-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The palette's All view as it opens, with the All, Tasks, Todo, Chats, Repos and Files tabs. Waiting on you (2) shows Add product search expanded to its Run npm test request with Deny and Allow, then Fix the cart total, followed by Frequent tasks and Suggested commands.">
+  <a href="/wp-content/uploads/palette-all-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/palette-all-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The palette's All view as it opens, with the All, Tasks, Todo, Chats, Repos and Files tabs under its search field, and Waiting on you (2) listing Add product search expanded to its Run npm test request with Deny (Ctrl + Shift + Enter) and Allow (Ctrl + Enter), then Fix the cart total. Below come Frequent tasks, the Suggested commands with their keys, and a footer naming the Open, Allow and Deny keys.">
   </a>
   <figcaption style="text-align:center; color:#888">The palette as it opens, on All, with a request ready to answer.</figcaption>
 </figure>
@@ -821,8 +821,8 @@ To answer a permission or approval request without opening the session, highligh
 On **All**, type to search your tasks, todos, and commands at once, in one list, with up to 3 matching repositories. Below the matches, rows turn what you typed into a search of all chats or files, a new task, or an [Ask Kepler](/kepler/ask-kepler) chat. Paste a pull request or issue link to open it or start a task from it.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/go-to-task-palette-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/go-to-task-palette-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The palette on its Tasks tab, with the search field reading Search tasks by name or number, and your tasks under Needs attention, Unread, Recent and Not started. Fix the cart total is checked as the current task.">
+  <a href="/wp-content/uploads/go-to-task-palette-nov-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/go-to-task-palette-nov-2026-v6@2x.png" class="help-center-img img-bordered" alt="The palette on its Tasks tab: a search field reading Search tasks by name or number, the All, Tasks, Todo, Chats, Repos and Files tabs with Tasks selected, and your tasks under Needs attention, Unread, Recent and Not started, with Fix the cart total checked as the current task, above the key hints All, Open, Actions, and Switch tab with the left and right arrow keys.">
   </a>
   <figcaption style="text-align:center; color:#888">The Tasks tab, listing your tasks to switch to.</figcaption>
 </figure>
@@ -844,8 +844,8 @@ On **All**, type to search your tasks, todos, and commands at once, in one list,
 On **Files** and **Chats**, the scope chip at the end of the tabs names the task being searched, or reads **All tasks**. To search another task, click the chip or press **Alt + S**, or **⌘ + ⌥ + S** on macOS, then pick a task or type to find one. To search every task, pick **All tasks** or click the chip's **×**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/palette-chats-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/palette-chats-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The palette on its Chats tab, searching the Fix the cart total task, named in the scope chip, for discount. One chat, marked Running with 3 matches, lists its 3 messages with discount highlighted, 2 from the agent and your own prompt.">
+  <a href="/wp-content/uploads/palette-chats-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/palette-chats-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The palette on its Chats tab, opened from the Fix the cart total task and scoped to it (a Fix the cart total chip with a clear button), searching for discount: one chat, Fix the cart total, marked Running with 3 matches, then its three messages with discount highlighted, two from the agent and your own prompt, above the key hints All, Open, Scope (Alt S) and Switch tab (Shift Tab). The tabs read All, Tasks, Todo, Chats, Repos and Files.">
   </a>
   <figcaption style="text-align:center; color:#888">The Chats tab, with matches grouped by chat.</figcaption>
 </figure>
@@ -853,8 +853,8 @@ On **Files** and **Chats**, the scope chip at the end of the tabs names the task
 **Commands.** To show only commands, type **>** in an empty field, or press **Ctrl/⌘ + Shift + P** again while **All** is showing. Before you type, the commands are grouped under headings, starting with **Suggested commands**, led by the commands you use most, then groups such as **General commands** and **Navigation commands**. Each command shows its keyboard shortcut. The list also has a row for each Settings page and for actions such as **Switch theme: {name}**, **Go to view: {name}**, **Set default agent: {name}**, and **Switch to window: {name}**. Press **Enter** to run the highlighted command. To give it a different key, click **Change shortcut** on its row.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/palette-commands-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/palette-commands-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The palette filtered to commands, with a Commands chip in the search field. Under Suggested commands, New task… is highlighted with its Change shortcut button, above Go to what needs you next (F8), Open settings and others, then General commands such as Toggle terminal, Stop all agents… and Prepare for a break….">
+  <a href="/wp-content/uploads/palette-commands-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/palette-commands-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The palette's All view filtered to commands: a Commands chip with an x before Search commands, the All, Tasks, Todo, Chats, Repos and Files tabs with All selected, and Suggested commands, New task… (highlighted, with its Change shortcut keyboard button), Go to what needs you next (F8), Go to next in Needs attention, Toggle Ask Kepler chat, New Ask Kepler chat, Open settings, Send feedback…, Clean up worktrees and Open release notes, then the General commands from Toggle terminal, above the key hints All, Run, and Switch tab with the left and right arrow keys.">
   </a>
   <figcaption style="text-align:center; color:#888">The palette showing only commands, with Suggested commands first.</figcaption>
 </figure>

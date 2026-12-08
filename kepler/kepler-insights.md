@@ -42,7 +42,7 @@ Insights in Kepler by GitKraken is a page of cards about your agent work over a 
 To open Insights, click the **Insights** tab, the last one in the Dashboard's tab row. The page opens with a greeting for the period, a row of key numbers (**Cost**, **Merged PRs**, **Agent hours**, **Redirected**, and **Added mid-run**), then the cards.
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-insights-page-dec-2026.png" class="help-center-img img-bordered" alt="The Insights page on Last 7 days, with Filter, Experimental and Give feedback in its toolbar, the greeting Hi Alex, here's your last 7 days with Discuss it with Kepler, and Stored locally. Below are the Cost, Merged PRs, Agent hours, Redirected and Added mid-run cards and the Tasks card listing 5 tasks with their cost.">
+  <img src="/wp-content/uploads/ade-insights-page-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Insights view on the Dashboard, with Last 7 days, Filter and Refresh on the left of its toolbar and Experimental and Give feedback on the right. It opens with Hi Alex, here's your last 7 days, a Discuss it with Kepler link and Stored locally, then a row of key numbers (Cost, Merged PRs, Agent hours split by agent, Redirected and Added mid-run) and the Tasks card, listing five acme-web tasks with their cost this period and all time, agent hours and merged pull requests.">
 </figure>
 
 ***

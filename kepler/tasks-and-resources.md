@@ -276,8 +276,8 @@ The worktree's menu has the same entries wherever the worktree appears:
 - The copy actions, **Refresh**, **Detach worktree…**, and **Delete worktree…**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/worktree-row-menu-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the task's context panel, with its Branch submenu open on Rename branch, Set upstream, Change merge target… (main), Rebase onto main and Merge main into this branch. The menu also lists Open, Open changes, Open in, New session here, New terminal here, Run command here, Copy branch name, Copy worktree path, Copy remote URL, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session is using the worktree.">
+  <a href="/wp-content/uploads/worktree-row-menu-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the task rail: Open, Open changes, Open commit graph, Open in, Branch, New session here, New terminal here, Run command here, Copy branch name, Copy worktree path, Copy remote URL, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session uses the worktree. Its Branch submenu is open on Rename branch, Set upstream and Change merge target… (main).">
   </a>
   <figcaption style="text-align:center; color:#888">A worktree's right-click menu, with its Branch submenu open.</figcaption>
 </figure>
@@ -365,8 +365,8 @@ To point someone, or an agent, at a note, choose **Copy link to note** from its 
 **A note keeps its saved versions.** To see them, click **History** on the line under the open note's title that says who last edited it and when. The note shows what changed since your last edit, under a header such as **Version 2 of 3**. To compare other versions, pick them in **Changes after** … **up to** …. To bring a version back as the newest one, click **Restore version {version}**. **Back to note** returns to the note. A deleted note can be restored too: click **Deleted** on the **Notes** tab of the **Resources** screen, open the note, and restore a version from its history.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/note-history-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/note-history-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Coding conventions note showing its history: Back to note, Version 2 of 3 between arrows, the author You and Today 2:30 PM, then Changes after Version 1 up to Version 2 with Restore version 2. Below, the line Version 2 added, Every cart change gets a test in cart.test.js., is marked as added.">
+  <a href="/wp-content/uploads/note-history-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/note-history-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Coding conventions note open on the task page, its text replaced by What changed: Back to note, Earlier version and Later version arrows around Version 2 of 3, the author You, Today 2:30 PM and +1; the line Changes after Version 1 up to Version 2, with Restore version 2 beside it; and below, the note's lines with the one Version 2 added, Every cart change gets a test in cart.test.js., marked as added.">
   </a>
   <figcaption style="text-align:center; color:#888">A note's history, with a saved version ready to restore.</figcaption>
 </figure>

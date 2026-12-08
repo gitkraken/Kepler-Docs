@@ -180,8 +180,8 @@ Tap **Ctrl** once to hold it for the next key only, or double-tap it to lock it 
 To select text, long-press a word, and drag before you lift to extend the selection. A pill offers **Open** when you pressed a link or a file path, plus **Copy**, **Paste**, and **Select all**. In an agent's Terminal session, the pill also offers **Ask**, which quotes the selected text into the message box. A long press on blank space offers **Paste** and **Select all**. In a program that tracks the mouse, such as a menu in an agent's terminal app, a tap clicks.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/terminal-touch-select-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/terminal-touch-select-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="An OpenCode Terminal session in a phone-width browser with the word repository selected and a pill under it offering Ask, Copy, Paste, and Select all. The terminal key row and the session's composer sit at the bottom.">
+  <a href="/wp-content/uploads/terminal-touch-select-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/terminal-touch-select-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A Terminal-mode agent session in a phone-width browser, with the word repository long-pressed: the word is highlighted and a pill under it offers Ask, Copy, Paste and Select all. The terminal key row and the session's status bar sit at the bottom.">
   </a>
   <figcaption style="text-align:center; color:#888">Text selected with a long press, and its actions.</figcaption>
 </figure>

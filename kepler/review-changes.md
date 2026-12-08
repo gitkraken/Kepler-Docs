@@ -442,8 +442,8 @@ In commit mode, **Commit to {branch}** takes the place of the list of changes, t
 The changes panel and the overlay share one commit box per worktree, so a message you start in one appears in the other. Kepler keeps the message when the overlay closes, across reloads, and in every window.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/staging-commit-box-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/staging-commit-box-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The worktree tab for kepler/fix-cart-total in commit mode: the Back to Changes chevron beside Commit to kepler/fix-cart-total, then Files changed with 1 of 2 staged, cart.js ticked and cart.test.js not. Below the files sits the commit box, with Commit message, Amend last commit, and Commit.">
+  <a href="/wp-content/uploads/staging-commit-box-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/staging-commit-box-oct-2026-v7@2x.png" class="help-center-img img-bordered" alt="The worktree column for kepler/fix-cart-total in commit mode: a Back chevron before Commit to kepler/fix-cart-total, then a Files changed row with its tick-all box, the badge 1 of 2 staged and the list's toolbar buttons, where cart.js is ticked and cart.test.js is not. Below the files sits the commit box, with Commit message, Amend last commit, and Commit.">
   </a>
   <figcaption style="text-align:center; color:#888">Staging files in commit mode, above the commit box.</figcaption>
 </figure>
@@ -543,8 +543,8 @@ The chevron beside the button opens a menu. Its first item is the button's curre
 After you apply a rebase in the Sync view, the main button reads **Sync** until you push the result there. For a branch rebased some other way, **Force push** becomes the main button. Kepler refuses a force push if someone else pushed in the meantime.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/sync-control-menu-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/sync-control-menu-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The sync control's chevron menu open beside the Publish button, next to the origin/main merge target chip, on a branch with no upstream yet: Publish (Choose where to publish), Pull, unavailable with Publish first, Fetch, then Set upstream with a submenu arrow.">
+  <a href="/wp-content/uploads/sync-control-menu-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/sync-control-menu-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The sync control's chevron menu open beside the Publish button of kepler/fix-cart-total, a branch with no upstream yet, next to the origin/main merge target chip: Publish (Choose where to publish), Pull, unavailable with Publish first, Fetch, and Set upstream with a submenu arrow.">
   </a>
   <figcaption style="text-align:center; color:#888">The sync control's chevron menu on a branch with no upstream yet.</figcaption>
 </figure>
@@ -747,7 +747,7 @@ The **Changes** tab, at the end of the panel's session tabs, opens the changes i
 The Changes pane in a Dashboard task panel opens with a ship line: the 4 steps from your edits to the merge target, **Changes**, **Remote**, **Pull request**, and **Merge target**. Each step says where the branch stands and offers the one action that moves it on, such as **Commit…**, **Push**, **Create**, or **Update**. Its menu holds the step's other actions, with **Open in Changes panel** and **Open in Changes overlay**.
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-changes-ship-line-dec-2026.png" class="help-center-img img-bordered" alt="The top of a task panel's Changes pane for kepler/fix-cart-total, with the Changes and Resources tabs above it and the four step cells beside the branch, the Remote cell marked 2 to push. Under it, 2 of 3 commits not yet pushed, with Push and its menu chevron.">
+  <img src="/wp-content/uploads/ade-changes-ship-line-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Changes side tab open in Fix the cart total's panel, with the ship line at the top of its pane: kepler/fix-cart-total, then the Changes step (3 commits), the Remote step (2 to push, highlighted), the Pull request step and the Merge target step. Below it, 2 of 3 commits not yet pushed, with Push as the action and its menu arrow.">
 </figure>
 
 - **Create**, on the Pull request step, opens your host's page for a new pull request. See [Opening a pull request](#opening-a-pull-request).
