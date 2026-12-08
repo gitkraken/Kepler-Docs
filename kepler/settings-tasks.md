@@ -1,8 +1,8 @@
 ---
 title: Task Settings in Kepler
-description: "Task settings in Kepler decide where new tasks make changes and keep their files, whether AI names them, where tasks open, and how you group them."
+description: "Task settings in Kepler decide how new tasks start and open, when a task counts as Done, how you group tasks, and your task budgets and spending alerts."
 post_date: "2026-10-30 22:32:33"
-post_excerpt: "Task settings in Kepler decide where new tasks make changes and keep their files, whether AI names them, where tasks open, and how you group them."
+post_excerpt: "Task settings in Kepler decide how new tasks start and open, when a task counts as Done, how you group tasks, and your task budgets and spending alerts."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -27,7 +27,7 @@ custom_fields:
     card_icon: "checklist"
     card_color: "amber"
     card_description: "How new tasks start: default agent, branch prefix, folders and task names"
-    rank_math_description: "Task settings in Kepler decide where new tasks make changes and keep their files, whether AI names them, where tasks open, and how you group them."
+    rank_math_description: "Task settings in Kepler decide how new tasks start and open, when a task counts as Done, how you group tasks, and your task budgets and spending alerts."
 ---
 <kbd>Last updated: December 2026</kbd>
 

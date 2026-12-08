@@ -1,8 +1,8 @@
 ---
 title: App Settings in Kepler
-description: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, and keyboard shortcuts."
+description: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, keyboard shortcuts, and Insights history."
 post_date: "2026-10-30 22:32:33"
-post_excerpt: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, and keyboard shortcuts."
+post_excerpt: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, keyboard shortcuts, and Insights history."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -24,7 +24,7 @@ custom_fields:
     nav_order: 30
     nav_parent: "settings"
     page_type: "content"
-    rank_math_description: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, and keyboard shortcuts."
+    rank_math_description: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, keyboard shortcuts, and Insights history."
 ---
 <kbd>Last updated: December 2026</kbd>
 

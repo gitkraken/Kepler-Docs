@@ -1,8 +1,8 @@
 ---
 title: Agent Settings in Kepler
-description: "Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and agent presets, and keep agents running."
+description: "Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and presets, and decide what happens at usage limits."
 post_date: "2026-10-30 22:32:33"
-post_excerpt: "Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and agent presets, and keep agents running."
+post_excerpt: "Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and presets, and decide what happens at usage limits."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -27,7 +27,7 @@ custom_fields:
     card_icon: "robot"
     card_color: "amber"
     card_description: "Install and sign in to agents, custom agents, MCP servers, approvals and usage limits"
-    rank_math_description: "Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and agent presets, and keep agents running."
+    rank_math_description: "Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and presets, and decide what happens at usage limits."
 ---
 <kbd>Last updated: December 2026</kbd>
 

@@ -1,8 +1,8 @@
 ---
 title: Arranging Your Work in Kepler
-description: "Add and arrange the Dashboard's views in Kepler, choose a layout for each list, and group, sort, and filter it."
+description: "Add and arrange the Dashboard's views in Kepler, sort and filter each list, put tasks in your own groups, set a task's status, and archive tasks in bulk."
 post_date: "2026-08-15 00:37:55"
-post_excerpt: "Add and arrange the Dashboard's views in Kepler, choose a layout for each list, and group, sort, and filter it."
+post_excerpt: "Add and arrange the Dashboard's views in Kepler, sort and filter each list, put tasks in your own groups, set a task's status, and archive tasks in bulk."
 product: Kepler
 feature: Kepler Interface
 content_type: how-to
@@ -27,7 +27,7 @@ custom_fields:
     card_icon: "layout-kanban"
     card_color: "purple"
     card_description: "Views, layouts, grouping, sorting, filters, task status and bulk archive"
-    rank_math_description: "Add and arrange the Dashboard's views in Kepler, choose a layout for each list, and group, sort, and filter it."
+    rank_math_description: "Add and arrange the Dashboard's views in Kepler, sort and filter each list, put tasks in your own groups, set a task's status, and archive tasks in bulk."
 ---
 <kbd>Last updated: December 2026</kbd>
 

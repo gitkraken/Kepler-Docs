@@ -31,7 +31,7 @@ custom_fields:
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Integrations** in Kepler by GitKraken to connect the issue trackers and Git hosts you start tasks from, and to choose what each one brings in.
+Use **Settings → Integrations** in Kepler by GitKraken to connect the issue trackers and Git hosts you start tasks from, to choose what each one brings in, and to pick the connection your agents' GitKraken MCP tools use.
 
 ## GitKraken MCP connection
 
