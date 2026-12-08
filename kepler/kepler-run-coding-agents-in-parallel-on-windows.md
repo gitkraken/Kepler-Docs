@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [windows, parallel-agents, multiple-agents, coding-agents, claude-code, codex, worktrees, worktree-per-task, native-windows, wsl, windows-installer, agent-workspace]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Run Claude Code, Codex and more side by side on Windows, each task in its own worktree"
     rank_math_description: "Kepler has a native Windows installer, so you can run Claude Code, Codex, and 7 more coding agents side by side on Windows, each task in its own Git worktree."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken installs natively on Windows, so you can run Claude Code, Codex, and other coding agents in parallel without a Mac or WSL. Each task gets its own worktree, a private Git working copy, so agents that run at the same time never change each other's files.
 
@@ -138,7 +138,7 @@ A worktree is a private Git working copy for one task. Agents make their changes
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Repos & folders tab, marked as having unsaved changes, with the search field, Open folder… and Clone…. The acme-web row is ticked and reads Will be added, with a chip for a new branch from main and the worktree option on, a remove button and an add button for another branch. The footer shows the repositories folder with Scan and Change, and 1 to add with Discard and Save changes.">
+    <img src="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Repos & folders tab, where the ticked acme-web row reads Will be added, with a chip for a new branch from main and the worktree option on. The footer shows the repositories folder and 1 to add with Discard and Save changes.">
   </a>
   <figcaption style="text-align:center; color:#888">Adding a repository to a task creates a new worktree for it.</figcaption>
 </figure>

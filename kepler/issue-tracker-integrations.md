@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [jira, linear, trello, asana, github, github-enterprise, gitlab, gitlab-self-managed, azure-devops]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [integrations, issue-trackers, jira, jira-data-center, linear, trello, asana, github, gitlab, azure-devops, self-hosted, accounts, settings]
 taxonomy:
@@ -29,15 +29,15 @@ custom_fields:
     card_description: "Bring issues from your trackers, cloud or self-hosted, into one list"
     rank_math_description: "Connect issue trackers to Kepler, cloud or self-hosted, so the issues you're working on appear in one list and reach your agent with their details attached."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Connect an issue tracker to Kepler by GitKraken to see the issues you are working on in [the Kepler interface](/kepler/kepler-interface), alongside your pull requests and the tasks you already have running. To start work on an issue, you pick its row instead of describing the work from scratch.
 
 You manage providers in the **Issues and pull requests** section of **Settings → Integrations**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations: Azure DevOps and GitHub read Connected, each with Disconnect, Reconnect and the visibility line Everything visible with Choose what's visible…, and Azure DevOps lists two accounts, Alex Lee (primary) and Alex Lee (Contoso). Azure DevOps Server, Bitbucket, Bitbucket Data Center, GitHub Enterprise, GitLab, GitLab Self-Hosted, Jira, Jira Server / Data Center, Linear and Trello each offer Connect.">
+  <a href="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, with GitKraken MCP connection set to Use account defaults and the providers not yet connected offering Connect. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible, and a checkbox per account under Accounts: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, and alex-lee for GitHub.">
   </a>
   <figcaption style="text-align:center; color:#888">Issues and pull requests, in Settings → Integrations.</figcaption>
 </figure>
@@ -116,11 +116,11 @@ Once connected, a self-hosted provider lists each server on its own row, with a 
 - To connect another server, click **Add connection** on the provider's row.
 - To renew an expired or rejected token, click **Replace PAT** on that server's row.
 - To move a server's token between your GitKraken account and this device, click its storage chip (**GitKraken account** or **This device only**) and choose **Keep PAT on this device only** or **Store PAT in GitKraken account**. A connection kept on this device only cannot be set as primary.
-- To make a server the provider's default connection, click **Set as primary**. Agents' GitKraken MCP server acts through the primary connection.
+- To make a server the provider's default connection, click **Set as primary**. With **Use account defaults**, agents' GitKraken MCP server acts through the primary connection. See [More than one account of the same provider](#more-than-one-account-of-the-same-provider).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/self-hosted-installations-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/self-hosted-installations-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="GitHub Enterprise in Settings › Integrations with Add connection beside its name and one row per server: github.acme.example and ghe.contoso.example, each signed in as alex-lee, marked Connected, with a GitKraken account storage chip, Replace PAT and Disconnect; the first is marked Primary and the second offers Set as primary. Below them, Everything visible with Choose what's visible…, and a notice that agents' GitKraken MCP server acts as alex-lee (https://github.acme.example), the primary connection on your GitKraken account.">
+  <a href="/wp-content/uploads/self-hosted-installations-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/self-hosted-installations-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="GitHub Enterprise in Settings › Integrations with Add connection beside its name, Read issues and PRs in this profile turned on, and one card per server: github.acme.example and ghe.contoso.example, each signed in as alex-lee, marked Connected, with a GitKraken account storage chip, Replace PAT, Disconnect and a ticked Read issues and pull requests from this account; the first is marked Primary and the second offers Set as primary. Below them, Everything visible with Choose what's visible…, and a notice that with account defaults, agents' GitKraken MCP server uses alex-lee (https://github.acme.example), the primary connection.">
   </a>
   <figcaption style="text-align:center; color:#888">A self-hosted provider with 2 servers connected.</figcaption>
 </figure>
@@ -129,8 +129,9 @@ Use these controls to manage connected providers:
 
 | Control | What it does |
 |---|---|
-| **Reconnect** | Runs authorization again. Use it when a sign-in has expired |
-| **Disconnect** | Removes the provider's primary connection. See [Disconnect a provider](#disconnect-a-provider) |
+| **Reconnect** | Runs authorization again when a sign-in has expired. A cloud provider with several accounts offers **Add account** instead |
+| **Disconnect** | Removes the provider, or one account of it. See [Disconnect a provider](#disconnect-a-provider) |
+| **Read issues and PRs in this profile** | Pauses this provider's reads in the current [profile](/kepler/kepler-profiles). See [More than one account of the same provider](#more-than-one-account-of-the-same-provider) |
 | **Refresh** | At the top of the section, checks every provider again |
 
 A provider's row can also show a warning:
@@ -142,7 +143,7 @@ A provider's row can also show a warning:
 | **Unexpected response** | Kepler could not read the provider's answer, so some items may be missing | Reconnecting does not help; if it stays, check for a proxy or gateway between Kepler and the provider |
 | An organization named under the row | That organization refuses Kepler's access, so only its items are left out | Follow the row's advice, such as **Request access on GitHub** |
 
-You do not have to open Settings to find a failing provider. Todo, the **Resources** screen's lists, and a link preview name it too, with the one fix that applies: **Reconnect**, **Reconnect in settings** for a self-hosted provider, **Open settings**, or **Retry**. See [Pull Request Integrations](/kepler/pull-request-integrations#where-your-pull-requests-turn-up) for each warning.
+Todo, the **Resources** screen's lists, and a link preview also name a failing provider, with the one fix that applies: **Reconnect**, **Reconnect in settings** for a self-hosted provider, **Review accounts** for a cloud provider with several accounts, **Open settings**, or **Retry**. See [Pull Request Integrations](/kepler/pull-request-integrations#where-your-pull-requests-turn-up) for each warning.
 
 ***
 
@@ -171,7 +172,7 @@ What the dialog lists depends on the provider:
 | **Azure DevOps**, **Azure DevOps Server** | **Organizations**, **Repositories**, and **Projects** |
 | **Jira**, **Jira Server / Data Center**, **Linear** | **Projects** |
 
-A ticked item is visible. Hiding an organization also hides its repositories, which show *Hidden with its organization* and cannot be ticked on their own. A hidden project leaves the issue lists but stays in the project pickers. A project that has not returned any issues yet may be missing from the dialog's list.
+A selected item is visible. Hiding an organization also hides its repositories, which show *Hidden with its organization* and cannot be selected on their own. A hidden project leaves the issue lists but stays in the project pickers. A project that has not returned any issues yet may be missing from the dialog's list.
 
 Hidden items are left out of Todo, the issue and pull request lists, and the pickers. Tasks and branches already linked to a hidden item keep working. Kepler saves the choice on your GitKraken account, so it follows you to other machines where you sign in.
 
@@ -179,24 +180,21 @@ Hidden items are left out of Todo, the issue and pull request lists, and the pic
 
 ## More than one account of the same provider
 
-You can connect several accounts of the same provider: two GitHub accounts, a work Jira site and a personal one. When a provider has two or more, an **Accounts** list appears under its row with one entry per account.
-
-Each entry carries two independent controls:
+You can connect several accounts of the same provider: two GitHub accounts, a work Jira site and a personal one. To connect another account of a cloud provider, click **Add account** on its row. Each connected provider lists its accounts under **Accounts**, and each account has two independent controls:
 
 | Control | What it changes | How far it reaches |
 |---|---|---|
-| **Read from this account** | Which account Kepler reads this provider's issues and pull requests from | Kepler only, and non-destructive |
+| **Read issues and pull requests from this account** | Whether Kepler reads this provider's issues and pull requests from the account. Every account starts selected, and at least one must stay selected | Kepler only |
 | **Set as primary** / **Primary** | The provider's primary account | Everywhere: other Kepler windows, the `gk` CLI, and GitKraken Desktop |
 
-**Browsing a secondary account does not change your primary.** Selecting **Read from this account** on a second account switches what Kepler shows you and leaves the primary as it is. The primary is the default read account, so a provider with no override reads through it.
+How Kepler reads and uses the accounts:
 
-**Agents keep acting as the primary account.** Your agents' GitKraken MCP server always uses the primary connection of your GitKraken account, even when Kepler reads a provider through another account.
+- Kepler reads from every selected account. Lists show the issues of all of them, and Kepler acts on each issue through the account that read it. Selecting or clearing an account leaves the primary as it is.
+- To stop reading a provider in the current [profile](/kepler/kepler-profiles), turn off **Read issues and PRs in this profile** on its row. The row reads **Reads paused**, and the provider's items leave Todo and the pickers until you turn it back on.
+- Agents use the primary account by default. For new Claude Code and Codex sessions, you can pick another connection in [GitKraken MCP connection](/kepler/settings-integrations#gitkraken-mcp-connection), at the top of the **Issues and pull requests** section. **Use account defaults** keeps the primary. Each profile keeps its own choice, and other agents use their own MCP configuration.
+- An account that fails to sign in says what to do in its entry under **Accounts**: clear its checkbox to stop the failed reads, or disconnect it and connect it again with **Add account**. On Todo, the sign-in warning for such a provider offers **Review accounts**, which opens the provider's row in Settings.
 
-Changing either one clears that provider's saved filters.
-
-**Reconnect keeps your choices.** When one account's sign-in fails, **Reconnect** renews that account's connection and keeps your primary and read choices.
-
-The read account also authenticates Git. When you start work on an issue in a repository you have never cloned, Kepler clones that repository with the same connection it reads through. See [Pull Request Integrations](/kepler/pull-request-integrations) for which hosts this covers and what happens on the hosts it does not.
+The accounts Kepler reads from also authenticate Git. When you start work on an issue in a repository you have never cloned, Kepler clones that repository with the same connection it reads through. See [Pull Request Integrations](/kepler/pull-request-integrations) for which hosts this covers and what happens on the hosts it does not.
 
 **Linear connections stay separate by workspace.** Each Linear account's entry shows the Linear workspace it was granted. Connections to different workspaces are separate accounts, each reading only its own workspace's issues.
 
@@ -206,10 +204,9 @@ The read account also authenticates Git. When you start work on an issue in a re
 
 Click **Disconnect** on the provider's row in **Settings → Integrations** and confirm.
 
-Disconnecting affects more than Kepler: it removes the connection from your GitKraken account, so the `gk` CLI and GitKraken Desktop lose it too. What happens to the provider depends on whether you have another account connected:
+Disconnecting affects more than Kepler: it removes the connection from your GitKraken account, so the `gk` CLI and GitKraken Desktop lose it too.
 
-- **With another account connected**, Kepler promotes it to primary and the provider stays connected under it. Nothing else changes.
-- **With no other account connected**, Kepler removes the provider entirely, with its saved filters and its rows in your lists.
+When a provider has several accounts, each account under **Accounts** has its own **Disconnect**, and the **Disconnect account?** confirmation names the account. Your other accounts of that provider stay connected. Disconnecting the last account disconnects the provider, with its saved filters and its rows in your lists.
 
 Disconnecting a self-hosted server whose token is kept on this device only removes the token from this device alone. Your GitKraken account and your other devices are not affected.
 
@@ -340,6 +337,6 @@ Closing keeps the discussion and lets you reopen the issue later, so close an is
   <figcaption style="text-align:center; color:#888">The Manage GitHub issue menu on an open issue.</figcaption>
 </figure>
 
-An agent can change GitHub issues too, and deleting one always asks you first. See [What an agent can do with a task's resources](/kepler/tasks-and-resources#repositories-and-actions).
+Agents can change issues too, as one of your connected accounts: they create, edit, and delete issues on GitHub, GitHub Enterprise, GitLab, Jira, and Azure DevOps. Deleting an issue always asks you first. See [What an agent can do with a task's resources](/kepler/tasks-and-resources#repositories-and-actions).
 
 ---

@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, antigravity]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [ask-kepler, chat, assistant, terminal, side-panel, keyboard, agent-sessions, automations, dashboard-views]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "A chat and a terminal beside whatever you're looking at"
     rank_math_description: "Ask Kepler is a chat and a terminal in a panel beside whatever you're looking at, for questions that do not need a task of their own."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 **Ask Kepler** is a panel in Kepler by GitKraken with 2 sections: a **Chat** with an agent that can see what's on your screen and check on your tasks and sessions, and a **Terminal** of quick shells that belong to no task. Use it for a question that does not need a task of its own, or to find out what needs you without leaving the page you're on.
 
@@ -52,7 +52,7 @@ You can open **Ask Kepler** from anywhere in Kepler in one of these ways:
 |---|---|
 | The **Ask Kepler** button (Kep, the planet mascot, with the word **Ask**) in the top bar | The **Chat** section, on the chat you had open |
 | **Ctrl/⌘ + K** or **Ctrl/⌘ + L** (**Toggle Ask Kepler chat**) | The **Chat** section |
-| **Ctrl + &#96;** on every platform, macOS included (**Toggle Ask Kepler terminal**) | The **Terminal** section, starting a shell if none is open |
+| **Ctrl + &#96;** on every platform, macOS included (**Toggle terminal**) | The **Terminal** section, starting a shell if none is open |
 | **Ctrl/⌘ + Shift + K** or **Ctrl/⌘ + Shift + L** (**New Ask Kepler chat**) | A new chat, from anywhere in the desktop app |
 
 To close the panel, press the same shortcut again while focus is inside it. On Windows and Linux, a focused shell uses **Ctrl + L** to clear its screen, so press **Ctrl + K** to open or close the chat from inside a terminal.
@@ -67,7 +67,7 @@ Right-click the panel's header, or press the keyboard's context-menu key on it, 
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/ask-kepler-docked-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ask-kepler-docked-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Ask Kepler panel docked on the right of the window, with the Dashboard's Tasks view narrowed beside it rather than covered: Needs attention (Add product search, Approval needed for Run npm test), Unread (Fix the cart total, Update checkout copy and Upgrade the payment SDK, each with New reply) and a folded Not started. The panel's Dock panel button is pressed and its header's right-click menu is open: Dock panel, checked, and Auto-hide panel. The panel shows Ask Kepler anything, three starters and the Ask anything composer.">
+    <img src="/wp-content/uploads/ask-kepler-docked-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Ask Kepler panel docked on the right of the window, with the Dashboard's Tasks view narrowed beside it rather than covered. The panel's Dock panel button is pressed and its header's right-click menu is open, with Dock panel checked and Auto-hide panel.">
   </a>
   <figcaption style="text-align:center; color:#888">Ask Kepler docked beside the Dashboard, with the header's menu open.</figcaption>
 </figure>
@@ -107,13 +107,19 @@ The chat keeps up with what you have on screen. With each message, the agent kno
 
 So you can ask *what's this one stuck on?* about the task in front of you. Kepler also tells the agent which sessions are waiting on you, such as approvals, permission requests, questions, and failed or unread sessions. To get that list, ask **What needs me right now?**
 
+When you ask about a commit from the [commit graph](/kepler/kepler-repos#act-on-commits-and-branches), the commit goes into your message as a chip. Click the chip to open the commit in its repository's graph.
+
 The agent can read your tasks and sessions and act on them through Kepler's own tools. Before the agent starts a session on a task that it did not create, Kepler asks you first. When it mentions a task, a session, a task note, or a setting, it names it as a link you can click; a setting link shows the setting's name and opens it in **Settings**.
 
 **It can take you there.** Ask the chat to show you a task, a session, a note, a Dashboard view, or a setting, and it opens it in the window you asked from. It can also press some of Kepler's own shortcuts for you, such as maximizing a panel or switching the Dashboard's layout. Your cursor stays in the chat. If you are typing somewhere else or a dialog is open, it keeps your view as it is and tells you.
 
+**Chats about one repository.** Each repository in the Repos view has its own Ask Kepler chat, which runs in that repository's main checkout or one of its worktrees and can change files there. See [Chat about a repository](/kepler/kepler-repos#chat-about-a-repository).
+
 ### Ask how your agent work is going
 
 The chat can answer questions about your own usage, from the usage insights Kepler keeps on your computer. For example, you can ask how many tokens or how much cost your agents used this week, how long agents worked or waited on you, how often you hit a usage limit, or how quickly your pull requests merged.
+
+To discuss a card on the [Insights](/kepler/kepler-insights) page, click **Discuss with Kepler** in the card's (i) popover or right-click menu. A new chat opens with the card attached as a chip that names the period and filters. Click the chip to open Insights at that card.
 
 ### Finding and changing settings
 
@@ -156,7 +162,7 @@ To switch chats, open the chat's title in the panel header. To find a chat, type
 
 - **New chat**, which returns the section to a fresh chat
 - **Continue in a new task**, for the chat that's open
-- Your open chats, grouped by state (for example **Unread** or **Running**). Click one to open it, or click **Archive** beside it to put it away.
+- Your open chats, grouped by state (for example **Unread** or **Running**). A chat about one repository shows the repository's name. Click one to open it, or click **Archive** beside it to put it away.
 - **Show archived**, which lists your archived chats. Click one to read it without restoring it, or click **Restore** beside it to restore and open it. Sending a message in an archived chat also restores it.
 
 <figure style="text-align:center">
@@ -172,7 +178,7 @@ When a chat reaches a usage limit, **New session as *account*** or **Continue in
 
 ### Continue in a new task
 
-When an answer turns out to be the start of real work, choose **Continue in a new task**, under the chat's latest reply or in the chat picker. It opens the **New task** composer with a prompt to pick up where the chat left off, the chat attached as the session the task continues from, and the same agent, account, model, and mode the chat used. Edit anything you like before you start the task. See [Create a task](/kepler/create-task).
+When an answer turns out to be the start of real work, choose **Continue in a new task**, under the chat's latest reply or in the chat picker. It opens the **New task** composer with a prompt to pick up where the chat left off, the chat attached as the session the task continues from, and the same agent, account, model, and mode the chat used. A chat about one repository also adds that repository to the task. Edit anything you like before you start the task. See [Create a task](/kepler/create-task).
 
 A panel chat belongs to no task, so when a task's session links back to the chat it continued from, the chat opens in the panel. A notification from a panel chat also opens the panel on that chat.
 
@@ -189,10 +195,7 @@ A panel chat belongs to no task, so when a task's session links back to the chat
 
 The **Terminal** section holds shells that belong to no task, in the same tab strip a task page's terminal drawer uses. The first time you open the section, Kepler starts a shell. After you close the last shell, the strip stays empty until you click **New terminal** or press **Ctrl + &#96;**.
 
-Where a new shell opens depends on where you are:
-
-- On a task's page, a new shell opens in one of that task's worktrees or folders.
-- Anywhere else, or on a task with no worktrees or folders, it opens in your **Home folder**.
+A new shell opens in your **Home folder**. On a task's page with worktrees or folders, **New terminal** becomes **New terminal in…**, where you can pick one of the task's worktrees or folders instead.
 
 The panel's shells belong to the panel. They never move to a task's terminal drawer, and they keep running when you move between pages or close the panel. To go back to the chat, click **Chat** at the start of the tab strip.
 

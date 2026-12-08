@@ -29,10 +29,13 @@
         "agent-sessions.md",
         "kepler-agent-requests.md",
         "kepler-agent-accounts.md",
+        "kepler-task-budgets.md",
         "kepler-external-sessions.md",
         "ask-kepler.md",
         "kepler-automations.md",
+        "kepler-insights.md",
         "review-changes.md",
+        "kepler-repos.md",
         "voice-input.md"
       ]
     },

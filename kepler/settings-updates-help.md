@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [settings, updates, agent-updates, help, release-notes, onboarding, logs]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     page_type: "content"
     rank_math_description: "Kepler's Updates page shows your version and installs new releases and agent updates, and its Help page opens the docs and saves logs to report a problem."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use **Updates** to see which version of Kepler by GitKraken you have, to install a new one, and to keep your agents up to date. Use **Help** to open the docs and release notes, see dismissed tips again, and save Kepler's logs when you need to report a problem.
 
@@ -45,7 +45,7 @@ When an update is ready, a chip also appears in the top bar on every screen. Its
 
 **Check for updates** in the app menu shows its result where you are, without opening Settings. The top bar shows **Checking…**, then **Up to date** or the download. On the welcome screen, click the version in the corner to check. If that check fails, it reads **Unable to check for updates** with **Try again**.
 
-After an update, the release notes open in Kepler by themselves, once any guided start has ended. A release can start with a highlights card, and each item opens its part of the notes.
+After an update, Kepler opens the release notes on its own. If the [guided start](/kepler/kepler-getting-started#set-up-your-agents-repos-and-preferences), the setup steps Kepler shows after you first sign in, is still open, the release notes wait until it ends. A release that has feature spotlights shows a short spotlight of its new features instead, with **See all release notes** to read on. To see the spotlight again, run **Open release spotlight** from the command palette.
 
 The update controls appear only in the desktop app. In a browser window connected to Kepler, the **Updates** page has nothing to update.
 
@@ -78,7 +78,7 @@ The **Help** section links to the docs and release notes, and shows again any ti
 | Control | What it does |
 |---|---|
 | **Kepler documentation** | *Guides, keyboard shortcuts, and agent setup.* **Open docs** opens the Kepler docs site in your browser |
-| **Release notes** | *See what changed in each version.* **Show release notes** opens them in Kepler, starting with the release's highlights when it has them. See [Updates](#updates) |
+| **Release notes** | *See what changed in each version.* **Show release notes** opens them in Kepler, starting with the release's highlights when it has them, as does **Open release notes** in the command palette. See [Updates](#updates) |
 | **Show tips and guides again** | A disclosure, closed by default: *Kepler points out a few controls the first time they matter. Show any of those tips again here.* |
 
 Inside the disclosure, each tip has a row with its own **Show again** button. The tips are the following:

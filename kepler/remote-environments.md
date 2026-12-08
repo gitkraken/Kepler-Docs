@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex, auggie]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [remote-environments, ssh, wsl, windows, port-forwarding, settings, diagnostics, notifications]
 taxonomy:
@@ -40,7 +40,7 @@ custom_fields:
     card_description: "Run your agents on another machine over SSH or in WSL"
     rank_math_description: "A remote environment runs your Kepler agents, worktrees, and terminals on another machine over SSH or in WSL, while you work from your desktop."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 A **remote environment** in Kepler by GitKraken runs your agents, worktrees, and terminals on another machine: a dev server, a cloud VM, or a WSL (Windows Subsystem for Linux) instance on Windows, while you work from this window. Kepler installs itself on the host over SSH (Secure Shell), so you do not need to pre-install anything there.
 
@@ -240,7 +240,7 @@ A failed connection shows an **Unable to connect to *machine*** alert with the S
 
 Common SSH failures, such as **Connection refused** or **Host key verification failed**, get a plain-language headline and a hint. These failures need you to act:
 
-- **Update remote Kepler server**: the host's server is too old to take your GitKraken sign-in. Update the Kepler install on the host and try again.
+- **Update the server to connect**: the host's Kepler server is older than v0.22, which this app cannot connect to. The dialog names what updating ends on the host. Click **Update Server**. If this app did not install the server, the dialog reads **Update Kepler on *host* to connect** instead: update Kepler on the host yourself, then connect again.
 - **Unable to answer this sign-in**: the machine, or a jump server on the way to it, asked for a password or code Kepler has no answer for. Set up key sign-in for that machine.
 - An expired password: change your password on the machine in a terminal, then connect again.
 - **The Kepler server on the remote machine is running but not responding**: restart the server, with **Restart server** on the [recovery screen](#the-recovery-screen).
@@ -477,6 +477,7 @@ The action depends on what happened:
 | Kepler launched into a remote window that could not connect | **Connect** |
 | The machine is no longer saved | **Open Remote environments** |
 | The Kepler server on the machine is running but not responding | **Restart server** |
+| The Kepler server on the machine is older than v0.22 | **Update server** |
 
 A failed update or restart leaves the server stopped. **Try again** installs the update and starts the server. When the machine needs you to sign in again, the screen says so, and **Reconnect** asks for the password or passphrase in the window.
 
@@ -519,7 +520,7 @@ Other editors, and the file manager, need a path that Windows can reach. WSL pro
 
 The first connection to a machine downloads the Kepler server, so it takes minutes. Later updates download only what changed. Besides SSH or WSL, the host needs `tar`, `gzip`, at least glibc 2.28, and free disk space in a home folder you can write to. Kepler installs itself to `~/.kepler-server`. If the download fails, check your internet connection and try again. If the install or the server's start fails, the connection error names the cause. See [Connection failures](#connection-failures).
 
-**Kepler never installs over a running server.** On connect, it replaces an out-of-date server on its own only when no running agents, open terminals, or other connected windows would be affected. Otherwise the server keeps running and the chip offers **Restart server to update**. Other connected windows and devices do not hold the update back while **Always use this app's interface** is on, as it is by default.
+**Kepler never installs over a running server.** On connect, it replaces an out-of-date server on its own only when no running agents, open terminals, or other connected windows would be affected. Otherwise the server keeps running and the chip offers **Restart server to update**. A server older than v0.22 is the exception: Kepler connects to it only after you update it. See [Connection failures](#connection-failures). Other connected windows and devices do not hold the update back while **Always use this app's interface** is on, as it is by default.
 
 ### When the server and the window disagree
 

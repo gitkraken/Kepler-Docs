@@ -13,7 +13,7 @@ git_hosts: [n/a]
 integrations: []
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [remote-access, phone, pairing, qr-code, gitkraken-dev, relay]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Open this Kepler from another computer or your phone"
     rank_math_description: "Turn on Remote Access to open Kepler from your phone or another computer through your GitKraken account, while your work keeps running on this machine."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 **Remote Access** in Kepler by GitKraken opens this window from another device, such as a second computer or a phone, through your GitKraken account. It works in the other direction from [remote environments](/kepler/remote-environments). Your work still runs here; the other device only sees the interface.
 
@@ -98,6 +98,8 @@ You can bookmark the address a paired browser opens on. If that browser's connec
 ## Using Kepler on a phone
 
 When you open Kepler in a phone's browser, it uses a phone layout: one bar at the top of each screen in place of the desktop top bar and headers. The phone layout applies to any browser window as narrow as a phone. The desktop app never uses it, at any window width. On a touch screen, Kepler also keeps the phone awake while you watch a working agent or a terminal printing output, so the connection does not drop. When the on-screen keyboard is open, Kepler fits the screen above it. In the composer, **Enter** starts a new line. To send, tap **Send**.
+
+A session's composer sits as one row until you tap into it. To show its footer, with attachments, agent settings, and the microphone, tap the chevron (**Show composer controls**). When you select text in a chat message, a bar offers **Quote**, **Copy**, and **More**, which opens the message's menu.
 
 To open Kepler like an app, add it to your phone's home screen from the browser's menu, such as **Add to Home Screen**. The Kepler icon then opens Kepler full screen, without the browser's address bar and toolbars.
 
@@ -175,11 +177,11 @@ Tap **Ctrl** once to hold it for the next key only, or double-tap it to lock it 
   <figcaption style="text-align:center; color:#888">The key row under a terminal on a phone.</figcaption>
 </figure>
 
-To select text, long-press a word, and drag before you lift to extend the selection. A pill offers **Open** when you pressed a link or a file path, plus **Copy**, **Paste**, and **Select all**. A long press on blank space offers **Paste** and **Select all**. In a program that tracks the mouse, such as a menu in an agent's terminal app, a tap clicks.
+To select text, long-press a word, and drag before you lift to extend the selection. A pill offers **Open** when you pressed a link or a file path, plus **Copy**, **Paste**, and **Select all**. In an agent's Terminal session, the pill also offers **Ask**, which quotes the selected text into the message box. A long press on blank space offers **Paste** and **Select all**. In a program that tracks the mouse, such as a menu in an agent's terminal app, a tap clicks.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/terminal-touch-select-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/terminal-touch-select-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="A task terminal in a phone-width browser after ls, with cart.js long-pressed: the word is highlighted and a pill under it offers Open, Copy, Paste and Select all. The terminal key row sits at the bottom.">
+  <a href="/wp-content/uploads/terminal-touch-select-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/terminal-touch-select-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A Terminal-mode agent session in a phone-width browser, with the word repository long-pressed: the word is highlighted and a pill under it offers Ask, Copy, Paste and Select all. The terminal key row and the session's status bar sit at the bottom.">
   </a>
   <figcaption style="text-align:center; color:#888">Text selected with a long press, and its actions.</figcaption>
 </figure>

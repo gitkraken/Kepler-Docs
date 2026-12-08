@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [claude-code, codex, multiple-sessions, parallel-agents, worktrees, dashboard, terminal-sessions, agent-graph]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "See which session needs you, and each worktree's changes"
     rank_math_description: "In Kepler, track several Claude Code and Codex sessions at once, with a worktree per task, a Dashboard of who needs you, and each worktree's changes."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken keeps track of several Claude Code and Codex sessions in 1 Dashboard, including sessions you start in your own terminal. Give each piece of work its own task, so each one gets its own worktree and branch. The Dashboard then shows which session needs you, and each task's **Changes** group shows what its agent changed.
 
@@ -127,7 +127,7 @@ Each task row adds a line that says what its session needs, such as **Approval n
 
 The **Search Kepler** field in the top bar shows how many tasks need you and how many have unread replies. Click it, or press **Ctrl/⌘ + Shift + P**, to open the palette with those tasks first, under **Needs you** and **Unread**, each with what it needs. Click a task to open it at that session, or answer a waiting request from its row. Work waiting on your other machines is listed under **Other machines**. See [Go to a task or file](/kepler/kepler-interface#go-to-a-task-or-file).
 
-To go straight to the next thing, press **F8** (**Go to what needs you next**). Each press opens the next session across your tasks: sessions waiting on you first, then unread replies.
+To go straight to the next thing, press **F8** (**Go to what needs you next**). Each press opens the next session across your tasks: sessions waiting on you first, then unread replies. To step back, press **Shift + F8** (**Go back to what needed you**). Both keys work even from inside a terminal.
 
 ### Session status
 

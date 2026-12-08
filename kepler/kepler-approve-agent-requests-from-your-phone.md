@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [phone, mobile, remote-access, permissions, permission-requests, approve, approvals, away-from-desk, coding-agents, claude-code, codex, qr-code, plan-review]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Pair your phone with Remote Access and answer your agents' permission requests"
     rank_math_description: "In Kepler, turn on Remote Access and pair your phone to see what Claude Code, Codex, and other agents are doing, get notified, and answer permission requests."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken lets you see what your coding agents are doing and approve their requests from your phone. Turn on Remote Access in Kepler on your computer, scan its QR code with your phone, and answer each permission request from Claude Code, Codex, or any other agent in your phone's browser, with the same choices as on your desktop. Your phone can also notify you when an agent needs you.
 
@@ -187,7 +187,7 @@ You can answer some requests from the phone's notification, even on the lock scr
 Other requests wait in the session the same way, and you answer them on the phone as you do on your computer:
 
 - **A plan review.** Read the agent's plan, then **Approve** it or comment and tap **Request changes (*n*)**. See [Reviewing a plan](/kepler/kepler-agent-requests#reviewing-a-plan).
-- **A question.** Pick an option, or type your own answer, and submit. See [Multiple-choice and multi-select questions](/kepler/kepler-agent-requests#multiple-choice-and-multi-select-questions).
+- **A question.** Pick an option, or type your own answer, and submit. To answer in the chat instead, tap **Chat about this**. To decline, tap **Cancel**, which ends the agent's turn. See [Multiple-choice and multi-select questions](/kepler/kepler-agent-requests#multiple-choice-and-multi-select-questions).
 - **An approval request**, when an agent asks Kepler itself to do something, such as delete a worktree. Tap **Approve** or **Deny**. See [Approval requests](/kepler/kepler-agent-requests#approval-requests).
 
 Questions, approval requests, and plan reviews also open in the answer sheet. For a plan review, the sheet shows the plan with **Approve & implement**. To request changes, open the session. To answer from the notification instead, see [Answer from the notification](#answer-from-the-notification).

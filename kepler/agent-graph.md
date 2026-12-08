@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex, copilot, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [agent-graph, dashboard, sessions, subagents, tool-calls, monitoring]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Every task, session, turn, tool call and file your agents touch, in one live graph"
     rank_math_description: "The Agent Graph in Kepler shows every task, session, turn, tool call, subagent, and file your agents touch, and it updates live as they work."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 When several agents run at once, use the **Agent Graph** in Kepler by GitKraken to see what each one is doing. The graph shows every task, the sessions in each task, each turn, every tool call, every subagent, and the files the agents touch. It updates live, and new nodes appear as the agents work. The Agent Graph shows agent work the way the Commit Graph in GitKraken Desktop shows a repository's history.
 
@@ -201,7 +201,7 @@ The **Tool spectrum** section shows the calls by kind, with a bar and a count fo
 
 The **Usage windows** section shows your agent subscription windows, with 1 bar for each window of each agent, and the share of the window you have used. The section appears when it has something to show. Kepler asks each agent's provider for your usage, through the agent's own sign-in.
 
-If an account row on an agent's page in **Settings → Agents** shows **Turn on usage checks**, the checks are off. The section then shows only readings that your agents report themselves, dimmed when they are out of date, and stays hidden until an agent reports a reading. Click **Turn on usage checks** to turn them back on. See [Keep agents running](/kepler/settings-agents#keep-agents-running).
+If an account row on an agent's page in **Settings → Agents** shows **Turn on usage checks**, the checks are off. The section then shows only readings that your agents report themselves, dimmed when they are out of date, and stays hidden until an agent reports a reading. Click **Turn on usage checks** to turn them back on. See [Usage limits](/kepler/settings-agents#usage-limits).
 
 These bars show only how much of each window you have used. To see whether you are on pace for a window, and when it runs out at your current rate, check a session's usage meter. See [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators).
 
@@ -219,8 +219,8 @@ At the bottom of the stats column, a note counts what Kepler left out of the gra
 ## Finding things in a busy graph
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/agent-graph-header-sep-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/agent-graph-header-sep-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Agent Graph view's View menu, open from the View button (Graph glyph and Depth 4) at the left of the toolbar: the List, Board and Graph switch with Graph selected, Detail depth at 4/5, Direction, Left to right, open on Left to right (checked) and Top to bottom, Zoom, Group repeated tool calls ticked, Compact stats, then Filters with Sessions set to Active and Progress, Activity, Repository, Agent, Session and Linked work at Any, and Clear filters. The graph's nodes show behind it.">
+  <a href="/wp-content/uploads/agent-graph-header-sep-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/agent-graph-header-sep-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Agent Graph view's View menu, open from the View button (Graph glyph and Depth 4): the List, Board and Graph switch with Graph selected, Detail depth at 4/5, Direction open on Left to right (checked) and Top to bottom, Zoom, Group repeated tool calls ticked and Compact stats. Then Filters, with Sessions set to Active and Activity, Status, Starred, Repository, Agent, Session, Terminal and Linked work at Any, and Clear filters, with the graph's nodes behind it.">
   </a>
   <figcaption style="text-align:center; color:#888">An Agent Graph view's View menu, with the graph's settings and filters.</figcaption>
 </figure>

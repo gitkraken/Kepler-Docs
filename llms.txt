@@ -2,19 +2,18 @@
 
 > Kepler is GitKraken's Agentic Development Environment (ADE). It pulls every issue and pull request assigned to you into one place, then hands any of it to the coding agent you already use (Claude Code, Codex, Copilot, Cursor, Auggie, OpenCode, Grok Build, Pi, or Google Antigravity) with the context already attached.
 
-## Home
+Scope: 54 pages included. Excluded (1): kepler-New-Page-Template.md.
+
+## Getting Started
 
 - [Getting Started with Kepler](https://help.gitkraken.com/kepler/kepler-getting-started/): Install Kepler on Windows, macOS, or Linux, connect an agent and your trackers, and put an agent on real work in a few minutes.
-
-## Quick Answers
-
 - [Quick Answers About Running Coding Agents in Kepler](https://help.gitkraken.com/kepler/quick-answers/): In Kepler, run coding agents on Windows, in WSL, or over SSH, use several accounts, answer agents from your phone, prepare each worktree, and review the work.
 
 ## Core Concepts
 
 - [Core Concepts in Kepler](https://help.gitkraken.com/kepler/kepler-core-concepts/): The building blocks of Kepler are the Dashboard and how you arrange it, tasks and what they hold, Actions, the task view, and the Agent Graph.
 - [The Kepler Interface](https://help.gitkraken.com/kepler/kepler-interface/): The Dashboard in Kepler shows the issues and pull requests that involve you beside your running tasks, so you can hand one to an agent from its row.
-- [Arranging Your Work in Kepler](https://help.gitkraken.com/kepler/arranging-your-work/): Add and arrange the Dashboard's views in Kepler, choose a layout for each list, and group, sort, and filter it.
+- [Arranging Your Work in Kepler](https://help.gitkraken.com/kepler/arranging-your-work/): Add and arrange the Dashboard's views in Kepler, sort and filter each list, put tasks in your own groups, set a task's status, and archive tasks in bulk.
 - [Actions in Kepler](https://help.gitkraken.com/kepler/actions/): Edit the 4 built-in Actions in Kepler, or write your own named prompts to run on a task, issue, or pull request.
 - [Tasks and Resources in Kepler](https://help.gitkraken.com/kepler/tasks-and-resources/): A task in Kepler holds the repositories, worktrees, issues, notes, and files for one piece of work, and shares them with every agent session on the task.
 - [The Task View in Kepler](https://help.gitkraken.com/kepler/task-view/): Open a task in Kepler to see its resources, agent sessions, changes, and files side by side, and start new sessions from a draft tab.
@@ -27,10 +26,13 @@
 - [Agent Sessions in Kepler](https://help.gitkraken.com/kepler/agent-sessions/): An agent session in Kepler is one running conversation with a coding agent, in Chat or Terminal, which you can steer with prompts while it works.
 - [Answering Your Agent in Kepler](https://help.gitkraken.com/kepler/kepler-agent-requests/): When a coding agent needs a decision, Kepler asks you with a permission request, a question, a plan review, or an approval card, and can notify you.
 - [Agent Accounts and Usage in Kepler](https://help.gitkraken.com/kepler/kepler-agent-accounts/): Claude Code, Codex, GitHub Copilot, Auggie, and Grok Build can each hold several accounts in Kepler, and a session can move between them at a usage limit.
+- [Task Budgets in Kepler](https://help.gitkraken.com/kepler/kepler-task-budgets/): Give a Kepler task a budget so its agent stops to report before it spends too much, and get an alert when a task spends unusually fast.
 - [Sessions Started Outside Kepler](https://help.gitkraken.com/kepler/kepler-external-sessions/): Kepler finds agent conversations you started outside it, in a terminal or in an old transcript, so you can read one or take it over into a task.
-- [Review What a Coding Agent Changed in Kepler](https://help.gitkraken.com/kepler/review-changes/): Kepler shows what a coding agent changed in the task's worktree as a diff you can comment on, stage, and commit.
 - [Ask Kepler](https://help.gitkraken.com/kepler/ask-kepler/): Ask Kepler is a chat and a terminal in a panel beside whatever you're looking at, for questions that do not need a task of their own.
 - [Automations in Kepler](https://help.gitkraken.com/kepler/kepler-automations/): Have Kepler run an Action or your own prompt on a schedule, or when new GitHub or Jira activity matches a query.
+- [Insights in Kepler](https://help.gitkraken.com/kepler/kepler-insights/): See what your agent work in Kepler cost, how long agents worked and waited on you, and how your pull requests merged, in the Insights view.
+- [Review What a Coding Agent Changed in Kepler](https://help.gitkraken.com/kepler/review-changes/): Kepler shows what a coding agent changed in the task's worktree as a diff you can comment on, stage, and commit.
+- [Repos and the Commit Graph in Kepler](https://help.gitkraken.com/kepler/kepler-repos/): Browse your repositories in Kepler's Repos view, read each one's commit graph, act on commits and branches, and chat about a repository.
 - [Dictation and Read Aloud in Kepler](https://help.gitkraken.com/kepler/voice-input/): Dictate to an agent in Kepler instead of typing, with transcription on your device, and have its replies read aloud.
 
 ## Agent Workflows in Kepler
@@ -60,14 +62,14 @@
 - [Setup and Account Settings in Kepler](https://help.gitkraken.com/kepler/settings-setup-account/): Reopen Kepler's setup checklist, see who you are signed in as, switch organizations, track your GitKraken AI credits, and manage your profiles.
 - [Use Profiles in Kepler](https://help.gitkraken.com/kepler/kepler-profiles/): Keep work, personal, and client work apart in Kepler with profiles, each with its own tasks, repositories, settings, and sign-ins, and switch between them.
 - [Behavior and Integration Settings in Kepler](https://help.gitkraken.com/kepler/kepler-behavior-and-integration-settings/): Kepler's Settings pages cover your agents, tasks, repositories, integrations, Actions, agent tools, and approvals.
-- [Agent Settings in Kepler](https://help.gitkraken.com/kepler/settings-agents/): Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and agent presets, and keep agents running.
-- [Task Settings in Kepler](https://help.gitkraken.com/kepler/settings-tasks/): Task settings in Kepler decide where new tasks make changes and keep their files, whether AI names them, where tasks open, and how you group them.
+- [Agent Settings in Kepler](https://help.gitkraken.com/kepler/settings-agents/): Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and presets, and decide what happens at usage limits.
+- [Task Settings in Kepler](https://help.gitkraken.com/kepler/settings-tasks/): Task settings in Kepler decide how new tasks start and open, when a task counts as Done, how you group tasks, and your task budgets and spending alerts.
 - [Repository Settings in Kepler](https://help.gitkraken.com/kepler/settings-repositories/): Set where Kepler clones repositories and creates worktrees, trust and edit your repositories, and update or clean up worktrees and branches.
 - [Integration Settings in Kepler](https://help.gitkraken.com/kepler/settings-integrations/): Connect issue trackers and Git hosts to Kepler, keep a self-hosted server's personal access token on this device only, and choose what each provider brings in.
 - [Action Settings in Kepler](https://help.gitkraken.com/kepler/settings-actions/): Choose which Action runs on each kind of item in Kepler, and create, edit, restore, or delete the Actions in your list.
 - [Agent Tool Settings in Kepler](https://help.gitkraken.com/kepler/settings-agent-tools/): Manage the MCP servers your Kepler agents load, and let your agents use Kepler's built-in tools for rebasing, merging, and cleaning up commits.
 - [Approval Settings in Kepler](https://help.gitkraken.com/kepler/settings-approvals/): Manage the rules that approve your Kepler agents' actions for you, and remove a rule so that kind of action asks again.
-- [App Settings in Kepler](https://help.gitkraken.com/kepler/settings-app/): Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, and keyboard shortcuts.
+- [App Settings in Kepler](https://help.gitkraken.com/kepler/settings-app/): Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, keyboard shortcuts, and Insights history.
 - [Environment Settings in Kepler](https://help.gitkraken.com/kepler/settings-environment/): Save the machines your Kepler agents run on over SSH or WSL, choose how remote windows load, and open Kepler from a browser or your phone with Remote Access.
 - [Update and Help Settings in Kepler](https://help.gitkraken.com/kepler/settings-updates-help/): Kepler's Updates page shows your version and installs new releases and agent updates, and its Help page opens the docs and saves logs to report a problem.
 - [Remote Environments in Kepler](https://help.gitkraken.com/kepler/remote-environments/): A remote environment runs your Kepler agents, worktrees, and terminals on another machine over SSH or in WSL, while you work from your desktop.

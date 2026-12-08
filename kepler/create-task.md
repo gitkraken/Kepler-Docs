@@ -13,7 +13,7 @@ git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, a
 integrations: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, azure-devops, jira, linear, trello]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [tasks, create-task, composer, worktrees, branches, folders, issues, pull-requests, actions, gitlens, gitkraken-desktop]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Start a task from an issue, a pull request, or nothing at all"
     rank_math_description: "Start a task in Kepler from an issue, a pull request, or nothing at all, with the repository, branch, and context already attached."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 In Kepler by GitKraken, you can start a task in 5 ways. The shortest starts from work that is already assigned to you:
 
@@ -84,21 +84,27 @@ Click **New task** or press **Ctrl/⌘ + N**. To start one without switching to 
   <figcaption style="text-align:center; color:#888">The New task button, available from anywhere in Kepler.</figcaption>
 </figure>
 
-The **New task** composer is a prompt box above a row of 4 buttons:
+The **New task** composer is a prompt box with buttons above and below it:
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/new-task-composer-add-buttons-sep-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/new-task-composer-add-buttons-sep-2026.png" class="help-center-img img-bordered" alt="The New task composer's four buttons: Add repo or folder, Add issue, Add PR, and Add context">
+  <a href="/wp-content/uploads/new-task-composer-add-buttons-sep-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/new-task-composer-add-buttons-sep-2026-v2@2x.png" class="help-center-img img-bordered" alt="The New task composer: Add issue, Add PR, Add context and Add to group above the empty Describe a task or ask a question… box, whose footer holds the Chat / Terminal switch, attach, the OpenCode agent pill, the usage meter, the microphone and Start; below the box sit the budget button and Add repo or folder.">
   </a>
-  <figcaption style="text-align:center; color:#888">The New task composer's four attach buttons.</figcaption>
+  <figcaption style="text-align:center; color:#888">The New task composer's buttons, above and below the prompt.</figcaption>
 </figure>
 
-| Control | What it attaches |
+| Control | What it does |
 |---|---|
-| **Add repo or folder** | A repository to work in, or a plain folder |
-| **Add issue** → **Issues** | Issues from your connected trackers. For Linear, pick a team or **Project** to list everyone's open issues, not just yours |
-| **Add PR** → **PRs** | Pull requests from your connected hosts |
-| **Add context** | Files and links the agent can read. A folder to work in goes through **Add repo or folder** |
+| **Add repo or folder** | Attaches a repository to work in, or a plain folder |
+| **Add issue** → **Issues** | Attaches issues from your connected trackers. For Linear, pick a team or **Project** to list everyone's open issues, not just yours |
+| **Add PR** → **PRs** | Attaches pull requests from your connected hosts |
+| **Add context** | Attaches files and links the agent can read. A folder to work in goes through **Add repo or folder** |
+| **Add to group** | Starts the task in one of your groups, or a **New group…** |
+| **Budget** (the piggy bank) | Limits how much the task can spend: **Small**, **Medium**, **Large**, or **Custom…**. See [Task Budgets](/kepler/kepler-task-budgets) |
+
+When you pick no group, Kepler files the new task under one of your groups if it matches one. It never creates a group. To stop this, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks). A group header's menu also starts a task in that group, with **New task in this group**. See [Arranging your work](/kepler/arranging-your-work#your-groups).
+
+You can paste or drop a folder into the prompt to refer the agent to it. If an attached file is gone from disk when you start, Kepler names it and keeps your draft.
 
 Each picker lists what you have already attached of its kind, where you can also remove it.
 
@@ -110,12 +116,16 @@ In a window connected to another machine, picking a file through **Add context**
 
 **Repositories and folders share 1 list**, with the places you use most at the top.
 
+**Start from the commit graph.** Right-click a commit in the commit graph and choose **Start a task for this commit**, or right-click a branch and choose **Start a task from *branch*…**. The composer opens with the commit or branch linked. See [Repos and the Commit Graph](/kepler/kepler-repos#act-on-commits-and-branches).
+
 You can attach as much or as little context as you want. To create a task from the composer, follow these steps:
 
 1. Write the prompt: *Describe a task or ask a question…*
 2. Attach what the prompt needs. You can also attach nothing.
 3. If you attached a repository, configure it. See [Configuring a repository](#configuring-a-repository).
-4. Click the primary button, such as **Start**.
+4. Click the arrow button, the composer's primary button. Its tooltip names what it runs, such as **Start**.
+
+The icon at the far left of the composer's footer picks whether the session runs in Chat or Terminal.
 
 **The composer remembers the repositories you last started a task with** and stages them again the next time you open it. The branch and worktree settings reset to their defaults.
 
@@ -172,7 +182,7 @@ Each attached repository gets a chip with 3 segments:
 
 **What a newly attached repository starts on is a setting.** The 3 segments start from **Settings → Tasks → New tasks → Where new tasks make changes**: **Isolated worktree** (the default), **New branch**, or **Current branch**. The setting changes only the starting point. You can still change every segment for each repository in each task. To check the default from a chip, open its branch menu: the **Isolated worktree** row shows it, such as **New tasks: Isolated worktree**, and **Change** opens the setting. See [Settings](/kepler/settings-tasks#where-new-tasks-make-changes).
 
-Picking **New branch** or **Current branch** means the task runs in the repository's own checkout rather than an isolated one, so only 1 task can use that checkout at a time. If another task already has it, the chip says **Another task is working here** and names it. Click **Create a worktree for this task** to put this repository in an isolated worktree instead.
+Picking **New branch** or **Current branch** means the task runs in the repository's main checkout, its own folder, rather than in an isolated worktree, so only 1 task can use the main checkout at a time. If another task already has it, the chip says **Another task is working here** and names it. If a repository's Ask Kepler chat is working there, the chip says **An Ask Kepler chat is working here**. Click **Create a worktree for this task** to put this repository in an isolated worktree instead. See [Chat about a repository](/kepler/kepler-repos#chat-about-a-repository).
 
 ### Naming the branch
 
@@ -234,7 +244,7 @@ To import workspaces from Conductor, take the following steps:
 
 1. On an empty **Tasks** list, click the import card. It names the apps Kepler found, such as **Import from Conductor and Orca**. You can also choose **File → Import from Another App…**.
 2. If Kepler finds more than 1 app, click **Conductor**.
-3. Tick the workspaces you want, and click **Import *N* workspaces**. The list is grouped by repository, and workspaces active in the last 30 days start ticked. Older ones are folded under **Older**. To narrow a long list, type in **Filter workspaces**. To clear every tick, click **Select none**. A workspace you already imported is marked **Already a task**.
+3. Select the workspaces you want, and click **Import *N* workspaces**. The list is grouped by repository, and workspaces active in the last 30 days start selected. Older ones are folded under **Older**. To narrow a long list, type in **Filter workspaces**. To clear every selection, click **Select none**. A workspace you already imported is marked **Already a task**.
 4. The import runs in the background, and a chip in the title bar shows its progress. When it reads **Imported *N***, hover over or click the chip, and click **View tasks**. The chip's card also has **Stop**, to stop the import, and **Retry**, to try a failed workspace again.
 5. Find the new tasks in **Tasks**. Open one to pick its chat up where it left off.
 
@@ -286,8 +296,8 @@ When you browse for a folder in a window connected to another machine, Kepler op
 You can also attach nothing at all: no repository, no folder, and no issue. Use a task like this to ask a question or explore an idea, and attach the real work later, once it's worth tracking. See [The Task View](/kepler/task-view).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/new-task-composer-sep-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/new-task-composer-sep-2026.png" class="help-center-img img-bordered" alt="The New task composer with a prompt typed in and Add issue, Add PR, Add context, and Add repo or folder buttons, nothing attached yet">
+  <a href="/wp-content/uploads/new-task-composer-sep-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/new-task-composer-sep-2026-v2@2x.png" class="help-center-img img-bordered" alt="The New task composer with a prompt typed about benchmarking agent models against git actions and nothing attached yet: Add issue, Add PR, Add context and Add to group above the prompt, the footer with the Chat / Terminal switch, attach, the OpenCode agent pill, the usage meter, the microphone and Start, and the budget button and Add repo or folder below.">
   </a>
   <figcaption style="text-align:center; color:#888">The New task composer, ready to attach a repo, issue, pull request, or other context.</figcaption>
 </figure>

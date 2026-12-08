@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [worktrees, worktree-setup, worktreeinclude, env-files, dependencies, install, setup-commands, run-on-worktree-creation, parallel-agents, coding-agents, ports, databases, automation]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Copy .env files and run installs in every new agent worktree"
     rank_math_description: "In Kepler, copy .env files into each new agent worktree with .worktreeinclude and run installs on worktree creation, for Claude Code, Codex, and more."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken repeats your worktree setup every time it creates a worktree for an agent. You set it up once per repository: a `.worktreeinclude` file copies Git-ignored files such as `.env` into each new worktree, and repository commands set to **Run on worktree creation** install dependencies in the background, for Claude Code, Codex, or any other agent.
 
@@ -40,6 +40,7 @@ Kepler by GitKraken repeats your worktree setup every time it creates a worktree
 - Limits: Kepler copies only files that Git ignores in the new worktree, and never overwrites a file that is already there
 - Limits: Setup commands run one at a time, in list order. If one fails, Kepler skips the rest. Each command has a 10-minute timeout
 - Limits: A worktree separates files only. Ports, databases, and caches stay shared unless your setup gives each worktree its own
+- Limits: Worktrees that Claude Code makes for its subagents join the task, but commands set to **Run on worktree creation** do not run in them
 
 ***
 
@@ -181,7 +182,7 @@ Kepler shows **Worktree setup failed** with the command and its error, and skips
 
 ### Does this work for Claude Code, Codex, and other agents?
 
-Yes. The setup belongs to the repository, so it runs for every new worktree, whichever agent the task uses.
+Yes. The setup belongs to the repository, so it runs for every new worktree, whichever agent the task uses. The one exception is a worktree that Claude Code makes for a subagent, where setup commands do not run.
 
 ### Does this work on Windows?
 

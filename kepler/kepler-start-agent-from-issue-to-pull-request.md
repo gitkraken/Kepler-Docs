@@ -13,7 +13,7 @@ git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, a
 integrations: [jira, linear, trello, asana, github, github-enterprise, gitlab, gitlab-self-managed, azure-devops, claude-code, codex-cli]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [issues, jira, github-issues, linear, issue-to-pull-request, start-agent-from-issue, tasks, actions, pull-requests, agents, claude-code, codex]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Start an agent from a Jira, GitHub or Linear issue and take the work to a pull request"
     rank_math_description: "In Kepler, start a coding agent from a Jira, GitHub, or Linear issue with the ticket attached, then take the work to a pull request without copying the ticket."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken starts a coding agent from a GitHub or GitLab issue in 1 click, or from a Jira issue once you add its repository, with the ticket already attached, and takes the work to a pull request. You connect your tracker once, then click the **Action** button on the issue's row in **Todo**. Kepler creates a task, sets up a worktree by default, and starts Claude Code, Codex, or your default agent with the issue's details in place, so you never paste the ticket into a chat.
 
@@ -38,7 +38,7 @@ Kepler by GitKraken starts a coding agent from a GitHub or GitLab issue in 1 cli
 - Scope: Going from an issue in a connected tracker to an agent's pull request, inside 1 Kepler task
 - Prerequisite: A GitKraken account signed in to Kepler, and a connected issue tracker. See [Issue Tracker Integrations](/kepler/issue-tracker-integrations).
 - Supported trackers: Jira, Jira Server / Data Center, Linear, Trello, Asana, GitHub, GitHub Enterprise, GitLab, GitLab Self-Hosted, Azure DevOps, and Azure DevOps Server.
-- Limits: Kepler's **Create pull request** button works for GitHub.com repositories only. On other hosts, the agent opens the pull request, or you open it yourself. Kepler then attaches it to the task.
+- Opening the pull request: the agent opens it, or you do. Kepler then attaches it to the task. On GitLab, Bitbucket, and Azure DevOps, you can also create it in Kepler. See [Create and manage pull requests](/kepler/pull-request-integrations#create-and-manage-pull-requests).
 
 ***
 
@@ -63,8 +63,8 @@ You connect a tracker once, and its issues appear in **Todo** from then on.
 4. Return to Kepler, where the provider shows a **Connected** badge.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, with GitHub and Azure DevOps Connected and Jira, Jira Server / Data Center, Linear and Trello offering Connect.">
+  <a href="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, with GitKraken MCP connection set to Use account defaults and the providers not yet connected offering Connect. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible, and a checkbox per account under Accounts: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, and alex-lee for GitHub.">
   </a>
   <figcaption style="text-align:center; color:#888">Issues and pull requests, in Settings → Integrations.</figcaption>
 </figure>
@@ -122,7 +122,7 @@ None of Kepler's built-in Actions opens a pull request. To have the agent open t
 
 Then open the task and pick **Open a pull request** from the chevron on the composer's send button. The agent opens the pull request with the tools it has, such as your Git host's command-line tool.
 
-You can also push the branch and open the pull request yourself. For a GitHub.com repository, click **Create pull request** above the **Todo** list and name the two branches. See [Create and manage GitHub pull requests](/kepler/pull-request-integrations#create-and-manage-github-pull-requests). On other hosts, use the host's website or the worktree's terminal.
+You can also open the pull request yourself. Push the branch, then click **Create** on the **Pull request** step of a Dashboard task panel's [ship line](/kepler/review-changes#the-ship-line), and Kepler opens your host's new pull request page. On GitLab, Bitbucket, and Azure DevOps, you can also create it from the **Pull requests** tab of the task's **Resources** screen. See [Create and manage pull requests](/kepler/pull-request-integrations#create-and-manage-pull-requests).
 
 ### Kepler attaches the pull request
 
