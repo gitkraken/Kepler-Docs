@@ -1,6 +1,8 @@
 ---
-title: Core Concepts
-description: "The building blocks of Kepler: the Dashboard and how you arrange it, tasks and what they hold, Actions, the task view, and the Agent Graph."
+title: Core Concepts in Kepler
+description: "The building blocks of Kepler are the Dashboard and how you arrange it, tasks and what they hold, Actions, the task view, and the Agent Graph."
+post_date: "2026-11-10 21:29:47"
+post_excerpt: "The building blocks of Kepler are the Dashboard and how you arrange it, tasks and what they hold, Actions, the task view, and the Agent Graph."
 product: Kepler
 feature: Core Concepts
 content_type: overview
@@ -25,7 +27,8 @@ custom_fields:
     card_icon: "bulb"
     card_color: "purple"
     card_description: "The Dashboard, tasks, Actions, the task view and the Agent Graph"
+    rank_math_description: "The building blocks of Kepler are the Dashboard and how you arrange it, tasks and what they hold, Actions, the task view, and the Agent Graph."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-The building blocks of Kepler: the Dashboard and how you arrange it, tasks and what they hold, Actions, the task view, and the Agent Graph.
+The building blocks of Kepler by GitKraken: the Dashboard and how you arrange it, tasks and what they hold, Actions, the task view, and the Agent Graph.

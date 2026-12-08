@@ -1,6 +1,8 @@
 ---
 title: Review an AI-Written Pull Request Before Your Teammates Do, in Kepler
-description: In Kepler, review an AI agent's work yourself, send it comments, and get a second agent's review before you open the pull request.
+description: "In Kepler, review an AI agent's work yourself, comment on it, and get a second agent's review before you open a pull request."
+post_date: "2026-11-17 20:08:02"
+post_excerpt: "In Kepler, review an AI agent's work yourself, comment on it, and get a second agent's review before you open a pull request."
 product: Kepler
 feature: Review Changes
 content_type: how-to
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "eye-check"
     card_color: "red"
     card_description: "Review an agent's work yourself, get a second agent's review, then open the pull request"
+    rank_math_description: "In Kepler, review an AI agent's work yourself, comment on it, and get a second agent's review before you open a pull request."
 ---
 <kbd>Last updated: December 2026</kbd>
 

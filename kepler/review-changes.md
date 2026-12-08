@@ -1,6 +1,8 @@
 ---
 title: Review What a Coding Agent Changed in Kepler
-description: In Kepler, review what a coding agent changed. Read its diff in the task's worktree in the Changes overlay, then comment on it, stage it and commit it.
+description: "Kepler shows what a coding agent changed in the task's worktree as a diff you can comment on, stage, and commit."
+post_date: "2026-08-15 00:42:28"
+post_excerpt: "Kepler shows what a coding agent changed in the task's worktree as a diff you can comment on, stage, and commit."
 product: Kepler
 feature: Review Changes
 content_type: how-to
@@ -29,10 +31,11 @@ custom_fields:
     card_icon: "git-compare"
     card_color: "blue"
     card_description: "Read the diff, comment, commit, update the branch and resolve conflicts with AI"
+    rank_math_description: "Kepler shows what a coding agent changed in the task's worktree as a diff you can comment on, stage, and commit."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-In Kepler, you review what a coding agent such as Claude Code or Codex changed by reading its diff in the task's worktree in the Changes overlay. From there you comment on the diff, stage the files and commit them.
+In Kepler by GitKraken, you review what a coding agent such as Claude Code or Codex changed by reading its diff in the task's worktree in the Changes overlay. From there you comment on the diff, stage the files, and commit them.
 
 The agent makes its changes in the task's **worktree**: the Git working copy for that task. To review them, open the worktree from the **Changes** group in the task page's context panel. See [The Task View](/kepler/task-view).
 

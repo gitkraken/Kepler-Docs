@@ -1,6 +1,8 @@
 ---
-title: App Settings
+title: App Settings in Kepler
 description: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, and keyboard shortcuts."
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, and keyboard shortcuts."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 30
     nav_parent: "settings"
     page_type: "content"
+    rank_math_description: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, and keyboard shortcuts."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use these Settings pages to change how Kepler itself looks and behaves:
+Use these Settings pages to change how Kepler by GitKraken itself looks and behaves:
 
 - [General](#general): language, the default editor, sessions started outside Kepler, and windows
 - [Appearance](#appearance): your theme for light and dark, the tab style, the Dashboard's views, the code font, the diff layout, and Kep's seasonal touches

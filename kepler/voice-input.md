@@ -1,6 +1,8 @@
 ---
-title: Dictation and Read Aloud
-description: Dictate to an agent instead of typing, in the prompt or straight into a Terminal session, and have its replies read aloud. Dictation transcribes on your device with Qwen3-ASR, Parakeet, or Whisper, learns the words you fix, and types as you talk or when you stop; read aloud uses your system's voices or Kokoro. Both work in remote windows.
+title: Dictation and Read Aloud in Kepler
+description: "Dictate to an agent in Kepler instead of typing, with transcription on your device, and have its replies read aloud."
+post_date: "2026-08-15 00:42:28"
+post_excerpt: "Dictate to an agent in Kepler instead of typing, with transcription on your device, and have its replies read aloud."
 product: Kepler
 feature: Voice
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "microphone"
     card_color: "blue"
     card_description: "Dictate to an agent on your device, push-to-talk or hands-free"
+    rank_math_description: "Dictate to an agent in Kepler instead of typing, with transcription on your device, and have its replies read aloud."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Kepler has 2 voice features, both set up in **Settings → Voice**:
+Kepler by GitKraken has 2 voice features, both set up in **Settings → Voice**:
 
 - **Dictation** adds a microphone to the agent prompt and to a Terminal session's status bar, so you can talk instead of typing. **Transcription runs on your device**, using a model Kepler downloads once. Kepler never uploads your audio.
 - **Read aloud** reads an agent's replies to you. See [Read aloud](#read-aloud).

@@ -1,6 +1,8 @@
 ---
-title: The Agent Graph
-description: Use the Agent Graph to see what your agents are doing as they work, with every task, session, turn, tool call, subagent and file in one live graph.
+title: The Agent Graph in Kepler
+description: "The Agent Graph in Kepler shows every task, session, turn, tool call, subagent, and file your agents touch, and it updates live as they work."
+post_date: "2026-08-15 00:37:55"
+post_excerpt: "The Agent Graph in Kepler shows every task, session, turn, tool call, subagent, and file your agents touch, and it updates live as they work."
 product: Kepler
 feature: Agent Graph
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "affiliate"
     card_color: "purple"
     card_description: "Every task, session, turn, tool call and file your agents touch, in one live graph"
+    rank_math_description: "The Agent Graph in Kepler shows every task, session, turn, tool call, subagent, and file your agents touch, and it updates live as they work."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-When several agents run at once, use the **Agent Graph** to see what each one is doing. The graph shows every task, the sessions in each task, each turn, every tool call, every subagent, and the files the agents touch. It updates live, and new nodes appear as the agents work. The Agent Graph shows agent work the way the Commit Graph in GitKraken Desktop shows a repository's history.
+When several agents run at once, use the **Agent Graph** in Kepler by GitKraken to see what each one is doing. The graph shows every task, the sessions in each task, each turn, every tool call, every subagent, and the files the agents touch. It updates live, and new nodes appear as the agents work. The Agent Graph shows agent work the way the Commit Graph in GitKraken Desktop shows a repository's history.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/agent-graph.gif" target="_blank" rel="noopener noreferrer">

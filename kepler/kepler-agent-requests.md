@@ -1,6 +1,8 @@
 ---
-title: Answering Your Agent
-description: Answer your agents' permission requests, questions, plan reviews, and approval cards, read reports from other agents, and choose which notifications you get.
+title: Answering Your Agent in Kepler
+description: "When a coding agent needs a decision, Kepler asks you with a permission request, a question, a plan review, or an approval card, and can notify you."
+post_date: "2026-11-11 04:08:47"
+post_excerpt: "When a coding agent needs a decision, Kepler asks you with a permission request, a question, a plan review, or an approval card, and can notify you."
 product: Kepler
 feature: Agent Sessions
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "bell"
     card_color: "blue"
     card_description: "Answer permission requests, questions, plan reviews and approvals, and get notified"
+    rank_math_description: "When a coding agent needs a decision, Kepler asks you with a permission request, a question, a plan review, or an approval card, and can notify you."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-When an agent needs a decision it cannot make on its own, Kepler pauses and asks you in one of these ways:
+When an agent needs a decision it cannot make on its own, Kepler by GitKraken pauses and asks you in one of these ways:
 
 - A permission request before a risky tool call.
 - A structured question when the agent wants your input mid-task.

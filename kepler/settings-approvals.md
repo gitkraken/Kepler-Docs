@@ -1,6 +1,8 @@
 ---
-title: Approval Settings
+title: Approval Settings in Kepler
 description: Manage the rules that approve your Kepler agents' actions for you, and remove a rule so that kind of action asks again.
+post_date: "2026-11-23 20:27:41"
+post_excerpt: "Manage the rules that approve your Kepler agents' actions for you, and remove a rule so that kind of action asks again."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "shield-check"
     card_color: "amber"
     card_description: "Review and remove the rules that approve agent actions for you"
+    rank_math_description: "Manage the rules that approve your Kepler agents' actions for you, and remove a rule so that kind of action asks again."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Approvals** to manage the rules that approve your agents' actions for you. Some actions your agents take wait for your approval, and an action that no rule covers still asks.
+Use **Settings → Approvals** in Kepler by GitKraken to manage the rules that approve your agents' actions for you. Some actions your agents take wait for your approval, and an action that no rule covers still asks.
 
 When an agent uses Kepler's workspace tools to do something that needs your approval, such as deleting a worktree, sending a prompt to another session, or rewriting a branch, Kepler pins an approval card above that session's message box. To create a rule for that kind of action, choose **Always approve** from the card's **Approve** menu. For a pull request merge, the **Approve** menu also offers to approve all such merges from that session. For an action that can lose work, such as deleting a worktree, Kepler names what is at risk and asks you to confirm first.
 

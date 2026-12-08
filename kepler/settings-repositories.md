@@ -1,6 +1,8 @@
 ---
-title: Repository Settings
-description: Choose where Kepler clones repositories and creates worktrees and how it names branches, add, trust, and edit repositories with their own branch prefixes and commands, update and clean up worktrees and branches, and group repositories into projects.
+title: Repository Settings in Kepler
+description: "Set where Kepler clones repositories and creates worktrees, trust and edit your repositories, and update or clean up worktrees and branches."
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Set where Kepler clones repositories and creates worktrees, trust and edit your repositories, and update or clean up worktrees and branches."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "git-branch"
     card_color: "amber"
     card_description: "Clone locations, per-repository commands, worktree cleanup and projects"
+    rank_math_description: "Set where Kepler clones repositories and creates worktrees, trust and edit your repositories, and update or clean up worktrees and branches."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Repositories** to set where Kepler clones repositories and creates worktrees, and how it names branches. Here you also add, trust, and edit the repositories and folders Kepler tracks, clean up worktrees and branches, and group repositories into projects.
+Use **Settings → Repositories** to set where Kepler by GitKraken clones repositories and creates worktrees, and how it names branches. Here you also add, trust, and edit the repositories and folders Kepler tracks, clean up worktrees and branches, and group repositories into projects.
 
 <a id="repositories-folder"></a>
 

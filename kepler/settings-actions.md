@@ -1,6 +1,8 @@
 ---
-title: Action Settings
+title: Action Settings in Kepler
 description: Choose which Action runs on each kind of item in Kepler, and create, edit, restore, or delete the Actions in your list.
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Choose which Action runs on each kind of item in Kepler, and create, edit, restore, or delete the Actions in your list."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "bolt"
     card_color: "amber"
     card_description: "Pick the Action for each kind of item, and manage your Actions"
+    rank_math_description: "Choose which Action runs on each kind of item in Kepler, and create, edit, restore, or delete the Actions in your list."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use **Settings → Actions** to save the prompts you use often and run them on a task, issue, or pull request without typing them again. An **Action** is an editable named prompt. The page has these sections:
+Use **Settings → Actions** in Kepler by GitKraken to save the prompts you use often and run them on a task, issue, or pull request without typing them again. An **Action** is an editable named prompt. The page has these sections:
 
 | Section | What it holds |
 |---|---|

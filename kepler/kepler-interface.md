@@ -1,6 +1,8 @@
 ---
 title: The Kepler Interface
-description: "Kepler's Dashboard shows the issues and pull requests that involve you, alongside the tasks you already have running. Learn how to read it, work several items side by side, and start work from it."
+description: "The Dashboard in Kepler shows the issues and pull requests that involve you beside your running tasks, so you can hand one to an agent from its row."
+post_date: "2026-08-15 00:37:55"
+post_excerpt: "The Dashboard in Kepler shows the issues and pull requests that involve you beside your running tasks, so you can hand one to an agent from its row."
 product: Kepler
 feature: Kepler Interface
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "layout-dashboard"
     card_color: "purple"
     card_description: "Read the Dashboard of issues, pull requests and tasks, and start work from any row"
+    rank_math_description: "The Dashboard in Kepler shows the issues and pull requests that involve you beside your running tasks, so you can hand one to an agent from its row."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Kepler's Dashboard shows your work: the issues and pull requests that involve you across your connected trackers and Git hosts, beside the tasks you already have running. To start work, pick an item from the list instead of describing it from scratch.
+The Dashboard in Kepler by GitKraken shows your work: the issues and pull requests that involve you across your connected trackers and Git hosts, beside the tasks you already have running. To start work, pick an item from the list instead of describing it from scratch.
 
 You can arrange the Dashboard to fit how you work. See [Arranging Your Work](/kepler/arranging-your-work).
 

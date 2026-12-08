@@ -1,6 +1,8 @@
 ---
-title: Remote Access
-description: "Open this Kepler from another computer or your phone: turn on Remote Access, pair devices, use it on a phone, and manage sessions from gitkraken.dev."
+title: Remote Access in Kepler
+description: "Turn on Remote Access to open Kepler from your phone or another computer through your GitKraken account, while your work keeps running on this machine."
+post_date: "2026-11-11 04:08:47"
+post_excerpt: "Turn on Remote Access to open Kepler from your phone or another computer through your GitKraken account, while your work keeps running on this machine."
 product: Kepler
 feature: Remote Access
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "device-mobile"
     card_color: "amber"
     card_description: "Open this Kepler from another computer or your phone"
+    rank_math_description: "Turn on Remote Access to open Kepler from your phone or another computer through your GitKraken account, while your work keeps running on this machine."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-**Remote Access** in Kepler by GitKraken works in the other direction from [remote environments](/kepler/remote-environments). It opens this Kepler window from another device, such as a second computer or a phone, through your GitKraken account. Your work still runs here; the other device only sees the interface.
+**Remote Access** in Kepler by GitKraken opens this window from another device, such as a second computer or a phone, through your GitKraken account. It works in the other direction from [remote environments](/kepler/remote-environments). Your work still runs here; the other device only sees the interface.
 
 Configure it in **Settings → Remote Access**, or from the **Remote Access** button in the title bar. The button's icon is green while Remote Access is active, amber while it connects, and red on an error. Hover over it to open its popover, which acts on the machine the window is on:
 

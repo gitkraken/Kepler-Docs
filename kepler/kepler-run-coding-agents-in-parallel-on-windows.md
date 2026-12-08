@@ -1,6 +1,8 @@
 ---
 title: Run Multiple Coding Agents in Parallel on Windows with Kepler
-description: Kepler has a native Windows installer. Run Claude Code, Codex, and 7 more coding agents side by side on Windows, each task in its own Git worktree.
+description: "Kepler has a native Windows installer, so you can run Claude Code, Codex, and 7 more coding agents side by side on Windows, each task in its own Git worktree."
+post_date: "2026-11-17 20:12:28"
+post_excerpt: "Kepler has a native Windows installer, so you can run Claude Code, Codex, and 7 more coding agents side by side on Windows, each task in its own Git worktree."
 product: Kepler
 feature: Parallel Agents on Windows
 content_type: how-to
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "brand-windows"
     card_color: "red"
     card_description: "Run Claude Code, Codex and more side by side on Windows, each task in its own worktree"
+    rank_math_description: "Kepler has a native Windows installer, so you can run Claude Code, Codex, and 7 more coding agents side by side on Windows, each task in its own Git worktree."
 ---
 <kbd>Last updated: November 2026</kbd>
 

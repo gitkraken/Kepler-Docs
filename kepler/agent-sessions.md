@@ -1,6 +1,8 @@
 ---
-title: Agent Sessions
-description: An agent session is one conversation with a coding agent in a task. Start one, pick the agent and model, send and steer prompts, and manage its lifecycle.
+title: Agent Sessions in Kepler
+description: "An agent session in Kepler is one running conversation with a coding agent, in Chat or Terminal, which you can steer with prompts while it works."
+post_date: "2026-06-09 17:11:05"
+post_excerpt: "An agent session in Kepler is one running conversation with a coding agent, in Chat or Terminal, which you can steer with prompts while it works."
 product: Kepler
 feature: Agent Sessions
 content_type: how-to
@@ -49,10 +51,11 @@ custom_fields:
     card_icon: "message-chatbot"
     card_color: "blue"
     card_description: "Start, direct and manage a running conversation with a coding agent"
+    rank_math_description: "An agent session in Kepler is one running conversation with a coding agent, in Chat or Terminal, which you can steer with prompts while it works."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-An **agent session** in Kepler by GitKraken is one running conversation with a coding agent, anchored to one working directory. You start a session, direct it with prompts, answer its questions, and manage it from start to archive.
+An **agent session** in Kepler by GitKraken is one running conversation with a coding agent, anchored to one working directory.
 
 A task can hold several sessions. For example, 2 agents can share one worktree, each agent can have its own worktree, or a session can run in the task folder itself. A task lists all of its sessions under its **Sessions** group. See [The Task View](/kepler/task-view).
 

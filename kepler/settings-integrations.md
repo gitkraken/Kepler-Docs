@@ -1,6 +1,8 @@
 ---
-title: Integration Settings
+title: Integration Settings in Kepler
 description: Connect issue trackers and Git hosts to Kepler, keep a self-hosted server's personal access token on this device only, and choose what each provider brings in.
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Connect issue trackers and Git hosts to Kepler, keep a self-hosted server's personal access token on this device only, and choose what each provider brings in."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "plug-connected"
     card_color: "amber"
     card_description: "Connect issue trackers and Git hosts, and choose what each brings in"
+    rank_math_description: "Connect issue trackers and Git hosts to Kepler, keep a self-hosted server's personal access token on this device only, and choose what each provider brings in."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Integrations** to connect the issue trackers and Git hosts you start tasks from, and to choose what each one brings in.
+Use **Settings → Integrations** in Kepler by GitKraken to connect the issue trackers and Git hosts you start tasks from, and to choose what each one brings in.
 
 ## GitKraken MCP connection
 

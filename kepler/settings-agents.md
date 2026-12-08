@@ -1,6 +1,8 @@
 ---
-title: Agent Settings
-description: Install and sign in to your Kepler coding agents, set how new sessions start, and choose what happens at usage limits and when agents sit idle.
+title: Agent Settings in Kepler
+description: "Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and agent presets, and keep agents running."
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and agent presets, and keep agents running."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "robot"
     card_color: "amber"
     card_description: "Install and sign in to agents, custom agents, MCP servers, approvals and usage limits"
+    rank_math_description: "Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and agent presets, and keep agents running."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Agents** to choose how new sessions start, to install, update, and sign in to the coding agents that work on your tasks, to add custom agents and agent presets, to keep agents running, to choose what happens at a usage limit, and to put idle agents to sleep. Your agents' MCP servers and built-in tools are on [Agent tools](/kepler/settings-agent-tools), and the rules that approve their actions for you are on [Approvals](/kepler/settings-approvals).
+Use **Settings → Agents** in Kepler by GitKraken to choose how new sessions start, to install, update, and sign in to the coding agents that work on your tasks, to add custom agents and agent presets, to keep agents running, to choose what happens at a usage limit, and to put idle agents to sleep. Your agents' MCP servers and built-in tools are on [Agent tools](/kepler/settings-agent-tools), and the rules that approve their actions for you are on [Approvals](/kepler/settings-approvals).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/agent-settings-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
@@ -107,8 +110,8 @@ To open an agent's page, click its row. The page holds the agent's own settings:
 | The switch beside **Update** | On by default. Off keeps the agent installed but hides it when you start work |
 | **Accounts** | Claude Code, Codex, GitHub Copilot, Auggie, and Grok Build: runs more than 1 login side by side. See [Use several accounts for one agent](#use-several-accounts-for-one-agent) |
 | **Account** | On an agent with a single login: who is signed in, with **Sign in** or **Sign out**. Signing out deletes the stored credentials |
-| **Artifacts in new sessions** | Claude Code only. See below |
-| **Let artifact comments start turns** | Claude Code only. See below |
+| **Artifacts in new sessions** | Claude Code only |
+| **Let artifact comments start turns** | Claude Code only |
 | **Which *agent* Kepler runs** | The agent program Kepler runs. **Auto** uses the first match on your `PATH`, the same one `which` finds. To override it, pick a specific install or **Custom path…**, or click **Rescan** to search again |
 | **Where *agent* keeps its data** | Set it only to keep the copy Kepler runs apart from the one you run yourself. Empty uses the agent's usual folder |
 

@@ -1,6 +1,8 @@
 ---
-title: Pull Request Integrations
-description: Connect cloud or self-hosted Git hosts to Kepler to see the pull requests you authored and those waiting on your review in one list, matched to their worktrees.
+title: Pull Request Integrations in Kepler
+description: "Kepler lists the pull requests you authored and the ones waiting on your review, from cloud or self-hosted Git hosts, matched to your worktrees."
+post_date: "2026-06-09 17:11:42"
+post_excerpt: "Kepler lists the pull requests you authored and the ones waiting on your review, from cloud or self-hosted Git hosts, matched to your worktrees."
 product: Kepler
 feature: Pull Request Integrations
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "git-pull-request"
     card_color: "green"
     card_description: "Bring pull requests from your Git hosts, cloud or self-hosted, into one list"
+    rank_math_description: "Kepler lists the pull requests you authored and the ones waiting on your review, from cloud or self-hosted Git hosts, matched to your worktrees."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Connect a Git host to see the pull requests you authored, and the ones waiting on your review, in [the Kepler interface](/kepler/kepler-interface). Kepler also matches each pull request to your existing worktrees, so a branch you are working on shows its pull request wherever the branch appears.
+Connect a Git host to Kepler by GitKraken to see the pull requests you authored, and the ones waiting on your review, in [the Kepler interface](/kepler/kepler-interface). Kepler also matches each pull request to your existing worktrees, so a branch you are working on shows its pull request wherever the branch appears.
 
 You manage providers in the **Issues and pull requests** section of **Settings → Integrations**.
 
@@ -248,7 +251,7 @@ Your pull requests appear in 4 places:
 | [Review What a Coding Agent Changed](/kepler/review-changes) | Reading the diff and the commits behind a pull request |
 | [Tasks and Resources](/kepler/tasks-and-resources) | A pull request is a resource on a task, so you can attach one to work that already exists |
 
-**Todo's scope.** A Todo view's **View** menu sets its **Scope**: **Mine**, the work related to you, or **All**, which adds the open pull requests of the repositories added to Kepler on every Git host above. See [Which issues Kepler lists](/kepler/issue-tracker-integrations#which-issues-kepler-lists).
+**Todo's scope.** A Todo view's **View** menu sets its **Scope**: **Mine**, the work related to you, or **All**, which adds the open pull requests of the repositories added to Kepler on every Git host. See [Which issues Kepler lists](/kepler/issue-tracker-integrations#which-issues-kepler-lists).
 
 Under **Mine**, each provider reports a different set of pull requests related to you, so Todo lists these from each:
 
@@ -260,7 +263,7 @@ Under **Mine**, each provider reports a different set of pull requests related t
 
 The pull request list on a task's **Resources** screen has its own scope menu: **Related to me** or **All in my repos**.
 
-**Review requests come from every host.** Pull requests waiting on your review show up from every Git host above. On a large Bitbucket workspace, review requests can take a while to appear.
+**Review requests come from every host.** Pull requests waiting on your review show up from every Git host. On a large Bitbucket workspace, review requests can take a while to appear.
 
 **Lists stay current while you look at them.** Pull request and issue lists refresh while they are on screen, and again when you come back to the window. When one provider fails to load, the others keep loading, and the failed provider's last loaded pull requests stay in the list.
 

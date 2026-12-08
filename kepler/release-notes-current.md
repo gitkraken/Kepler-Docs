@@ -1,6 +1,8 @@
 ---
 title: Kepler 0.x
 description: View the latest features, improvements, and fixes shipping in the current version of Kepler.
+post_date: "2026-09-22 16:27:40"
+post_excerpt: "View the latest features, improvements, and fixes shipping in the current version of Kepler."
 product: Kepler
 feature: Release Notes
 content_type: release-notes
@@ -23,6 +25,7 @@ custom_fields:
     nav_parent: ""
     page_type: "content"
     layout: "release-notes"
+    rank_math_description: "View the latest features, improvements, and fixes shipping in the current version of Kepler."
 ---
 <kbd>Last updated: December 2026</kbd>
 

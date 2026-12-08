@@ -1,6 +1,8 @@
 ---
-title: Actions
-description: Kepler Actions are named prompts you run on a task, issue, or pull request; edit the 4 built-in ones, write your own, and pick the agent each one uses.
+title: Actions in Kepler
+description: "Edit the 4 built-in Actions in Kepler, or write your own named prompts to run on a task, issue, or pull request."
+post_date: "2026-08-15 00:37:55"
+post_excerpt: "Edit the 4 built-in Actions in Kepler, or write your own named prompts to run on a task, issue, or pull request."
 product: Kepler
 feature: Actions
 content_type: how-to
@@ -29,10 +31,11 @@ custom_fields:
     card_icon: "bolt"
     card_color: "purple"
     card_description: "Editable named prompts you fire at a task, issue or pull request"
+    rank_math_description: "Edit the 4 built-in Actions in Kepler, or write your own named prompts to run on a task, issue, or pull request."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-An **Action** is a named prompt that you run on a task, issue, or pull request to start agent work.
+An **Action** in Kepler by GitKraken is a named prompt that you run on a task, issue, or pull request to start agent work.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/actions-drop-down-nov-2026@2x.png" target="_blank" rel="noopener noreferrer">
