@@ -372,7 +372,7 @@ To leave the history without restoring, click **Back to note**. To restore a del
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/note-history-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/note-history-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Coding conventions note open on the task page, its text replaced by What changed: Back to note, Earlier version and Later version arrows around Version 2 of 3, the author You, Today 2:30 PM and +1; the line Changes after Version 1 up to Version 2, with Restore version 2 beside it; and below, the note's lines with the one Version 2 added, Every cart change gets a test in cart.test.js., marked as added.">
+    <img src="/wp-content/uploads/note-history-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Coding conventions note open on the task page, its text replaced by What changed: Back to note, Earlier version and Later version arrows around Version 2 of 3, the author You, Today 2:30 PM and +1; the line Changes after Version 1 up to Version 2, with Restore version 2 beside it; and below, the note's lines with the one Version 2 added, Every cart change gets a test in cart.test.js, marked as added.">
   </a>
   <figcaption style="text-align:center; color:#888">A note's history, with a saved version ready to restore.</figcaption>
 </figure>
