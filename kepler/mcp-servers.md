@@ -138,7 +138,7 @@ Turning off a single tool works for Claude Code, Codex, and Grok Build. For the 
 
 **Keep the GitKraken MCP server installed in every agent**, on by default, gives every command-line agent Git tools and your issues and pull requests through GitKraken. Turn it off to manage that server yourself.
 
-By default, the GitKraken MCP server reaches your issues and pull requests through the primary connection of each provider on your GitKraken account. To have new Claude Code and Codex sessions use another connection, pick it in **GitKraken MCP connection** at the top of **Settings → Integrations**. See [Integration Settings](/kepler/settings-integrations).
+By default, the GitKraken MCP server reaches your issues and pull requests through the primary connection of each provider on your GitKraken account. To have new Claude Code and Codex sessions use another connection, pick it in **GitKraken MCP connection**, at the top of the **Issues and pull requests** section of **Settings → Integrations**. See [Integration Settings](/kepler/settings-integrations).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/mcp-global-defaults-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">

@@ -760,7 +760,7 @@ Below the title, a task panel's header lists the task's worktrees and folders as
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/worktree-button-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/worktree-button-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The side panel header for Upgrade the payment SDK, expanded to list the task's two worktrees as rows: kepler/payment-sdk-docs and kepler/payment- sdk-v5, both in acme-web. Each row shows its Changes, Remote, Pull request and Merge target cells, then Open in, Run and Terminal with their menus and the row's ⋮, and the selected kepler/payment-sdk-v5 row has 1 uncommitted file (+1 −1).">
+    <img src="/wp-content/uploads/worktree-button-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The side panel header for Upgrade the payment SDK, expanded to list the task's two worktrees as rows: kepler/payment-sdk-docs and kepler/payment-sdk-v5, both in acme-web. Each row shows its Changes, Remote, Pull request and Merge target cells, then Open in, Run and Terminal with their menus and the row's ⋮, and the selected kepler/payment-sdk-v5 row has 1 uncommitted file (+1 −1).">
   </a>
   <figcaption style="text-align:center; color:#888">A task's worktree rows, below the title.</figcaption>
 </figure>

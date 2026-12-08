@@ -138,7 +138,7 @@ A worktree is a private Git working copy for one task. Agents make their changes
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Repos & folders tab, marked as having unsaved changes, with the search field, Open folder… and Clone…. The acme-web row is ticked and reads Will be added, with a chip for a new branch from main and the worktree option on, a remove button and an add button for another branch. The footer shows the repositories folder with Scan and Change, and 1 to add with Discard and Save changes.">
+    <img src="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Repos & folders tab, where the ticked acme-web row reads Will be added, with a chip for a new branch from main and the worktree option on. The footer shows the repositories folder and 1 to add with Discard and Save changes.">
   </a>
   <figcaption style="text-align:center; color:#888">Adding a repository to a task creates a new worktree for it.</figcaption>
 </figure>

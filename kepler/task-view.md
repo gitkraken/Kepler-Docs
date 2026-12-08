@@ -238,7 +238,7 @@ Right-click any row for its menu. Every row menu starts with **Open**. When ther
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/worktree-row-menu-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the task rail: Open, Open changes, Open commit graph, Open in, Branch, New session here, New terminal here, Run command here, Copy branch name, Copy worktree path, Copy remote URL, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session uses the worktree. Its Branch submenu is open on Rename branch, Set upstream and Change merge target… (main).">
+    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the task's context panel: Open, Open changes, Open commit graph, Open in, Branch, New session here, New terminal here, Run command here, Copy branch name, Copy worktree path, Copy remote URL, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session uses the worktree. Its Branch submenu is open on Rename branch, Set upstream and Change merge target… (main).">
   </a>
   <figcaption style="text-align:center; color:#888">A worktree row's context menu, with its Branch submenu open.</figcaption>
 </figure>
@@ -479,7 +479,7 @@ If the place is a worktree that's gone from disk, **Start** recreates it, after 
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/new-session-flyout-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/new-session-flyout-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A task's side panel with a New session draft tab and the place chip's menu open under its composer: Attached to this task with the kepler/fix-cart- total worktree, Repositories with acme-web, and Add a repository or folder. The chip reads acme-web, kepler/fix-cart-total and worktree.">
+    <img src="/wp-content/uploads/new-session-flyout-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A task's side panel with a New session draft tab and the place chip's menu open under its composer: Attached to this task with the kepler/fix-cart-total worktree, Repositories with acme-web, and Add a repository or folder. The chip reads acme-web, kepler/fix-cart-total and worktree.">
   </a>
   <figcaption style="text-align:center; color:#888">Choosing where a new session runs.</figcaption>
 </figure>

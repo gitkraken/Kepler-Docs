@@ -35,7 +35,7 @@ Use **Settings → Integrations** in Kepler by GitKraken to connect the issue tr
 
 ## GitKraken MCP connection
 
-**GitKraken MCP connection**, at the top of the page, chooses which provider connection new Claude Code and Codex launches use for the GitKraken MCP server's issue and pull request tools. **Use account defaults** uses each provider's primary connection. Other agents use their own MCP configuration. Each [profile](/kepler/kepler-profiles) keeps its own choice. See [MCP servers](/kepler/settings-agent-tools#mcp-servers).
+**GitKraken MCP connection**, at the top of the **Issues and pull requests** section, chooses which provider connection new Claude Code and Codex launches use for the GitKraken MCP server's issue and pull request tools. **Use account defaults** uses each provider's primary connection. Other agents use their own MCP configuration. Each [profile](/kepler/kepler-profiles) keeps its own choice. See [MCP servers](/kepler/settings-agent-tools#mcp-servers).
 
 ## Issues and pull requests
 

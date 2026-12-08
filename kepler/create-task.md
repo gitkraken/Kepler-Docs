@@ -116,7 +116,7 @@ In a window connected to another machine, picking a file through **Add context**
 
 **Repositories and folders share 1 list**, with the places you use most at the top.
 
-**Start from the commit graph.** Right-click a commit or branch in the commit graph and choose **Start a task from {branch}…** to open the composer with it linked. See [Repos and the Commit Graph](/kepler/kepler-repos#act-on-commits-and-branches).
+**Start from the commit graph.** Right-click a commit in the commit graph and choose **Start a task for this commit**, or right-click a branch and choose **Start a task from *branch*…**. The composer opens with the commit or branch linked. See [Repos and the Commit Graph](/kepler/kepler-repos#act-on-commits-and-branches).
 
 You can attach as much or as little context as you want. To create a task from the composer, follow these steps:
 

@@ -40,7 +40,7 @@ Some actions always ask, so their menu has no **Always approve**. For example:
 - Adopting a task into another agent's work
 - Adding a Run command to a repository, or replacing one
 - Deleting an issue, a work item, or a pull request
-- Declining a Bitbucket pull request, and merging a GitLab Self-Managed merge request
+- Declining a Bitbucket pull request, and merging a GitLab Self-Hosted merge request
 - Changing an issue's parent or sub-issues on GitHub.com
 - Changing a task's budget or priority
 - A setting change that Ask Kepler asks to make
