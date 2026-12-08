@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex, copilot, cursor, antigravity, opencode, pi, auggie, grok]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [settings, approvals]
 taxonomy:
@@ -26,17 +26,20 @@ custom_fields:
     card_color: "amber"
     card_description: "Review and remove the rules that approve agent actions for you"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use **Settings → Approvals** to manage the rules that approve your agents' actions for you. Some actions your agents take wait for your approval, and an action that no rule covers still asks.
 
-When an agent uses Kepler's workspace tools to do something that needs your approval, such as deleting a worktree, sending a prompt to another session, or rewriting a branch, Kepler pins an approval card above that session's message box. To create a rule for that kind of action, choose **Always approve** from the card's **Approve** menu. For an action that can lose work, such as deleting a worktree, Kepler names what is at risk and asks you to confirm first.
+When an agent uses Kepler's workspace tools to do something that needs your approval, such as deleting a worktree, sending a prompt to another session, or rewriting a branch, Kepler pins an approval card above that session's message box. To create a rule for that kind of action, choose **Always approve** from the card's **Approve** menu. For a pull request merge, the **Approve** menu also offers to approve all such merges from that session. For an action that can lose work, such as deleting a worktree, Kepler names what is at risk and asks you to confirm first.
 
 Some actions always ask, so their menu has no **Always approve**. For example:
 
 - Adopting a task into another agent's work
 - Adding a Run command to a repository, or replacing one
-- Deleting a GitHub issue, which cannot be undone
+- Deleting an issue, a work item, or a pull request
+- Declining a Bitbucket pull request, and merging a GitLab Self-Managed merge request
+- Changing an issue's parent or sub-issues on GitHub.com
+- Changing a task's budget or priority
 - A setting change that Ask Kepler asks to make
 - Starting a session in a more permissive mode
 

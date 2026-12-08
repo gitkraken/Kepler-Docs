@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [agent-sessions, sessions, prompts, steering, queueing, models, modes, dictation, read-aloud, session-recovery]
 taxonomy:
@@ -50,9 +50,9 @@ custom_fields:
     card_color: "blue"
     card_description: "Start, direct and manage a running conversation with a coding agent"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-An **agent session** is one running conversation with a coding agent, anchored to one working directory. Learn how to start a session, direct it with prompts, answer its questions, and manage it from start to archive.
+An **agent session** in Kepler by GitKraken is one running conversation with a coding agent, anchored to one working directory. You start a session, direct it with prompts, answer its questions, and manage it from start to archive.
 
 A task can hold several sessions. For example, 2 agents can share one worktree, each agent can have its own worktree, or a session can run in the task folder itself. A task lists all of its sessions under its **Sessions** group. See [The Task View](/kepler/task-view).
 
@@ -139,20 +139,20 @@ To give a session your own name, choose **Rename session** on its row menu. Agen
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/agent-settings-from-composer-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/agent-settings-from-composer-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="Agent settings open above a new session's composer: Agent OpenCode, Preset No preset, Model Docs Model, Permission mode Build or Plan, MCP servers (No servers) with Manage, and the agent settings gear with Save preset. Below it, the composer footer holds Attach a file, the microphone, the Chat / Terminal switch with Chat selected and a ticked Task context chip, then the Docs Model Build pill and Start.">
+    <img src="/wp-content/uploads/agent-settings-from-composer-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Agent settings menu open under the Docs Model Build pill, with rows for Agent (OpenCode), Preset (No preset), Model (Docs Model), Permission mode (Build), and MCP servers (No servers). Below them sit Save as preset… and Open agent settings.">
   </a>
-  <figcaption style="text-align:center; color:#888">The Agent settings pill, opened from the composer, with the Task context chip in the footer.</figcaption>
+  <figcaption style="text-align:center; color:#888">The Agent settings menu, opened from the composer.</figcaption>
 </figure>
 
-To choose the agent, model, mode, and effort, use the **Agent settings** pill on the composer, when you start a session or while it runs.
+To choose the agent, model, mode, and effort, click the **Agent settings** pill on the composer, when you start a session or while it runs. The menu lists one row per choice with its current value. Click a row to open its list, which has its own search box, such as **Search models…**.
 
-An **agent preset** is a saved set of one agent's model, mode, effort, and options. To save the current settings as a preset, click **Save preset** at the bottom of the menu. To create or edit presets, click **Manage presets** in the **Preset** list. See [Settings](/kepler/settings-agents#agent-presets).
+An **agent preset** is a saved set of one agent's model, mode, effort, and options. To save the current settings as a preset, click **Save as preset…** at the bottom of the menu. If you changed a preset you applied, click **Update {name}** to save the change to it. To create or edit presets, click **Manage presets** in the **Preset** list. See [Settings](/kepler/settings-agents#agent-presets).
 
 | Choice | Changeable mid-session | Notes |
 |---|---|---|
 | **Agent** | Yes | Another account of the same agent takes over this conversation. Another agent continues in a new session; see [Moving a session to another account](/kepler/kepler-agent-accounts#moving-a-session-to-another-account) |
 | **Preset** | Yes | **No preset**, or one of this agent's presets, once it has any. A preset you change reads **{name} (unsaved)** |
-| **Model** | Yes | Models are per provider, so each agent has its own catalog and a model never moves to another agent. At the default, the row reads **Default · {model}**, naming the model the default resolves to |
+| **Model** | Yes | Models are per provider, so each agent has its own catalog and a model never moves to another agent. At the default, the row reads **Default**, with the model it uses today |
 | **Mode** | Yes | The agent's own permission modes |
 | **Effort** | Yes | Reasoning or thinking depth, for agents that offer it |
 | **Options** | Some | The agent's on/off options, such as **Artifacts**, ticked in one menu |
@@ -160,7 +160,7 @@ An **agent preset** is a saved set of one agent's model, mode, effort, and optio
 
 A change applies from your next message. It never interrupts the turn in progress.
 
-To run a new session in **Chat** or **Terminal**, use the Chat / Terminal switch in the composer. See [How a session runs](#how-a-session-runs).
+To run a new session in **Chat** or **Terminal**, use the Chat or Terminal menu at the left of the composer's footer. See [How a session runs](#how-a-session-runs).
 
 The menu also shows its state:
 
@@ -171,7 +171,7 @@ If a session's model changes, for example because the default now resolves to a 
 
 The model and mode lists update on their own, so a newly released model appears without restarting Kepler.
 
-The same menu lists the MCP servers the agent loads. To turn one on or off, click **Manage**. For Claude Code, Codex, OpenCode, and GitHub Copilot, the change applies only to this session, or to the session the **New task** composer starts. A preset you save from the menu keeps the change. A server that is off in the agent's own settings stays off. Change the repository and global defaults in Settings. See [MCP Servers](/kepler/mcp-servers).
+The same menu lists the MCP servers the agent loads. To turn one on or off, open the **MCP servers** row and tick or clear it. **Manage…** at the foot of the list opens every server. For Claude Code, Codex, OpenCode, and GitHub Copilot, the change applies only to this session, or to the session the **New task** composer starts. A preset you save from the menu keeps the change. A server that is off in the agent's own settings stays off. Change the repository and global defaults in Settings. See [MCP Servers](/kepler/mcp-servers).
 
 When the menu cannot offer the usual choices, it shows one of these messages:
 
@@ -211,9 +211,9 @@ A session runs in one of 2 modes. Most agents offer both; see the table of agent
 </figure>
 
 
-To set the mode for every agent at once, open **Settings → Agents → Defaults → New sessions start in**. To give one agent its own mode, open **Settings → Agents → *your agent* → New sessions start in**. For example, Claude Code can start in Chat while Codex starts in Terminal. To start one session in the other mode without changing the default, use the Chat / Terminal switch in the draft's composer. In a menu that lists agents, such as **New session here** on a row in the context panel, an agent that offers both modes also has a **Start in Terminal** or **Start in Chat** button. An agent that offers only one mode shows no switch.
+To set the mode for every agent at once, open **Settings → Agents → Defaults → New sessions start in**. To give one agent its own mode, open **Settings → Agents → *your agent* → New sessions start in**. For example, Claude Code can start in Chat while Codex starts in Terminal. To start one session in the other mode without changing the default, use the Chat or Terminal menu at the left of the draft composer's footer. In a menu that lists agents, such as **New session here** on a row in the context panel, an agent that offers both modes also has a **Start in Terminal** or **Start in Chat** button. An agent that offers only one mode shows no menu.
 
-To move an existing session to the other mode, choose **Continue in Terminal** or **Continue in Chat** on its row or tab menu. The session resumes the same conversation in the other mode, and Kepler confirms **Continued in Terminal** or **Continued in Chat**. If the other mode cannot load this conversation, Kepler says so, and the session stays as it was. A stopped session has the same Chat / Terminal switch on its resume bar, which picks the mode it resumes in; see [Dormant and archived sessions](#dormant-and-archived-sessions).
+To move an existing session to the other mode, choose **Continue in Terminal** or **Continue in Chat** on its row or tab menu. The session resumes the same conversation in the other mode, and Kepler confirms **Continued in Terminal** or **Continued in Chat**. If the other mode cannot load this conversation, Kepler says so, and the session stays as it was. A stopped session has the same Chat or Terminal menu on its resume bar, which picks the mode it resumes in; see [Dormant and archived sessions](#dormant-and-archived-sessions).
 
 If the session is busy, with a turn running or work still going in the background, Kepler asks first: **Stop this session and continue in Terminal?** (or **in Chat?**). Moving to Terminal also warns you if the session has queued messages, because Kepler discards them. **Stop and switch** stops the session and resumes the conversation in the other mode.
 
@@ -270,26 +270,26 @@ A Terminal session's pane has 3 parts:
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/terminal-session-status-bar-oct-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/terminal-session-status-bar-oct-2026.png" class="help-center-img img-bordered" alt="A Claude Code session running in Terminal mode, with the CLI's own prompt above Kepler's status bar. The bar shows a green status dot, the agent and account, Opus 5.5 at Medium effort in Auto mode, the context ring, the branch, the 5-hour usage meter, and Rich input.">
+    <img src="/wp-content/uploads/terminal-session-status-bar-oct-2026.png" class="help-center-img img-bordered" alt="A Claude Code session running in Terminal mode, with the CLI's own prompt above Kepler's status bar. The bar shows a green status dot, the agent, Opus 5.5 at Medium effort in Auto mode, the context ring, the branch, the 5-hour usage meter, and Rich input.">
   </a>
   <figcaption style="text-align:center; color:#888">A Terminal session, with Kepler's status bar along the bottom.</figcaption>
 </figure>
-<!-- TODO(screenshot): Replace — ade-terminal-session-status-bar-01: a Claude Code Terminal session on v0.25.0 with the status bar showing the status dot, the agent, model, effort and mode, the context ring, the branch, the account badge and plan usage bars, Reading view, Rich input, and Continuous reading (needs a real Claude Code CLI signed in with two accounts). -->
+<!-- TODO(screenshot): Replace — ade-terminal-session-status-bar-01: a Claude Code Terminal session on v0.26.0 with the status bar showing the status dot, the agent, model, effort and mode, the context ring, the branch with its changes chip, the plan usage gauge, Reading mode, Rich input, and Read aloud (needs a real Claude Code CLI signed in). -->
 
 From left to right, the status bar shows the following:
 
 | Part | What it shows |
 |---|---|
 | Status dot | The session's state and, once it is idle, how long since the model last replied |
-| Agent | Tinted with the account's color when it has one. Hover for the agent's card |
+| Agent | Tinted with the account's color when it has one. Click for the agent's card |
 | Model, effort, and mode | What the *running* CLI reports, not what you picked at launch, so a change made inside the CLI shows here |
-| Context ring | The share of the context window in use. Hover for tokens used, available, and total, the estimated cost at API rates, and the prompt cache |
-| Branch | The session's branch, with a folder mark when the CLI works in a subfolder or outside the worktree |
-| Account and plan usage | The account, when the agent has 2 or more, and bars for the **5h** and **7d** windows. Hover or click for the full readout; see [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators) |
+| Context ring | The share of the context window in use, as in the composer. See [Sending a prompt](#sending-a-prompt) |
+| Branch | The session's branch, with a folder mark when the CLI works in a subfolder or outside the worktree. Beside it, a changes chip counts uncommitted files and commits not yet on the merge target |
+| Plan usage | A gauge of your plan's usage, which reads **Out until {time}** once a window is spent. See [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators) |
 | Microphone (**Dictate**) | Shown while Kepler's message composer is hidden, to dictate straight into the CLI's own input. See [Dictation](#dictation) |
-| **Reading view** | Swaps the terminal for a read-only, searchable view of the conversation, opened where you last read. To return to the terminal, click it again, or press **Esc** or **Ctrl/⌘ + Shift + X** |
+| **Reading mode** | Swaps the terminal for a read-only, searchable view of the conversation, opened where you last read. **F9** switches either way, even from inside the terminal, and **Esc** returns to the terminal |
 | **Rich input** | Shows or hides Kepler's message composer. Hide it to type straight into the CLI |
-| **Continuous reading** | Reads the latest reply aloud, then each new one, until you stop. See [Read aloud](/kepler/voice-input#read-aloud) |
+| **Read aloud** | Reads the latest reply aloud, then each new one, until you click it again (**Stop reading**). See [Read aloud](/kepler/voice-input#read-aloud) |
 | **{count} in background** | Shown while background tasks are running. Hover it to list them |
 | **No Kepler tools** | Shown when the agent cannot use Kepler's workspace tools or inbox in a terminal. Its tip points to **Continue in Chat** on the session menu |
 | **Idle detection** | Shown for an agent that does not report its status to Kepler. Kepler judges activity from the terminal going quiet, so a long pause mid-turn can read as idle |
@@ -297,7 +297,7 @@ From left to right, the status bar shows the following:
 
 For an agent that cannot tell Kepler it is waiting on you, check the terminal when it goes quiet; the status dot's tip says so.
 
-Hover any part to see its card, and click to pin the card open. Right-click the bar for the session's tab menu, or right-click the branch for its worktree's menu.
+Hover a part for a short tip. Click the context ring, the plan usage, the agent, or the branch to open its card or menu. Right-click the bar for the session's tab menu, or right-click the branch for its worktree's menu.
 
 Hover an idle session's status to see its **Last reply** and **Last prompt**. When the prompt cache is about to expire or has expired, the card also shows **Prompt cache**. Once the cache expires, an idle session's next prompt can re-read its whole context without telling you.
 
@@ -310,7 +310,9 @@ In a Terminal session, change the model, effort, and mode in the CLI itself. The
 Terminal sessions also differ in these ways:
 
 - **Queued review comments wait in a bar** when the composer is hidden. Click **Add a message** to open the composer with the comments attached, or **Send comments** to send them on their own once the terminal is running.
-- **A pasted image reaches the agent as an image.** When you paste an image into a Claude Code or Codex terminal, the agent reads it as an image, not as a path it has to open.
+- **A pasted image reaches the agent as an image.** When you paste an image into a Claude Code, Codex, OpenCode, Grok Build, Cursor, or GitHub Copilot terminal, the agent reads it as an image, not as a path it has to open.
+- **Terminal links show a card on hover.** A pull request or issue link shows its state, and an image path, an image URL, or an agent's image chip such as `[Image #1]` shows a thumbnail. **Ctrl/⌘ + click** an image chip to open the image.
+- **Prompts that Kepler sends fold to one line** in Claude Code (2.1.332 or newer) and Pi terminals, as they do in Chat: the sender, the kind of prompt, and its first sentence. See [Reading the conversation](#reading-the-conversation).
 - **A terminal session's conversation is recorded**, so quitting Kepler, an idle shutdown, a restart, or a reboot does not lose it. Reopening reattaches to the same conversation with its scrollback intact.
 - **A first message that Kepler cannot safely type at launch** waits in the composer as a ready-to-send draft. Send it once the terminal is ready.
 - **Kepler never types over a line you started.** A message you did not type, such as another agent's message or a queued send, waits until you send or clear what you typed in the terminal. To send it at once, click **Send anyway**, which clears the terminal's input line first.
@@ -328,7 +330,7 @@ To send a prompt, type it in the composer at the bottom of the session.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/sending-a-prompt-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/sending-a-prompt-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The session composer with a pasted image.png attached as a thumbnail chip with its remove button, and a draft holding the file chips cart.js and README.md, each with its file icon, then Does the check also cover these codes? Below the draft sit Attach a file and the crossed-out microphone, then the Agent settings pill (Docs Model, Build, with its chevron), the context usage ring, and Send with its chevron.">
+    <img src="/wp-content/uploads/sending-a-prompt-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A session composer under the branch kepler/gift-card-codes in acme-web, with image.png attached and a draft holding the file chips cart.js and README.md, then Does the check also cover these codes? The footer holds Attach a file, the Docs Model Build pill, the context ring, the plan usage gauge, the crossed-out microphone, and the arrow Send button with its chevron.">
   </a>
   <figcaption style="text-align:center; color:#888">The composer, at the bottom of the session.</figcaption>
 </figure>
@@ -337,16 +339,26 @@ The composer has these controls:
 
 | Control | What it does |
 |---|---|
+| Branch status | The row above a Chat session's message box. See below |
+| Chat or Terminal | The menu at the left of the footer, in a new session or on a resume bar. See [How a session runs](#how-a-session-runs) |
 | **Attach a file** | Attaches a file for the agent to read; you can also drag files onto the composer (*Drop files to attach*). On a remote connection, **Add a file from the remote** picks a file from the remote machine |
-| **Dictate** | The microphone: speak, and Kepler types what you say. See [Dictation](#dictation) |
 | **Agent settings** | Agent, model, permission mode, effort, and options |
-| Context usage | The share of the session's context window in use, drawn as a ring. Hover to see tokens used, available, and total, the estimated cost at API rates, and the prompt cache |
-| Plan usage | Your provider plan's usage windows and when each resets. See [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators) |
-| **Send** | Sends the prompt, and shows a sending state from the moment you click. The chevron holds **Send** and every applicable Action |
+| Context usage | The share of the session's context window in use, drawn as a ring. Click for tokens used, available, and total, the estimated cost at API rates, and the prompt cache |
+| Plan usage | Your provider plan's usage windows and when each resets, or **Out until {time}** once one is spent. See [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators) |
+| **Dictate** | The microphone, beside **Send**: speak, and Kepler types what you say. See [Dictation](#dictation) |
+| **Send** | The arrow button, which sends the prompt and shows a sending state from the moment you click. The chevron holds **Send** and every applicable Action |
 
-**Attaching a file sends a path, not a copy, wherever it can.** If the session's machine can already read the file, including a Windows file in a window connected to a WSL distro on the same computer, Kepler sends its path. Kepler copies any other file into the task when you send, up to 200 MB. A message can carry at most 20 attachments, and Kepler tells you if it left a file out.
+Hover the context ring, the plan usage, or the **Agent settings** pill for a short tip, and click it to open its card or menu. For Claude Code, the context ring has a tick where Claude compacts the conversation on its own, and its card shows **Compacts at {tokens}**.
 
-If an upload fails, or the message is too large for the agent, Kepler does not send the message. Where the window can reach the file's machine, an attached file's card on the task page offers **Open in default app** and one of **Show in Finder** (macOS), **Show in Explorer** (Windows), or **Show in file manager** (Linux).
+**The branch status row shows where the session's work stands.** Above a Chat session's message box, the row names the session's branch and repository. Beside them sit a changes chip with uncommitted files and commits not yet on the merge target, the pull request chip, and what is left to push or pull. A stopped session's resume bar shows the same row. To hide the row, clear **Show branch status above the message box** in **Settings → Chat and terminal → Chat**.
+
+<figure style="text-align:center">
+  <img src="/wp-content/uploads/ade-composer-branch-status-dec-2026.png" class="help-center-img img-bordered" alt="A Chat composer whose branch status row reads kepler/fix-cart-total in acme-web, with 2 changed files, 2 commits, the pull request chip #51 with its status icons, and 1 commit to push. Below it sit the message box, the Docs Model Build pill, and Send.">
+</figure>
+
+**Attaching a file sends a path, not a copy, wherever it can.** If the session's machine can already read the file, including a Windows file in a window connected to a WSL distro on the same computer, Kepler sends its path. Kepler copies any other file into the task when you send, up to 200 MB. A message can carry at most 20 attachments, and Kepler tells you if it left a file out. A folder you paste or drop goes into the prompt as a folder reference.
+
+If an upload fails, a file you attached is no longer on disk, or the message is too large for the agent, Kepler does not send the message and keeps your draft. Where the window can reach the file's machine, an attached file's card on the task page offers **Open in default app** and one of **Show in Finder** (macOS), **Show in Explorer** (Windows), or **Show in file manager** (Linux).
 
 **A long paste becomes an attachment.** If you paste more than 32 KB of text, such as a long log, Kepler attaches it as a text file, such as `pasted-text-800-lines.txt`, and puts the file name in your prompt. To drop the attachment, remove the chip. This works in every composer that takes attachments.
 
@@ -357,7 +369,7 @@ If an upload fails, or the message is too large for the agent, Kepler does not s
   <figcaption style="text-align:center; color:#888">A long paste, attached as a text file.</figcaption>
 </figure>
 
-**A pasted pull request or issue link becomes a chip.** Paste the URL of a pull request or issue from a connected GitHub, GitLab, Bitbucket, or Azure DevOps host, self-hosted included, or of a Jira or Linear issue. In a task's session composer or the **New task** composer, Kepler turns the URL into a chip labeled with its number, such as **#49**, and puts the label in your text in its place. Hover the chip to see the title and the URL. When you send, Kepler attaches the link to the task. A Kepler task, session, or note link you paste shows as a chip with its name.
+**A pasted pull request or issue link becomes a chip.** Paste the URL of a pull request or issue from a connected GitHub, GitLab, Bitbucket, or Azure DevOps host, self-hosted included, or of a Jira or Linear issue. In a task's session composer or the **New task** composer, Kepler turns the URL into a chip labeled with its number, such as **#49**, and puts the label in your text in its place. Hover the chip to see the title and the URL. When you send, Kepler attaches the link to the task. A Kepler task, session, or note link you paste shows as a chip with its name. A commit you ask about or start a task from in the commit graph shows as a commit chip with its short SHA; see [Repos and the Commit Graph](/kepler/kepler-repos).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/pasted-link-chip-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -395,9 +407,7 @@ The composer works with these keys:
 - **Ctrl/⌘ + F** opens **Find in conversation**.
 - To type a prompt, start typing anywhere in the session. The composer takes the keystroke, so you do not have to click into it first.
 
-For agents with long option lists, the **Agent settings** menus have a **Search options…** box.
-
-While a turn is running, the send button adds a stop segment: *Interrupt current work. Queued messages will be sent next.* **Send** stays available the whole time, because a message sent to a busy session steers it.
+While a turn is running, the send button shows a stop segment: *Interrupt current work. Queued messages will be sent next.* While the message box is empty, the button shows only **Stop**. Once you type, **Send** is back, because a message sent to a busy session steers it.
 
 ### Slash commands and skills, per repository
 
@@ -444,13 +454,14 @@ Kepler sends waiting prompts as **one merged follow-up prompt**, so 2 quick corr
 |---|---|
 | **{count} queued** | How many prompts are waiting. It adds **Sending queue…** while the queue goes out and **Stopping…** while a stop is pending |
 | A queued row | The prompt's text and its attachments, or a paperclip and filename when it is attachments only, with when the agent reads it |
-| *Sending at {time}, when the quota resets.* | The account hit a usage limit, so the queue waits for the reset instead of sending into the limit. See [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators) |
+| *Held until the usage limit resets at {time}.* | The queue waits for the usage limit to reset instead of sending into it, or retries one message later for an agent with no known reset time. See [When you hit a usage limit](/kepler/kepler-agent-accounts#when-you-hit-a-usage-limit) |
 | **Send now** | Sends a queue held for a usage limit right away |
 | **×** on a row | Removes that one prompt |
 | **Clear queue** | Removes all of them |
 | **Send queue** | Sends a queue left waiting on a session that is no longer working |
 | **Not sent — too large ({size} of {limit})** | The queued messages are too large for the agent |
 | **Not sent — the agent was unavailable** | The agent could not take the queued messages |
+| **Not sent — interrupted** | **Prepare for a break** interrupted the session, so Kepler held the queue. Messages you queue after it wait as **After unsent messages** |
 | **Back to composer** | Puts messages that were not sent back in the composer, so you can edit and resend them |
 | **Interrupt & send** | Stops the current turn and delivers the queue immediately, in one step. **Ctrl/⌘ + Shift + Enter** does the same from the keyboard |
 
@@ -474,6 +485,15 @@ If a send fails, Kepler puts the text back in the composer so you can try again.
 
 In **Terminal** mode, Kepler recognizes an interrupt whether it arrives as **Escape** or as `Ctrl+C`, and the session shows as stopped once the CLI has stopped.
 
+To stop every session at once, use one of these commands on the **Window** menu or in the command palette:
+
+- **Stop All Agents…** asks first, then interrupts every working session.
+- **Prepare for a Break…** lists every live session with an **Interrupt** box and a **Compact** box. Working sessions are ticked to interrupt, and large idle sessions with a warm prompt cache are ticked to compact. Click the start button, such as **Interrupt 3**, and the dialog shows each session's progress, with **Retry** for one that failed.
+
+<figure style="text-align:center">
+  <img src="/wp-content/uploads/ade-prepare-break-dec-2026.png" class="help-center-img img-bordered" alt="The Prepare for a break dialog listing 3 working OpenCode sessions with their context size and prompt cache, each ticked to Interrupt, and Show 1 other session below them. The footer reads Interrupt 3 · Compact 0, with Cancel and Interrupt 3.">
+</figure>
+
 ***
 
 ## Reading the conversation
@@ -483,20 +503,21 @@ A session's conversation shows your prompts, the agent's replies, and the agent'
 - Your messages appear as chat bubbles. Right-click one to **Copy message**, **Quote**, **Ask**, or **New session from here**.
 - Agent replies render as Markdown and stream as one continuous message, even when a tool runs mid-reply. Right-click a reply to act on its whole turn. While the menu is open, a band outlines the turn, and **Copy message** copies all of the main agent's text in that turn. Every message menu starts with the message's exact time.
 - Each prompt, and the reply that closes each turn, has a copy button beneath it.
-- A reply has a **Read aloud** button beneath it, which pauses and resumes the reading, with **Stop reading** beside it. To read on through the replies that follow, right-click a message in the chat or in a terminal and choose **Read aloud from here**. To keep reading each new reply as it arrives, click **Continuous reading** in the composer's footer. See [Read aloud](/kepler/voice-input#read-aloud).
+- A reply has a **Read aloud** button beneath it, which pauses and resumes the reading, with **Stop reading** beside it. To read on through the replies that follow, right-click a message in the chat or in a terminal and choose **Read aloud from here**. To keep reading each new reply as it arrives, click **Read aloud** (the headphones) in the composer's footer, and click it again to stop. See [Read aloud](/kepler/voice-input#read-aloud).
 - When the agent replies to one of your review comments, the reply shows as a card with your comment beneath **Replied on** and the file and line. Click **Open in Changes** to go to the comment.
 - Your latest prompt and the latest reply show how long ago they were sent. Every earlier finished reply shows the time it was sent. A divider marks a long gap between messages.
 - An agent's thinking shows as a collapsed **Thinking** block, for agents that send it.
 - A file path an agent writes (a link, an inline-code path, or the file in a read or edit tool call) becomes a link once Kepler confirms the file exists. Click it, or **Ctrl/⌘ + click** it, to open the file in Kepler at the named line. A file inside a worktree opens in the Changes overlay's file view. **Ctrl/⌘ + Shift + click** opens the file in your default editor at that line.
 - A Kepler task, session, or note link in the conversation shows as a chip with its name, and opens inside Kepler when you click or middle-click it. Hover it to see where it goes. Right-click it for **Open in Kepler** and **Copy link**.
-- A pull request or issue link shows as a chip with its state and number. Hover it for a card with the title. In a task's conversation, `#N` links to the task's pull request or issue with that number.
+- A commit link shows as a chip with the commit's short SHA. Click it to open the commit in its repository's graph.
+- A pull request or issue link shows as a chip with its state and number. Hover it for a card with the title. Right-click a pull request chip for the actions its host allows, such as merging or closing it; see [Pull Request Integrations](/kepler/pull-request-integrations). In a task's conversation, `#N` links to the task's pull request or issue with that number.
 - Images in replies and tool output open in a lightbox. You can save the image from the thumbnail or the lightbox with **Save as…**.
 - Tool calls collapse into groups: **{count} tool uses**, with **{count} done**, **{count} running**, and **{count} failed** tallies. Expand a group to read any call's output. A failed call shows the first line of its error beside its name.
 - A plan renders as **Plan {completed}/{total}**. A plan cut short by a stop is marked **Interrupted**.
 - A context compaction shows as its own row: **Compacting the conversation…**, then **Conversation compacted**, **Unable to compact the conversation** with the error, or **Compaction stopped**. When the agent kept a summary of the conversation so far, the row expands to show it, and **Find in conversation** searches it.
 - Each subagent has its own card, collapsed by default. Expanded, it shows the subagent's **Prompt** and **Result**, with **Open transcript** to read its tool calls and narration. The card's header row shows the subagent type, the description it was given, how many steps it has run, the step a running subagent is on, and a status of **Running**, **Stopped**, **Completed**, or **Failed**. A failed GitHub Copilot subagent's card also says why it failed. You can follow progress without expanding the card. Claude Code, GitHub Copilot, Cursor, and OpenCode Chat sessions all produce these cards.
 - A session that another session started says how it started, such as **Delegate of**, **Reviewing for**, or **Started by**, then names the starting session. If that session is in another task, the line names the task. Click it to open that session.
-- A prompt that another session, an automation, or Kepler itself sent folds into one line: the sender, the kind of prompt, such as **Delegated work**, and its first sentence. Click the line to read the whole prompt. A prompt Kepler sends on its own reads **From: Kepler** with the reason, such as **Continuing after a usage limit**.
+- A prompt that another session, an automation, or Kepler itself sent folds into one line: the sender, the kind of prompt, such as **Delegated work**, and its first sentence. Click the line to read the whole prompt. Claude Code and Pi terminals fold these prompts the same way. A prompt Kepler sends on its own reads **From: Kepler** with the reason, such as **Continuing after a usage limit**.
 - A turn that ended for a notable reason has a pill: **Reached token limit**, **Reached request limit**, **Refused to continue**, or **Cancelled**. A turn that ended normally shows no pill.
 
 <figure style="text-align:center">
@@ -617,7 +638,7 @@ Anyone with edit access to a published artifact can comment on it. By default, a
 
 ### Scrolling and where you left off
 
-To change how the transcript scrolls and how wide it grows, open **Settings → Chat and terminal → Chat**:
+To change how the transcript scrolls, how wide it and the message box grow, and whether the branch status row shows, open **Settings → Chat and terminal → Chat**:
 
 | Setting | What it does |
 |---|---|
@@ -625,16 +646,18 @@ To change how the transcript scrolls and how wide it grows, open **Settings → 
 | **Scrolling** → **While an agent replies**: **Follow new output** | Follows the newest output until you scroll up. The default |
 | **Scrolling** → **While an agent replies**: **Stay on my message** | Keeps your message in view |
 | **Return to where I left off when I reopen a session** | On by default |
+| **Widen the message box with the conversation** | Lets the message box grow as wide as the conversation. Off by default |
+| **Show branch status above the message box** | Shows the branch status row. On by default; see [Sending a prompt](#sending-a-prompt) |
 
 ***
 
 ## Dictation
 
-Every session's composer has a microphone, **Dictate**. Click it, then speak, and the transcript appears in the prompt. Transcription runs on your device. Dictation works once you download a model in **Settings → Voice**.
+Every session's composer has a microphone, **Dictate**, beside **Send**. Click it, then speak, and the transcript appears in the prompt. Transcription runs on your device. Dictation works once you download a model in **Settings → Voice**.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/start-voice-input-aug-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/start-voice-input-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The New task composer: Add issue, Add PR and Add context above the empty prompt, then the attach button, the microphone button with its Dictate tooltip and the shortcut Ctrl Shift Space below it, and the Chat / Terminal switch; on the right, the agent pill with a warning sign and Start.">
+    <img src="/wp-content/uploads/start-voice-input-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The New task composer with Add issue, Add PR, Add context, and Add to group above the empty prompt. In the footer, the microphone beside the arrow Start button shows its Dictate tooltip with the shortcut Ctrl Shift Space.">
   </a>
   <figcaption style="text-align:center; color:#888">The composer's microphone, with its Dictate tooltip.</figcaption>
 </figure>
@@ -662,7 +685,8 @@ Each session has a status, shown as a colored dot on its tab and rows.
 | **Background task running** | The turn ended, but work the agent left running on its own, such as a backgrounded shell or a monitor, is still going. Shown as idle, and it does not keep the machine awake |
 | **Asleep** or **Asleep, unread reply** | An idle Chat or Terminal session that Kepler put to sleep until your next message. See [Dormant and archived sessions](#dormant-and-archived-sessions) |
 | **Reconnecting** | Kepler is reattaching to a session that kept running while Kepler restarted |
-| **Error** | The turn or the process failed. A live session whose last turn failed on a rate limit, an exhausted quota, or an overloaded provider reads **Error** too, and says when Kepler will retry it; see [When a session drops](#when-a-session-drops) |
+| **Waits until {time}** | Kepler continues the session when the usage limit resets, or reads **Waits for the limit reset** when the time is not known. See [When you hit a usage limit](/kepler/kepler-agent-accounts#when-you-hit-a-usage-limit) |
+| **Error** | The turn or the process failed. A live session whose last turn failed on a rate limit, an overloaded provider, or a server error reads **Error** too, and says when Kepler will retry it; see [When a session drops](#when-a-session-drops) |
 | **Ended** | The agent process is not running. Kepler keeps the conversation, and a dormant session shows its last state as *{state} (ended)* until your next message starts it again |
 
 When Kepler shows one status for several sessions, such as on a task row, the most urgent wins: **Waiting**, then **Error**, then **Unread**, then **Running**.
@@ -670,6 +694,8 @@ When Kepler shows one status for several sessions, such as on a task row, the mo
 Rows in [the main list](/kepler/kepler-interface) show the most urgent session's state.
 
 Task and session rows add a line that says what a session needs from you, most pressing first, such as **Approval needed for {tool}**, **Asking: {question}**, **Plan ready for review: {plan}**, or **New reply**. When several requests are waiting, the line shows the oldest first.
+
+A session whose task stopped to report on its budget, or that Kepler paused to save a usage limit for higher-priority tasks, shows a notice above its composer, and new messages wait. The notice offers the way to continue, such as **Choose how to continue** or **Resume now**. See [Task Budgets](/kepler/kepler-task-budgets) and [When you hit a usage limit](/kepler/kepler-agent-accounts#when-you-hit-a-usage-limit).
 
 ***
 
@@ -696,9 +722,12 @@ You can do the following with tabs:
 | **Restore** | Brings an archived session back into the strip |
 | **Shut down agent** | Ends the process without archiving the session |
 | **Restart agent** | Shuts it down, then reconnects |
+| **Move to task…** | Moves the session to another active task, or to a **New task…**. See below |
 | Drag a tab | On the Dashboard, reorders session and terminal tabs |
 
 **In the Sessions column, closing a tab archives the session.** Kepler stops the agent process, saves the conversation, and removes the tab from the strip. Nothing is deleted. If **Show tabs on the task page** is on, a tab's **×** is **Close tab** instead. It only hides the tab, and the session keeps running. See [Task View](/kepler/task-view#tabs-and-groups).
+
+**Move a session to another task** with **Move to task…** on its row or tab menu. The session keeps its conversation, and its terminals move with it. Its worktree moves too, unless other sessions or terminals still use it. An Ask Kepler chat, a session that works in its task folder, and an archived session cannot move. If the agent must restart to pick up the new task, Kepler asks **Restart {agent} to finish the move?**, and **Later** leaves a banner on the session to restart it from.
 
 ### Shutting down and restarting an agent
 
@@ -722,11 +751,11 @@ A restart shows its progress instead of a blank session. A session you shut down
 
 A **dormant** session (one restored from disk, or stopped before it ever ran) shows its transcript. It does not start an agent until you send the first message, so restoring many old sessions costs nothing.
 
-**A stopped session's composer becomes a resume bar.** Its status line says what happened, such as **Stopped just now**. In Chat and Terminal alike, type a reply and send it, or click **Resume**. The bar also has the Chat / Terminal switch and **Agent settings**, so you can pick how the session resumes. Opening a session never resumes it on its own.
+**A stopped session's composer becomes a resume bar.** Its status line says what happened, such as **Stopped just now**, beside the session's branch status. In Chat and Terminal alike, type a reply and send it, or click **Resume**. The bar also has the Chat or Terminal menu and **Agent settings**, so you can pick how the session resumes. Opening a session never resumes it on its own.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/session-resume-bar-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/session-resume-bar-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="A stopped session on a task page: the agent's last reply above, and in place of the composer the resume bar reading Stopped just now with the branch kepler/fix-cart-total in acme-web, the Reply to resume this conversation box, the Chat / Terminal switch with Chat selected, the Docs Model Build agent settings pill and Resume.">
+    <img src="/wp-content/uploads/session-resume-bar-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="A stopped session with the agent's last reply above the resume bar, which reads Stopped just now beside the branch kepler/fix-cart-total in acme-web and 2 changed files. Below are the Reply to resume this conversation box, the Chat menu, the Docs Model Build pill, and Resume.">
   </a>
   <figcaption style="text-align:center; color:#888">A stopped session's resume bar.</figcaption>
 </figure>
@@ -759,7 +788,7 @@ An agent that cannot use Kepler's workspace tools gets a copy instead. Kepler at
 | **Updating Kepler** | Warns only about agents the update would interrupt. Shell tabs keep running and come back after the restart | Warns how many agent sessions the restart will stop |
 | **Quit & End Sessions** | In the app and tray menus, including when only shell tabs are open. Ends the sessions as Kepler quits, asking first only if one is mid-turn or still has live work (**End Sessions and Quit**); you can continue each session again from its task | Not applicable |
 
-With more than one [profile](/kepler/kepler-profiles) running, the tray's **Quit** reads **Quit All**. Quitting the default profile asks once, **Quit all profiles?**, then quits every profile. An update closes and reopens every running profile.
+With more than one [profile](/kepler/kepler-profiles) running, the tray's **Quit** reads **Quit All**. **Quit** in any profile's window asks once, **Quit all profiles?**, then quits every profile, and **Quit & End Sessions** ends the sessions in all of them. An update closes and reopens every running profile.
 
 While Kepler reattaches, an overlay covers the session, and the session offers no actions until it is back. If the reattach fails, click **Resume** to pick up from the saved conversation. If a session's background process stops, the session also keeps its conversation instead of starting a new one.
 
@@ -795,6 +824,7 @@ An **Agent error** banner names the cause, such as *{name} binary is missing or 
 - **{agent} can't use the selected model**: the provider the agent sends requests to does not serve that model. The banner names the provider. Pick another model, or enable the model with that provider.
 - **{agent} was unable to complete this turn**: the model reported a capacity problem, not a usage limit. Reconnect, then retry in a moment or switch models.
 - **{agent}'s provider declined this request**: the provider refused the turn under its usage policy, so sending it again does not help. Rephrase the request to continue.
+- **Your environment sets {names}, which overrides this account's sign-in and is what ran out of credit**: an `ANTHROPIC_API_KEY` or `ANTHROPIC_AUTH_TOKEN` in your environment took the place of the Claude Code account's sign-in. Remove it from your environment and restart Kepler.
 
 A Chat turn that fails on the provider's side says which kind of failure it hit and what to do:
 

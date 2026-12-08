@@ -11,7 +11,7 @@ git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, b
 integrations: []
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [settings, repositories, worktrees, branches, branch-prefix, folder-locations, variables, per-repository-commands, projects, aliases]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "amber"
     card_description: "Clone locations, per-repository commands, worktree cleanup and projects"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use **Settings → Repositories** to set where Kepler clones repositories and creates worktrees, and how it names branches. Here you also add, trust, and edit the repositories and folders Kepler tracks, clean up worktrees and branches, and group repositories into projects.
 
@@ -325,9 +325,9 @@ Use **Projects** to group repositories that belong together under one name, such
 | Control | What it does |
 |---|---|
 | A row | Opens the project's page |
-| **New project** | Opens a page where you name a project and pick its repositories. **Add from folder** adds a repository without leaving the page |
+| **New project** | Opens a page where you name a project, pick its repositories, and choose a **Color** or **None**. **Add from folder** adds a repository without leaving the page |
 
-To create the project, give it a name and click **Create**. After that, its page has no **Save** button: its name and each repository you tick or untick save as you change them. A folder's page saves its name and description the same way.
+A long list of repositories gets a **Filter repos** field. To create the project, give it a name and click **Create**. After that, its page has no **Save** button: its name and each repository you tick or untick save as you change them. A folder's page saves its name and description the same way.
 
 To delete a project, click **Delete project** on its page. Its repositories stay in your repository list.
 

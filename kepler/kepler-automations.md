@@ -11,7 +11,7 @@ git_hosts: [github]
 integrations: [github, jira]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [automations, schedule, actions, agents, github, jira, issues, pull-requests, tasks]
 taxonomy:
@@ -26,17 +26,17 @@ custom_fields:
     card_color: "blue"
     card_description: "Run an Action or a prompt on a schedule, or when GitHub or Jira activity matches a query"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 An **automation** runs an [Action](/kepler/actions) or a prompt of your own without you starting it. It runs on a schedule, such as every weekday morning, or when new activity on a GitHub or Jira issue or pull request matches a query. Each run starts a task with its own worktree, so you review the agent's work the way you review any task.
 
-Automations are marked **Experimental**. To use them, you need to be signed in to your GitKraken account, and Kepler has to be open on one of your installs when a run is due. To tell us what works for you, click **Give feedback** beside the page title.
+Automations are marked **Experimental**. To use them, you need to be signed in to your GitKraken account, and Kepler has to be open on one of your installs when a run is due. To tell us what works for you, click **Give feedback** at the right end of the page's header.
 
 ***
 
 ## Open Automations
 
-To open your automations, click the **Automations** tab at the end of the Dashboard's tab row. The tab shows how many runs need you.
+To open your automations, click the **Automations** tab near the right end of the Dashboard's tab row, before **Insights**. The tab shows how many runs need you.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/automations-dashboard-button-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">

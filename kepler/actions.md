@@ -1,6 +1,6 @@
 ---
 title: Actions
-description: Actions are editable named prompts you fire at a task, issue, or pull request. Learn the 4 built-in Actions, how to change them, how to write your own, and how to have a different agent review the code than the one that wrote it.
+description: Kepler Actions are named prompts you run on a task, issue, or pull request; edit the 4 built-in ones, write your own, and pick the agent each one uses.
 product: Kepler
 feature: Actions
 content_type: how-to
@@ -11,7 +11,7 @@ git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, a
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [actions, prompts, agents, tasks, issues, pull-requests, settings, customization]
 taxonomy:
@@ -30,7 +30,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Editable named prompts you fire at a task, issue or pull request"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 An **Action** is a named prompt that you run on a task, issue, or pull request to start agent work.
 
@@ -275,7 +275,7 @@ The summary is the agent's own account. Check it against the diff in [Review Wha
 
 This Action has the agent open the pull request, on any Git host: it pushes the branch, writes the title and description, and notes that an agent helped write the change. Fire it after you've reviewed and committed the work.
 
-For a GitHub.com repository, you can also open the pull request yourself with **Create pull request** above the **Todo** list, once the branch is pushed. See [Create and manage GitHub pull requests](/kepler/pull-request-integrations#create-and-manage-github-pull-requests).
+You can also open the pull request yourself: once the branch is pushed, click **Create** on the **Pull request** step of a Dashboard task panel's [ship line](/kepler/review-changes#the-ship-line), and Kepler opens your host's new pull request page. See [Create and manage pull requests](/kepler/pull-request-integrations#create-and-manage-pull-requests).
 
 To create the Action, click **New Action** in **Settings → Actions** and fill in the following fields:
 

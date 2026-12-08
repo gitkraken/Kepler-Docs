@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex, copilot, cursor, auggie, opencode]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [permissions, approvals, questions, plan-review, agent-reports, notifications, hooks]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "blue"
     card_description: "Answer permission requests, questions, plan reviews and approvals, and get notified"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 When an agent needs a decision it cannot make on its own, Kepler pauses and asks you in one of these ways:
 
@@ -85,7 +85,7 @@ Above the buttons, Kepler shows the rule each button would write. A rule with no
 
 Kepler never approves a hook request for you, with one exception: a Claude Code Terminal session can read a file attached or linked to its task without asking. If Kepler stops holding a request before you answer, because the turn ended or the conversation moved elsewhere, the CLI asks in its own dialog. Quitting or restarting Kepler does the same, except for Claude Code: a Claude Code request waits, and shows in Kepler again when Kepler is back. You can also answer a Claude Code request in its terminal, and the card in Kepler closes.
 
-A Codex question asked through its hooks shows in Kepler as a question you can answer, with its options and their descriptions. Cursor has no permission or notification hook, so a Cursor Terminal or outside session cannot tell Kepler that it is waiting on you. The session reads **Running** until it stops, and you answer in the terminal.
+A Codex question asked through its hooks shows in Kepler as a question you can answer, with its options and their descriptions. In a Claude Code Terminal session, a question shows as a card over the terminal with **Chat about this** and **Cancel**. Click **Hide question** to fold it into a **Question waiting** bar, and **Show question** to bring it back. Cursor has no permission or notification hook, so a Cursor Terminal or outside session cannot tell Kepler that it is waiting on you. The session reads **Running** until it stops, and you answer in the terminal.
 
 ## Multiple-choice and multi-select questions
 
@@ -106,10 +106,11 @@ Agents can ask you structured questions instead of guessing. The form renders in
 Both kinds work the same way otherwise:
 
 - Options show a label and, when the agent supplied one, a description.
-- Press **1** to **9** to pick an option by the number shown on it.
+- A new question takes focus, so you can press **1** to **9** to pick an option by the number shown on it. Double-click an option to pick it and move on.
 - **Other...** opens a free-text field (*Type your answer...*). For a single-choice question, your text is the whole answer. On a multi-select, it joins the ticked options. For Codex, this field replaces Codex's own **None of the above** option.
 - Several questions arrive as steps, with a **{current}/{total}** counter and a tab strip. You can submit only once every question has an answer. Until then, you see **{count} questions still unanswered**. A question marked **Optional** can stay unanswered.
-- **Chat about this** declines the form so you can answer in your own words in the chat. It does not cancel the session.
+- **Chat about this** declines the form so you can answer in your own words in the chat.
+- **Cancel** declines the form and ends the agent's turn. **Escape** does the same.
 - If the agent set a deadline, the form counts down (**{count} seconds remaining**). A form that was never answered is recorded as **Left unanswered** instead of staying on screen as if you had submitted it.
 
 A restored session shows the question and the answers you gave as a read-only record.
@@ -149,7 +150,8 @@ Some actions that an agent asks Kepler itself to do, through Kepler's workspace 
 - Archiving or restoring another task's resources, or archiving a task.
 - Adopting another task into a session's work, or dropping it.
 - Deleting a worktree.
-- Deleting a GitHub issue. Agents can create, edit, close, and reopen GitHub issues as one of your GitHub accounts without asking.
+- Merging a pull request, deleting a pull request or an issue, or declining a Bitbucket pull request. Agents can create, edit, close, and reopen pull requests and issues on your connected hosts and trackers as one of your accounts without asking.
+- Changing a task's budget or priority.
 - Changing a repository's sync settings, or adding, replacing, or deleting one of its Run commands.
 - Starting a Run command in a new terminal, when the repository is not trusted or the command is set to ask first, or stopping a terminal you opened.
 - Changing the prompt of one of your custom Actions.
@@ -178,7 +180,8 @@ These requests offer neither answer, and each one asks on its own:
 
 - A setting change, including an Action's prompt.
 - Adopting a task.
-- Deleting a GitHub issue.
+- Deleting a pull request or an issue, declining a Bitbucket pull request, or changing a GitHub issue's parent or sub-issues.
+- Changing a task's budget or priority.
 - Adding, replacing, or starting a Run command.
 - Starting a session in a more permissive mode.
 
@@ -216,7 +219,7 @@ When a session has unread reports, the band above its composer says how many, su
 
 To stop agents from waking each other without end, Kepler pauses wakes after 20 turns in a row that agents started without a prompt from you. The band then reads **Reports from other agents are paused**, and the session's tab and its row in the context panel show a reports badge with the count. To let reports wake the session again, click **Resume reports** or send your next prompt.
 
-In Terminal mode, Kepler wakes an idle Claude Code, Codex, GitHub Copilot, OpenCode, Pi, or Auggie session that has Kepler's tools. For Codex, GitHub Copilot, and Auggie, and for the others when their own wake does not answer, it types a one-line note into the agent's input and sends it, only once the input is empty. To turn this off, clear **Settings → Agents → Idle agents → Wake idle terminal agents to read new reports**. See [Kepler's tools in Terminal mode](/kepler/agent-integrations#supported-agents).
+In Terminal mode, Kepler wakes an idle Claude Code, Codex, GitHub Copilot, OpenCode, Pi, or Auggie session that has Kepler's tools. For Codex, GitHub Copilot, and Auggie, and for the others when their own wake does not answer, it types a one-line note into the agent's input and sends it, only once the input is empty. To turn this off, clear **Settings → Agents → Idle agents → Type a note to wake idle terminal agents for new reports**. See [Kepler's tools in Terminal mode](/kepler/agent-integrations#supported-agents).
 
 ### Offers to show you something
 
@@ -226,7 +229,7 @@ A task's agent can offer to show you a task, session, note, or setting. The offe
 
 ## Notifications
 
-Kepler notifies you when a session replies, needs you, fails, or reaches a usage limit. Each notification has one of these statuses:
+Kepler notifies you when a session replies, needs you, fails, or reaches a usage limit, and when a task's budget, a pause, or fast spending needs your attention. Each notification has one of these statuses:
 
 | Status | When |
 |---|---|
@@ -257,13 +260,13 @@ By default, Kepler sends no notification for the task open in the window you are
 
 While you are working in any Kepler window on a computer, that computer posts no desktop notifications. The window you are in shows them in Kepler instead, and several windows on one computer post a single alert.
 
-To choose which events notify you, and whether each one appears as a **Desktop** notification, **In Kepler**, or both, open **Settings → Notifications**. The same page has **Play a sound with desktop notifications**. The **Usage limits** row covers usage-limit notifications.
+To choose which events notify you, and whether each one appears as a **Desktop** notification, **In Kepler**, or both, open **Settings → Notifications**. The same page has **Play a sound with desktop notifications**. The **Usage limits** row covers usage-limit notifications. Three rows cover tasks: **Budgets** (a task has nearly spent its budget, or stopped to report), **Paused tasks** (Kepler paused a low-priority task until a usage limit resets), and **Spending fast**. Until you set them, these 3 rows follow **Approval requests**. See [Task Budgets](/kepler/kepler-task-budgets).
 
 In the desktop app, every event except **Replies** and **Offers** notifies on the desktop until you change it. In a browser, desktop notifications start off. After your first session starts, the desktop app sends a one-time **Notifications are on** notification. Click it to open **Settings → Notifications**. See [Settings](/kepler/settings-app#notifications).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/ade-settings-notifications-01-01-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v5@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: Replies, Questions, Permission requests, Approval requests, Errors, Usage limits and Offers against Desktop and In Kepler, with every box ticked except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are ticked, and Notify even for the task you're looking at is not.">
+    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v5@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications at the desktop app's defaults, with Desktop and In Kepler boxes for Replies, Questions, Permission requests, Approval requests, Budgets, Paused tasks, Spending fast, Errors, Usage limits, and Offers. Every box is ticked except both Replies boxes and Offers' Desktop box, and below the grid Notify even for the task you're looking at is cleared.">
   </a>
   <figcaption style="text-align:center; color:#888">What to notify you about, in Settings → Notifications, at the desktop app's defaults.</figcaption>
 </figure>

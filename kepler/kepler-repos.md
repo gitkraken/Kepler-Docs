@@ -1,0 +1,125 @@
+---
+title: "Repos and the Commit Graph in Kepler"
+description: "Browse your repositories in Kepler's Repos view, read each one's commit graph, act on commits and branches, and chat about a repository."
+post_date: "2026-12-08 12:00:00"
+post_excerpt: "Browse your repositories in Kepler's Repos view, read each one's commit graph, act on commits and branches, and chat about a repository."
+product: Kepler
+feature: Repos
+content_type: how-to
+audience: developer
+plan_required: all
+os_support: [Windows, macOS, Linux]
+git_hosts: [generic]
+integrations: []
+hosted_variant: both
+status: preview
+last_verified: 2026-12
+llms_include: true
+tags: [repos, commit-graph, branches, commits, compare, squash, ask-kepler]
+taxonomy:
+  category: kepler
+custom_fields:
+    nav_category: "kepler-working-in-kepler"
+    nav_label: "Repos and the Commit Graph"
+    nav_order: 65
+    nav_parent: "kepler-working-in-kepler"
+    page_type: "content"
+    card_icon: "git-branch"
+    card_color: "blue"
+    card_description: "Browse your repositories, read the commit graph and act on commits and branches"
+    rank_math_description: "Browse your repositories in Kepler's Repos view, read each one's commit graph, act on commits and branches, and chat about a repository."
+---
+<kbd>Last updated: December 2026</kbd>
+
+Kepler by GitKraken lists your repositories in the **Repos** view on the Dashboard, and opens each one's commit graph with the tasks and agents working on its branches marked. From the graph you can ask about a commit, start a task from it, compare commits, and switch, rebase, or squash branches.
+
+> **Note:** The Repos view is marked **Experimental** and is available in the desktop app only, not on a phone. To tell us what works for you, click **Give feedback** at the right end of the view's header.
+
+***
+
+## The Repos view
+
+Every desktop profile has a **Repos** view in the Dashboard's tab row. To add another one, click **New view** and choose **Repos**.
+
+The view lists your repositories on the left, with how many active tasks and worktrees each one has. Select a repository to open its commit graph as a panel beside the list.
+
+<figure style="text-align:center">
+  <img src="/wp-content/uploads/ade-repos-view-dec-2026.png" class="help-center-img img-bordered" alt="The Repos view with acme-web selected in the repository list, and its panel open on the commit graph scoped to Active work, where the kepler/fix-cart-total branch carries the Fix the cart total task chip. The Details pane beside the graph shows the selected commit, Format prices with two decimals, and its changed file.">
+</figure>
+
+To narrow the list, filter it by **Starred**, **Task**, **Active session**, **Waiting for you**, or **Worktree**, or type a filter such as `has:task` or `is:starred` in the search box. The list groups by **Inbox**, **Project**, or **None**, like the other Dashboard views (see [Arranging Your Work](/kepler/arranging-your-work#group)). **Refresh** fetches every listed repository.
+
+Right-click a repository for **Open beside**, **Open in new Repos view**, **Start a task…**, **Ask about this repository**, **Open in terminal**, **Repository settings**, and **Star**.
+
+### The repository panel's header
+
+A repository panel's header holds the branch switcher, the repository's **Run** commands and a terminal, the sync control (see [Publishing and syncing the branch](/kepler/review-changes#publishing-and-syncing-the-branch)), and a button that shows or hides the details pane.
+
+To switch the main checkout to another branch, click the branch name in the header and pick a local or remote branch. A branch checked out in another worktree is unavailable. Kepler refuses the switch, and says why, while an agent or a repository chat is working in the main checkout, or when the switch would overwrite your local changes. In the graph, a branch's right-click menu offers the same switch as **Switch to *branch***.
+
+***
+
+## The commit graph
+
+The commit graph shows a repository's commits with their branches and tags. A branch that a task works on carries the task's chip, and a commit an agent made shows the agent's icon before the author. Each worktree has a row for its working changes at its tip.
+
+The graph opens in 2 places:
+
+- **In the Repos view**, as a repository panel.
+- **From a task.** On the task page, open a worktree row's menu and choose **Open commit graph**. The graph opens in a ***branch* · graph** tab, scoped to that branch. On the Dashboard, a worktree's menu offers **Open commit graph beside**, which opens the graph as a panel beside the task.
+
+### Choose what the graph shows
+
+The scope button above the graph sets which branches it shows:
+
+| Scope | Shows |
+|---|---|
+| **Active work** | The default: branches with a running agent or work that is not merged yet |
+| **Current branch** (Repos view) or **This branch** (a task's graph tab) | The checked-out branch with its upstream and merge target, or the task branch's commits since its base |
+| **All branches** | Every branch in the repository |
+
+To see a single branch or task, choose **Show only a branch** or **Show only a task** from the scope button, and **Stop showing only *name*** to go back. Branches and tags you hide with **Hide from graph** are counted as ***n* hidden** above the graph; click the count to show them again. To jump to a branch or tag, use **Find a branch or tag**.
+
+The graph's view options set its columns (**Choose visible columns**), whether the bar above the graph shows **Tasks** or **Worktrees** (**Bar shows**), and where the details pane sits (**Panel position**: **Automatic**, **Beside**, or **Below**).
+
+***
+
+## Act on commits and branches
+
+Right-click a commit, a branch, or a working-changes row for what you can do with it.
+
+<figure style="text-align:center">
+  <img src="/wp-content/uploads/ade-repos-commit-menu-dec-2026.png" class="help-center-img img-bordered" alt="A commit's right-click menu in the commit graph, with Open changes, Start a task for this commit, Ask about this commit, Copy SHA and Copy message.">
+</figure>
+
+| Right-click | What you can do |
+|---|---|
+| **A commit** | **Ask about this commit** in Ask Kepler, **Start a task for this commit**, **Open changes**, **Copy SHA**, and **Copy message**. With a task's agent working in that checkout, also **Ask *task* about this commit** |
+| **A branch** | Open its task or session, **Ask about *branch***, **Start a task from *branch*…**, pull, push, or fetch, **Compare with *target***, **Rebase onto *target*…**, **Squash commits into one…**, open or **Create pull request…**, **Show only *branch***, **Hide from graph**, **Switch to *branch***, and **Remove worktree and branch…** |
+| **Working changes** | Ask an agent about the changes, or have it review them, compose commits, or resolve conflicts. You can also start a task for them |
+
+When you ask about a commit or start a task from it, the commit goes into the prompt as a chip with its short SHA and its branch or subject. Click the chip in the composer or the conversation to open that commit in its repository's graph.
+
+### Squash a branch
+
+**Squash commits into one…** on a branch turns every commit since its merge target into a single commit. The dialog lists the commits and lets you edit the commit message; uncommitted changes stay as they are. Kepler refuses the squash, and says why, when it is unsafe, for example with staged changes or a rebase in progress. When an agent is working in that checkout, the menu offers **Ask agent to squash commits** instead.
+
+***
+
+## Commit details and compare
+
+Select a commit, and the details pane beside or below the graph shows its **Commit details**: the author and dates, the message, the agent that made it, and the **Files changed**. Click a file, or **Open changes**, to read the diff inside the graph. **Back to graph** returns to the graph, and **Open in changes overlay** opens the full [Changes overlay](/kepler/review-changes#the-changes-overlay).
+
+To compare commits, select 2 or more (**Ctrl/⌘ + click**, or **Shift + click** for a run of commits), or right-click and choose **Compare selected commits**. The pane shows the **Changes in *newer* since *older***, with **Swap direction** and **Close compare**.
+
+Select a working-changes row to stage and commit that checkout's changes, or to hand them to an agent, from the same pane.
+
+***
+
+## Chat about a repository
+
+Each repository panel has a **Chat** tab beside **Details**: an Ask Kepler chat about that repository. It starts with suggestions such as **What changed on *branch* this week?** and **What is safe to clean up?**.
+
+The chat runs in the main checkout by default. To run a new chat in one of the repository's worktrees, click the line that names where it runs (**Change where this chat runs**) and pick the worktree. A chat keeps its place, so start a new chat to work somewhere else. The chat can read, change, and run things there, under your agent settings. To chat in a repository, you need to trust it first.
+
+Repository chats are also listed in Ask Kepler's chat picker, with the repository's name. See [Ask Kepler](/kepler/ask-kepler).

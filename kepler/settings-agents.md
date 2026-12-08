@@ -1,6 +1,6 @@
 ---
 title: Agent Settings
-description: Choose how new Kepler sessions start, install and sign in to your coding agents, set up custom agents and agent presets, keep agents running through sleep, restarts, and usage limits, and put idle agents to sleep.
+description: Install and sign in to your Kepler coding agents, set how new sessions start, and choose what happens at usage limits and when agents sit idle.
 product: Kepler
 feature: Settings
 content_type: reference
@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex, copilot, cursor, antigravity, opencode, pi, auggie, grok]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [settings, agents, custom-agents, keep-awake, idle-agents, usage-limits, artifacts]
 taxonomy:
@@ -26,9 +26,9 @@ custom_fields:
     card_color: "amber"
     card_description: "Install and sign in to agents, custom agents, MCP servers, approvals and usage limits"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Agents** to choose how new sessions start, to install, update, and sign in to the coding agents that work on your tasks, to add custom agents and agent presets, to keep agents running, and to put idle agents to sleep. Your agents' MCP servers and built-in tools are on [Agent tools](/kepler/settings-agent-tools), and the rules that approve their actions for you are on [Approvals](/kepler/settings-approvals).
+Use **Settings → Agents** to choose how new sessions start, to install, update, and sign in to the coding agents that work on your tasks, to add custom agents and agent presets, to keep agents running, to choose what happens at a usage limit, and to put idle agents to sleep. Your agents' MCP servers and built-in tools are on [Agent tools](/kepler/settings-agent-tools), and the rules that approve their actions for you are on [Approvals](/kepler/settings-approvals).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/agent-settings-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
@@ -73,6 +73,8 @@ The setting is only a default: you can pick the other mode when you start a sess
 ## Your agents
 
 Kepler supports **Claude Code**, **Codex**, **GitHub Copilot**, **OpenCode**, **Pi**, **Auggie**, **Antigravity**, **Cursor**, and **Grok Build**. Settings lists the agents installed on this machine first.
+
+If your Cursor CLI has been switched to Grok Build, Kepler treats it as Grok Build: Cursor leaves the agent pickers, its row reads **Runs as Grok Build** with the command to switch back, and an existing Cursor session offers **Continue in Grok Build**.
 
 In the section header, **Update all** runs each installed agent's own updater, and **Rescan** looks again for the agent CLIs installed on this machine. If you install or remove an agent outside Kepler, click **Rescan**.
 
@@ -137,9 +139,11 @@ Each account row has the following controls:
 Once an agent has 2 or more accounts, Kepler uses them in list order, top first:
 
 - A new session you start without picking an account starts on the first account with usage left.
-- When a session hits a usage limit, Kepler continues it on the first account with usage left, or suggests that account, depending on [When a usage limit is reached](#keep-agents-running).
+- When a session hits a usage limit, Kepler continues it on the first account with usage left, or suggests that account, depending on [When a usage limit is reached](#usage-limits).
 
 To reorder the list, drag a row by its handle, or use **Move to top**, **Move up**, and **Move down** in the account menu. To keep an account out of the switch at a usage limit, clear **Use at a usage limit** in its menu. Its row then reads **Skipped at a usage limit**. An account that keeps its own history reads **New sessions only**, because a conversation can move to it only with **Share history with the CLI** on.
+
+If `ANTHROPIC_API_KEY` or `ANTHROPIC_AUTH_TOKEN` is set in the environment Kepler started from, a Claude Code account shows a warning that it can override the account's sign-in, so sessions can fail, for example with a credit error. Remove the variable from your environment and restart Kepler.
 
 Removing an account stops its running sessions and deletes the sessions stored only in that account. To keep those sessions, click **Move to CLI account** first. See [Agent Sessions](/kepler/kepler-agent-accounts#several-accounts-for-one-agent).
 
@@ -191,7 +195,7 @@ To run an agent that Kepler does not list, add it as a custom agent by giving Ke
 | **Environment variables (KEY=value, one per line)** | Environment for the command |
 | **Runs in** | **Chat**, Kepler's chat, for a program that speaks the Agent Client Protocol (ACP). **Terminal**, the command's own app in a terminal |
 
-Custom agents appear with the built-in agents wherever you pick an agent.
+Custom agents appear with the built-in agents wherever you pick an agent. A Terminal custom agent can be resumed after a restart only if its program tells Kepler how to relaunch it. Otherwise its session offers **Start again**.
 
 Kepler encrypts environment values at rest and hides existing values when you edit an agent. To keep a stored secret, leave its value empty (`KEY=`). To replace it, type a new value.
 
@@ -201,7 +205,7 @@ Kepler encrypts environment values at rest and hides existing values when you ed
 
 An agent preset saves one agent's model, mode, and other options, such as effort, under a name, so you can pick them all at once whenever you pick that agent. The list groups your presets by agent, with the agent's badge beside each name:
 
-- To add a preset, click **New preset** in the section header, or click **Save preset** in a session's agent settings.
+- To add a preset, click **New preset** in the section header, or click **Save as preset…** in a session's agent settings.
 - To edit a preset, click its row.
 - To duplicate, reorder, or delete a preset, use its menu.
 
@@ -220,7 +224,7 @@ A preset opens as a sub-page with these fields:
 | **Agent** | The agent the preset belongs to, with its **Model**, **Mode**, and other options |
 | **MCP servers** | Claude Code, Codex, OpenCode, and GitHub Copilot: **On** or **Off** for each of the agent's MCP servers, with **Reset** |
 
-A preset's MCP server choices apply to each session that uses it. A server that is off in the agent's own settings can only stay off. **Save preset** in a session's agent settings keeps the MCP servers you switched for that session. See [MCP Servers](/kepler/mcp-servers#for-one-session).
+A preset's MCP server choices apply to each session that uses it. A server that is off in the agent's own settings can only stay off. **Save as preset…** in a session's agent settings keeps the MCP servers you switched for that session. See [MCP Servers](/kepler/mcp-servers#for-one-session).
 
 You can use a preset in these places:
 
@@ -233,29 +237,38 @@ If Actions or automations use a preset you delete, Kepler lists them and asks yo
 
 When you change a preset, running sessions that use it keep the earlier version until you update them. To apply the change, click **Update all** below the list. Updating keeps each conversation, but a session that needs a restart interrupts any turn in progress.
 
-<a id="usage-limits"></a>
 <a id="usage-and-recovery"></a>
 
 ## Keep agents running
 
-**Keep agents running** keeps your agents working when the machine would sleep or Kepler quits, and when an agent hits a usage limit or its model is overloaded. **Keep agents running** and [Idle agents](#idle-agents) apply to the machine the agents run on, so in a window connected to a remote machine, they apply to that machine.
+**Keep agents running** keeps your agents working when the machine would sleep or Kepler quits, and when a model is overloaded. **Keep agents running**, [Usage limits](#usage-limits), and [Idle agents](#idle-agents) apply to the machine the agents run on, so in a window connected to a remote machine, they apply to that machine.
 
 | Setting | What it controls | Default |
 |---|---|---|
 | **Keep this machine awake while agents work** | Blocks sleep while an agent session is starting, running, or waiting for your input, and while Remote Access is on | On |
 | **Keep agents and terminals running after Kepler quits or restarts** | Agents and terminals keep running while Kepler is closed or updating, and reconnect afterwards. When it is off, quitting or restarting Kepler ends them | On |
-| **When a usage limit is reached** | What happens to a session that a usage limit cuts off, for every agent, in Chat and in Terminal. See the options below | Wait for the reset |
 | **Retry automatically when the model is overloaded** | When the model is overloaded or the provider has a temporary server error, Kepler waits and asks the agent to continue, for up to 12 hours. It never resends your prompt | On |
 
 **Keep this machine awake while agents work** also counts Claude Code sessions running outside Kepler. The screen can still turn off. If Kepler cannot keep the machine awake, the setting says why under it.
 
 **Keep agents and terminals running after Kepler quits or restarts** applies from the next session you start. If agents and terminals cannot start on this machine, the setting says why.
 
+## Usage limits
+
+**Usage limits** sets what Kepler does when an agent's account reaches or nears its usage limit. **When a usage limit is reached** was under **Keep agents running** in earlier versions.
+
+| Setting | What it controls | Default |
+|---|---|---|
+| **When a usage limit is reached** | What happens to a session that a usage limit cuts off, for every agent, in Chat and in Terminal. See the options below | Wait for the reset |
+| **Pause low-priority tasks when a usage limit runs low** | When an account's limit is on pace to run out, Kepler asks lower-priority tasks to wrap up and pauses them until the limit resets, to keep higher-priority tasks going. With **Switch accounts**, the work moves to another account instead | On |
+
 **When a usage limit is reached** has these options:
 
 - **Ask me**: the session stops, and its usage bar offers to switch accounts or wait for the reset.
 - **Wait for the reset**: the session continues when the limit resets.
 - **Switch accounts**: the session continues on the agent's next account with usage left, in [the order on its page](#use-several-accounts-for-one-agent), or after the reset if no account has any.
+
+A task's priority is in the **Usage** submenu of its task actions menu: **High**, **Automatic**, or **Low**. **Automatic** puts starred tasks and the ones you are working in first. **Paused tasks** in [Notifications](/kepler/settings-app#what-to-notify-you-about) tells you when Kepler pauses or resumes a task. The alerts for tasks that spend fast are in [Settings → Tasks](/kepler/settings-tasks#budgets-and-spending).
 
 Kepler reads each account's plan usage from its provider, through the agent's own sign-in, and never changes that sign-in. If an account row on an agent's page shows **Turn on usage checks**, click it to turn those checks back on.
 
@@ -267,13 +280,13 @@ Kepler reads each account's plan usage from its provider, through the agent's ow
 |---|---|---|
 | **Put idle task agents to sleep** | How long an agent in a task can stay quiet before Kepler stops it, from **After 5 minutes** to **After 24 hours**, or **Never** | After 1 hour |
 | **Put idle Ask Kepler chats to sleep** | How long an Ask Kepler chat can stay quiet before Kepler stops it | After 15 minutes |
-| **Wake idle terminal agents to read new reports** | Types a one-line note into a sleeping terminal agent's empty input when a report reaches it | On |
+| **Type a note to wake idle terminal agents for new reports** | Types a one-line note into a sleeping terminal agent's empty input when a report reaches it. Claude Code, Pi, and OpenCode wake on their own either way | On |
 
-A sleeping session's status reads **Asleep**. Your next message wakes it, and the conversation carries on. Agents in a terminal sleep too, once nothing is typed into them and nothing they started is still running. Typing into the terminal wakes them. Agents that are working or waiting on you stay awake. See [Session status](/kepler/agent-sessions#session-status).
+A sleeping session's status reads **Asleep**. Your next message, or a report from another agent, wakes it, and the conversation carries on. Agents in a terminal sleep too, once nothing is typed into them and nothing they started is still running. Typing into the terminal wakes them. Agents that are working or waiting on you stay awake. See [Session status](/kepler/agent-sessions#session-status).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/agents-idle-sleep-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/agents-idle-sleep-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Idle agents section of Settings › Agents: Put idle task agents to sleep set to After 1 hour, with help that says agents in a terminal sleep too, and Put idle Ask Kepler chats to sleep set to After 15 minutes. Below them, Wake idle terminal agents to read new reports is ticked, with its help text.">
+    <img src="/wp-content/uploads/agents-idle-sleep-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Idle agents section of Settings › Agents at its defaults: Put idle task agents to sleep set to After 1 hour and Put idle Ask Kepler chats to sleep set to After 15 minutes, each with its help text, and Type a note to wake idle terminal agents for new reports ticked.">
   </a>
   <figcaption style="text-align:center; color:#888">The Idle agents settings, at their defaults.</figcaption>
 </figure>

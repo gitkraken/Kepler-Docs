@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [settings, setup, account, organization, ai-credits, gitkraken-dev, profiles]
 taxonomy:
@@ -23,7 +23,7 @@ custom_fields:
     nav_parent: "settings"
     page_type: "content"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use **Setup** to get back to Kepler's first-run checklist. Use **Account** to see who you are signed in as, which organization you are acting as, and how you are using your GitKraken AI credits. Use **Profiles** to keep separate sets of work on this computer.
 
@@ -60,11 +60,11 @@ The organization you are acting as decides what a feature costs.
 
 ## Profiles
 
-**Profiles**, right under **Account** in the desktop app, lists the profiles on this computer. Each profile has its own tasks, repositories, settings, and sign-ins, and runs side by side with the others. Click **Add profile** to add one, or use a profile's row menu to edit, open, or delete it. When a remote machine you connect to has profiles from your other computers, they are listed under **On *machine***. From there, you can open one on this computer or remove it from the machine. See [Use Profiles in Kepler](/kepler/kepler-profiles).
+**Profiles**, right under **Account** in the desktop app, lists the profiles on this computer. Each profile has its own tasks, repositories, settings, and sign-ins, and runs side by side with the others. Click **Add profile** to add one, or use a profile's row menu to edit, open, or delete it. **When Kepler opens** chooses whether Kepler reopens the profiles that had windows when it last quit, or always opens one profile. When a remote machine you connect to has profiles from your other computers, they are listed under **On *machine***. From there, you can open one on this computer or remove it from the machine. See [Use Profiles in Kepler](/kepler/kepler-profiles).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/profiles-settings-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/profiles-settings-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Profiles settings page, with Add profile above two profiles: Default, marked This profile, and Client work, each with a row menu.">
+    <img src="/wp-content/uploads/profiles-settings-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Settings › Profiles: This computer's profiles, with Add profile, lists Default, marked This profile, and Client work, each with a row menu, above When Kepler opens set to Continue where you left off.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Profiles.</figcaption>
 </figure>

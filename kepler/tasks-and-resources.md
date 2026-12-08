@@ -1,6 +1,6 @@
 ---
 title: Tasks and Resources
-description: A task is the unit of work in Kepler. Learn what you can attach to a task, how worktrees work, and how a task's resources reach your agents.
+description: A task is the unit of work in Kepler; see what you can attach to one, how its worktrees work, and how its resources reach your agents.
 product: Kepler
 feature: Tasks
 content_type: concept
@@ -11,7 +11,7 @@ git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, a
 integrations: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, azure-devops, jira, linear, trello]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [tasks, resources, worktrees, shared-context, draft-sessions, notes, files, uploads, sessions, archive, mcp]
 taxonomy:
@@ -30,7 +30,7 @@ custom_fields:
     card_color: "purple"
     card_description: "What a task holds, how worktrees work, and how resources reach your agents"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 A **task** is the unit of work in Kepler. It is one thing you want to get done, plus everything the agents working on it need: the repositories, the issue or pull request it came from, the branches, the notes, and every agent session you have run on it.
 
@@ -63,6 +63,8 @@ To see and change what a task holds, use one of these controls on the task page:
 
 - **Manage resources**, at the bottom of the context panel or in the **Task actions** (**⋮**) menu, opens the **Resources** screen.
 - The **+** on a group header in the context panel opens the same screen on that kind's tab.
+
+In a Dashboard task panel, the **Resources** side tab lists the same resources. What needs you, such as a pull request with failing checks, sits on top under **Needs you**. The **Show** chips filter the list by kind, and the **Add** menu adds a note, folder, file, pull request, issue, or link. A web link opens in your browser. See [the Kepler interface](/kepler/kepler-interface).
 
 The **Resources** screen has a tab for each kind of resource: **Repos & folders**, **Issues**, **Pull requests**, **Notes**, **Links**, and **Files**. Each tab lists what the task already holds, along with the way to add more.
 
@@ -107,6 +109,10 @@ The scope filter sets which items the list shows:
 
 To add an item, tick its row. To take an item off the task, click **X** on its row, and click **Undo** if you change your mind. Your picks take effect when you click **Save changes**.
 
+The lists show the work of every account you read from, and leave out a provider whose reads you paused in this profile. To bring its items back, turn its reads back on in **Settings → Integrations**. See [More than one account of the same provider](/kepler/issue-tracker-integrations#more-than-one-account-of-the-same-provider).
+
+On the **Pull requests** tab, with GitLab, Bitbucket, or Azure DevOps picked in the provider filter, **Create pull request** (**Create merge request** on GitLab) creates a new pull request on that host. See [Create and manage pull requests](/kepler/pull-request-integrations#create-and-manage-pull-requests).
+
 A ticked issue or pull request brings its repository too, with the same branch and worktree chip a repository gets. Kepler picks the repository you used for that project before. To leave the repository out, click **X** on the chip. When no repository is chosen, click **Add its repository** to pick one.
 
 To see more about an item before you add it, click **Preview** on its row, click **Show preview** in the screen's header, or press **Ctrl/⌘ + Alt/⌥ + P**.
@@ -121,7 +127,7 @@ You can use the list from the keyboard:
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/add-resources-issue-list-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/add-resources-issue-list-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Issues tab, marked as having unsaved changes, with the Search GitHub issues field, Refresh and the filter pills GitHub, Related to me, Any repo, Open, Last 90 days, Any label and No active task. Cart total ignores discounts when tax is applied (#38) has a check and reads On this task; Gift card codes are case-sensitive at checkout (#42) is ticked, reads Will be added and shows the acme-web, default branch and worktree chips; Add a wishlist to product pages (#45) is unticked. The preview shows #42 in acme/acme-web by sam-ortiz with its bug and checkout labels, and the footer reads 1 to add with Discard and Save changes.">
+    <img src="/wp-content/uploads/add-resources-issue-list-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Issues tab with the filter pills GitHub, Related to me, Any repo, Open, Last 90 days, Any label and No active task: #38 reads On this task, and #42 is ticked, reads Will be added, and shows its acme-web, default branch and worktree chips. The preview shows #42, and the footer reads 1 to add with Discard and Save changes.">
   </a>
   <figcaption style="text-align:center; color:#888">An issue ticked to add, with its repository chip and the preview open.</figcaption>
 </figure>
@@ -213,7 +219,7 @@ If the branch you picked is already checked out somewhere, Git cannot check it o
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Repos & folders tab, marked as having unsaved changes, with the search field, Open folder… and Clone…. The acme-web row is ticked and reads Will be added, with a chip for a new branch from main and the worktree option on, a remove button and an add button for another branch. The footer shows the repositories folder with Scan and Change, and 1 to add with Discard and Save changes.">
+    <img src="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Repos & folders tab, where the ticked acme-web row reads Will be added, with a chip for a new branch from main and the worktree option on. The footer shows the repositories folder and 1 to add with Discard and Save changes.">
   </a>
   <figcaption style="text-align:center; color:#888">A ticked repository with its branch and worktree chip, before you save.</figcaption>
 </figure>
@@ -239,6 +245,8 @@ With no remote default branch available, the new branch starts from your current
 **Starting or resuming a session brings an older worktree up to date.** When you start a session in an existing worktree, or resume a stopped session there, and the worktree's branch has no changes or commits of its own and is not published, Kepler first moves the branch up to its merge target. Kepler never moves a branch that holds work.
 
 Kepler suggests branch names from the task's own context. A suggested name starts with the issue identifier when the task has one, and sits under the `kepler/` prefix unless you configure another prefix. See [Create a task](/kepler/create-task#naming-the-branch).
+
+**Worktrees that Claude Code creates join the task.** When Claude Code creates a worktree itself in a session Kepler started on a task, such as for a subagent, the worktree goes in Kepler's worktree folder and appears on the task. Kepler removes a subagent's worktree when the subagent ends, unless it holds work. A subagent's worktree does not run the repository's **Run on worktree creation** commands.
 
 **A task does not require a worktree, or even a repository.** Attach a plain folder, and the agent works on it in place. Attach nothing, and you have a space to explore an idea. You can attach repositories and other resources later, when you are ready to start the work.
 
@@ -351,13 +359,13 @@ A checklist item in a note, such as `- [ ] Add a test`, shows as a checkbox. Tic
 
 To point someone, or an agent, at a note, choose **Copy link to note** from its menu. Hover a heading and click **Copy link to section** to copy a link that opens the note at that section. To ask an agent to change part of a note, comment on it. See [Comment on a note](/kepler/review-changes#comment-on-a-note).
 
-**A note keeps its saved versions.** To see them, click **What changed** on the open note, or **See what changed** on the line that says who last edited it. The note shows what changed since your last edit. To compare other versions, pick them in **Changes after** … **up to** …. To bring a version back as the newest one, click **Restore version {version}**. **Back to note** returns to the note. A deleted note can be restored too: click **Deleted** on the **Notes** tab of the **Resources** screen, open the note, and restore a version from its history.
+**A note keeps its saved versions.** To see them, click **History** on the line under the open note's title that says who last edited it and when. The note shows what changed since your last edit, under a header such as **Version 2 of 3**. To compare other versions, pick them in **Changes after** … **up to** …. To bring a version back as the newest one, click **Restore version {version}**. **Back to note** returns to the note. A deleted note can be restored too: click **Deleted** on the **Notes** tab of the **Resources** screen, open the note, and restore a version from its history.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/note-history-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/note-history-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Coding conventions note open on the task page, its text replaced by What changed: Earlier version and Later version arrows, Version 2 by You, 2 of 3, and Back to note; the line Changes after Version 1 up to Version 2, with Restore version 2 beside it; and below, the note's lines with the one Version 2 added, Every cart change gets a test in cart.test.js., marked as added.">
+    <img src="/wp-content/uploads/note-history-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Coding conventions note showing its history: Back to note, Version 2 of 3 between arrows, the author You and Today 2:30 PM, then Changes after Version 1 up to Version 2 with Restore version 2. Below, the line Version 2 added, Every cart change gets a test in cart.test.js., is marked as added.">
   </a>
-  <figcaption style="text-align:center; color:#888">A note's What changed view, with a saved version ready to restore.</figcaption>
+  <figcaption style="text-align:center; color:#888">A note's history, with a saved version ready to restore.</figcaption>
 </figure>
 
 ***
@@ -511,8 +519,8 @@ If you paste a Kepler link to a task or a session into the chat, the agent can u
 
 | Tool | What it does |
 |---|---|
-| `task_get` | Read a task: its stage, group, places to work, notes, files, links, related tasks, and sessions |
-| `task_list` | Find tasks by name, prompt, notes, or files, filtered by stage, hold, repository, or [group](/kepler/arranging-your-work#your-groups) |
+| `task_get` | Read a task: its status, group, places to work, notes, files, links, related tasks, and sessions |
+| `task_list` | Find tasks by name, prompt, notes, or files, filtered by status, hold, repository, or [group](/kepler/arranging-your-work#your-groups) |
 | `task_note_read` | Read one note's full text |
 | `task_note_history` | List a note's saved versions, or the task's notes that have history |
 | `task_comment_read` | Read the [review comments](/kepler/review-changes#review-comments) you sent on a task's code or notes, with their replies |
@@ -564,12 +572,12 @@ Where AI Sync and AI Compose are turned on, the `sync_*` and `compose_*` tools a
 
 An agent cannot type into a terminal, or run a command that is not one of the repository's Run commands.
 
-### Progress and lifecycle
+### Status and lifecycle
 
 | Tool | What it does |
 |---|---|
-| `task_create` | Create a *separate* task, linked back to this one as a sub-task, follow-up, or related task. Nothing starts on it |
-| `task_update` | Set the task's stage or hold, set it aside for **Later**, rename it, move it to a group, restore it from the archive, or adopt another task into the agent's own work. A hold can lift by itself, such as when CI finishes on the task's pull request |
+| `task_create` | Create a *separate* task, linked back to this one as a sub-task, follow-up, or related task, optionally with a [budget](/kepler/kepler-task-budgets) and priority. Nothing starts on it |
+| `task_update` | Set the task's status or hold, set it aside for **Later**, rename it, move it to a group, change its budget or priority, restore it from the archive, or adopt another task into the agent's own work. A hold can lift by itself, such as when CI finishes on the task's pull request |
 | `task_archive` | Archive a task and keep its sessions. It can also delete the task's worktrees and merged branches |
 | `watch_pr` | Watch the task's open pull request. Kepler wakes the agent when checks finish, a review or comment arrives, or the pull request gets conflicts, merges, or closes |
 
@@ -593,7 +601,10 @@ An agent cannot type into a terminal, or run a command that is not one of the re
 | `repo_update` | Rename a repository, or change its description or aliases. A change to its sync settings asks you first |
 | `repo_command_create` / `repo_command_update` / `repo_command_delete` | Add, replace, or delete a repository's Run commands. Each one asks you first |
 | `action_update` | Change the prompt of an Action you created, when you ask it to. Each change asks you first |
-| `issue_create` / `issue_update` / `issue_delete` | Create, edit, close, reopen, or delete a GitHub issue as one of your connected GitHub accounts. Deleting one always asks you first |
+| `issue_list` / `issue_search` / `issue_get` / `pull_request_list` / `pull_request_get` | Find and read issues and pull requests on your connected providers |
+| `issue_create` / `issue_update` / `issue_delete` | Create, edit, close, reopen, or delete an issue on GitHub, GitHub Enterprise, GitLab, Jira, or Azure DevOps, as one of your connected accounts. Deleting one always asks you first |
+| `issue_relationships` / `issue_relationship_update` | Read a GitHub issue's parent and sub-issues, and change them on GitHub.com. A change always asks you first |
+| `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen, and merge a pull request on GitHub, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging and deleting ask you first |
 
 ### What runs at once, and what asks you
 
@@ -609,14 +620,16 @@ These requests wait for your approval:
 
 - Sending a prompt to any session other than one the agent started itself, or a message to a session outside its own work
 - Stopping or renaming a session outside its own work, or archiving any session other than one it started
-- Changing a task outside its own work, such as its stage, hold, name, group, links, or notes, detaching its files, or archiving its resources
+- Changing a task outside its own work, such as its status, hold, name, group, links, or notes, detaching its files, or archiving its resources
+- Changing a task's budget, raising its priority, or replacing a priority someone else set
 - Changing a Kepler setting that affects your accounts, privacy, other tools, what runs, or where files go. Only [Ask Kepler](/kepler/ask-kepler) can change settings, and you approve each change on its own. See [Approval requests](/kepler/kepler-agent-requests#approval-requests)
 - Adopting a task into its own work. Once you approve, the agent can change that task, its notes, worktrees, and sessions as freely as its own
 - Adding, replacing, or deleting a repository's Run command, or changing a repository's sync settings
 - Starting a Run command whose **Agents can start this without asking** is cleared, or any Run command in a repository that is not trusted
 - Stopping a terminal you opened
 - Changing an Action's prompt
-- Deleting a GitHub issue
+- Merging a pull request, deleting an issue or a pull request, or declining a Bitbucket pull request
+- Changing a GitHub issue's parent or sub-issues
 - Deleting any note
 - Detaching an uploaded file, because Kepler deletes its saved copy
 - Archiving a task outside its own work or with other live sessions, and any archive that also deletes worktrees
@@ -628,7 +641,7 @@ These requests wait for your approval:
 
 A session that an agent starts cannot run in a higher mode than the session that started it unless you approve.
 
-The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. **Always approve** is not offered for adopting a task, for changing an Action's prompt, for deleting a GitHub issue, or for adding or replacing a Run command. See [Agent Sessions](/kepler/kepler-agent-requests).
+The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. **Always approve** is not offered for adopting a task, changing an Action's prompt, any delete, declining a Bitbucket pull request, changing an issue's parent, changing a task's budget or priority, or adding or replacing a Run command. A pull request merge can be approved for the session or always, except on GitLab Self-Hosted, where each merge asks you. See [Agent Sessions](/kepler/kepler-agent-requests).
 
 A request to start a Run command offers **Always allow** instead, which ticks **Agents can start this without asking** for that command. No other rule covers starting a Run command.
 

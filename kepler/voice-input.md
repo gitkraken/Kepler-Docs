@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [dictation, voice-input, read-aloud, text-to-speech, kokoro, qwen3-asr, parakeet, whisper, webgpu, microphone, settings, agent-sessions]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "blue"
     card_description: "Dictate to an agent on your device, push-to-talk or hands-free"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler has 2 voice features, both set up in **Settings → Voice**:
 
@@ -150,6 +150,7 @@ Once a model is downloaded, these settings apply:
 | **Dictation language** | With a Qwen3-ASR model: the language you speak. See [Dictation language](#dictation-language) |
 | **Dictation mode** | Chooses what happens to what you say. See [Choose what happens when you stop talking](#choose-what-happens-when-you-stop-talking) |
 | **Vocabulary** | With a Qwen3-ASR model: the words dictation learned from your fixes. See [Teach dictation your words](#teach-dictation-your-words) |
+| **Keep model loaded** | When on, Kepler keeps the model in memory so dictation starts faster, at the cost of more memory. Off by default |
 
 ### Dictation language
 
@@ -217,17 +218,18 @@ Read aloud speaks an agent's replies to you. Kepler reads only the prose: code b
 To have a reply read aloud, use one of these controls:
 
 - **Read aloud**, the speaker button under each chat reply. While that reply plays, the button pauses and resumes it, and **Stop reading** appears beside it.
-- **Continuous reading**, the headphones button in the composer and on a Terminal session's status bar. It reads the latest reply, then each new one as it arrives, until you stop. Right-click it to change the **Speech model**, **Voice**, or **Speed**, or to open **Voice settings…**.
+- **Read aloud**, the headphones button in the composer and on a Terminal session's status bar. It reads the latest reply, then each new one as it arrives, until you click it again (**Stop reading**). Right-click it to change the **Speech model**, **Voice**, or **Speed**, or to open **Voice settings…**.
 - **Read aloud from here**, in the right-click menu of a message or a terminal session. Kepler reads from the sentence under the pointer through the replies after it.
-- **Read the last reply aloud, or pause and resume it**, a shortcut for the focused session, with no default key. Assign one in **Settings → Keyboard shortcuts**.
+- The speaker at the start of a reply's end-of-turn line, in a Claude Code Terminal session. It reads that reply aloud. Click it again to pause or resume.
+- **Toggle reading last reply aloud**, a shortcut for the focused session, with no default key. Assign one in **Settings → Keyboard shortcuts**.
 
-During continuous reading, the **Read aloud** bar above the composer shows the sentence being read, with buttons to pause, skip to the next reply, or stop, and a **Continuous reading** toggle.
+While the headphones button reads, the **Read aloud** bar above the composer shows the sentence being read, with buttons to pause, skip to the next reply, or stop, and a **Continuous reading** toggle.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/read-aloud-bar-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/read-aloud-bar-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Above a session's composer, the Read aloud bar shows Pause reading, Skip to the next reply and Stop reading, the status Reading aloud, the sentence being read and Continuous reading turned on; in the composer footer the Continuous reading button (headphones) is pressed.">
+    <img src="/wp-content/uploads/read-aloud-bar-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Above a session's composer, the Read aloud bar shows the pause, skip and stop buttons, Reading aloud, the sentence being read and the Continuous reading toggle; in the composer footer, the headphones Read aloud button is pressed.">
   </a>
-  <figcaption style="text-align:center; color:#888">The Read aloud bar during continuous reading.</figcaption>
+  <figcaption style="text-align:center; color:#888">The Read aloud bar while the headphones button reads.</figcaption>
 </figure>
 
 While anything is being read, the **Search Kepler** field in the top bar shows **Reading aloud** and the sentence. Click it to stop reading.

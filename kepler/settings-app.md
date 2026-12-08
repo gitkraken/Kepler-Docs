@@ -1,6 +1,6 @@
 ---
 title: App Settings
-description: Change how Kepler looks and behaves, including its language, default editor, sessions started outside Kepler, windows, themes, the Dashboard's views, chat and terminal settings, notifications, dictation and read aloud, and keyboard shortcuts.
+description: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, and keyboard shortcuts."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -11,9 +11,9 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
-tags: [settings, language, send-key, windows, default-editor, external-sessions, notifications, phone-notifications, appearance, themes, chat, terminal, voice, dictation, read-aloud, keyboard-shortcuts]
+tags: [settings, language, send-key, windows, default-editor, external-sessions, notifications, phone-notifications, appearance, themes, tabs, chat, terminal, voice, dictation, read-aloud, keyboard-shortcuts, insights]
 taxonomy:
   category: kepler
 custom_fields:
@@ -23,16 +23,17 @@ custom_fields:
     nav_parent: "settings"
     page_type: "content"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use these Settings pages to change how Kepler itself looks and behaves:
 
 - [General](#general): language, the default editor, sessions started outside Kepler, and windows
-- [Appearance](#appearance): your theme for light and dark, the Dashboard's views, the code font, the diff layout, and Kep's seasonal touches
-- [Chat and terminal](#chat-and-terminal): the chat's send key, width, and scrolling; the terminal's font, message box, and links; and whether the floating Ask Kepler panel hides on its own
+- [Appearance](#appearance): your theme for light and dark, the tab style, the Dashboard's views, the code font, the diff layout, and Kep's seasonal touches
+- [Chat and terminal](#chat-and-terminal): the chat's send key, width, branch status, and scrolling; the terminal's font, message box, links, and images; and whether the floating Ask Kepler panel hides on its own
 - [Notifications](#notifications): which agent events notify you, on the desktop, in Kepler, and on your phone
 - [Voice](#voice): a check of your microphone and speaker, dictation with its models and vocabulary, and read aloud
 - [Keyboard shortcuts](#keyboard-shortcuts): look up and change Kepler's keyboard shortcuts
+- [Insights](#insights): how long Kepler keeps the history behind Insights, and clearing it
 
 ***
 
@@ -97,7 +98,7 @@ A change to **Restore windows on launch** takes effect the next time you start K
 
 ## Appearance
 
-Use **Appearance** to choose light or dark and a theme, and to set up the Dashboard's views, code text, diffs, and Kep. Kepler saves these settings on this machine.
+Use **Appearance** to choose light or dark, a theme, and a tab style, and to set up the Dashboard's views, code text, diffs, and Kep. Kepler saves these settings on this machine.
 
 ### Theme
 
@@ -212,15 +213,18 @@ In a window connected to another machine, the picker adds an **On *host*** group
 
 Kepler asks before it updates or replaces your copy, and moves your copy to the Trash (the Recycle Bin on Windows). It never replaces your copy on its own.
 
+### Tabs
+
+**Style** sets how tabs are drawn across Kepler, including the Dashboard's views at the top: **Tabs**, the default, or **Pills**. The Dashboard's views along the left side keep their own look.
+
 ### Dashboard
 
-**Dashboard views** sets where the Dashboard's views sit, how they look, and whether quiet items dim:
+**Dashboard views** sets where the Dashboard's views sit and whether quiet items dim:
 
 | Setting | What it controls | Default | Options |
 |---|---|---|---|
 | **Views** | Where the Dashboard's views sit in the window | Top | Top, Left |
-| **View style** | How views at the top look | Tabs | Tabs, Pills |
-| **Size** | How big views along the left side are | Default | Default, Compact |
+| **Sidebar size** | How big views along the left side are | Default | Default, Compact |
 | **Counts on views** | Shows how many tasks match each view's filters | On | On, Off |
 | **Dim quiet items** | Dims an item's title in lists while it is quiet: no agent connected, no new reply, and nothing waiting on you | On | On, Off |
 
@@ -228,7 +232,7 @@ With **Left**, the **Settings** button moves to the bottom of the views.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/settings-appearance-dashboard-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-appearance-dashboard-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Dashboard views section of Settings › Appearance at its defaults: Views, with picture tiles for Top (chosen) and Left; View style, with Tabs chosen over Pills; Size, Default or Compact, marked Left side only; and Counts on views and Dim quiet items, both ticked. Each row has its help line.">
+    <img src="/wp-content/uploads/settings-appearance-dashboard-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Dashboard views section of Settings › Appearance at its defaults: Views with Top chosen over Left, Sidebar size at Default and marked Left side only, and Counts on views and Dim quiet items both ticked.">
   </a>
   <figcaption style="text-align:center; color:#888">The Dashboard views settings, at their defaults.</figcaption>
 </figure>
@@ -259,17 +263,19 @@ Use **Chat and terminal** to set how a session's chat and terminal views look an
 
 **Send messages with** chooses the key that sends a message from the chat box: **Enter**, the default, or **Ctrl/⌘ + Enter**. With **Enter**, **Shift + Enter** starts a new line. With **Ctrl/⌘ + Enter**, **Enter** starts a new line. In the browser on a phone or tablet, **Enter** always starts a new line.
 
-The other **Chat** settings set how wide a session's conversation grows and how it scrolls:
+The other **Chat** settings set how wide a session's conversation grows, what shows above the message box, and how the conversation scrolls:
 
 | Setting | What it controls | Default |
 |---|---|---|
 | **Conversation width** | How wide the conversation grows in a wide pane: **Narrow**, **Wide**, or **Full width** | Narrow |
+| **Widen the message box with the conversation** | Lets the message box grow as wide as the conversation | Off |
+| **Show branch status above the message box** | *The branch, its changes, its pull request and what to push or pull.* | On |
 | **Scrolling** › **While an agent replies** | **Follow new output** keeps the newest output in view until you scroll up. **Stay on my message** keeps your message in view | Follow new output |
 | **Scrolling** › **Return to where I left off when I reopen a session** | Whether a session reopens where you left it | On |
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/settings-send-key-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-send-key-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Chat section of Settings › Chat and terminal: Send messages with, set to Enter rather than Ctrl+Enter, with the hints that Shift+Enter starts a new line and that Enter always does in the browser on a phone or tablet; then Conversation width, with Narrow chosen over Wide and Full width, and Scrolling, with While an agent replies set to Follow new output and Return to where I left off when I reopen a session ticked.">
+    <img src="/wp-content/uploads/settings-send-key-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Chat section of Settings › Chat and terminal at its defaults: Send messages with set to Enter, Conversation width set to Narrow, Widen the message box with the conversation unticked, and Show branch status above the message box ticked. Under Scrolling, While an agent replies is set to Follow new output and Return to where I left off when I reopen a session is ticked.">
   </a>
   <figcaption style="text-align:center; color:#888">The Chat settings, at their defaults.</figcaption>
 </figure>
@@ -284,7 +290,9 @@ These settings control Kepler's embedded terminals:
 | **Font** › **Size** | Terminal font size in pixels, from 8 to 32 | 13 |
 | **Font** › **Line height** | Spacing between lines, from 1 to 2 | 1.2 |
 | **Show the message box under terminal sessions** | Adds Kepler's message box, for attachments and voice, under an agent's terminal | Off |
+| **Show changes next to the branch in the status bar** | Shows a Terminal session's uncommitted files and commits not yet on the merge target beside its branch | On |
 | **Open links with a click** | Opens file, folder, and web links in a terminal without holding **Ctrl/⌘** | Off |
+| **Show images in terminals** | Lets programs such as Claude Code draw images in terminals started after the change. Not available on Windows | On |
 
 The grayed text in **Family** is an example, not the value in effect. If Kepler cannot find a font you name, the field says so, and the terminal uses the next name in your list. **Family** and **Size** save when you press **Enter** or leave the field. Code views use this family too, unless you set one under [Code](#code).
 
@@ -292,7 +300,7 @@ While the message box is hidden, a Terminal session's status bar has a microphon
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/settings-terminal-links-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-terminal-links-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Terminal section of Settings › Chat and terminal: Font family, Size 13 and Line height 1.2 above a sample terminal, then Show the message box under terminal sessions and Open links with a click, both unticked. The help under Open links with a click says it opens file, folder and web links in terminals without holding Ctrl.">
+    <img src="/wp-content/uploads/settings-terminal-links-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Terminal section of Settings › Chat and terminal at its defaults: Font family, Size 13 and Line height 1.2 above a sample terminal, then Show the message box under terminal sessions and Open links with a click unticked, and Show changes next to the branch in the status bar and Show images in terminals ticked.">
   </a>
   <figcaption style="text-align:center; color:#888">The Terminal settings, at their defaults.</figcaption>
 </figure>
@@ -323,11 +331,14 @@ Use **Notifications** to choose which agent events Kepler tells you about, and w
 | **Questions** | *An agent asks you something and waits for your answer.* Also fires when a plan is ready for your review | On | On |
 | **Permission requests** | *An agent wants permission to do something.* | On | On |
 | **Approval requests** | *An agent asks to do something in Kepler only you can approve, like deleting a worktree or rewriting a branch.* See [Settings → Approvals](/kepler/settings-approvals) | On | On |
+| **Budgets** | *A task has nearly spent its budget, or stopped to report.* See [Task Budgets](/kepler/kepler-task-budgets) | On | On |
+| **Paused tasks** | *Kepler paused a low-priority task until a usage limit resets, or picked it back up.* See [Usage limits](/kepler/settings-agents#usage-limits) | On | On |
+| **Spending fast** | A task spends faster than the alert line in [Budgets and spending](/kepler/settings-tasks#budgets-and-spending), or Kepler stopped it for that | On | On |
 | **Errors** | *A session stops because something went wrong.* | On | On |
 | **Usage limits** | *When an agent reaches an account's usage limit.* | On | On |
 | **Offers** | *An agent offers to show you a task, session or note.* | Off | On |
 
-In a browser connected to Kepler, every **Desktop** box starts off. Until you set **Approval requests** yourself, it follows **Permission requests**, and **Usage limits** follows **Errors** the same way. When you turn on the first **Desktop** box, Kepler sends a sample notification so your OS asks for permission. Once a phone has notifications turned on, the grid adds a **Phone** column.
+In a browser connected to Kepler, every **Desktop** box starts off. Until you set **Approval requests** yourself, it follows **Permission requests**. In the same way, **Budgets**, **Paused tasks**, and **Spending fast** follow **Approval requests**, and **Usage limits** follows **Errors**. When you turn on the first **Desktop** box, Kepler sends a sample notification so your OS asks for permission. Once a phone has notifications turned on, the grid adds a **Phone** column.
 
 These settings appear under the grid:
 
@@ -341,7 +352,7 @@ To silence desktop notifications from one remote machine only, use **Mute notifi
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/ade-settings-notifications-01-01-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v5@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: Replies, Questions, Permission requests, Approval requests, Errors, Usage limits and Offers against Desktop and In Kepler, with every box ticked except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are ticked, and Notify even for the task you're looking at is not.">
+    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v5@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: each event from Replies through Budgets, Paused tasks, Spending fast and Offers has a Desktop and an In Kepler box, all ticked except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are ticked, and Notify even for the task you're looking at is not.">
   </a>
   <figcaption style="text-align:center; color:#888">What to notify you about, at the desktop app's defaults.</figcaption>
 </figure>
@@ -377,6 +388,7 @@ Dictation is the microphone in the chat prompt, and on a Terminal session's stat
 | **Dictation language** | With Qwen3-ASR, the language you speak. Parakeet and Whisper detect it, so the setting is unavailable with them | Auto-detect |
 | **Dictation mode** | **Type as you talk**, **Type when you stop**, or **Send when you stop** | Type as you talk |
 | **Vocabulary** | The words dictation learned from your fixes, which **Manage** opens, with Qwen3-ASR only. See [Teach dictation your words](/kepler/voice-input#teach-dictation-your-words) | No words yet |
+| **Keep model loaded** | Loads the speech model in the background and keeps it in memory while Kepler is open, so dictation starts faster but uses more memory. When it is off, the model loads when you dictate and is released after 10 minutes without use | Off |
 
 **Parakeet TDT 0.6B v3** understands English and 24 other European languages. Kepler offers it only on a graphics card with WebGPU and 16-bit float shader support.
 
@@ -384,13 +396,15 @@ To change the speech model, the dictation mode, or the dictation language from a
 
 ### Read aloud
 
-**Read aloud** reads agent replies to you in a chat or a Terminal session, one reply at a time or continuously as new replies arrive. To use it, see [Read aloud](/kepler/voice-input#read-aloud).
+**Read aloud** reads agent replies to you in a chat or a Terminal session: click **Read aloud**, the headphones button, to start, and click it again to stop. To use it, see [Read aloud](/kepler/voice-input#read-aloud).
 
 | Setting | What it controls | Default |
 |---|---|---|
 | **Speech model** | **System**, or **Kokoro**, natural English voices that need a download | System |
 | **Voice** | The voice that reads | System default |
 | **Speed** | How fast Kepler reads | 1x |
+
+A change to **Voice** or **Speed** applies to the reply Kepler is reading.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/settings-read-aloud-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
@@ -415,11 +429,11 @@ You can also start from the command palette: a command's **Change shortcut** act
 
 If the keys already belong to another command, Kepler names it, and **Replace** moves the keys to this command. Kepler refuses keys it needs elsewhere, such as the key that sends chat messages, and says why.
 
-A changed row offers **Reset to default**. **Changed only** lists only the shortcuts you changed, and **Reset all shortcuts** puts every shortcut back to its default after you confirm. A row with a lock, such as **Copy the selection or the focused item** or **Dismiss / Cancel**, cannot be changed.
+A changed row offers **Reset to default**. **Changed only** lists only the shortcuts you changed, and **Reset all shortcuts** puts every shortcut back to its default after you confirm. A row with a lock, such as **Copy** or **Dismiss**, cannot be changed. A command that opens a dialog ends in an ellipsis, such as **New task…**.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/settings-shortcuts-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-shortcuts-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Settings › Keyboard shortcuts, under its description, with new task typed in Search shortcuts, beside Changed only, the count 1 of 112 shortcuts, and Reset all shortcuts, dimmed. The General section lists New task with its Ctrl+N key and a pencil button showing the tooltip Change shortcut.">
+    <img src="/wp-content/uploads/settings-shortcuts-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Settings › Keyboard shortcuts with new task typed in Search shortcuts, beside Changed only, the count 3 of 146 shortcuts, and Reset all shortcuts, dimmed. The General section lists New task… with its Ctrl+N key and the Change shortcut tooltip on its pencil button, then New task group… and New task terminal, both None.">
   </a>
   <figcaption style="text-align:center; color:#888">Searching the shortcuts, with a row's Change shortcut button.</figcaption>
 </figure>
@@ -436,36 +450,36 @@ The **General** group holds app-wide shortcuts:
 |---|---|
 | Open settings | Ctrl/⌘ + , |
 | Toggle Ask Kepler chat | Ctrl/⌘ + K or Ctrl/⌘ + L |
-| Toggle Ask Kepler terminal | Ctrl + ` |
+| Toggle terminal | Ctrl + ` |
 | New Ask Kepler chat | Ctrl/⌘ + Shift + K or Ctrl/⌘ + Shift + L |
-| New task | Ctrl/⌘ + N |
-| Open quick launcher (global) | Shift + Alt/⌥ + N |
+| New task… | Ctrl/⌘ + N |
+| Open quick launcher | Shift + Alt/⌥ + N |
 | New window | Ctrl/⌘ + Shift + N |
 | Quit | Ctrl/⌘ + Q |
 | Zoom in | Ctrl/⌘ + = |
 | Zoom out | Ctrl/⌘ + - |
 | Reset zoom | Ctrl/⌘ + 0 |
 | Toggle full screen | F11, or ⌘ + ⌃ + F on macOS |
-| Minimize | Ctrl/⌘ + M |
-| Reload | Ctrl/⌘ + R |
+| Minimize window | Ctrl/⌘ + M |
+| Reload window | Ctrl/⌘ + R |
 | Hide Kepler | ⌘ + H (macOS only) |
-| Hide others | ⌘ + ⌥ + H (macOS only) |
-| Copy the selection or the focused item | Ctrl/⌘ + C |
+| Hide other apps | ⌘ + ⌥ + H (macOS only) |
+| Copy | Ctrl/⌘ + C |
 | Close window | Ctrl/⌘ + Shift + W |
-| Toggle terminal | Ctrl/⌘ + J |
+| Toggle task terminal | Ctrl/⌘ + J |
 | New session | Ctrl/⌘ + T |
 | Rename task | F2 |
-| Delete task | Ctrl/⌘ + Shift + Backspace |
+| Delete task… | Ctrl/⌘ + Shift + Backspace |
 | Manage remote environments | Ctrl/⌘ + Shift + R |
 | Toggle side panel | Ctrl/⌘ + B |
-| Open file | Ctrl/⌘ + O |
-| Open folder | Ctrl/⌘ + Shift + O |
+| Open file… | Ctrl/⌘ + O |
+| Open folder… | Ctrl/⌘ + Shift + O |
 | Go to file | Ctrl/⌘ + P |
 | Go to task or command | Ctrl/⌘ + Shift + P or F1 |
 | Change search scope | Alt + S, or ⌘ + ⌥ + S on macOS |
-| Dismiss / Cancel | Escape |
+| Dismiss | Escape |
 
-**Go to task or command** and **Open folder** are also in the app menu, as **View › Command Palette…** and **File › Open Folder…**.
+**Toggle terminal** opens and closes the Ask Kepler panel's terminal, and **Toggle task terminal** the terminal of the task you are in. **Go to task or command** and **Open folder…** are also in the app menu, as **View › Command Palette…** and **File › Open Folder…**.
 
 #### Navigation shortcuts
 
@@ -474,8 +488,9 @@ The **Navigation** group moves you between tasks, tabs, and regions:
 | Action | Shortcut |
 |---|---|
 | Go to next in Needs attention | None |
-| Go to next in Unread | None |
+| Go to next unread | None |
 | Go to what needs you next | F8 |
+| Go back to what needed you | Shift + F8 |
 | Previous tab | Ctrl/⌘ + Shift + [, or Ctrl + PageUp on Windows and Linux |
 | Next tab | Ctrl/⌘ + Shift + ], or Ctrl + PageDown on Windows and Linux |
 | Move tab left | Ctrl/⌘ + Alt/⌥ + [, or Ctrl + Shift + PageUp on Windows and Linux |
@@ -486,50 +501,52 @@ The **Navigation** group moves you between tasks, tabs, and regions:
 | Go back | Alt + ←, or ⌘ + [ on macOS |
 | Go forward | Alt + →, or ⌘ + ] on macOS |
 
-**Go to next in Needs attention** opens the next session waiting on you, and **Go to next in Unread** opens the next unread reply. **Go to what needs you next** (**F8**) does both, waiting sessions first, and skips what is already on screen. **F8** works even from a focused terminal.
+**Go to next in Needs attention** opens the next session waiting on you, and **Go to next unread** opens the next unread reply. **Go to what needs you next** (**F8**) does both, waiting sessions first, and skips what is already on screen. **Go back to what needed you** (**Shift + F8**) steps back through the same list. **F8** and **Shift + F8** work even from a focused terminal.
 
 #### Dashboard shortcuts
 
-The **Dashboard** group works on the Dashboard's tasks and detail panels:
+The **Dashboard** group works on the Dashboard's tasks and panels:
 
 | Action | Shortcut |
 |---|---|
 | Move panel left | Ctrl/⌘ + Alt/⌥ + Shift + ← |
 | Move panel right | Ctrl/⌘ + Alt/⌥ + Shift + → |
+| Move panel to start | Ctrl/⌘ + Alt/⌥ + Shift + Home |
+| Move panel to end | Ctrl/⌘ + Alt/⌥ + Shift + End |
 | Move panel up | Ctrl/⌘ + Alt/⌥ + Shift + ↑ |
 | Move panel down | Ctrl/⌘ + Alt/⌥ + Shift + ↓ |
-| Move task to the previous Progress stage | Ctrl/⌘ + Shift + ← |
-| Move task to the next Progress stage | Ctrl/⌘ + Shift + → |
-| Focus detail panel 1 to 8 | Ctrl/⌘ + 1 to Ctrl/⌘ + 8 |
-| Focus last detail panel | Ctrl/⌘ + 9 |
+| Move task to the previous status | Ctrl/⌘ + Shift + ← |
+| Move task to the next status | Ctrl/⌘ + Shift + → |
+| Focus panel 1 to 8 | Ctrl/⌘ + 1 to Ctrl/⌘ + 8 |
+| Focus last panel | Ctrl/⌘ + 9 |
 | Previous item in list | Alt/⌥ + Shift + ↑ |
 | Next item in list | Alt/⌥ + Shift + ↓ |
 | Switch to older panel | Ctrl + Shift + Tab |
 | Switch to newer panel | Ctrl + Tab |
-| Solo detail panel | Ctrl/⌘ + Shift + M |
-| Maximize panel terminals | Ctrl/⌘ + Shift + J |
-| Toggle changes pane | Ctrl/⌘ + Shift + G |
+| Solo panel | Ctrl/⌘ + Shift + M |
+| Maximize task terminal | Ctrl/⌘ + Shift + J |
+| Toggle changes panel | Ctrl/⌘ + Shift + G |
 | Toggle task list peek | Ctrl/⌘ + Shift + B |
-| Toggle resources pane | Ctrl/⌘ + Shift + E |
-| Find in dashboard | Ctrl/⌘ + F |
-| Dashboard: Find from the list | / |
-| Dashboard: Your groups | Shift + G |
-| Dashboard: Next row | J |
-| Dashboard: Previous row | K |
-| Dashboard: Open task page | O |
-| Dashboard: Star or unstar task | I |
-| Dashboard: Mark task read or unread | U |
-| Dashboard: Archive or restore task | E |
-| Dashboard: Put task on hold or back to automatic | H |
-| Dashboard: Set task progress | S |
-| Dashboard: Add task to a group or change its group | G |
-| Dashboard: Rename task | R |
-| Dashboard: Open task actions | . |
-| Dashboard: Add task to selection or remove it | X |
-| Dashboard: Select tasks up to this one | Shift + X |
-| Dashboard: Delete task | Delete or Backspace |
+| Toggle resources panel | Ctrl/⌘ + Shift + E |
+| Find in view | Ctrl/⌘ + F |
+| Find in view from the list | / |
+| Tasks view: Toggle your groups | Shift + G |
+| Next row | J |
+| Previous row | K |
+| Tasks view: Open task page | O |
+| Tasks view: Toggle task star | I |
+| Tasks view: Toggle task read | U |
+| Tasks view: Archive or restore task… | E |
+| Tasks view: Toggle task hold | H |
+| Tasks view: Set task status | S |
+| Tasks view: Move task to group | G |
+| Tasks view: Rename task | R |
+| Tasks view: Open task actions | . |
+| Tasks view: Toggle task selection | X |
+| Tasks view: Select range | Shift + X |
+| Tasks view: Delete task… | Delete or Backspace |
 
-From **Dashboard: Next row** on, the keys act on the focused task row in a Tasks view, or on the selected tasks. **Dashboard: Find from the list** focuses the Dashboard's search. None of the **Dashboard:** keys can be changed.
+From **Next row** on, the keys act on the focused task row in a Tasks view, or on the selected tasks. With a task row focused, the command palette lists these commands too. **Find in view from the list** focuses the view's search. None of the **Tasks view:** keys, **Next row**, **Previous row**, or **Find in view from the list** can be changed.
 
 #### Task page shortcuts
 
@@ -542,8 +559,8 @@ The **Task page** group works on a task's page:
 | Focus resources | Ctrl/⌘ + 3 |
 | Switch sessions | Ctrl + Tab |
 | Switch sessions, oldest first | Ctrl + Shift + Tab |
-| Maximize terminal drawer | Ctrl/⌘ + Shift + J |
-| Show or hide the preview in Add resources | Ctrl/⌘ + Alt/⌥ + P |
+| Maximize task terminal | Ctrl/⌘ + Shift + J |
+| Toggle preview in Add resources | Ctrl/⌘ + Alt/⌥ + P |
 
 #### Chat shortcuts
 
@@ -552,15 +569,15 @@ The **Chat** group works in a session's conversation:
 | Action | Shortcut |
 |---|---|
 | Find in conversation | Ctrl/⌘ + F |
-| Previous message | Ctrl/⌘ + Alt/⌥ + ↑ |
-| Next message | Ctrl/⌘ + Alt/⌥ + ↓ |
-| Interrupt & send | Ctrl/⌘ + Shift + Enter |
+| Go to your previous message | Ctrl/⌘ + Alt/⌥ + ↑ |
+| Go to your next message | Ctrl/⌘ + Alt/⌥ + ↓ |
+| Interrupt and send | Ctrl/⌘ + Shift + Enter |
 | Send after this turn | Alt/⌥ + Enter |
-| Switch between terminal and reading view | Ctrl/⌘ + Shift + X |
+| Toggle reading mode | F9 |
 | Toggle dictation | Ctrl/⌘ + Shift + Space |
-| Read the last reply aloud, or pause and resume it | None |
+| Toggle reading last reply aloud | None |
 
-**Toggle dictation** starts or stops dictation in the focused message box that has a microphone, including the **New task** composer and a Terminal session. **Read the last reply aloud, or pause and resume it** works on the focused session.
+**Toggle reading mode** switches a Terminal session between the terminal and its read-only, searchable reading mode, and works even from a focused terminal. **Toggle dictation** starts or stops dictation in the focused message box that has a microphone, including the **New task** composer and a Terminal session. **Toggle reading last reply aloud** works on the focused session.
 
 #### Changes and code view shortcuts
 
@@ -568,12 +585,12 @@ This group has 2 lists. The **Changes** list works in the Changes view:
 
 | Action | Shortcut |
 |---|---|
-| Filter changed files | Ctrl/⌘ + P |
+| Filter changed files | Ctrl/⌘ + Shift + F |
 | Previous file | Alt/⌥ + ↑ |
 | Next file | Alt/⌥ + ↓ |
 | Next change | F7 |
 | Previous change | Shift + F7 |
-| Toggle changes sidebar | Ctrl/⌘ + B |
+| Toggle file tree | Ctrl/⌘ + B |
 | Open all changes | Ctrl/⌘ + Shift + A |
 | Comment on selection | Ctrl/⌘ + Shift + C |
 | Edit working copy | Ctrl/⌘ + E |
@@ -585,34 +602,48 @@ The **Code views** list works in any code view, such as a diff or a file you hav
 | Find in file or diff | Ctrl/⌘ + F |
 | Next match | F3, or ⌘ + G on macOS |
 | Previous match | Shift + F3, or ⌘ + Shift + G on macOS |
-| Match case | Alt + C, or ⌘ + ⌥ + C on macOS |
-| Match whole word | Alt + W, or ⌘ + ⌥ + W on macOS |
-| Use regular expression | Alt + R, or ⌘ + ⌥ + R on macOS |
-| Find only in changes | Alt + L, or ⌘ + ⌥ + L on macOS |
+| Toggle match case | Alt + C, or ⌘ + ⌥ + C on macOS |
+| Toggle whole word | Alt + W, or ⌘ + ⌥ + W on macOS |
+| Toggle regular expression | Alt + R, or ⌘ + ⌥ + R on macOS |
+| Toggle only in changes | Alt + L, or ⌘ + ⌥ + L on macOS |
 
 ### Shortcuts that depend on where you are
 
 Some keys do different things depending on where you are:
 
-- **Ctrl/⌘ + 1**, **Ctrl/⌘ + 2**, and **Ctrl/⌘ + 3** focus a detail panel on the Dashboard but a column on the task page.
-- **Ctrl + Tab** switches detail panels on the Dashboard and sessions on the task page.
+- **Ctrl/⌘ + 1**, **Ctrl/⌘ + 2**, and **Ctrl/⌘ + 3** focus a panel on the Dashboard but a column on the task page.
+- **Ctrl + Tab** switches panels on the Dashboard and sessions on the task page.
 - **Ctrl/⌘ + Shift + [** and **Ctrl/⌘ + Shift + ]** step through the Dashboard's views on the Dashboard, and through a panel's tabs when the panel or the task page has focus. **Ctrl/⌘ + Alt/⌥ + [** and **Ctrl/⌘ + Alt/⌥ + ]** move the current view or tab.
 - **Ctrl/⌘ + Shift + J** maximizes the panel's terminals on the Dashboard and the terminal drawer on the task page.
-- **Ctrl/⌘ + B** shows or hides the changes panel in the Changes view. On the Dashboard it docks or hides the task list, and on the task page it docks or hides the context panel.
-- **Ctrl/⌘ + P** filters changed files in the Changes view and opens **Go to file** elsewhere.
+- **Ctrl/⌘ + B** shows or hides the file tree in the Changes view. On the Dashboard it docks or hides the task list, and on the task page it docks or hides the context panel.
 - **Ctrl/⌘ + F** finds in the Dashboard from its list or header, finds in a file or diff in a code view, and finds in the conversation elsewhere.
-- **Ctrl/⌘ + Shift + G** shows or hides changes in a Dashboard detail panel, and, on macOS, moves to the previous match in a code view.
+- **Ctrl/⌘ + Shift + G** shows or hides changes in a Dashboard panel, and, on macOS, moves to the previous match in a code view.
 - **Ctrl/⌘ + C** on a focused row, chip, or link copies what it names, such as a task's Kepler link, a pull request link, an issue link, a file path, or a commit hash. In a text field, a terminal, or a text selection, it copies as usual.
 
 **Previous item in list** and **Next item in list** work even while you type in the open panel's chat.
 
-**Open quick launcher** works while Kepler is in the background. Its row has a **Global** badge. **Close tab or panel**, **Toggle full screen**, **Minimize**, and **Reload** work only in the desktop app.
+**Open quick launcher** works while Kepler is in the background. Its row has a **Global** badge. **Close tab or panel**, **Toggle full screen**, **Minimize window**, and **Reload window** work only in the desktop app.
 
-On Windows and Linux, a focused terminal passes **Ctrl + W**, **Ctrl + L**, and **Ctrl + B** to the shell. To toggle the Ask Kepler chat from a terminal, press **Ctrl + K**: the shell does not keep that key. **Ctrl + `** always toggles the Ask Kepler terminal, even from a terminal.
+On Windows and Linux, a focused terminal passes **Ctrl + W**, **Ctrl + L**, and **Ctrl + B** to the shell. To toggle the Ask Kepler chat from a terminal, press **Ctrl + K**: the shell does not keep that key. **Ctrl + `** always toggles the Ask Kepler panel's terminal, even from a terminal.
 
 Hold the **Go back** or **Go forward** key to keep moving through your history.
 
-**Send feedback**, **Show release notes**, **Show About Kepler**, **Check for updates**, and **Clean up worktrees** have no default key, nor do commands such as **Open documentation**, **Appearance: Dark**, and **Dashboard layout: Board**. To use one from the keyboard, give it a key on this page.
+Many commands have no default key, such as **Send feedback…**, **Open release notes**, **About Kepler**, **Check for updates**, **Clean up worktrees**, **Stop all agents…**, **Open documentation**, **Appearance: Dark**, and **View layout: Board**. Run them from the command palette, or give one a key on this page.
+
+***
+
+## Insights
+
+Use **Insights** to choose how long Kepler keeps the history behind the [Insights](/kepler/kepler-insights) view, or to clear it. The page is marked **Experimental**. Kepler keeps this record of your agent sessions on this computer and does not send it to GitKraken. There is no setting to stop collecting it.
+
+| Setting | What it controls | Default |
+|---|---|---|
+| **Keep history for** | How long Kepler keeps the history: **30 days**, **90 days**, **6 months**, or **1 year**. A shorter time deletes older history right away, and some of it, such as AI calls, limits, and pull request activity, cannot be rebuilt later | 1 year |
+| **Clear all** | Deletes the history collected so far, after you confirm. Kepler keeps collecting from that moment, and does not collect anything from before it again | — |
+
+<figure style="text-align:center">
+  <img src="/wp-content/uploads/ade-settings-insights-dec-2026.png" class="help-center-img img-bordered" alt="Settings › Insights, marked Experimental: Insights history says the record of your agent sessions stays on this device and is not sent to GitKraken, above Keep history for set to 1 year and the space used beside Clear all.">
+</figure>
 
 ***
 

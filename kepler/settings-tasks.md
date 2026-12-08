@@ -1,6 +1,6 @@
 ---
 title: Task Settings
-description: Choose how new Kepler tasks start (where they make changes, the tasks folder, and automatic task names), where tasks open, how a task's page and Dashboard panels look, and your task groups.
+description: Choose how new Kepler tasks start and open, when tasks are Done, your task groups, and task budget sizes and spending alerts.
 product: Kepler
 feature: Settings
 content_type: reference
@@ -11,9 +11,9 @@ git_hosts: [generic]
 integrations: [claude-code, codex, copilot, cursor, antigravity, opencode, pi, auggie, grok]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
-tags: [settings, tasks, default-agent, worktrees, tasks-folder, task-page, side-pane, groups]
+tags: [settings, tasks, default-agent, worktrees, tasks-folder, task-page, side-pane, task-status, groups, budgets, spending]
 taxonomy:
   category: kepler
 custom_fields:
@@ -26,13 +26,13 @@ custom_fields:
     card_color: "amber"
     card_description: "How new tasks start: default agent, branch prefix, folders and task names"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Tasks** to choose how new tasks start, where tasks open, and how a task's page and Dashboard panels look, and to manage your task groups. A task is one piece of work: its prompt, the agent sessions working on it, and the worktree or folder they work in.
+Use **Settings → Tasks** to choose how new tasks start, where tasks open, how a task's page and Dashboard panels look, and when a task counts as Done, to manage your task groups, and to set budget sizes and spending alerts. A task is one piece of work: its prompt, the agent sessions working on it, and the worktree or folder they work in.
 
 ## New tasks
 
-**New tasks** sets what Kepler preselects for every new task: where the task makes changes, where its files go, and whether Kepler names the task for you. These values belong to the environment you are working on, so in a remote window they are the remote machine's.
+**New tasks** sets what Kepler preselects for every new task: where the task makes changes, where its files go, and whether Kepler names and groups the task for you. These values belong to the environment you are working on, so in a remote window they are the remote machine's.
 
 ### Default agent
 
@@ -66,13 +66,14 @@ Type a path, or click **Choose a folder** beside the field to browse. An edit sa
 
 ### Automatically name new tasks
 
-The following setting names new tasks for you:
+The following settings name and group new tasks for you:
 
 | Setting | What it controls | Default |
 |---|---|---|
 | **Automatically name new tasks** | *Names a new task with AI from its prompt and attached resources. A task created from a single issue or PR keeps that item's name.* | On |
+| **Automatically group new tasks** | When you start a task from the launcher without picking a group, AI puts it in one of your existing groups. It never creates a group | On |
 
-A change takes effect on the next task you create.
+A change takes effect on the next task you create. To pick a group yourself, use **Add to group** in the **New task** composer. See [Your groups](/kepler/arranging-your-work#your-groups).
 
 <a id="task-page"></a>
 
@@ -94,7 +95,7 @@ A change takes effect on the next task you create.
 - **Task page** always opens the task's own page.
 - **Dashboard panel** always opens a Dashboard panel.
 
-The phone app always opens the task page.
+**Ctrl/⌘ + click** on a task or session link, or **Ctrl/⌘ + Enter** on a focused one, opens the task as a Dashboard panel beside the open ones, whatever **Where tasks open** says. The phone app always opens the task page.
 
 With **Show tabs on the task page** off, each column of a task shows one thing at a time, and you switch between them from the list on the left. **Preview tabs** works only with it turned on. Sessions always open as permanent tabs. See [The task view](/kepler/task-view).
 
@@ -122,9 +123,22 @@ Closing the pane keeps it closed for that task in that view.
   <figcaption style="text-align:center; color:#888">Where a new task opens on the Dashboard, in Settings → Tasks.</figcaption>
 </figure>
 
-## Groups
+## Task statuses
 
-**Groups** lists all your task groups, including archived ones. To open it from the Dashboard, choose **Manage groups…** in a group header's menu.
+**Task statuses** sets when a task counts as finished and how each status reads on your board. With the default, **When merged**, a task is **Done** as soon as its work merges. With the other options, a merged task reads **Merged** until it is Done.
+
+| Setting | What it controls | Default |
+|---|---|---|
+| **Mark tasks Done** | When a merged task becomes Done: **When merged**, **When linked issues close**, or **Manually**, which leaves it at **Merged** until you, an agent, or an automation marks it Done | When merged |
+| **Status names** | Renames how each status reads on your board. Search and agents keep the standard names | Standard names |
+
+See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
+
+<a id="groups"></a>
+
+## Task groups
+
+**Task groups** lists all your task groups, including archived ones. To open it from the Dashboard, choose **Manage groups…** in a group header's menu.
 
 - To add a group, click **New group** in the section header.
 - To edit a group's name or color, click its name.
@@ -135,10 +149,22 @@ Archived groups are listed under **Archived**, where their menu has **Restore gr
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/task-groups-settings-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-groups-settings-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Groups section of Settings › Tasks with New group: Checkout (blue, 2 tasks), Search (yellow, 1 task) and Payments (green, 1 task), each with a drag grip and a menu, then Archived with Holiday sale (pink, 1 task) and its menu.">
+    <img src="/wp-content/uploads/task-groups-settings-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Task groups section of Settings › Tasks with New group: Checkout (blue, 2 tasks), Search (yellow, 1 task) and Payments (green, 1 task), each with a drag grip and a menu, then Archived with Holiday sale (pink, 1 task) and its menu.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Tasks, with 3 groups and 1 archived group.</figcaption>
 </figure>
+
+## Budgets and spending
+
+**Budgets and spending** sets where a task with a budget stops to report, and when Kepler warns that a task is spending fast. Pick **Pay-as-you-go** or **Plan** at the top to see the values for that kind of account. To give a task a budget, see [Task Budgets](/kepler/kepler-task-budgets).
+
+| Setting | What it controls | Default |
+|---|---|---|
+| **Budget sizes** | The **Small**, **Medium**, and **Large** budgets, in API dollars on pay-as-you-go accounts or as a share of the weekly limit on plan accounts. Each size must cost more than the one before it | $5, $25, and $100; or 0.25%, 1%, and 4% of the weekly limit |
+| **Alert when a task spends faster than** | The rate at which a task raises a **Spending fast** alert: $30 to $150 an hour on pay-as-you-go, or 1% to 8% of the weekly limit an hour on a plan | $75 an hour, or 3% of the weekly limit an hour |
+| **Stop tasks that spend unusually fast** | Stops the task's turn and waits for you, instead of only alerting you | Off |
+
+On a plan account, Kepler starts from an estimate until it learns how fast the account uses its limit. What happens when a usage limit is reached is in [Settings → Agents](/kepler/settings-agents#usage-limits).
 
 ***
 

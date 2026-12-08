@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [profiles, settings, account, sign-in, workspace, client-work]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "amber"
     card_description: "Keep work, personal and client work apart, each with its own tasks, settings and sign-ins"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 A profile in Kepler by GitKraken is a separate Kepler setup on the same computer. Each profile has its own tasks, repositories, folders, settings, and themes, and its own GitKraken sign-in and agent logins. Profiles run side by side, so you can keep work, personal, and client work apart and still have them all open at once.
 
@@ -40,11 +40,15 @@ A profile in Kepler by GitKraken is a separate Kepler setup on the same computer
 
 ## Manage your profiles
 
-To see and manage your profiles, open **Settings → Profiles**, right under **Account**. You can also choose **Manage profiles…** from the account menu. The list shows each profile with its color, and marks the one this window belongs to as **This profile**. Each row has a menu with **Edit**, **Open**, and **Delete…**.
+To see and manage your profiles, open **Settings → Profiles**, right under **Account**. You can also choose **Manage profiles…** from the account menu. **This computer's profiles** shows each profile with its color, and marks the one this window belongs to as **This profile**. Each row has a menu with **Edit**, **Open**, **Copy launch command**, and **Delete…**. **Copy launch command** copies a command that starts Kepler in that profile.
+
+**When Kepler opens** chooses what Kepler opens at launch: **Continue where you left off**, the default, reopens every profile that had a window when Kepler last quit, or **Open *profile*** always opens that one.
+
+Each profile can also stop reading a provider's issues and pull requests: turn off **Read issues and PRs in this profile** on the provider's row in [Settings → Integrations](/kepler/settings-integrations#issues-and-pull-requests).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/profiles-settings-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/profiles-settings-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Profiles settings page, with Add profile above two profiles: Default, marked This profile, and Client work, each with a row menu.">
+    <img src="/wp-content/uploads/profiles-settings-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Settings › Profiles: This computer's profiles, with Add profile, lists Default, marked This profile, and Client work, each with a row menu, above When Kepler opens set to Continue where you left off.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Profiles, with a second profile added.</figcaption>
 </figure>
@@ -113,7 +117,7 @@ To reorder your profiles, drag a row by its handle, use **Move profile up** and 
 
 ## Quit with several profiles open
 
-While another profile is running, the tray's **Quit** reads **Quit All**, and each other profile has its own **Quit *profile*** item. Quitting the default profile quits every profile. Kepler asks once, and any profile with agent sessions still working asks before it quits. When Kepler installs an update, it closes and reopens every profile that was running.
+**Quit**, from any profile's window, quits every profile, and **Quit & End Sessions** ends the sessions in all of them. While another profile is running, the tray's **Quit** reads **Quit All**. To quit only one profile other than the default, choose **Quit *profile*** from the tray or from that profile's app menu. Kepler asks once, and any profile with agent sessions still working asks before it quits. When Kepler installs an update, it closes and reopens every profile that was running.
 
 ## Delete a profile
 

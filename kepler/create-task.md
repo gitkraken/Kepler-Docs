@@ -1,6 +1,6 @@
 ---
 title: Create a task
-description: Start a task from an issue, a pull request, or nothing at all, with the repository, branch, and context already attached.
+description: Start a Kepler task from an issue, a pull request, or nothing at all, with the repository, branch, and context already attached.
 product: Kepler
 feature: Tasks
 content_type: how-to
@@ -11,7 +11,7 @@ git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, a
 integrations: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, azure-devops, jira, linear, trello]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [tasks, create-task, composer, worktrees, branches, folders, issues, pull-requests, actions, gitlens, gitkraken-desktop]
 taxonomy:
@@ -26,9 +26,9 @@ custom_fields:
     card_color: "blue"
     card_description: "Start a task from an issue, a pull request, or nothing at all"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-You can start a task in 5 ways. The shortest starts from work that is already assigned to you:
+You can start a Kepler task in 5 ways. The shortest starts from work that is already assigned to you:
 
 | Start from | How |
 |---|---|
@@ -81,21 +81,27 @@ Click **New task** or press **Ctrl/⌘ + N**. To start one without switching to 
   <figcaption style="text-align:center; color:#888">The New task button, available from anywhere in Kepler.</figcaption>
 </figure>
 
-The **New task** composer is a prompt box above a row of 4 buttons:
+The **New task** composer is a prompt box with buttons above and below it:
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/new-task-composer-add-buttons-sep-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/new-task-composer-add-buttons-sep-2026.png" class="help-center-img img-bordered" alt="The New task composer's four buttons: Add repo or folder, Add issue, Add PR, and Add context">
+    <img src="/wp-content/uploads/new-task-composer-add-buttons-sep-2026.png" class="help-center-img img-bordered" alt="The New task composer: Add issue, Add PR, Add context, and Add to group above the empty prompt box, and the piggy-bank Budget button and Add repo or folder below it.">
   </a>
-  <figcaption style="text-align:center; color:#888">The New task composer's four attach buttons.</figcaption>
+  <figcaption style="text-align:center; color:#888">The New task composer's buttons, above and below the prompt.</figcaption>
 </figure>
 
-| Control | What it attaches |
+| Control | What it does |
 |---|---|
-| **Add repo or folder** | A repository to work in, or a plain folder |
-| **Add issue** → **Issues** | Issues from your connected trackers. For Linear, pick a team or **Project** to list everyone's open issues, not just yours |
-| **Add PR** → **PRs** | Pull requests from your connected hosts |
-| **Add context** | Files and links the agent can read. A folder to work in goes through **Add repo or folder** |
+| **Add repo or folder** | Attaches a repository to work in, or a plain folder |
+| **Add issue** → **Issues** | Attaches issues from your connected trackers. For Linear, pick a team or **Project** to list everyone's open issues, not just yours |
+| **Add PR** → **PRs** | Attaches pull requests from your connected hosts |
+| **Add context** | Attaches files and links the agent can read. A folder to work in goes through **Add repo or folder** |
+| **Add to group** | Starts the task in one of your groups, or a **New group…** |
+| **Budget** (the piggy bank) | Limits how much the task can spend: **Small**, **Medium**, **Large**, or **Custom…**. See [Task Budgets](/kepler/kepler-task-budgets) |
+
+When you pick no group, Kepler files the new task under one of your groups if it matches one. It never creates a group. To stop this, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks). A group header's menu also starts a task in that group, with **New task in this group**. See [Arranging your work](/kepler/arranging-your-work#your-groups).
+
+You can paste or drop a folder into the prompt to refer the agent to it. If an attached file is gone from disk when you start, Kepler names it and keeps your draft.
 
 Each picker lists what you have already attached of its kind, where you can also remove it.
 
@@ -107,12 +113,16 @@ In a window connected to another machine, picking a file through **Add context**
 
 **Repositories and folders share 1 list**, with the places you use most at the top.
 
+**Start from the commit graph.** Right-click a commit or branch in the commit graph and choose **Start a task from {branch}…** to open the composer with it linked. See [Repos and the Commit Graph](/kepler/kepler-repos#act-on-commits-and-branches).
+
 You can attach as much or as little context as you want. To create a task from the composer, follow these steps:
 
 1. Write the prompt: *Describe a task or ask a question…*
 2. Attach what the prompt needs. You can also attach nothing.
 3. If you attached a repository, configure it. See [Configuring a repository](#configuring-a-repository).
-4. Click the primary button, such as **Start**.
+4. Click the arrow button, the composer's primary button. Its tooltip names what it runs, such as **Start**.
+
+The icon at the far left of the composer's footer picks whether the session runs in Chat or Terminal.
 
 **The composer remembers the repositories you last started a task with** and stages them again the next time you open it. The branch and worktree settings reset to their defaults.
 
@@ -169,7 +179,7 @@ Each attached repository gets a chip with 3 segments:
 
 **What a newly attached repository starts on is a setting.** The 3 segments start from **Settings → Tasks → New tasks → Where new tasks make changes**: **Isolated worktree** (the default), **New branch**, or **Current branch**. The setting changes only the starting point. You can still change every segment for each repository in each task. To check the default from a chip, open its branch menu: the **Isolated worktree** row shows it, such as **New tasks: Isolated worktree**, and **Change** opens the setting. See [Settings](/kepler/settings-tasks#where-new-tasks-make-changes).
 
-Picking **New branch** or **Current branch** means the task runs in the repository's own checkout rather than an isolated one, so only 1 task can use that checkout at a time. If another task already has it, the chip says **Another task is working here** and names it. Click **Create a worktree for this task** to put this repository in an isolated worktree instead.
+Picking **New branch** or **Current branch** means the task runs in the repository's own checkout rather than an isolated one, so only 1 task can use that checkout at a time. If another task already has it, the chip says **Another task is working here** and names it. If a repository's Ask Kepler chat is working there, the chip says **An Ask Kepler chat is working here**. Click **Create a worktree for this task** to put this repository in an isolated worktree instead. See [Chat about a repository](/kepler/kepler-repos#chat-about-a-repository).
 
 ### Naming the branch
 
@@ -284,7 +294,7 @@ You can also attach nothing at all: no repository, no folder, and no issue. Use 
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/new-task-composer-sep-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/new-task-composer-sep-2026.png" class="help-center-img img-bordered" alt="The New task composer with a prompt typed in and Add issue, Add PR, Add context, and Add repo or folder buttons, nothing attached yet">
+    <img src="/wp-content/uploads/new-task-composer-sep-2026.png" class="help-center-img img-bordered" alt="The New task composer with a prompt typed in and nothing attached yet: Add issue, Add PR, Add context, and Add to group above the prompt, and the Budget button and Add repo or folder below it.">
   </a>
   <figcaption style="text-align:center; color:#888">The New task composer, ready to attach a repo, issue, pull request, or other context.</figcaption>
 </figure>

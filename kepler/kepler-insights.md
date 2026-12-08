@@ -1,0 +1,102 @@
+---
+title: "Insights in Kepler"
+description: "See what your agent work in Kepler cost, how long agents worked and waited on you, and how your pull requests merged, on the Insights page."
+post_date: "2026-12-08 12:00:00"
+post_excerpt: "See what your agent work in Kepler cost, how long agents worked and waited on you, and how your pull requests merged, on the Insights page."
+product: Kepler
+feature: Insights
+content_type: how-to
+audience: developer
+plan_required: all
+os_support: [Windows, macOS, Linux]
+git_hosts: [n/a]
+integrations: []
+hosted_variant: both
+status: preview
+last_verified: 2026-12
+llms_include: true
+tags: [insights, cost, usage, agent-hours, pull-requests, ask-kepler]
+taxonomy:
+  category: kepler
+custom_fields:
+    nav_category: "kepler-working-in-kepler"
+    nav_label: "Insights"
+    nav_order: 76
+    nav_parent: "kepler-working-in-kepler"
+    page_type: "content"
+    card_icon: "chart-bar"
+    card_color: "blue"
+    card_description: "See what your agent work cost, how long agents worked and where they waited on you"
+    rank_math_description: "See what your agent work in Kepler cost, how long agents worked and waited on you, and how your pull requests merged, on the Insights page."
+---
+<kbd>Last updated: December 2026</kbd>
+
+Insights in Kepler by GitKraken is a page of cards about your agent work over a period you choose: what it cost, how long agents worked and waited on you, how your pull requests merged, and more. Kepler keeps the data on your computer.
+
+> **Note:** Insights is marked **Experimental**. To tell us what works for you, click **Give feedback** at the right end of the page's header.
+
+***
+
+## Open Insights
+
+To open Insights, click the **Insights** tab, the last one in the Dashboard's tab row. The page opens with a greeting for the period, a row of key numbers (**Cost**, **Merged PRs**, **Agent hours**, **Redirected**, and **Added mid-run**), then the cards.
+
+<figure style="text-align:center">
+  <img src="/wp-content/uploads/ade-insights-page-dec-2026.png" class="help-center-img img-bordered" alt="The Insights page on Last 7 days, with Filter, Experimental and Give feedback in its toolbar, the greeting Hi Alex, here's your last 7 days with Discuss it with Kepler, and Stored locally. Below are the Cost, Merged PRs, Agent hours, Redirected and Added mid-run cards and the Tasks card listing 5 tasks with their cost.">
+</figure>
+
+***
+
+## Choose a period and filter the cards
+
+Pick the period from the menu at the start of the toolbar: **Last 7 days**, **Last 14 days**, **Last 30 days**, **Last 90 days**, or **Last year**. The key numbers compare the period with the one before it.
+
+To narrow every card, open **Filter** and choose by **Launched by** (you, an agent, or an automation), **Task**, **Model**, **Where** (**Chat** or **Terminal**), or **Account**. The refresh button beside **Filter** updates the cards.
+
+***
+
+## What the cards show
+
+Hover a card's (i) for what it counts.
+
+| Card | Shows |
+|---|---|
+| **Tasks** | The tasks that cost the most in the period, with their agent hours and pull requests |
+| **Cost by day** | What agents cost each day (each week on longer periods), by agent and model |
+| **Plan limits** | Whether your agent accounts ran into their plan limits, and how long agents were blocked |
+| **Agents and models** | Time, turns, tokens, and cost for each agent and model |
+| **Pull requests** | Pull requests from Kepler tasks: time to merge, and the open ones waiting longest |
+| **Tasks in progress** | Open tasks, how long they have been open, and their cost so far |
+| **What a task costs** | The typical cost, agent time, and tokens of a closed task |
+| **Waiting on you** | How long agents waited for your answer, and on what |
+| **Approvals** | How often agents asked before running a command, and what you answered |
+| **Tool calls** | Which tools and commands failed or ran slowly |
+| **Skills** | Which skills and slash commands ran, typed by you or chosen by an agent |
+| **Who started the work** | Agent time and cost by who started it: you, other agents, or automations |
+| **Actions** | How many tasks started with an Action, and which ones |
+| **Rhythm** | When agents worked and when you sent prompts, by weekday and hour |
+| **Context** | How often sessions were compacted, and how full their context was |
+
+### How cost is estimated
+
+Cost is approximate. Not every agent reports what a turn cost, so for those agents Kepler estimates the cost from the tokens used. **What a task costs** counts only the cost agents reported.
+
+***
+
+## Show all and filter by a task
+
+A card that lists more rows than it shows ends with ***+n* more · Show all**. Click it to see the full list, with a **Search** box. Click **Insights** at the top to go back.
+
+To see every card for one task, click the task in the **Tasks** card. A banner says which task the cards show; click **Show all tasks** to clear it.
+
+***
+
+## Discuss a card with Kepler
+
+To talk a card through with an agent, open the card's (i) popover or right-click the card, then click **Discuss with Kepler**. To discuss the whole page, click **Discuss it with Kepler** in the greeting. A new [Ask Kepler](/kepler/ask-kepler) chat opens with the card or the page attached as a chip that names the period and filters. Click the chip to open Insights at that card, or remove it from the message before you send it.
+
+***
+
+## Your data stays on this computer
+
+Kepler keeps the data behind Insights on this computer and does not send it to GitKraken. The page shows **Stored locally** at the top as a reminder. To change how long Kepler keeps it, or to clear it, open **Settings → Insights**. See [Insights settings](/kepler/settings-app#insights).
