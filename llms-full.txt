@@ -3018,7 +3018,7 @@ In a window connected to another machine, picking a file through **Add context**
 
 **Repositories and folders share 1 list**, with the places you use most at the top.
 
-**Start from the commit graph.** Right-click a commit or branch in the commit graph and choose **Start a task from {branch}…** to open the composer with it linked. See [Repos and the Commit Graph](/kepler/kepler-repos#act-on-commits-and-branches).
+**Start from the commit graph.** Right-click a commit in the commit graph and choose **Start a task for this commit**, or right-click a branch and choose **Start a task from *branch*…**. The composer opens with the commit or branch linked. See [Repos and the Commit Graph](/kepler/kepler-repos#act-on-commits-and-branches).
 
 You can attach as much or as little context as you want. To create a task from the composer, follow these steps:
 
@@ -5735,7 +5735,7 @@ content_type: how-to
 audience: developer
 plan_required: all
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 
 Kepler by GitKraken installs natively on Windows, so you can run Claude Code, Codex, and other coding agents in parallel without a Mac or WSL. Each task gets its own worktree, a private Git working copy, so agents that run at the same time never change each other's files.
 
@@ -7237,7 +7237,7 @@ Turning off a single tool works for Claude Code, Codex, and Grok Build. For the 
 
 **Keep the GitKraken MCP server installed in every agent**, on by default, gives every command-line agent Git tools and your issues and pull requests through GitKraken. Turn it off to manage that server yourself.
 
-By default, the GitKraken MCP server reaches your issues and pull requests through the primary connection of each provider on your GitKraken account. To have new Claude Code and Codex sessions use another connection, pick it in **GitKraken MCP connection** at the top of **Settings → Integrations**. See [Integration Settings](/kepler/settings-integrations).
+By default, the GitKraken MCP server reaches your issues and pull requests through the primary connection of each provider on your GitKraken account. To have new Claude Code and Codex sessions use another connection, pick it in **GitKraken MCP connection**, at the top of the **Issues and pull requests** section of **Settings → Integrations**. See [Integration Settings](/kepler/settings-integrations).
 
 The repository and global levels combine like this:
 
@@ -8798,7 +8798,7 @@ Use **Settings → Integrations** in Kepler by GitKraken to connect the issue tr
 
 ## GitKraken MCP connection
 
-**GitKraken MCP connection**, at the top of the page, chooses which provider connection new Claude Code and Codex launches use for the GitKraken MCP server's issue and pull request tools. **Use account defaults** uses each provider's primary connection. Other agents use their own MCP configuration. Each [profile](/kepler/kepler-profiles) keeps its own choice. See [MCP servers](/kepler/settings-agent-tools#mcp-servers).
+**GitKraken MCP connection**, at the top of the **Issues and pull requests** section, chooses which provider connection new Claude Code and Codex launches use for the GitKraken MCP server's issue and pull request tools. **Use account defaults** uses each provider's primary connection. Other agents use their own MCP configuration. Each [profile](/kepler/kepler-profiles) keeps its own choice. See [MCP servers](/kepler/settings-agent-tools#mcp-servers).
 
 ## Issues and pull requests
 
@@ -8967,7 +8967,7 @@ Some actions always ask, so their menu has no **Always approve**. For example:
 - Adopting a task into another agent's work
 - Adding a Run command to a repository, or replacing one
 - Deleting an issue, a work item, or a pull request
-- Declining a Bitbucket pull request, and merging a GitLab Self-Managed merge request
+- Declining a Bitbucket pull request, and merging a GitLab Self-Hosted merge request
 - Changing an issue's parent or sub-issues on GitHub.com
 - Changing a task's budget or priority
 - A setting change that Ask Kepler asks to make

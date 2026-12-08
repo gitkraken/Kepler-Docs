@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [windows, parallel-agents, multiple-agents, coding-agents, claude-code, codex, worktrees, worktree-per-task, native-windows, wsl, windows-installer, agent-workspace]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Run Claude Code, Codex and more side by side on Windows, each task in its own worktree"
     rank_math_description: "Kepler has a native Windows installer, so you can run Claude Code, Codex, and 7 more coding agents side by side on Windows, each task in its own Git worktree."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken installs natively on Windows, so you can run Claude Code, Codex, and other coding agents in parallel without a Mac or WSL. Each task gets its own worktree, a private Git working copy, so agents that run at the same time never change each other's files.
 
