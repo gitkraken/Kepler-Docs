@@ -31,16 +31,7 @@ custom_fields:
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Agents** in Kepler by GitKraken to manage the coding agents that work on your tasks:
-
-- Choose how new sessions start.
-- Install, update, and sign in to your agents.
-- Add custom agents and agent presets.
-- Keep agents running.
-- Choose what happens at a usage limit.
-- Put idle agents to sleep.
-
-Your agents' MCP servers and built-in tools are on [Agent tools](/kepler/settings-agent-tools), and the rules that approve their actions for you are on [Approvals](/kepler/settings-approvals).
+Use **Settings → Agents** in Kepler by GitKraken to choose how new sessions start, to install, update, and sign in to the coding agents that work on your tasks, to add custom agents and agent presets, to keep agents running, to choose what happens at a usage limit, and to put idle agents to sleep. Your agents' MCP servers and built-in tools are on [Agent tools](/kepler/settings-agent-tools), and the rules that approve their actions for you are on [Approvals](/kepler/settings-approvals).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/agent-settings-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">

@@ -31,15 +31,7 @@ custom_fields:
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Tasks** in Kepler by GitKraken to set up how your tasks start and finish:
-
-- How new tasks start
-- Where tasks open, and how a task's page and Dashboard panels look
-- When a task counts as Done
-- Your task groups
-- Budget sizes and spending alerts
-
-A task is one piece of work: its prompt, the agent sessions working on it, and the worktree or folder they work in.
+Use **Settings → Tasks** in Kepler by GitKraken to choose how new tasks start, where tasks open, how a task's page and Dashboard panels look, and when a task counts as Done, to manage your task groups, and to set budget sizes and spending alerts. A task is one piece of work: its prompt, the agent sessions working on it, and the worktree or folder they work in.
 
 ## New tasks
 
