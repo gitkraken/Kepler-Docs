@@ -45,7 +45,7 @@ When an update is ready, a chip also appears in the top bar on every screen. Its
 
 **Check for updates** in the app menu shows its result where you are, without opening Settings. The top bar shows **Checking…**, then **Up to date** or the download. On the welcome screen, click the version in the corner to check. If that check fails, it reads **Unable to check for updates** with **Try again**.
 
-After an update, Kepler opens the release notes on its own, once any guided start has ended. A release that has feature spotlights shows a short spotlight of up to 3 new features instead, with **See all release notes** to read on. To see the spotlight again, run **Open release spotlight** from the command palette.
+After an update, Kepler opens the release notes on its own. If the [guided start](/kepler/kepler-getting-started#set-up-your-agents-repos-and-preferences), the setup steps Kepler shows after you first sign in, is still open, the release notes wait until it ends. A release that has feature spotlights shows a short spotlight of its new features instead, with **See all release notes** to read on. To see the spotlight again, run **Open release spotlight** from the command palette.
 
 The update controls appear only in the desktop app. In a browser window connected to Kepler, the **Updates** page has nothing to update.
 

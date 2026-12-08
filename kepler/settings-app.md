@@ -60,7 +60,7 @@ The language also applies to Kepler's native dialogs.
 
 | Setting | What it controls | Default |
 |---|---|---|
-| **Open files and folders in** | The app that **Open in** and **Ctrl/⌘ + Shift**-click on a file link use. The options are **Last used app**, each editor Kepler finds on this machine, and your system's default app | Last used app |
+| **Open files and folders in** | The app that **Open in** and Ctrl/⌘ + Shift + click on a file link use. The options are **Last used app**, each editor Kepler finds on this machine, and your system's default app | Last used app |
 
 With your system's default app, files open without line numbers, and folders open in Finder, Explorer, or your file manager. If Kepler cannot open any editor from the window you are in, the setting says so.
 
@@ -260,7 +260,7 @@ To switch a single diff without changing the default, use the layout button on t
 
 ## Chat and terminal
 
-Use **Chat and terminal** to set how a session's chat and terminal views look and behave. Kepler saves these settings on this machine. The top of the page shows which mode new sessions start in. To change it, click **Change in Agents**.
+Use **Chat and terminal** to set how a session's chat and terminal views look and behave. Kepler saves these settings on this machine, except **Show images in terminals**, which applies to the machine the terminals run on. In a window connected to a remote machine, it applies to that machine. The top of the page shows which mode new sessions start in. To change it, click **Change in Agents**.
 
 ### Chat
 
@@ -389,9 +389,9 @@ Dictation is the microphone in the chat prompt, and on a Terminal session's stat
 |---|---|---|
 | **Speech model** | The on-device model that dictates: **Qwen3-ASR** (with a **Qwen3-ASR size**), **Parakeet TDT 0.6B v3**, or **Whisper** (with a **Whisper quality**). Each row has **Download**, and **Remove…** once downloaded | None until you download one |
 | **Dictation language** | With Qwen3-ASR, the language you speak. Parakeet and Whisper detect it, so the setting is unavailable with them | Auto-detect |
+| **Keep model loaded** | Loads the speech model in the background and keeps it in memory while Kepler is open, so dictation starts faster but uses more memory. When it is off, the model loads when you dictate and is released after 10 minutes without use | Off |
 | **Dictation mode** | **Type as you talk**, **Type when you stop**, or **Send when you stop** | Type as you talk |
 | **Vocabulary** | The words dictation learned from your fixes, which **Manage** opens, with Qwen3-ASR only. See [Teach dictation your words](/kepler/voice-input#teach-dictation-your-words) | No words yet |
-| **Keep model loaded** | Loads the speech model in the background and keeps it in memory while Kepler is open, so dictation starts faster but uses more memory. When it is off, the model loads when you dictate and is released after 10 minutes without use | Off |
 
 **Parakeet TDT 0.6B v3** understands English and 24 other European languages. Kepler offers it only on a graphics card with WebGPU and 16-bit float shader support.
 
@@ -482,7 +482,7 @@ The **General** group holds app-wide shortcuts:
 | Change search scope | Alt + S, or ⌘ + ⌥ + S on macOS |
 | Dismiss | Escape |
 
-**Toggle terminal** opens and closes the Ask Kepler panel's terminal, and **Toggle task terminal** the terminal of the task you are in. **Go to task or command** and **Open folder…** are also in the app menu, as **View › Command Palette…** and **File › Open Folder…**.
+**Toggle terminal** opens and closes the Ask Kepler panel's terminal, and **Toggle task terminal** opens and closes the terminal of the task you are in. **Go to task or command** and **Open folder…** are also in the app menu, as **View › Command Palette…** and **File › Open Folder…**.
 
 #### Navigation shortcuts
 
@@ -642,7 +642,7 @@ Use **Insights** to choose how long Kepler keeps the history behind the [Insight
 | Setting | What it controls | Default |
 |---|---|---|
 | **Keep history for** | How long Kepler keeps the history: **30 days**, **90 days**, **6 months**, or **1 year**. A shorter time deletes older history right away, and some of it, such as AI calls, limits, and pull request activity, cannot be rebuilt later | 1 year |
-| **Clear all** | Deletes the history collected so far, after you confirm. Kepler keeps collecting from that moment, and does not collect anything from before it again | — |
+| **Clear all** | Deletes the history collected so far, after you confirm. Kepler keeps collecting from that moment, and does not collect anything from before it again | None |
 
 <figure style="text-align:center">
   <img src="/wp-content/uploads/ade-settings-insights-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="Settings › Insights, marked Experimental: Insights history explains that Kepler keeps a record of your agent sessions on this computer and doesn't send it to GitKraken. Keep history for is set to 1 year, with a note that a shorter time deletes older history right away, and the space used is shown beside Clear all.">

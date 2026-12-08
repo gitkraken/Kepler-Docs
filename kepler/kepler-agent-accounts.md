@@ -160,7 +160,7 @@ Kepler shows 2 usage readouts, and they measure different things.
 
 | Readout | What it shows | Availability |
 |---|---|---|
-| **Context window** | How much of *this session's* context window is used, as a ring. Click it to see tokens used, available, and total, the **Estimated cost at API rates**, and the **Prompt cache**: when it expires, and how much of the session's input came from it (*{percent}% cached*) | Whenever the agent reports it |
+| **Context window** | How much of *this session's* context window is used, as a ring. Click it to see tokens used, available, and total, the **Estimated cost at API rates**, and the **Prompt cache**: when the context the provider keeps ready between messages expires, and how much of the session's input came from it (*{percent}% cached*) | Whenever the agent reports it |
 | **Plan usage** | Your provider plan's windows (**5h** and **7d**), each with how much is used and when it resets, plus whatever else the provider reports about the plan | Claude Code and Codex sessions report their own 5-hour and 7-day limits. The full readout, Auggie, GitHub Copilot, Grok Build, and Google Antigravity need Kepler's usage checks, which are on by default |
 
 For Claude Code, a tick on the context ring marks where Claude compacts the conversation on its own, and its card shows **Compacts at {tokens}**. While a session is idle, the context ring warns about the prompt cache on its own. It shows an hourglass with the time the cache has left, or **Expiring** or **Expired**. The context card then warns that the next message re-reads most of the context. If there is no context reading, the ring is a dashed circle, and its card still shows the cost when the agent reports one.
@@ -195,7 +195,7 @@ An account on a third-party Claude provider shows no usage. If Kepler cannot fet
 
 ### When you hit a usage limit
 
-Kepler does not keep sending prompts into a spent limit. As soon as the account's usage reading or the agent's own report shows the limit is spent, Kepler holds the prompts you queue until the limit resets. The queue banner reads **Held until the usage limit resets at {time}.**, and a session that Kepler continues at the reset reads **Waits until {time}**.
+When a usage limit is spent, Kepler holds the prompts you queue until the limit resets. It starts holding them as soon as the account's usage reading or the agent's own report shows the limit is spent. The queue banner reads **Held until the usage limit resets at {time}.**, and a session that Kepler continues at the reset reads **Waits until {time}**.
 
 The prompts go out on their own shortly after the reset, even with no Kepler window open and across a restart. To release one session's queue early, click **Send now**. A spent limit on one model does not hold prompts for the account's other models. For an agent that reports no reset time, such as Grok Build, Cursor, OpenCode, or Pi, Kepler holds the queue and tries one message again later, and the banner says when.
 

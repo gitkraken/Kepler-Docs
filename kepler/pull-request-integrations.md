@@ -37,7 +37,7 @@ You manage providers in the **Issues and pull requests** section of **Settings �
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, opening with GitKraken MCP connection set to Use account defaults. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible with Choose what's visible…, and an Accounts list with a checkbox per account: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, under a notice that agents' GitKraken MCP server uses the primary connection, and alex-lee for GitHub. The other providers each offer Connect.">
+    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, with GitKraken MCP connection set to Use account defaults and the providers not yet connected offering Connect. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible, and a checkbox per account under Accounts: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, and alex-lee for GitHub.">
   </a>
   <figcaption style="text-align:center; color:#888">Issues and pull requests, in Settings → Integrations.</figcaption>
 </figure>
@@ -167,16 +167,15 @@ You can connect several accounts of the same provider. To connect another accoun
 
 | Control | What it changes | How far it reaches |
 |---|---|---|
-| **Read issues and pull requests from this account** | Whether Kepler reads this provider's pull requests and issues from the account. Every account starts ticked, and at least one must stay ticked | Kepler only |
+| **Read issues and pull requests from this account** | Whether Kepler reads this provider's pull requests and issues from the account. Every account starts selected, and at least one must stay selected | Kepler only |
 | **Set as primary** / **Primary** | The provider's primary account | Everywhere: other Kepler windows, the `gk` CLI, and GitKraken Desktop |
 
-**Kepler reads from every ticked account.** Lists show the pull requests of all of them, and Kepler acts on each pull request through the account that read it. Ticking or clearing an account leaves the primary as it is.
+How Kepler reads and uses the accounts:
 
-**Pause a provider in one profile.** To stop reading a provider in the current [profile](/kepler/kepler-profiles), turn off **Read issues and PRs in this profile** on its row. The row reads **Reads paused**, and the provider's items leave Todo and the pickers until you turn it back on.
-
-**Agents use the primary account by default.** For new Claude Code and Codex sessions, you can pick another connection in **GitKraken MCP connection**, at the top of the **Issues and pull requests** section. **Use account defaults** keeps the primary. Other agents use their own MCP configuration.
-
-**An account that fails to sign in says so.** Its entry under **Accounts** says what to do: clear its checkbox to stop the failed reads, or disconnect it and connect it again with **Add account**.
+- Kepler reads from every selected account. Lists show the pull requests of all of them, and Kepler acts on each pull request through the account that read it. Selecting or clearing an account leaves the primary as it is.
+- To stop reading a provider in the current [profile](/kepler/kepler-profiles), turn off **Read issues and PRs in this profile** on its row. The row reads **Reads paused**, and the provider's items leave Todo and the pickers until you turn it back on.
+- Agents use the primary account by default. For new Claude Code and Codex sessions, you can pick another connection in [GitKraken MCP connection](/kepler/settings-integrations#gitkraken-mcp-connection), at the top of the **Issues and pull requests** section. **Use account defaults** keeps the primary, and other agents use their own MCP configuration.
+- An account that fails to sign in says what to do in its entry under **Accounts**: clear its checkbox to stop the failed reads, or disconnect it and connect it again with **Add account**.
 
 ***
 

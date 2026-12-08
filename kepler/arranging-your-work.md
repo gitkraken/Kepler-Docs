@@ -91,7 +91,11 @@ A view keeps its own layout, grouping, sort, filters, and search text, and every
 
 You cannot delete your last Todo view or your last Tasks view.
 
-**Add a view.** Click **New view** after the views, then choose **Todo**, **Tasks**, **Agent Graph**, **Repos**, or **Duplicate current view**. Name the new view, set it up in the menu that opens, and choose **Done**.
+To add a view:
+
+1. Click **New view** after the views, then choose **Todo**, **Tasks**, **Agent Graph**, **Repos**, or **Duplicate current view**.
+2. Name the new view, and set it up in the menu that opens.
+3. Choose **Done**.
 
 **Reorder the views.** Drag a view to a new place, or use **Move left** and **Move right** in its menu. On the Dashboard, **Ctrl/⌘ + Shift + [** and **Ctrl/⌘ + Shift + ]** show the previous or next view, and **Ctrl/⌘ + Alt/⌥ + [** and **Ctrl/⌘ + Alt/⌥ + ]** move the view you are on. See [Keyboard shortcuts](/kepler/settings-app#keyboard-shortcuts).
 
@@ -342,7 +346,7 @@ To open the group's menu, right-click the header or click its **⋮**. Apart fro
 | **Move group to top**, **Move group up**, **Move group down**, **Move group to bottom** | Moves the group in your order |
 | **Manage groups…** | Opens **Settings → Tasks → Task groups** (below) |
 | **Archive group** | Archives the group. Offered only when every task in it is archived |
-| **Delete group…** | Removes the group after a confirmation. Its tasks stay, ungrouped, unless you tick **Also delete its {count} tasks** |
+| **Delete group…** | Removes the group after a confirmation. Its tasks stay, ungrouped, unless you select **Also delete its {count} tasks** |
 
 You can also drag a group's header to move the group before or after another group.
 
@@ -353,7 +357,7 @@ You can also drag a group's header to move the group before or after another gro
   <figcaption style="text-align:center; color:#888">A group header's menu.</figcaption>
 </figure>
 
-**Archive or delete a group.** When a group's work is done and every task in it is archived, archive the group. The group leaves the Dashboard, and you can reuse its name. If you restore one of its tasks, the group comes back too, and the task stays in it. Deleting a group keeps its tasks, without a group. To delete them too, tick **Also delete its {count} tasks** in the confirmation. Kepler then also deletes each task's folder and the files in it. The confirmation then offers the same worktree and branch options as deleting tasks.
+**Archive or delete a group.** When a group's work is done and every task in it is archived, archive the group. The group leaves the Dashboard, and you can reuse its name. If you restore one of its tasks, the group comes back too, and the task stays in it. Deleting a group keeps its tasks, without a group. To delete them too, select **Also delete its {count} tasks** in the confirmation. Kepler then also deletes each task's folder and the files in it. The confirmation then offers the same worktree and branch options as deleting tasks.
 
 **Manage every group in Settings.** **Settings → Tasks → Task groups** lists every group, including archived groups. There you can create, edit, reorder, restore, and delete groups. See [Task groups](/kepler/settings-tasks#task-groups).
 
@@ -447,7 +451,7 @@ By default, Kepler sets a task's status from its Git branches and pull requests 
 
 You can set the status in these ways:
 
-- **The status control.** Click the status on a task row, in the panel header, or in the task page header to open the **Status** menu: **Automatic**, then each status, **On hold**, and **Later**.
+- **The status control.** Click the status on a task row, in the panel header, or in the task page header to open the **Status** menu: **Automatic**, then **Exploration**, **In Development**, **In Review**, **On hold**, **Later**, and **Done**. A Done task's menu leaves out **On hold** and **Later**.
 - **The task menus.** A task's **⋮** and right-click menus have the same choices under a **Status** submenu, plus **Reopen** while the task is Done.
 - **Drag a card.** In any grouping, on **List** or **Board**, drag a task's card or row. When grouped by **Status**, drop it on another status. On a touch screen, press and hold the card to pick it up. Press **Escape** to cancel the drag. If you drop the card in its own section, Kepler reorders it (see [Put tasks in your own order](#put-tasks-in-your-own-order)).
 - **The Mark as bar.** While you drag, a **Mark as** bar appears over the toolbar with chips for what the card can become: **Read** or **Unread**, the statuses, **On hold**, **Later**, **Reopen** for a Done task, and **Archive task**. For an archived task, it shows only **Restore**. Drop the card on a chip.
@@ -474,7 +478,7 @@ The control's tooltip says whether the status *Updates as you work* or was *Set 
 **How a status you set works with Git.** Kepler keeps a status you set until Git and the pull requests catch up with it or change. Then Kepler sets the status from them again:
 
 - If you set a status *ahead* of Git and the pull requests (**In Review** before the pull request), the status stays until they reach it.
-- A **Done** you, an agent, or an automation set stays until the task gets new commits of its own or a new pull request. Then the task shows its real status again.
+- If you, an agent, or an automation marks a task **Done**, it stays Done until the task gets new commits of its own or a new pull request. Then the task shows its real status again.
 - If you set a status *behind* them (**Reopen**, or a review sent back to **In Development**), the status stays until they change in any way. A reopened task therefore still follows its next pull request.
 - To return the task to automatic statuses sooner, choose **Automatic**, or drop its card on the column that Git and the pull requests already show.
 
@@ -562,7 +566,7 @@ GitHub Enterprise and GitLab Self-Hosted get sections of their own. **Milestone*
 
 **Include or exclude any value.** Click a value to include it. To exclude a value instead, hover over it and click its minus button, or press **Shift + Enter** from the keyboard. An excluded value reads *not {value}*. On Todo, excluding a provider's value removes only that provider's items, so excluding a GitHub label never hides a Jira issue.
 
-**Values you include in one facet are combined.** If you tick GitHub *and* GitLab under **Provider**, the list shows items from either provider. Excluded values remove items: Kepler hides an item that matches any of them. A facet with nothing chosen reads **Any** and does not narrow the list.
+**Values you include in one facet are combined.** If you select GitHub *and* GitLab under **Provider**, the list shows items from either provider. Excluded values remove items: Kepler hides an item that matches any of them. A facet with nothing chosen reads **Any** and does not narrow the list.
 
 To find a value in a long facet, type in its **Search filters…** box. The filters you choose also show in the search box, and you can type them there instead. See [Filter from the search box](#filter-from-the-search-box). When a narrow window folds the search box into an icon, the **View** button counts the filters instead. Hover over the button to see them.
 
@@ -622,7 +626,7 @@ After a restart, each window reopens on the view it was showing, and every view 
 
 ## Archive, restore, and clean up in bulk
 
-**Archive task** puts a task away. The task moves from its current section to **Archived**, and Kepler stops its running agents. Its sessions and resources are kept, so you can resume them later. With **Also delete worktrees** ticked, archiving ends the task's agents instead, and closes the Kepler terminals open in those worktrees.
+**Archive task** puts a task away. The task moves from its current section to **Archived**, and Kepler stops its running agents. Its sessions and resources are kept, so you can resume them later. With **Also delete worktrees** selected, archiving ends the task's agents instead, and closes the Kepler terminals open in those worktrees.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/archive-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
@@ -646,13 +650,13 @@ When a task meets all of these conditions, the panel header and the task page he
   <figcaption style="text-align:center; color:#888">The Ready to archive? suggestion on a Done task.</figcaption>
 </figure>
 
-The confirmation offers the same options as deleting a task: **Also delete worktrees**, **Also delete branches** (after you tick **Also delete worktrees**), and **Also delete the branch on the remote** (after you tick **Also delete branches**). You can therefore remove a finished task's worktrees and branches from disk without deleting the task. With **Also delete worktrees** ticked, the dialog lists each worktree with what will happen to it, such as *2 uncommitted files*, and names the worktrees it keeps, such as the repository's main worktree. Kepler keeps a worktree that would lose work unless you tick the extra box that names what would be lost. To check before you decide, open the changes from the row of a worktree at risk.
+The confirmation offers the same options as deleting a task: **Also delete worktrees**, **Also delete branches** (after you select **Also delete worktrees**), and **Also delete the branch on the remote** (after you select **Also delete branches**). You can therefore remove a finished task's worktrees and branches from disk without deleting the task. With **Also delete worktrees** selected, the dialog lists each worktree with what will happen to it, such as *2 uncommitted files*, and names the worktrees it keeps, such as the repository's main worktree. Kepler keeps a worktree that would lose work unless you select the extra box that names what would be lost. To check before you decide, open the changes from the row of a worktree at risk.
 
-With **Also delete the branch on the remote** ticked, Kepler also deletes each branch's remote copy, unless that would lose work, such as a branch with an open pull request or commits that are not on the remote. A message says which branches it kept, and why.
+With **Also delete the branch on the remote** selected, Kepler also deletes each branch's remote copy, unless that would lose work, such as a branch with an open pull request or commits that are not on the remote. A message says which branches it kept, and why.
 
 **Restore task** replaces **Archive task** in an archived task's **⋮** menu. An archived task's header, on its task page and in its panel, shows **Restore** and **Delete** in place of the terminal and new-session buttons. Restoring takes effect at once, without asking. A restored task stays in its group, and if that group was archived, Kepler restores the group too.
 
-To archive, restore, or delete several tasks at once, click **Select** on a section header in a Tasks view. A list grouped by **None** keeps 1 header with **Select**, except on a phone. The header becomes a bar with a select-all box and the actions, and the section's rows show checkboxes. You can select in 1 section at a time, and while you select, clicking a row ticks it instead of opening its panel.
+To archive, restore, or delete several tasks at once, click **Select** on a section header in a Tasks view. A list grouped by **None** keeps 1 header with **Select**, except on a phone. The header becomes a bar with a select-all box and the actions, and the section's rows show checkboxes. You can select in 1 section at a time, and while you select, clicking a row selects it instead of opening its panel.
 
 The bar has these buttons:
 
@@ -666,12 +670,12 @@ The bar has these buttons:
 
 **Archive** and **Delete** both ask you to confirm, with **Archive tasks** or **Delete tasks** as the confirm button. Both offer **Also delete worktrees**, **Also delete branches**, and **Also delete the branch on the remote**. Deleting cannot be undone, and the confirmation says so. Deleting a task removes its sessions and resources, and deletes its folder and the files in it. The batch confirmation differs from the single-task dialog in 2 ways:
 
-- The single-task dialog remembers what you ticked last time. The batch confirmation always starts with all 3 boxes unticked.
+- The single-task dialog remembers what you selected last time. The batch confirmation always starts with all 3 boxes cleared.
 - When you archive, the batch confirmation does not list the worktrees. Kepler keeps any worktree that would lose work, and a message afterwards says which ones and why. When you delete, it lists them as the single-task dialog does.
 
 ### Act on several tasks at once
 
-The tasks you open with **Shift**-click or **Ctrl/⌘**-click (see [Open a panel](/kepler/kepler-interface#open-a-panel)) are also a selection you can act on. While 2 or more tasks are selected, right-clicking or dragging any one of them acts on all of them. Right-clicking or dragging a task outside the selection acts on that task only. A row's **⋮** always acts on its own row.
+The tasks you open with Shift + click or Ctrl/⌘ + click (see [Open a panel](/kepler/kepler-interface#open-a-panel)) are also a selection you can act on. While 2 or more tasks are selected, right-clicking or dragging any one of them acts on all of them. Right-clicking or dragging a task outside the selection acts on that task only. A row's **⋮** always acts on its own row.
 
 Right-clicking inside the selection opens a selection menu instead of the task menu, and each item counts the tasks it acts on. With it you can set the status of every selected task, mark them read or unread, star or unstar them, group or ungroup them, shut down their agents, and archive, restore, or delete them. **Shut down agents** asks first while an agent is still working. The group and **Status** items skip archived tasks. **Archive**, **Restore**, and **Delete** open the same batch confirmation as a section's **Select** bar. For the full menu, see [Task rows](/kepler/kepler-interface#task-rows).
 

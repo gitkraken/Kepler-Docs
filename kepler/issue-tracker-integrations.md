@@ -37,7 +37,7 @@ You manage providers in the **Issues and pull requests** section of **Settings �
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, opening with GitKraken MCP connection set to Use account defaults. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible with Choose what's visible…, and an Accounts list with a checkbox per account: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, under a notice that agents' GitKraken MCP server uses the primary connection, and alex-lee for GitHub. The other providers each offer Connect.">
+    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, with GitKraken MCP connection set to Use account defaults and the providers not yet connected offering Connect. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible, and a checkbox per account under Accounts: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, and alex-lee for GitHub.">
   </a>
   <figcaption style="text-align:center; color:#888">Issues and pull requests, in Settings → Integrations.</figcaption>
 </figure>
@@ -143,7 +143,7 @@ A provider's row can also show a warning:
 | **Unexpected response** | Kepler could not read the provider's answer, so some items may be missing | Reconnecting does not help; if it stays, check for a proxy or gateway between Kepler and the provider |
 | An organization named under the row | That organization refuses Kepler's access, so only its items are left out | Follow the row's advice, such as **Request access on GitHub** |
 
-You do not have to open Settings to find a failing provider. Todo, the **Resources** screen's lists, and a link preview name it too, with the one fix that applies: **Reconnect**, **Reconnect in settings** for a self-hosted provider, **Review accounts** for a cloud provider with several accounts, **Open settings**, or **Retry**. See [Pull Request Integrations](/kepler/pull-request-integrations#where-your-pull-requests-turn-up) for each warning.
+Todo, the **Resources** screen's lists, and a link preview also name a failing provider, with the one fix that applies: **Reconnect**, **Reconnect in settings** for a self-hosted provider, **Review accounts** for a cloud provider with several accounts, **Open settings**, or **Retry**. See [Pull Request Integrations](/kepler/pull-request-integrations#where-your-pull-requests-turn-up) for each warning.
 
 ***
 
@@ -172,7 +172,7 @@ What the dialog lists depends on the provider:
 | **Azure DevOps**, **Azure DevOps Server** | **Organizations**, **Repositories**, and **Projects** |
 | **Jira**, **Jira Server / Data Center**, **Linear** | **Projects** |
 
-A ticked item is visible. Hiding an organization also hides its repositories, which show *Hidden with its organization* and cannot be ticked on their own. A hidden project leaves the issue lists but stays in the project pickers. A project that has not returned any issues yet may be missing from the dialog's list.
+A selected item is visible. Hiding an organization also hides its repositories, which show *Hidden with its organization* and cannot be selected on their own. A hidden project leaves the issue lists but stays in the project pickers. A project that has not returned any issues yet may be missing from the dialog's list.
 
 Hidden items are left out of Todo, the issue and pull request lists, and the pickers. Tasks and branches already linked to a hidden item keep working. Kepler saves the choice on your GitKraken account, so it follows you to other machines where you sign in.
 
@@ -184,16 +184,15 @@ You can connect several accounts of the same provider: two GitHub accounts, a wo
 
 | Control | What it changes | How far it reaches |
 |---|---|---|
-| **Read issues and pull requests from this account** | Whether Kepler reads this provider's issues and pull requests from the account. Every account starts ticked, and at least one must stay ticked | Kepler only |
+| **Read issues and pull requests from this account** | Whether Kepler reads this provider's issues and pull requests from the account. Every account starts selected, and at least one must stay selected | Kepler only |
 | **Set as primary** / **Primary** | The provider's primary account | Everywhere: other Kepler windows, the `gk` CLI, and GitKraken Desktop |
 
-**Kepler reads from every ticked account.** Lists show the issues of all of them, and Kepler acts on each issue through the account that read it. Ticking or clearing an account leaves the primary as it is.
+How Kepler reads and uses the accounts:
 
-**Pause a provider in one profile.** To stop reading a provider in the current [profile](/kepler/kepler-profiles), turn off **Read issues and PRs in this profile** on its row. The row reads **Reads paused**, and the provider's items leave Todo and the pickers until you turn it back on.
-
-**Agents use the primary account by default.** For new Claude Code and Codex sessions, you can pick another connection in **GitKraken MCP connection**, at the top of the **Issues and pull requests** section. **Use account defaults** keeps the primary. Each profile keeps its own choice, and other agents use their own MCP configuration.
-
-**An account that fails to sign in says so.** Its entry under **Accounts** says what to do: clear its checkbox to stop the failed reads, or disconnect it and connect it again with **Add account**. On Todo, the sign-in warning for such a provider offers **Review accounts**, which opens the provider's row in Settings.
+- Kepler reads from every selected account. Lists show the issues of all of them, and Kepler acts on each issue through the account that read it. Selecting or clearing an account leaves the primary as it is.
+- To stop reading a provider in the current [profile](/kepler/kepler-profiles), turn off **Read issues and PRs in this profile** on its row. The row reads **Reads paused**, and the provider's items leave Todo and the pickers until you turn it back on.
+- Agents use the primary account by default. For new Claude Code and Codex sessions, you can pick another connection in [GitKraken MCP connection](/kepler/settings-integrations#gitkraken-mcp-connection), at the top of the **Issues and pull requests** section. **Use account defaults** keeps the primary. Each profile keeps its own choice, and other agents use their own MCP configuration.
+- An account that fails to sign in says what to do in its entry under **Accounts**: clear its checkbox to stop the failed reads, or disconnect it and connect it again with **Add account**. On Todo, the sign-in warning for such a provider offers **Review accounts**, which opens the provider's row in Settings.
 
 The accounts Kepler reads from also authenticate Git. When you start work on an issue in a repository you have never cloned, Kepler clones that repository with the same connection it reads through. See [Pull Request Integrations](/kepler/pull-request-integrations) for which hosts this covers and what happens on the hosts it does not.
 

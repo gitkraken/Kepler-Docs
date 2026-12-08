@@ -37,20 +37,20 @@ A budget is measured in what the task's agent account pays with:
 
 - **On a plan**, as a share of the account's usage limit.
 - **On pay-as-you-go**, in dollars at API prices.
-- **For an agent that does not report usage**, in turns.
+- **For an agent that does not report usage**, in turns. A turn is one reply from the agent to a prompt.
 
 ***
 
 ## Set a budget
 
-To give a new task a budget, click **Set a budget** (the piggy bank) in the **New task** composer and pick a size:
+To give a new task a budget, click **Set a budget** (the piggy bank) in the **New task** composer. In the **Budget** menu that opens, pick a size:
 
 - **Small**: a quick fix or a question
 - **Medium**: a feature or a bug hunt
 - **Large**: a long build or a deep investigation
 - **Custom…**: an amount of your own
 
-Each size shows what it is worth on the selected account. **Add a priority for the agent…** tells the agent what to do first within the budget, such as *get the tests green first*.
+Each size shows what it is worth on the selected account. **Add a priority for the agent…** tells the agent what to do first within the budget, such as *get the tests green first*. Once set, the row reads **Priority**. This priority is only a note to the agent. It is separate from the task's own **Priority**, which decides whether the task keeps going or pauses when a usage limit runs low.
 
 <figure style="text-align:center">
   <img src="/wp-content/uploads/ade-budget-menu-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Budget menu from the New task composer, headed Limit how much this task can spend: Small (~$5, A quick fix or a question), Medium (~$25, A feature or a bug hunt), Large (~$100, A long build or a deep investigation), Custom…, and Add a priority for the agent….">
@@ -58,7 +58,7 @@ Each size shows what it is worth on the selected account. **Add a priority for t
 
 To set, change, or remove the budget of a task that is already running, open the task's **⋮ Task actions** menu and go to **Usage**. The same submenu holds the task's **Priority** for when a usage limit runs low (see [Agent Accounts](/kepler/kepler-agent-accounts#when-you-hit-a-usage-limit)).
 
-An agent can also set a task's budget, for example in a task it creates. Kepler asks for your approval every time.
+An agent can also set a budget on a task it creates. To change the budget of an existing task, an agent asks for your approval every time.
 
 ***
 
@@ -78,14 +78,14 @@ Once the budget is spent, the task stops before the agent's next turn, and the t
 - **Finish here** ends the budget and saves the report as a task note.
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-budget-report-card-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="A task page whose header shows Spent beside the budget gauge, above the Stopped to report card: Spent its Small budget., the agent's report (what is done, what is left, what it would do next), Report from OpenCode with open in session, and the buttons Add another Small, with its menu, and Finish here.">
+  <img src="/wp-content/uploads/ade-budget-report-card-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="A task page whose header shows Spent beside the budget gauge, above the Stopped to report card: Spent its Small budget, the agent's report (what is done, what is left, what it would do next), Report from OpenCode with open in session, and the buttons Add another Small, with its menu, and Finish here.">
 </figure>
 
 ***
 
 ## When a task spends fast
 
-When a task spends faster than your alert line, a **Spending fast** alert appears on the task, and Kepler notifies you. Choose **Keep going**, **Wrap up** to have the agent finish and report, or **Stop**. **Change** in the alert takes you to the alert line in Settings.
+Kepler compares how fast each task spends with your alert line: the rate set in **Alert when a task spends faster than** in **Settings → Tasks → Budgets and spending**. When a task spends faster than that, a **Spending fast** alert appears on the task, and Kepler notifies you. Choose **Keep going**, **Wrap up** to have the agent finish and report, or **Stop**. **Change** in the alert takes you to the alert line in Settings.
 
 To have Kepler stop such a task's turn on its own instead of alerting you, turn on **Stop tasks that spend unusually fast** in **Settings → Tasks → Budgets and spending**. It is off by default.
 
@@ -93,4 +93,4 @@ To have Kepler stop such a task's turn on its own instead of alerting you, turn 
 
 ## Budget sizes
 
-The budget sizes and the alert line are in **Settings → Tasks → Budgets and spending**. By default, on pay-as-you-go, **Small** is $5, **Medium** $25, and **Large** $100, and the alert line is $75 an hour. On a plan, the sizes are shares of the weekly usage limit, which Kepler adjusts as it learns how fast an account uses its limit, and the alert line is 3% of the weekly limit an hour. See [Budgets and spending](/kepler/settings-tasks#budgets-and-spending).
+The budget sizes and the alert line are in **Settings → Tasks → Budgets and spending**. By default, on pay-as-you-go, **Small** is $5, **Medium** $25, and **Large** $100. The alert line is $75 an hour. On a plan, the sizes are shares of the weekly usage limit, and the alert line is 3% of the weekly limit an hour. Kepler adjusts the sizes as it learns how fast an account uses its limit. See [Budgets and spending](/kepler/settings-tasks#budgets-and-spending).

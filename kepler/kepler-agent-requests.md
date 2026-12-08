@@ -104,13 +104,13 @@ Agents can ask you structured questions instead of guessing. The form renders in
 | Kind | How it behaves |
 |---|---|
 | Multiple choice | Radio-style. One option is the answer |
-| Multi-select | Checkbox-style, hinted **Select all that apply**. Every ticked option is sent |
+| Multi-select | Checkbox-style, hinted **Select all that apply**. Every selected option is sent |
 
 Both kinds work the same way otherwise:
 
 - Options show a label and, when the agent supplied one, a description.
 - A new question takes focus, so you can press **1** to **9** to pick an option by the number shown on it. Double-click an option to pick it and move on.
-- **Other...** opens a free-text field (*Type your answer...*). For a single-choice question, your text is the whole answer. On a multi-select, it joins the ticked options. For Codex, this field replaces Codex's own **None of the above** option.
+- **Other...** opens a free-text field (*Type your answer...*). For a single-choice question, your text is the whole answer. On a multi-select, it joins the selected options. For Codex, this field replaces Codex's own **None of the above** option.
 - Several questions arrive as steps, with a **{current}/{total}** counter and a tab strip. You can submit only once every question has an answer. Until then, you see **{count} questions still unanswered**. A question marked **Optional** can stay unanswered.
 - **Chat about this** declines the form so you can answer in your own words in the chat.
 - **Cancel** declines the form and ends the agent's turn. **Escape** does the same.
@@ -153,8 +153,8 @@ Some actions that an agent asks Kepler itself to do, through Kepler's workspace 
 - Archiving or restoring another task's resources, or archiving a task.
 - Adopting another task into a session's work, or dropping it.
 - Deleting a worktree.
-- Merging a pull request, deleting a pull request or an issue, or declining a Bitbucket pull request. Agents can create, edit, close, and reopen pull requests and issues on your connected hosts and trackers as one of your accounts without asking.
-- Changing a task's budget or priority.
+- Merging a pull request, deleting a pull request or an issue, or declining a Bitbucket Cloud pull request. Agents can create, edit, close, and reopen pull requests and issues on your connected hosts and trackers as one of your accounts without asking.
+- Changing a task's budget, raising its priority, or replacing a priority someone else set.
 - Changing a repository's sync settings, or adding, replacing, or deleting one of its Run commands.
 - Starting a Run command in a new terminal, when the repository is not trusted or the command is set to ask first, or stopping a terminal you opened.
 - Changing the prompt of one of your custom Actions.
@@ -183,8 +183,8 @@ These requests offer neither answer, and each one asks on its own:
 
 - A setting change, including an Action's prompt.
 - Adopting a task.
-- Deleting a pull request or an issue, declining a Bitbucket pull request, or changing a GitHub issue's parent or sub-issues.
-- Changing a task's budget or priority.
+- Deleting a pull request or an issue, declining a Bitbucket Cloud pull request, or replacing a GitHub issue's parent.
+- Changing a task's budget, raising its priority, or replacing a priority someone else set.
 - Adding, replacing, or starting a Run command.
 - Starting a session in a more permissive mode.
 

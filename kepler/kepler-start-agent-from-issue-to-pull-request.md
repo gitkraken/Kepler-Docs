@@ -64,7 +64,7 @@ You connect a tracker once, and its issues appear in **Todo** from then on.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, opening with GitKraken MCP connection set to Use account defaults. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible with Choose what's visible…, and an Accounts list with a checkbox per account: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, under a notice that agents' GitKraken MCP server uses the primary connection, and alex-lee for GitHub. The other providers each offer Connect.">
+    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, with GitKraken MCP connection set to Use account defaults and the providers not yet connected offering Connect. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible, and a checkbox per account under Accounts: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, and alex-lee for GitHub.">
   </a>
   <figcaption style="text-align:center; color:#888">Issues and pull requests, in Settings → Integrations.</figcaption>
 </figure>

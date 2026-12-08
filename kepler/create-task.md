@@ -182,7 +182,7 @@ Each attached repository gets a chip with 3 segments:
 
 **What a newly attached repository starts on is a setting.** The 3 segments start from **Settings → Tasks → New tasks → Where new tasks make changes**: **Isolated worktree** (the default), **New branch**, or **Current branch**. The setting changes only the starting point. You can still change every segment for each repository in each task. To check the default from a chip, open its branch menu: the **Isolated worktree** row shows it, such as **New tasks: Isolated worktree**, and **Change** opens the setting. See [Settings](/kepler/settings-tasks#where-new-tasks-make-changes).
 
-Picking **New branch** or **Current branch** means the task runs in the repository's own checkout rather than an isolated one, so only 1 task can use that checkout at a time. If another task already has it, the chip says **Another task is working here** and names it. If a repository's Ask Kepler chat is working there, the chip says **An Ask Kepler chat is working here**. Click **Create a worktree for this task** to put this repository in an isolated worktree instead. See [Chat about a repository](/kepler/kepler-repos#chat-about-a-repository).
+Picking **New branch** or **Current branch** means the task runs in the repository's main checkout, its own folder, rather than in an isolated worktree, so only 1 task can use the main checkout at a time. If another task already has it, the chip says **Another task is working here** and names it. If a repository's Ask Kepler chat is working there, the chip says **An Ask Kepler chat is working here**. Click **Create a worktree for this task** to put this repository in an isolated worktree instead. See [Chat about a repository](/kepler/kepler-repos#chat-about-a-repository).
 
 ### Naming the branch
 
@@ -244,7 +244,7 @@ To import workspaces from Conductor, take the following steps:
 
 1. On an empty **Tasks** list, click the import card. It names the apps Kepler found, such as **Import from Conductor and Orca**. You can also choose **File → Import from Another App…**.
 2. If Kepler finds more than 1 app, click **Conductor**.
-3. Tick the workspaces you want, and click **Import *N* workspaces**. The list is grouped by repository, and workspaces active in the last 30 days start ticked. Older ones are folded under **Older**. To narrow a long list, type in **Filter workspaces**. To clear every tick, click **Select none**. A workspace you already imported is marked **Already a task**.
+3. Select the workspaces you want, and click **Import *N* workspaces**. The list is grouped by repository, and workspaces active in the last 30 days start selected. Older ones are folded under **Older**. To narrow a long list, type in **Filter workspaces**. To clear every selection, click **Select none**. A workspace you already imported is marked **Already a task**.
 4. The import runs in the background, and a chip in the title bar shows its progress. When it reads **Imported *N***, hover over or click the chip, and click **View tasks**. The chip's card also has **Stop**, to stop the import, and **Retry**, to try a failed workspace again.
 5. Find the new tasks in **Tasks**. Open one to pick its chat up where it left off.
 

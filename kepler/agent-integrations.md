@@ -60,7 +60,7 @@ Each agent has a row under **Settings → Agents → Your agents**. Click a row 
 | **Cursor** | Cursor | Your installed `cursor-agent` CLI | Chat or Terminal | No |
 | **Grok Build** | Grok Build | Your installed `grok` CLI | Chat or Terminal | Yes |
 
-**Auggie** is Augment's coding agent. Like Claude Code and Codex, it reports plan usage back to Kepler, but only as a credit balance rather than usage windows. Google Antigravity reports a percentage used for the 5-hour and weekly limits of every model group, with Antigravity CLI 1.1.11 or newer. Grok Build reports its plan's usage too. To learn about the plan usage meter, see [Agent Sessions](/kepler/kepler-agent-accounts#usage-indicators).
+**Auggie** is Augment's coding agent. Like Claude Code and Codex, it reports plan usage back to Kepler, but only as a credit balance rather than usage windows. Google Antigravity reports a percentage used for the 5-hour and weekly limits of every model group, with Antigravity CLI 1.1.11 or newer. Grok Build reports its plan's usage too. To learn about the plan usage meter, see [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators).
 
 Kepler asks each agent's provider for plan usage, through the agent's own sign-in. If an account row on the agent's page shows **Turn on usage checks**, click it to turn these checks back on.
 
@@ -315,7 +315,7 @@ Chat sessions show up as Kepler in places such as your Anthropic dashboard.
 
 ### Detecting sessions started outside Kepler
 
-**Settings → General → Sessions outside Kepler → Show them in Kepler** is a separate setting that applies to all agents, and it is **on by default**. It installs GitKraken hooks so sessions you start in your own terminal show up in Kepler. It covers every agent Kepler can track that way: **Claude Code**, **Codex**, **Cursor**, **GitHub Copilot**, **OpenCode**, **Auggie**, **Grok Build**, **Pi**, and **Google Antigravity**. See [Agent Sessions](/kepler/kepler-external-sessions).
+**Settings → General → Sessions outside Kepler → Show them in Kepler** is a separate setting that applies to all agents, and it is **on by default**. It installs GitKraken hooks so sessions you start in your own terminal show up in Kepler. It covers every agent Kepler can track that way: **Claude Code**, **Codex**, **Cursor**, **GitHub Copilot**, **OpenCode**, **Auggie**, **Grok Build**, **Pi**, and **Google Antigravity**. See [Sessions Started Outside Kepler](/kepler/kepler-external-sessions).
 
 Kepler also follows its own **Terminal** sessions this way. If a running Terminal session stops reporting to Kepler, Kepler warns that **Agent sessions aren't reporting to Kepler**. Click **Repair**, then restart any session that still does not report. To repair sessions running on another computer, use Kepler on that computer.
 

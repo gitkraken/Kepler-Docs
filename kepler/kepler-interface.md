@@ -136,15 +136,15 @@ On Windows and Linux, click the icon to open the window that needs you. The icon
 - The tasks that need you, under **Needs Attention** and **Unread**, each with what it needs, such as **Question** or **Failed**. Click a task to open it. When the list is long, the rest are under **{count} More**.
 - **Open Kepler**
 - **Windows**, a submenu with **New Window**, **New Local Window** when the window you used last is remote, and every open window, with a check beside the one you used last
-- **Quit** and **Quit & End Sessions**
+- **Quit**, and **Quit & End Sessions** while **Keep agents and terminals running after Kepler quits or restarts** is on
 
-With more than one [profile](/kepler/kepler-profiles), the menu lists each profile in place of **Windows**, with its windows and **Quit {name}**, and **Quit** reads **Quit All**. Each other profile that is running reads *name* **(Running)**. **Quit All** quits every profile, and **Quit & End Sessions** ends the sessions in all of them.
+With more than one [profile](/kepler/kepler-profiles), the menu lists each profile in place of **Windows**. Each other profile that is running reads *name* **(Running)**, and its submenu holds **New Window**, its windows, and **Quit** *name*. While another profile is running, **Quit** reads **Quit All**. **Quit All** quits every profile, and **Quit & End Sessions** ends the sessions in all of them.
 
-<!-- TODO(screenshot): Add — ade-tray-menu-01: the Kepler tray icon's menu with the tasks that need you under Needs Attention and Unread, then Open Kepler, the Windows submenu open on New Window and the open windows, the current one checked, then Quit and Quit & End Sessions. -->
+<!-- TODO(screenshot): Add: ade-tray-menu-01: the Kepler tray icon's menu with the tasks that need you under Needs Attention and Unread, then Open Kepler, the Windows submenu open on New Window and the open windows, the current one checked, then Quit and Quit & End Sessions. -->
 
 ### The app icon
 
-The app icon shows how many tasks need you: as a badge on the macOS Dock icon, on the Windows taskbar button, and on the Linux launcher where the desktop shows counts. To turn it off, untick **Show a count on the app icon** in [Settings → Notifications](/kepler/settings-app#what-to-notify-you-about).
+The app icon shows how many tasks need you: as a badge on the macOS Dock icon, on the Windows taskbar button, and on the Linux launcher where the desktop shows counts. To turn it off, clear **Show a count on the app icon** in [Settings → Notifications](/kepler/settings-app#what-to-notify-you-about).
 
 ### New task
 
@@ -174,15 +174,20 @@ Kepler starts you with these views:
 
 Each view keeps its own layout, grouping, sort, filters, search, and, on a Todo view, scope. Changes you make in the view's **View** menu save automatically, and switching to another view and back restores its open panels. See [Arranging Your Work](/kepler/arranging-your-work).
 
-The **Automations** and **Insights** tabs come after the views. Both are marked **Experimental**:
+**Automations** and **Insights** come after the views. Both are marked **Experimental**:
 
-- **Automations** opens your automations: agents that run on a schedule or when new GitHub or Jira activity matches a query. A count on the tab shows the runs that need you. See [Automations](/kepler/kepler-automations).
-- **Insights** shows cards about your agent work over a period you choose. See [Insights](/kepler/kepler-insights).
+- **Automations** opens your automations: agents that run on a schedule or when new GitHub or Jira activity matches a query. A count on **Automations** shows the runs that need you. See [Automations](/kepler/kepler-automations).
+- **Insights** opens the Insights view, with cards about your agent work over a period you choose. See [Insights](/kepler/kepler-insights).
 
-To work with views:
+To add a view:
 
-- **New view** adds a **Todo**, **Tasks**, **Agent Graph**, or **Repos** view, or a copy of the one you're on. Name it, pick its **Icon** and layout, then choose **Done**.
-- Click the view you're on, or right-click any view, for its menu, with **View options**, **Rename** (**F2**), **Change icon**, **Duplicate view**, **Delete view**, and a **Views** group with **Position** and **Show counts**.
+1. Click **New view**, then choose **Todo**, **Tasks**, **Agent Graph**, or **Repos**, or **Duplicate current view** for a copy of the one you're on.
+2. Name the view, and pick its **Icon** and layout.
+3. Choose **Done**.
+
+To work with your views:
+
+- Click the view you're on, or right-click any view, for its menu, with **View options**, **Rename** (**F2**), **Change icon**, **Duplicate view**, **Move left** and **Move right** (**Move up** and **Move down** when the views sit on the left), a **Views** group with **Position** and **Show counts**, and **Delete view**.
 - Double-click a view to rename it. Drag a view to reorder the row.
 - You always keep at least 1 **Todo** and 1 **Tasks** view.
 
@@ -364,7 +369,7 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Archive task**, or **Restore task** when the task is already archived
 - **Delete task**
 
-**Act on several tasks at once.** Open 2 or more tasks with **Shift-click** or **Ctrl/⌘-click** (see [Open a panel](#open-a-panel)), then right-click any of them. The menu acts on the whole selection, and each label counts the tasks:
+**Act on several tasks at once.** Open 2 or more tasks with Shift + click or Ctrl/⌘ + click (see [Open a panel](#open-a-panel)), then right-click any of them. The menu acts on the whole selection, and each label counts the tasks:
 
 - **Mark {count} tasks as read** or **Mark {count} tasks as unread**
 - **Star {count} tasks** or **Unstar {count} tasks**
@@ -420,7 +425,7 @@ Each task row also shows one dot for each distinct session state, with a count o
   </a>
   <figcaption style="text-align:center; color:#888">The status pill and session-state dots, with the breakdown on hover.</figcaption>
 </figure>
-<!-- TODO(screenshot): Replace — ade-session-dots-01: a v0.15 task row with two or more session states and a count above 1, one of them dormant so its dot is an outline, with the hover card open (its {count} agent sessions title and per-state tallies, for example 2 Waiting (ended), 1 Ready). The current figure stays until it's replaced. -->
+<!-- TODO(screenshot): Replace: ade-session-dots-01: a v0.15 task row with two or more session states and a count above 1, one of them dormant so its dot is an outline, with the hover card open (its {count} agent sessions title and per-state tallies, for example 2 Waiting (ended), 1 Ready). The current figure stays until it's replaced. -->
 
 The dots show what the *agents* are doing, which is separate from where the work stands, such as **Running**, **Waiting**, **Unread**, or **Error**.
 
@@ -461,10 +466,10 @@ You can change all of these defaults. See [Actions](/kepler/actions).
 </figure>
 
 - **Click a row** to select it and open the side panel. A plain click replaces whatever was open, except for panels you've pinned. When only that row's panel is open, click the row again to close it.
-- **Shift-click** a second row to open both side by side. The panel holds one column per open item, each with its own chat, so you can work several tasks at once without leaving the list.
-- **Ctrl/⌘-click** to add one row to the open set, or to close it again.
+- Shift + click a second row to open both side by side. The panel holds one column per open item, each with its own chat, so you can work several tasks at once without leaving the list.
+- Ctrl/⌘ + click to add one row to the open set, or to close it again.
 - **Double-click a row** to open the item's full task page. From a Todo row that's the page of the task behind it. A Todo row with no task yet has no page, so a double-click only opens its panel.
-- **Ctrl/⌘-click a task or session link**, such as one in a chat, to open the task as a panel beside the open ones, whatever **Where tasks open** says in [Settings → Tasks](/kepler/settings-tasks#task-page-and-panels). **Ctrl/⌘ + Enter** on a focused link does the same.
+- Ctrl/⌘ + click a task or session link, such as one in a chat, to open the task as a panel beside the open ones, whatever **Where tasks open** says in [Settings → Tasks](/kepler/settings-tasks#task-page-and-panels). **Ctrl/⌘ + Enter** on a focused link does the same.
 
 **From the keyboard**, the list is a single tab stop. Move through it like a tree with these keys:
 
@@ -511,7 +516,7 @@ A new task appears in the list as soon as you press **Start** in the **New task*
   <figcaption style="text-align:center; color:#888">A new task while Kepler prepares it, with Kep narrating in its panel.</figcaption>
 </figure>
 
-Shift-click selects a range from your last plain click, as it does in Finder or VS Code. You can open up to 16 panels at once. Once they're all open, opening another closes the unpinned panel you opened longest ago. To arrange the panels in rows, see [Lay panels out in a grid](#lay-panels-out-in-a-grid).
+Shift + click selects a range from your last plain click, as it does in Finder or VS Code. You can open up to 16 panels at once. Once they're all open, opening another closes the unpinned panel you opened longest ago. To arrange the panels in rows, see [Lay panels out in a grid](#lay-panels-out-in-a-grid).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/multi-task-panels-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
@@ -711,7 +716,7 @@ A task panel opens its changes, resources, and linked items in a **side pane**, 
 
 In a wide panel, the pane opens beside the sessions. Drag its edge (**Resize side pane**) to resize it, and Kepler remembers the width for each task. In a narrower panel, the pane opens over the sessions. Click the open tab again to close the pane. An item you opened from the **Resources** list shows **Back to Resources** in its title row, and one opened from **Changes** shows **Back to Changes**.
 
-To keep a pull request, issue, note, file, or artifact open beside your sessions, choose **Open in tab**, or **Ctrl/⌘-click** it in the list. It opens as a tab beside the session tabs.
+To keep a pull request, issue, note, file, or artifact open beside your sessions, choose **Open in tab**, or Ctrl/⌘ + click it in the list. It opens as a tab beside the session tabs.
 
 A blue dot on the **Changes** or **Resources** tab, on a worktree row, or on a resource marks what an agent changed or attached since you last looked. The dot clears once you look.
 
@@ -735,7 +740,7 @@ On the focused panel, 2 shortcuts show or hide the pane:
 
 - **Needs you** comes first, with any pull request or issue that waits on you.
 - The **Show** chips narrow the list to one kind, such as pull requests or notes.
-- A long group shows its first 5 rows, with **Show all** for the rest.
+- A long group shows its first 5 rows, with a button for the rest, such as **Show all 7 notes**.
 - To add a resource, click **Add** (**+**) in the list's title row and pick a kind, or click the **+** on a group's heading.
 - Each row has a **⋮** menu. A web link opens in your browser.
 
@@ -814,7 +819,11 @@ To switch tabs, click a tab, press **←** or **→** while the search field is 
   <figcaption style="text-align:center; color:#888">The palette as it opens, on All, with a request ready to answer.</figcaption>
 </figure>
 
-**All** opens on **Waiting on you**, the tasks that need you, including unread replies and work waiting on your other machines, then **Frequent tasks**, the tasks you open most, followed by the commands. Pick a task on another machine to switch to its window.
+**All** opens with these groups, in this order:
+
+- **Waiting on you**: the tasks that need you, including unread replies and work waiting on your other machines. Pick a task on another machine to switch to its window.
+- **Frequent tasks**: the tasks you open most.
+- The commands.
 
 To answer a permission or approval request without opening the session, highlight its row on **All**. The row shows the request with **Allow** (or **Approve**) and **Deny**. Press **Ctrl/⌘ + Enter** to allow it, or **Ctrl/⌘ + Shift + Enter** to deny it. The menu beside **Allow** has broader answers, such as allowing it for the rest of the session or always.
 

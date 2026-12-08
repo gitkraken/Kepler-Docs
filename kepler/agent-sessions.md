@@ -117,7 +117,7 @@ To choose where the session runs, open the draft's target picker. It offers the 
 
 Every session sees the task's attached resources wherever it runs. **All worktrees and folders** changes only the session's working directory.
 
-A session receives the task's shared context by default. To start a session that forms its own view of the work, untick the **Task context** chip in the draft composer's footer. The task context is the task's prompt and notes, and later changes to it reach the agent with your next message.
+A session receives the task's shared context by default. To start a session that forms its own view of the work, clear the **Task context** chip in the draft composer's footer. The task context is the task's prompt and notes, and later changes to it reach the agent with your next message.
 
 Right-click a draft tab or its row in the context panel for these actions:
 
@@ -158,7 +158,7 @@ An **agent preset** is a saved set of one agent's model, mode, effort, and optio
 | **Model** | Yes | Models are per provider, so each agent has its own catalog and a model never moves to another agent. At the default, the row reads **Default**, with the model it uses today |
 | **Mode** | Yes | The agent's own permission modes |
 | **Effort** | Yes | Reasoning or thinking depth, for agents that offer it |
-| **Options** | Some | The agent's on/off options, such as **Artifacts**, ticked in one menu |
+| **Options** | Some | The agent's on/off options, such as **Artifacts**, selected in one menu |
 | Startup options | No | Set when you launch the session. A Terminal launch offers the CLI's own options; see [How a session runs](#how-a-session-runs) |
 
 A change applies from your next message. It never interrupts the turn in progress.
@@ -174,7 +174,7 @@ If a session's model changes, for example because the default now resolves to a 
 
 The model and mode lists update on their own, so a newly released model appears without restarting Kepler.
 
-The same menu lists the MCP servers the agent loads. To turn one on or off, open the **MCP servers** row and tick or clear it. **Manage…** at the foot of the list opens every server. For Claude Code, Codex, OpenCode, and GitHub Copilot, the change applies only to this session, or to the session the **New task** composer starts. A preset you save from the menu keeps the change. A server that is off in the agent's own settings stays off. Change the repository and global defaults in Settings. See [MCP Servers](/kepler/mcp-servers).
+The same menu lists the MCP servers the agent loads. To turn one on or off, open the **MCP servers** row and select or clear it. **Manage…** at the foot of the list opens every server. For Claude Code, Codex, OpenCode, and GitHub Copilot, the change applies only to this session, or to the session the **New task** composer starts. A preset you save from the menu keeps the change. A server that is off in the agent's own settings stays off. Change the repository and global defaults in Settings. See [MCP Servers](/kepler/mcp-servers).
 
 When the menu cannot offer the usual choices, it shows one of these messages:
 
@@ -277,7 +277,7 @@ A Terminal session's pane has 3 parts:
   </a>
   <figcaption style="text-align:center; color:#888">A Terminal session, with Kepler's status bar along the bottom.</figcaption>
 </figure>
-<!-- TODO(screenshot): Replace — ade-terminal-session-status-bar-01: a Claude Code Terminal session on v0.26.0 with the status bar showing the status dot, the agent, model, effort and mode, the context ring, the branch with its changes chip, the plan usage gauge, Reading mode, Rich input, and Read aloud (needs a real Claude Code CLI signed in). -->
+<!-- TODO(screenshot): Replace: ade-terminal-session-status-bar-01: a Claude Code Terminal session on v0.26.0 with the status bar showing the status dot, the agent, model, effort and mode, the context ring, the branch with its changes chip, the plan usage gauge, Reading mode, Rich input, and Read aloud (needs a real Claude Code CLI signed in). -->
 
 From left to right, the status bar shows the following:
 
@@ -314,7 +314,7 @@ Terminal sessions also differ in these ways:
 
 - **Queued review comments wait in a bar** when the composer is hidden. Click **Add a message** to open the composer with the comments attached, or **Send comments** to send them on their own once the terminal is running.
 - **A pasted image reaches the agent as an image.** When you paste an image into a Claude Code, Codex, OpenCode, Grok Build, Cursor, or GitHub Copilot terminal, the agent reads it as an image, not as a path it has to open.
-- **Terminal links show a card on hover.** A pull request or issue link shows its state, and an image path, an image URL, or an agent's image chip such as `[Image #1]` shows a thumbnail. **Ctrl/⌘ + click** an image chip to open the image.
+- **Terminal links show a card on hover.** A pull request or issue link shows its state, and an image path, an image URL, or an agent's image chip such as `[Image #1]` shows a thumbnail. Ctrl/⌘ + click an image chip to open the image.
 - **Prompts that Kepler sends fold to one line** in Claude Code (2.1.332 or newer) and Pi terminals, as they do in Chat: the sender, the kind of prompt, and its first sentence. See [Reading the conversation](#reading-the-conversation).
 - **A terminal session's conversation is recorded**, so quitting Kepler, an idle shutdown, a restart, or a reboot does not lose it. Reopening reattaches to the same conversation with its scrollback intact.
 - **A first message that Kepler cannot safely type at launch** waits in the composer as a ready-to-send draft. Send it once the terminal is ready.
@@ -491,7 +491,7 @@ In **Terminal** mode, Kepler recognizes an interrupt whether it arrives as **Esc
 To stop every session at once, use one of these commands on the **Window** menu or in the command palette:
 
 - **Stop All Agents…** asks first, then interrupts every working session.
-- **Prepare for a Break…** lists every live session with an **Interrupt** box and a **Compact** box. Working sessions are ticked to interrupt, and large idle sessions with a warm prompt cache are ticked to compact. Click the start button, such as **Interrupt 3**, and the dialog shows each session's progress, with **Retry** for one that failed.
+- **Prepare for a Break…** lists every live session with an **Interrupt** box and a **Compact** box. Working sessions are selected to interrupt, and large idle sessions with a warm prompt cache are selected to compact. Click the start button, such as **Interrupt 3**, and the dialog shows each session's progress, with **Retry** for one that failed.
 
 <figure style="text-align:center">
   <img src="/wp-content/uploads/ade-prepare-break-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Prepare for a break dialog listing 4 live sessions, three of them OpenCode sessions marked Working at 96k, 61k and 38k of context with their prompt cache Unknown, each ticked under Interrupt and not under Compact, and Show 1 other session below them. The footer reads Interrupt 3 · Compact 0 beside Cancel and Interrupt 3.">
@@ -510,7 +510,7 @@ A session's conversation shows your prompts, the agent's replies, and the agent'
 - When the agent replies to one of your review comments, the reply shows as a card with your comment beneath **Replied on** and the file and line. Click **Open in Changes** to go to the comment.
 - Your latest prompt and the latest reply show how long ago they were sent. Every earlier finished reply shows the time it was sent. A divider marks a long gap between messages.
 - An agent's thinking shows as a collapsed **Thinking** block, for agents that send it.
-- A file path an agent writes (a link, an inline-code path, or the file in a read or edit tool call) becomes a link once Kepler confirms the file exists. Click it, or **Ctrl/⌘ + click** it, to open the file in Kepler at the named line. A file inside a worktree opens in the Changes overlay's file view. **Ctrl/⌘ + Shift + click** opens the file in your default editor at that line.
+- A file path an agent writes (a link, an inline-code path, or the file in a read or edit tool call) becomes a link once Kepler confirms the file exists. Click it, or Ctrl/⌘ + click it, to open the file in Kepler at the named line. A file inside a worktree opens in the Changes overlay's file view. Ctrl/⌘ + Shift + click opens the file in your default editor at that line.
 - A Kepler task, session, or note link in the conversation shows as a chip with its name, and opens inside Kepler when you click or middle-click it. Hover it to see where it goes. Right-click it for **Open in Kepler** and **Copy link**.
 - A commit link shows as a chip with the commit's short SHA. Click it to open the commit in its repository's graph.
 - A pull request or issue link shows as a chip with its state and number. Hover it for a card with the title. Right-click a pull request chip for the actions its host allows, such as merging or closing it; see [Pull Request Integrations](/kepler/pull-request-integrations). In a task's conversation, `#N` links to the task's pull request or issue with that number.
@@ -548,7 +548,7 @@ A session's conversation shows your prompts, the agent's replies, and the agent'
 
 **Edit a sent prompt to take the conversation back to it.** In a Claude Code or Codex Chat session, click **Edit** (the pencil) under one of your prompts, or choose **Edit** on its right-click menu. Change the prompt and click **Send**: Kepler rewinds the conversation to that prompt, removes the later messages, and sends your edited prompt. File changes stay. **Edit** is available once the session is idle with nothing queued. The first prompt cannot be edited; to start over, use `/clear`.
 
-<!-- TODO(screenshot): Add — ade-edit-prompt-nov-2026-01 -->
+<!-- TODO(screenshot): Add: ade-edit-prompt-nov-2026-01 -->
 
 **A long conversation opens on its latest turns.** To read further back, click **Show earlier messages** at the top of the transcript. Each click loads the part before it.
 
@@ -578,7 +578,7 @@ In a Claude Code or Codex Chat session, you can also direct one subagent from it
 
 For other agents, the pane is marked **read-only**.
 
-<!-- TODO(screenshot): Replace — ade-subagent-pane-01: a Claude Code Chat session with a running subagent's pane docked beside the chat, showing Stop, the current step, and the Message {name} box with Sent through the main agent. -->
+<!-- TODO(screenshot): Replace: ade-subagent-pane-01: a Claude Code Chat session with a running subagent's pane docked beside the chat, showing Stop, the current step, and the Message {name} box with Sent through the main agent. -->
 
 A Claude Code session can keep **background tasks** running after its turn ends, such as a monitor or a backgrounded shell. In any Chat or Terminal session, the background tasks also include another agent's CLI that the session starts for its own work, such as `claude` or `codex` run from the agent's shell. While that CLI is busy, the list shows it as the agent's name and the start of its prompt.
 
@@ -606,9 +606,9 @@ A Mermaid code block draws as a diagram, with zoom buttons, **Full screen**, and
 
 You turn artifacts on or off for each Claude Code Chat session, because the artifact tools add about 12k tokens to the session's context. A new session starts with artifacts off unless **Settings → Agents → Claude Code → Artifacts in new sessions** is on.
 
-To turn artifacts on for one session, open its composer's **Agent settings** and tick **Artifacts** in the **Options** menu. In a running conversation, Kepler asks first, because the session restarts and resumes the conversation. The running turn ends, as do background shells, subagents, and queued messages. Artifacts then stay on for the conversation. You can tick **Artifacts** once the session has started.
+To turn artifacts on for one session, open its composer's **Agent settings** and select **Artifacts** in the **Options** menu. In a running conversation, Kepler asks first, because the session restarts and resumes the conversation. The running turn ends, as do background shells, subagents, and queued messages. Artifacts then stay on for the conversation. You can select **Artifacts** once the session has started.
 
-<!-- TODO(screenshot): Replace — ade-artifacts-toggle-01: a live Claude Code Chat session's Agent settings with the Options menu open on the Artifacts checkbox and its description (needs a signed-in Claude Code). -->
+<!-- TODO(screenshot): Replace: ade-artifacts-toggle-01: a live Claude Code Chat session's Agent settings with the Options menu open on the Artifacts checkbox and its description (needs a signed-in Claude Code). -->
 
 When a Claude Code Chat session with artifacts on publishes an artifact, including `/design` and `/slides` output, the artifact shows as a card instead of a tool call: title, version, **Private**, **Open**, **Copy link**, and **Preview**. A republish reads **Updated to v{seq}**. Kepler also attaches the artifact to the task as a link, so you can still reach it after the conversation moves on. An artifact that a Claude Code Terminal session publishes is attached to the task the same way.
 
@@ -730,7 +730,7 @@ You can do the following with tabs:
 
 **In the Sessions column, closing a tab archives the session.** Kepler stops the agent process, saves the conversation, and removes the tab from the strip. Nothing is deleted. If **Show tabs on the task page** is on, a tab's **×** is **Close tab** instead. It only hides the tab, and the session keeps running. See [Task View](/kepler/task-view#tabs-and-groups).
 
-**Move a session to another task** with **Move to task…** on its row or tab menu. The session keeps its conversation, and its terminals move with it. Its worktree moves too, unless other sessions or terminals still use it. An Ask Kepler chat, a session that works in its task folder, and an archived session cannot move. If the agent must restart to pick up the new task, Kepler asks **Restart {agent} to finish the move?**, and **Later** leaves a banner on the session to restart it from.
+**Move a session to another task** with **Move to task…** on its row or tab menu. The session keeps its conversation, and its terminals move with it. Its worktree moves too. A worktree that other sessions or terminals still use stays on both tasks. An Ask Kepler chat, a session that works in its task folder, and an archived session cannot move. If the agent must restart to pick up the new task, Kepler asks **Restart {agent} to finish the move?**, and **Later** leaves a banner on the session to restart it from.
 
 ### Shutting down and restarting an agent
 

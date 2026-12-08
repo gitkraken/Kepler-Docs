@@ -1,8 +1,8 @@
 ---
 title: "Insights in Kepler"
-description: "See what your agent work in Kepler cost, how long agents worked and waited on you, and how your pull requests merged, on the Insights page."
+description: "See what your agent work in Kepler cost, how long agents worked and waited on you, and how your pull requests merged, in the Insights view."
 post_date: "2026-12-08 12:00:00"
-post_excerpt: "See what your agent work in Kepler cost, how long agents worked and waited on you, and how your pull requests merged, on the Insights page."
+post_excerpt: "See what your agent work in Kepler cost, how long agents worked and waited on you, and how your pull requests merged, in the Insights view."
 product: Kepler
 feature: Insights
 content_type: how-to
@@ -27,19 +27,25 @@ custom_fields:
     card_icon: "chart-bar"
     card_color: "blue"
     card_description: "See what your agent work cost, how long agents worked and where they waited on you"
-    rank_math_description: "See what your agent work in Kepler cost, how long agents worked and waited on you, and how your pull requests merged, on the Insights page."
+    rank_math_description: "See what your agent work in Kepler cost, how long agents worked and waited on you, and how your pull requests merged, in the Insights view."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Insights in Kepler by GitKraken is a page of cards about your agent work over a period you choose: what it cost, how long agents worked and waited on you, how your pull requests merged, and more. Kepler keeps the data on your computer.
+Insights in Kepler by GitKraken is a Dashboard view of cards about your agent work over a period you choose: what it cost, how long agents worked and waited on you, and how your pull requests merged. Kepler keeps the data on your computer. The Insights view belongs to Kepler and is separate from the GitKraken Insights product.
 
-> **Note:** Insights is marked **Experimental**. To tell us what works for you, click **Give feedback** at the right end of the page's header.
+> **Note:** Insights is marked **Experimental**. To tell us what works for you, click **Give feedback** at the right end of the view's toolbar.
 
 ***
 
 ## Open Insights
 
-To open Insights, click the **Insights** tab, the last one in the Dashboard's tab row. The page opens with a greeting for the period, a row of key numbers (**Cost**, **Merged PRs**, **Agent hours**, **Redirected**, and **Added mid-run**), then the cards.
+To open the Insights view, click the **Insights** tab, the last one in the Dashboard's tab row. The view opens with a greeting for the period, then a row of key numbers, then the cards. The key numbers are:
+
+- **Cost**: what agents cost in the period.
+- **Merged PRs**: pull requests from Kepler tasks merged in the period.
+- **Agent hours**: the time agents worked, not counting time they waited on you.
+- **Redirected**: the times you stopped an agent or denied a request, then told it what to do instead. Click the number to see those sessions.
+- **Added mid-run**: the messages you sent while an agent was working.
 
 <figure style="text-align:center">
   <img src="/wp-content/uploads/ade-insights-page-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Insights view on the Dashboard, with Last 7 days, Filter and Refresh on the left of its toolbar and Experimental and Give feedback on the right. It opens with Hi Alex, here's your last 7 days, a Discuss it with Kepler link and Stored locally, then a row of key numbers (Cost, Merged PRs, Agent hours split by agent, Redirected and Added mid-run) and the Tasks card, listing five acme-web tasks with their cost this period and all time, agent hours and merged pull requests.">
@@ -51,7 +57,7 @@ To open Insights, click the **Insights** tab, the last one in the Dashboard's ta
 
 Pick the period from the menu at the start of the toolbar: **Last 7 days**, **Last 14 days**, **Last 30 days**, **Last 90 days**, or **Last year**. The key numbers compare the period with the one before it.
 
-To narrow every card, open **Filter** and choose by **Launched by** (you, an agent, or an automation), **Task**, **Model**, **Where** (**Chat** or **Terminal**), or **Account**. The refresh button beside **Filter** updates the cards.
+To narrow every card, open **Filter** and choose by **Repository**, **Task**, **Agent**, **Model**, **Launched by** (you, an agent, or an automation), or **Where** (**Chat** or **Terminal**). With more than one [agent account](/kepler/kepler-agent-accounts), you can also filter by **Account**. The refresh button beside **Filter** updates the cards.
 
 ***
 
@@ -93,10 +99,10 @@ To see every card for one task, click the task in the **Tasks** card. A banner s
 
 ## Discuss a card with Kepler
 
-To talk a card through with an agent, open the card's (i) popover or right-click the card, then click **Discuss with Kepler**. To discuss the whole page, click **Discuss it with Kepler** in the greeting. A new [Ask Kepler](/kepler/ask-kepler) chat opens with the card or the page attached as a chip that names the period and filters. Click the chip to open Insights at that card, or remove it from the message before you send it.
+To talk a card through with an agent, open the card's (i) popover or right-click the card, then click **Discuss with Kepler**. To discuss the whole view, click **Discuss it with Kepler** in the greeting. A new [Ask Kepler](/kepler/ask-kepler) chat opens with the card or the view attached as a chip that names the period and filters. Click the chip to open the Insights view at that card, or remove it from the message before you send it.
 
 ***
 
 ## Your data stays on this computer
 
-Kepler keeps the data behind Insights on this computer and does not send it to GitKraken. The page shows **Stored locally** at the top as a reminder. To change how long Kepler keeps it, or to clear it, open **Settings → Insights**. See [Insights settings](/kepler/settings-app#insights).
+Kepler keeps the data behind Insights on this computer and does not send it to GitKraken. The view shows **Stored locally** at the top as a reminder. To change how long Kepler keeps it, or to clear it, open **Settings → Insights**. See [Insights settings](/kepler/settings-app#insights).

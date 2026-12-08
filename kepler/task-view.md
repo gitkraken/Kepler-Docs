@@ -251,7 +251,7 @@ Each kind of row adds its own items to the menu:
 | A folder | **New session here**, **New terminal here**, **Open in**, and **Copy path** |
 | A file | **Open in default app**, a way to show it in your file manager, **Save as…**, and **Copy path** |
 | A note | **Rename note**, **Copy note**, **Copy link to note**, and **Save as…**, which saves the note as a Markdown file |
-| A session | **Rename session**, **Copy session link**, **Show Agent Graph**, **Move to task…**, the ways to continue it, such as **Continue in new session**, then **Restart agent** and **Shut down agent** |
+| A session | **Rename session**, **Copy session link**, **Show Agent Graph**, the ways to continue it, such as **Continue in new session**, then **Move to task…**, **Restart agent**, and **Shut down agent** |
 | A session started outside Kepler | **Open preview**, **Continue in this task**, **Create task**, and the copy actions |
 | A pull request or issue | **Open**, which opens it in Kepler, **Open on {provider}**, the copy actions, **Refresh**, and **Go to worktree** when its branch is checked out |
 | A plain link | **Open in browser** and the copy actions |
@@ -261,7 +261,7 @@ The worktree's **Branch** submenu holds the actions that change the branch itsel
 
 **Open commit graph** opens a **{branch} · graph** tab with the repository's commit graph, scoped to that branch. Select a commit to see its details beside the graph, and open its files in the graph's own changes viewer. See [Repos and the Commit Graph](/kepler/kepler-repos#the-commit-graph).
 
-**Move to task…** moves a session to another of your active tasks, or to a **New task…**. The session keeps its conversation. Its terminals move with it, and so does its worktree unless other sessions or terminals still use it. An Ask Kepler chat, a session working in the task folder, and an archived session cannot move. When the agent must restart to finish the move, Kepler asks first.
+**Move to task…** moves a session to another of your active tasks, or to a **New task…**. The session keeps its conversation. Its terminals and its worktree move with it. A worktree that other sessions or terminals still use stays on both tasks. An Ask Kepler chat, a session working in the task folder, and an archived session cannot move. When the agent must restart to finish the move, Kepler asks first.
 
 **Run command here** lists the repository's commands, and so does the **Run a command** control on the row and on the worktree's own strip. Pick a command to run it in that worktree. Its terminal appears in the drawer without taking your focus. Picking a running command stops it.
 
@@ -272,7 +272,7 @@ The worktree's **Branch** submenu holds the actions that change the branch itsel
 
 **Picking an editor or a command does not make it your default.** To make one your default, use the set/unset toggle at the end of its row.
 
-**Rename branch** opens a dialog for the new name. Tick **Also rename remote branch** to rename it on its remote too. **Change merge target…** opens a picker of remote branches; see [Review What a Coding Agent Changed](/kepler/review-changes).
+**Rename branch** opens a dialog for the new name. Select **Also rename remote branch** to rename it on its remote too. **Change merge target…** opens a picker of remote branches; see [Review What a Coding Agent Changed](/kepler/review-changes).
 
 **Rename session** lets you name a Chat session yourself. Automatic titles never overwrite a name you chose.
 
@@ -361,7 +361,7 @@ To close a column, click **Close panel** (**X**) on its strip.
 
 **Split a column to see 2 items of the same kind.** Ctrl/⌘ + click a row in the context panel, or pick **Open to the side** in its menu. The item opens beside what that column already shows. While a column is split, a plain click replaces only the focused pane and leaves the others alone.
 
-**Shift-click to open a range of rows.** Use a range to watch several agents at once. Click one session, then shift-click another, and every session from the first to the second opens side by side in the Sessions column.
+**Shift + click to open a range of rows.** Use a range to watch several agents at once. Click one session, then Shift + click another, and every session from the first to the second opens side by side in the Sessions column.
 
 The close control on a session's strip depends on the session:
 
@@ -382,7 +382,7 @@ With tabs on, anything you open from the context panel, including sessions, work
 - **Drag a tab** to reorder it, onto another group to move it there, or to a group's edge to split off a new group there. Drag the divider between groups to resize them.
 - **A single click opens a preview.** A resource opened with one click shows in an italic preview tab that the next single click replaces. Double-click a row, or start editing in the tab, to keep it open. A session always opens as a tab you keep. Turn **Preview tabs** off in **Settings → Tasks → Task page and panels** to have every click keep its tab.
 - **Ctrl/⌘ + click a row** in the context panel, or pick **Open beside** in its menu, to open it in a new group beside the one you're reading.
-- **Shift-click opens a range** of rows, each as its own tab.
+- Shift + click opens a range of rows, each as its own tab.
 - Clicking the row of something already open just brings its tab forward. Close a tab from the tab itself.
 
 To open a tab's menu, right-click the tab, or press **Shift + F10** or the Menu key on a focused tab. The menu starts with the tab's own actions, such as **Keep open** on a preview, **Pin tab**, **Close others**, and **Close all**, followed by everything the item's row menu offers. A pinned tab shrinks to its icon at the front of its group and has no close control; unpin it to close it.
@@ -473,7 +473,7 @@ The place chip has 3 segments. The first segment opens a menu of places in these
 | **Repositories** | The repositories the task has worktrees of |
 | **Add a repository or folder** | A picker over all your repositories and folders. A folder you pick joins the task right away; a repository joins it when the session starts |
 
-The second segment picks the branch the session works on. The third is a checkbox: tick it to start on a new branch in a new worktree of the session's own, or leave it clear to work in the place as it is.
+The second segment picks the branch the session works on. The third is a checkbox: select it to start on a new branch in a new worktree of the session's own, or leave it clear to work in the place as it is.
 
 If the place is a worktree that's gone from disk, **Start** recreates it, after Kepler asks you to confirm. On a task with no place to run, click **Add worktree or folder** first. On a task with a [planned worktree](#the-context-panel), a new draft starts on the planned branch. On a task with more than 1 worktree or folder, a new draft can start on **All worktrees and folders**. To narrow the session to one place, pick it from the place chip.
 
@@ -486,7 +486,7 @@ If the place is a worktree that's gone from disk, **Start** recreates it, after 
 
 **Task context** is a checkbox chip in the composer's footer, beside the place chip. It's on by default and gives the agent the task's prompt and notes, and later changes to them reach the agent with your next message. Turn it off when you want the session to form its own view without them. See [Starting a session without the task's context](/kepler/tasks-and-resources#starting-a-session-without-the-tasks-context).
 
-**Which agent a draft starts with is a setting.** By default, each session starts on the agent you used last. **New sessions start with**, in **Settings → Agents → Defaults**, sets the agent for your first session, and for every session once you untick **Start each session on the agent you used last** under it. **New sessions start in**, in the same section, sets whether new sessions start in Chat or Terminal. See [Settings](/kepler/settings-agents#defaults).
+**Which agent a draft starts with is a setting.** By default, each session starts on the agent you used last. **New sessions start with**, in **Settings → Agents → Defaults**, sets the agent for your first session, and for every session once you clear **Start each session on the agent you used last** under it. **New sessions start in**, in the same section, sets whether new sessions start in Chat or Terminal. See [Settings](/kepler/settings-agents#defaults).
 
 If no agent is set up, the agent control reads **Set up an agent**, and **Start** opens a panel where you can install an agent or tell Kepler where yours is. See [Agent Integrations](/kepler/agent-integrations). If the agent is signed out, sign in to it before you start.
 

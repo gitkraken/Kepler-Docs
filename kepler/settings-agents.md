@@ -31,7 +31,16 @@ custom_fields:
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Agents** in Kepler by GitKraken to choose how new sessions start, to install, update, and sign in to the coding agents that work on your tasks, to add custom agents and agent presets, to keep agents running, to choose what happens at a usage limit, and to put idle agents to sleep. Your agents' MCP servers and built-in tools are on [Agent tools](/kepler/settings-agent-tools), and the rules that approve their actions for you are on [Approvals](/kepler/settings-approvals).
+Use **Settings → Agents** in Kepler by GitKraken to manage the coding agents that work on your tasks:
+
+- Choose how new sessions start.
+- Install, update, and sign in to your agents.
+- Add custom agents and agent presets.
+- Keep agents running.
+- Choose what happens at a usage limit.
+- Put idle agents to sleep.
+
+Your agents' MCP servers and built-in tools are on [Agent tools](/kepler/settings-agent-tools), and the rules that approve their actions for you are on [Approvals](/kepler/settings-approvals).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/agent-settings-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
@@ -182,7 +191,7 @@ The following setting is on Claude Code's page:
 |---|---|---|
 | **Let artifact comments start turns** | Lets anyone with edit access to an artifact a Chat session publishes start a turn in that session by sending a comment to Claude | On |
 
-Running sessions keep the value they started with. When you change the setting, the page lists the sessions still on the previous value. To apply the new value, click **Restart all**, or tick sessions and click **Restart selected**.
+Running sessions keep the value they started with. When you change the setting, the page lists the sessions still on the previous value. To apply the new value, click **Restart all**, or select sessions and click **Restart selected**.
 
 Restarting keeps each conversation. It interrupts a turn in progress and stops background work, and a restarted session stops watching the artifacts it published before.
 
@@ -271,7 +280,7 @@ When you change a preset, running sessions that use it keep the earlier version 
 - **Wait for the reset**: the session continues when the limit resets.
 - **Switch accounts**: the session continues on the agent's next account with usage left, in [the order on its page](#use-several-accounts-for-one-agent), or after the reset if no account has any.
 
-A task's priority is in the **Usage** submenu of its task actions menu: **High**, **Automatic**, or **Low**. **Automatic** puts starred tasks and the ones you are working in first. **Paused tasks** in [Notifications](/kepler/settings-app#what-to-notify-you-about) tells you when Kepler pauses or resumes a task. The alerts for tasks that spend fast are in [Settings → Tasks](/kepler/settings-tasks#budgets-and-spending).
+A task's priority is in the **Usage** submenu of its task actions menu: **High**, **Automatic**, or **Low**. **Automatic** puts starred tasks and the ones you are working in first, then tasks in review. **Paused tasks** in [Notifications](/kepler/settings-app#what-to-notify-you-about) tells you when Kepler pauses or resumes a task. The alerts for tasks that spend fast are in [Settings → Tasks](/kepler/settings-tasks#budgets-and-spending).
 
 Kepler reads each account's plan usage from its provider, through the agent's own sign-in, and never changes that sign-in. If an account row on an agent's page shows **Turn on usage checks**, click it to turn those checks back on.
 

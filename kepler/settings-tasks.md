@@ -31,7 +31,15 @@ custom_fields:
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Tasks** in Kepler by GitKraken to choose how new tasks start, where tasks open, how a task's page and Dashboard panels look, and when a task counts as Done, to manage your task groups, and to set budget sizes and spending alerts. A task is one piece of work: its prompt, the agent sessions working on it, and the worktree or folder they work in.
+Use **Settings → Tasks** in Kepler by GitKraken to set up how your tasks start and finish:
+
+- How new tasks start
+- Where tasks open, and how a task's page and Dashboard panels look
+- When a task counts as Done
+- Your task groups
+- Budget sizes and spending alerts
+
+A task is one piece of work: its prompt, the agent sessions working on it, and the worktree or folder they work in.
 
 ## New tasks
 
@@ -48,12 +56,12 @@ Use **Settings → Tasks** in Kepler by GitKraken to choose how new tasks start,
 | Option | What it does |
 |---|---|
 | **Isolated worktree** | The default. Creates a new branch in its own worktree, so agents can work in parallel |
-| **New branch** | Creates a new branch in the repository's own checkout, with no worktree |
-| **Current branch** | Works on whichever branch the repository's own checkout has |
+| **New branch** | Creates a new branch in the repository's main checkout, with no worktree |
+| **Current branch** | Works on whichever branch the repository's main checkout has |
 
 This setting is only the default. For a single task, the repository chip's own **Base branch** and **Isolated worktree** controls override it. Under **Isolated worktree**, the composer names the default as **New tasks:** and the option, and **Change** opens this setting. See [Create a task](/kepler/create-task#configuring-a-repository).
 
-**With New branch and Current branch, commits land on whichever branch is checked out at the time**, because both work in the repository's own checkout. If another task is already working in that checkout, Kepler says so and offers to switch that repository to an isolated worktree instead.
+**With New branch and Current branch, commits land on whichever branch is checked out at the time**, because both work in the repository's main checkout. If another task is already working in that checkout, Kepler says so and offers to switch that repository to an isolated worktree instead.
 
 New branches start with the branch prefix, and new worktrees go in the worktrees folder, whichever option you choose. **New tasks** shows both, and **Change in Repositories** opens them in [Settings → Repositories → Default locations](/kepler/settings-repositories#default-locations).
 
@@ -98,7 +106,7 @@ A change takes effect on the next task you create. To pick a group yourself, use
 - **Task page** always opens the task's own page.
 - **Dashboard panel** always opens a Dashboard panel.
 
-**Ctrl/⌘ + click** on a task or session link, or **Ctrl/⌘ + Enter** on a focused one, opens the task as a Dashboard panel beside the open ones, whatever **Where tasks open** says. The phone app always opens the task page.
+Ctrl/⌘ + click on a task or session link, or **Ctrl/⌘ + Enter** on a focused one, opens the task as a Dashboard panel beside the open ones, whatever **Where tasks open** says. The phone app always opens the task page.
 
 With **Show tabs on the task page** off, each column of a task shows one thing at a time, and you switch between them from the list on the left. **Preview tabs** works only with it turned on. Sessions always open as permanent tabs. See [The task view](/kepler/task-view).
 
@@ -132,7 +140,7 @@ Closing the pane keeps it closed for that task in that view.
 
 | Setting | What it controls | Default |
 |---|---|---|
-| **Mark tasks Done** | When a merged task becomes Done: **When merged**, **When linked issues close**, or **Manually**, which leaves it at **Merged** until you, an agent, or an automation marks it Done | When merged |
+| **Mark tasks Done** | When a merged task becomes Done: **Manually**, which leaves it at **Merged** until you, an agent, or an automation marks it Done, **When merged**, or **When linked issues close** | When merged |
 | **Status names** | Renames how each status reads on your board. Search and agents keep the standard names | Standard names |
 
 See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
@@ -148,7 +156,7 @@ See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
 - To reorder groups, drag a row by its grip.
 - To archive or delete a group, use its **⋮** menu. You can archive a group once all its tasks are archived.
 
-Archived groups are listed under **Archived**, where their menu has **Restore group**. When you delete a group, its tasks stay, ungrouped, unless you tick **Also delete its {count} tasks** in the confirmation. See [Your groups](/kepler/arranging-your-work#your-groups).
+Archived groups are listed under **Archived**, where their menu has **Restore group**. When you delete a group, its tasks stay, ungrouped, unless you select **Also delete its {count} tasks** in the confirmation. See [Your groups](/kepler/arranging-your-work#your-groups).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/task-groups-settings-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">

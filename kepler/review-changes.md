@@ -59,7 +59,7 @@ When you open a worktree from the context panel's **Changes** group, it opens in
 | Control | What it does |
 |---|---|
 | The **branch** | Shows the branch this checkout is on. **⋮** at the end of the header row, or a right-click on the branch, opens the worktree's menu, the same menu the worktree has in the context panel and on the Dashboard. On a task with several worktrees, the branch name also switches between them |
-| The **merge target** chip | Names the branch this one merges into. Its menu holds **Update**, **Rebase onto {target}**, **Merge {target} into this branch**, **See what's new on {target}**, and **Change merge target…** ([Merge targets](#merge-targets)) |
+| The **merge target** chip | Names the branch this one merges into. Its menu holds **Update**, **See what's new on {target}**, **Rebase onto {target}**, **Merge {target} into this branch**, and **Change merge target…** ([Merge targets](#merge-targets)) |
 | The **sync control** | One button whose label follows the branch's state (**Publish**, **Push**, **Pull**, **Fetch**, or **Force push**), with the counts beside it. See [Publishing and syncing the branch](#publishing-and-syncing-the-branch) |
 | **Open in** | Opens the checkout in another app. The split button runs your default; the chevron lists the others, ending with **Open on {provider}** when the branch is on a supported host |
 | **Run a command** | Lists the repository's configured commands, and **Manage commands…**. See [Settings](/kepler/settings-repositories#per-repository-commands) |
@@ -68,7 +68,7 @@ The worktree's menu has these items:
 
 - **Open changes**, **Open commit graph**, **Open in**, and **Open pull request** when one is linked.
 - **Continue {operation}** and **Abort {operation}…**, during a stopped rebase or merge.
-- A **Branch** submenu: **Rename branch**, the upstream (see [Set or change the upstream](#set-or-change-the-upstream)), and **Change merge target…**. When they apply, it also lists **Rebase onto {target}** or **Merge {target} into this branch**, and **Push**, **Pull**, and **Fetch**.
+- A **Branch** submenu: **Rename branch**, the upstream (see [Set or change the upstream](#set-or-change-the-upstream)), and **Change merge target…**. When the branch is behind its merge target, it also lists **Rebase onto {target}** and **Merge {target} into this branch**. When they apply, it lists **Push**, **Pull**, and **Fetch**.
 - **New session here**, **New terminal here**, and **Run command here**.
 - **Copy branch name**, **Copy worktree path**, and **Copy remote URL**.
 - **Refresh**, **Detach worktree…**, and **Delete worktree…**.
@@ -98,7 +98,7 @@ In **Changes**, the list shows the branch from the newest work down to where it 
 - **Commits**: every commit the branch adds on top of its merge target, followed by each commit on its own.
 - **branched here**: the merge base, where the branch started.
 
-Click a row to show it. **Shift**-click another row to show everything between them, such as **Working changes** and the newest commits, which the counts read as **Working + {count} commits**. **Ctrl/⌘**-click adds a row to what you show, or takes it away. A branch with commits opens on **All changes**, and a branch with only uncommitted work opens on **Working changes**. A branch with neither opens on **Files**.
+Click a row to show it. Shift + click another row to show everything between them, such as **Working changes** and the newest commits, which the counts read as **Working + {count} commits**. Ctrl/⌘ + click adds a row to what you show, or takes it away. A branch with commits opens on **All changes**, and a branch with only uncommitted work opens on **Working changes**. A branch with neither opens on **Files**.
 
 What you picked stays picked when an agent edits a file, so the list does not move while you read it.
 
@@ -170,8 +170,8 @@ The overlay's header shows the branch the changes are measured against, **from {
 | Gesture | What it does |
 |---|---|
 | Click a file | Opens it on its own |
-| **Ctrl/⌘**-click | Adds a file to the set on screen |
-| **Shift**-click | Extends the selection to a range |
+| Ctrl/⌘ + click | Adds a file to the set on screen |
+| Shift + click | Extends the selection to a range |
 | Click a folder | Opens the changed files in it, stacked |
 | Type a name in the tree | Jumps to the first file that starts with it |
 | **Alt/⌥ + ↑** / **Alt/⌥ + ↓** | Previous and next file |
@@ -325,7 +325,7 @@ To start a comment, do one of the following:
 | To comment on | Do this |
 |---|---|
 | One line | Hover it and click the **+** beside its line number |
-| A range | Click the **+** on the first line, then **Shift**-click the last, or extend with **Shift + ↑** / **Shift + ↓** |
+| A range | Click the **+** on the first line, then Shift + click the last, or extend with **Shift + ↑** / **Shift + ↓** |
 | The line highlight | Move it with **↑** / **↓** in read-only code, then press **C** |
 | What you selected in the editor | **Ctrl/⌘ + Shift + C**, which also works on the line the caret is on |
 
@@ -450,7 +450,7 @@ The changes panel and the overlay share one commit box per worktree, so a messag
 
 ### Staging
 
-- In commit mode, each file and folder row has a checkbox: tick it to stage, untick to unstage. **Space** on a focused row does the same. The tree's header box stages or unstages everything listed, and its badge reads **{staged} of {total} staged**.
+- In commit mode, each file and folder row has a checkbox: select it to stage, clear it to unstage. **Space** on a focused row does the same. The tree's header box stages or unstages everything listed, and its badge reads **{staged} of {total} staged**.
 - A file you edited after staging it shows a hollow checkbox, *Has changes that aren't staged*, and so does a folder that holds one.
 - A filter narrows what the header box acts on, so a file you filtered out is never staged with the rest.
 - Hovering a row shows its own **Stage file** or **Unstage file** button.
@@ -460,7 +460,7 @@ To discard changes:
 - **Discard changes** on a row, or **Delete** on a focused row (**Backspace** on a Mac), asks first. Your current version goes to the Trash (the Recycle Bin on Windows), so you can get it back. If Kepler cannot use the Trash, the confirmation says the change is permanent.
 - On a file with staged and unstaged changes, discarding removes only the unstaged changes. Discard again to remove the staged ones too.
 - **Discard folder**, in a folder's menu, discards the files under it.
-- **Discard** in the tree's toolbar discards the selected files, or every listed file when nothing is selected. Its label says which, and it asks first. To discard every listed file instead of the selection, **Alt/⌥**-click it.
+- **Discard** in the tree's toolbar discards the selected files, or every listed file when nothing is selected. Its label says which, and it asks first. To discard every listed file instead of the selection, Alt/⌥ + click it.
 - **Discard** is unavailable on a conflicted file until you resolve the conflicts.
 - **Delete** in the row menu moves the file to the Trash, and Git reports the deletion like any other.
 
@@ -471,7 +471,7 @@ The commit box looks like the prompt composer: one message field whose first lin
 | Control | What it does |
 |---|---|
 | The message field | **Ctrl/⌘ + Enter** commits |
-| **Amend last commit** | Rewrites the last commit instead of adding one. Ticking it fills an empty box with the last commit's message and changes the button to **Amend commit** |
+| **Amend last commit** | Rewrites the last commit instead of adding one. Selecting it fills an empty box with the last commit's message and changes the button to **Amend commit** |
 | **Commit** | Commits what is staged |
 
 While the worktree has uncommitted files, you can amend with nothing staged to change only the message. If you amend a commit you have already pushed, Kepler asks **Amend a pushed commit?** first, because the next push will have to force.
@@ -574,7 +574,7 @@ The Sync view rebases or merges the branch onto its merge target. It works on a 
   <a href="/wp-content/uploads/update-view-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
     <img src="/wp-content/uploads/update-view-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Sync view for kepler/fix-cart-total, from origin/main with Rebase selected and Push after update ticked, at Ready to apply. Sync sits beside Apply & push.">
   </a>
-  <figcaption style="text-align:center; color:#888">The Sync view with Push after update ticked, ready to apply and push.</figcaption>
+  <figcaption style="text-align:center; color:#888">The Sync view with Push after update selected, ready to apply and push.</figcaption>
 </figure>
 
 To sync the branch with its merge target, follow these steps:
@@ -584,7 +584,7 @@ To sync the branch with its merge target, follow these steps:
 3. To push the result when you apply it, tick **Push after update** beside the method. It also starts on the repository's setting.
 4. Press **Sync**. To abandon a run in progress, press **Stop**. Your branch is not touched, and any earlier result stays available.
 5. When the copy reaches **Ready to apply**, apply it:
-   - With **Push after update** ticked, the button is **Apply & push**. A branch you never pushed gets **Apply**.
+   - With **Push after update** selected, the button is **Apply & push**. A branch you never pushed gets **Apply**.
    - Otherwise the main button is **Apply**, with **Apply & push** in its menu when the branch can push.
 
 **Apply** moves your branch to the result, and the view reads **Branch synced**. You can check the branch before you push it. On a branch already on the remote, **Push** is then the main button. On a branch you never pushed, the main button is **Roll back**, with **Push** in its menu. After a rebase, the push replaces the remote's old commits. A push from the Sync view never overwrites work someone else pushed in the meantime.
