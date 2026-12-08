@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, auggie, grok]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [claude-code, codex, multiple-accounts, ssh, remote-environments, agent-sessions, accounts]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Run sessions on several accounts and SSH hosts, and move a conversation between accounts"
     rank_math_description: "In Kepler, run Claude Code and Codex sessions on several accounts and on SSH hosts, pick the account per session, and move a conversation to another account."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken manages your Claude Code and Codex sessions across several accounts and SSH hosts in 1 app. You add each account once in **Settings → Agents**, pick the account when you start a session, and add each remote server in **Settings → Remote environments**. Sessions on a server run there and keep running when you disconnect.
 
