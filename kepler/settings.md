@@ -39,7 +39,7 @@ To make Settings taller or shorter, drag its top or bottom edge. In the desktop 
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/settings-general-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-general-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="Settings open as an overlay over the dimmed Dashboard, with a Close button at its top right and the rail on the left: Search settings, Setup and Account; Agents (open, with its section links Defaults, Your agents, Custom agents, Agent presets, Keep agents running, Usage limits and Idle agents), Agent tools, Approvals and Actions; Tasks, Repositories and Integrations; General, Appearance, Chat and terminal, Notifications, Voice, Keyboard shortcuts and Insights; Remote environments and Remote Access; and Updates and Help. The Agents page shows Defaults, where new sessions and new Ask Kepler chats start with Claude Code CLI and new sessions start in Chat, and the top of Your agents, with Claude Code marked Default.">
+    <img src="/wp-content/uploads/settings-general-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="Settings open as an overlay over the dimmed Dashboard, with the sidebar listing Setup and Account; Agents, Agent tools, Approvals and Actions; Tasks, Repositories and Integrations; the app pages ending with Insights; Remote environments and Remote Access; and Updates and Help. The Agents page shows Defaults and the top of Your agents, with Claude Code marked Default.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings, open over the Dashboard on Agents.</figcaption>
 </figure>
