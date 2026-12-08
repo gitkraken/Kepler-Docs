@@ -448,7 +448,7 @@ Kepler sends waiting prompts as **one merged follow-up prompt**, so 2 quick corr
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/firing-into-a-running-session-aug-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/firing-into-a-running-session-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="A running session: the agent's plan at 1 of 3, its turn still running on Run npm test, and below it 1 queued with Interrupt & send and Clear queue, holding the prompt Also cover gift card codes with surrounding spaces., marked After this turn with a remove button. The composer, its border tinted while the turn runs, reads Type a message to queue... above Docs Model, Build and Send.">
+    <img src="/wp-content/uploads/firing-into-a-running-session-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="A running session: the agent's plan at 1 of 3, its turn still running on Run npm test, and below it 1 queued with Interrupt & send and Clear queue, holding the prompt Also cover gift card codes with surrounding spaces, marked After this turn with a remove button. The composer, its border tinted while the turn runs, reads Type a message to queue... above Docs Model, Build and Send.">
   </a>
   <figcaption style="text-align:center; color:#888">A prompt queued to send after the agent's current turn.</figcaption>
 </figure>
@@ -554,7 +554,7 @@ A session's conversation shows your prompts, the agent's replies, and the agent'
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/transcript-earlier-messages-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/transcript-earlier-messages-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="A task's Chat session reopened on its latest turn: under the prompt strip (2/2 Unify the button label on every step.), Show earlier messages heads the transcript, above Today 2:30 PM, the prompt Unify the button label on every step., an Edit templates/checkout/step-3.html tool row and the reply Done: every step now says &quot;Place order&quot;, and &quot;basket&quot; is &quot;cart&quot; throughout., each with its copy button and time.">
+    <img src="/wp-content/uploads/transcript-earlier-messages-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="A task's Chat session reopened on its latest turn: under the prompt strip (2/2 Unify the button label on every step), Show earlier messages heads the transcript, above Today 2:30 PM, the prompt Unify the button label on every step, an Edit templates/checkout/step-3.html tool row, and the reply Done: every step now says &quot;Place order&quot;, and &quot;basket&quot; is &quot;cart&quot; throughout, each with its copy button and time.">
   </a>
   <figcaption style="text-align:center; color:#888">A long conversation, opened on its latest turn.</figcaption>
 </figure>
@@ -743,7 +743,7 @@ After an agent updates, each open session still on the old version shows a notic
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/agent-restart-notice-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/agent-restart-notice-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="A notice above the session composer reads Restart this chat to use the updated OpenCode (2.2.0)., with Restart chat and Dismiss buttons.">
+    <img src="/wp-content/uploads/agent-restart-notice-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="A notice above the session composer reads Restart this chat to use the updated OpenCode (2.2.0), with Restart chat and Dismiss buttons.">
   </a>
   <figcaption style="text-align:center; color:#888">The restart notice on a session still running an older agent version.</figcaption>
 </figure>

@@ -315,7 +315,7 @@ Kepler saves comments with the task, so they stay after a reload and appear in e
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/review-comment-draft-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/review-comment-draft-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="A review comment draft under lines 3 and 4 of cart.js in the Changes overlay, with the note Pull the discount and rounding into one helper. Below the note, To names the session Fix the cart total: discounts should apply before tax., beside Cancel, Add comment, and Send now.">
+    <img src="/wp-content/uploads/review-comment-draft-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="A review comment draft under lines 3 and 4 of cart.js in the Changes overlay, with the note Pull the discount and rounding into one helper. Below the note, To names the session Fix the cart total: discounts should apply before tax, beside Cancel, Add comment, and Send now.">
   </a>
   <figcaption style="text-align:center; color:#888">A review comment draft, under the lines it's about.</figcaption>
 </figure>
@@ -351,7 +351,7 @@ On a task with no session yet, **Send now** reads **Start a session**, which ope
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/ade-review-comments-01-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-review-comments-01-v6@2x.png" class="help-center-img img-bordered" alt="Three review comments under their lines of cart.js in the Changes overlay: line 2 reads Not sent yet, with Add to queue, and lines 3 and 4 read Queued for Fix the cart total: discounts should apply before tax., with Remove from queue. The overlay header reads 3 comments and Send comments (2), with the Comment options menu open on Discard unsent comments.">
+    <img src="/wp-content/uploads/ade-review-comments-01-v6@2x.png" class="help-center-img img-bordered" alt="Three review comments under their lines of cart.js in the Changes overlay: line 2 reads Not sent yet, with Add to queue, and lines 3 and 4 read Queued for Fix the cart total: discounts should apply before tax, with Remove from queue. The overlay header reads 3 comments and Send comments (2), with the Comment options menu open on Discard unsent comments.">
   </a>
   <figcaption style="text-align:center; color:#888">Comments not sent and queued, with Send comments in the overlay header.</figcaption>
 </figure>

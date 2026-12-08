@@ -423,7 +423,7 @@ When you start a connection with **Connect**, **Switch to**, a new window, or **
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/remote-ssh-signin-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/remote-ssh-signin-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Unlock your SSH key dialog: Enter the passphrase for /home/alex/.ssh/id_ed25519., an empty Passphrase field with Show beside it, a Remember for this session checkbox, and Skip this key, Cancel and Continue along the bottom.">
+    <img src="/wp-content/uploads/remote-ssh-signin-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Unlock your SSH key dialog, asking for the passphrase for /home/alex/.ssh/id_ed25519, with an empty Passphrase field and Show beside it, a Remember for this session checkbox, and Skip this key, Cancel, and Continue along the bottom.">
   </a>
   <figcaption style="text-align:center; color:#888">Kepler asking for a key's passphrase.</figcaption>
 </figure>
