@@ -239,8 +239,8 @@ The row whose item is on screen is highlighted. A ring marks the column that has
 Right-click any row for its menu. Every row menu starts with **Open**. When there's somewhere for the item to go, **Open to the side** (tabs off) or **Open beside** (tabs on) follows. See [Columns or tabs](#columns-or-tabs). A worktree row adds **Open changes** and **Open commit graph**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/worktree-row-menu-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the task's context panel: Open, Open changes, Open commit graph, Open in, Run, Branch, New session here, New terminal here, Copy branch name, Copy worktree path, Copy remote URL, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session uses the worktree. Its Branch submenu is open on Rename branch, Set upstream and Change merge target… (main).">
+  <a href="/wp-content/uploads/worktree-row-menu-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the task's context panel: Open, Open changes, Open commit graph, Open in, Run, Branch, New session here, New terminal here, Copy branch name, Copy worktree path, Copy remote URL, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session uses the worktree. Its Branch submenu is open on Rename branch, Set upstream and Change merge target… (main).">
   </a>
   <figcaption style="text-align:center; color:#888">A worktree row's context menu, with its Branch submenu open.</figcaption>
 </figure>
@@ -611,8 +611,8 @@ In the file overlay:
 Terminals open in a drawer below the content area. Drag its divider to resize it. The **Terminal** control at the right of the header shows and hides the drawer, and counts the terminals running in it.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/new-terminal-here-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/new-terminal-here-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the context panel with New terminal here highlighted, below New session here and above the copy actions, Refresh, and Detach worktree… and Delete worktree…. The Branch submenu sits above New session here, below Open in and Run.">
+  <a href="/wp-content/uploads/new-terminal-here-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/new-terminal-here-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the context panel with New terminal here highlighted, below New session here and above the copy actions, Refresh, and Detach worktree… and Delete worktree…. The Branch submenu sits above New session here, below Open in and Run.">
   </a>
   <figcaption style="text-align:center; color:#888">New terminal here, on a worktree row's context menu.</figcaption>
 </figure>

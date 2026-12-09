@@ -281,8 +281,8 @@ The worktree's menu has the same entries wherever the worktree appears:
 - The copy actions, **Refresh**, **Detach worktree…**, and **Delete worktree…**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/worktree-row-menu-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the task's context panel: Open, Open changes, Open commit graph, Open in, Run, Branch, New session here, New terminal here, Copy branch name, Copy worktree path, Copy remote URL, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session uses the worktree. Its Branch submenu is open on Rename branch, Set upstream and Change merge target… (main).">
+  <a href="/wp-content/uploads/worktree-row-menu-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the task's context panel: Open, Open changes, Open commit graph, Open in, Run, Branch, New session here, New terminal here, Copy branch name, Copy worktree path, Copy remote URL, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session uses the worktree. Its Branch submenu is open on Rename branch, Set upstream and Change merge target… (main).">
   </a>
   <figcaption style="text-align:center; color:#888">A worktree's right-click menu, with its Branch submenu open.</figcaption>
 </figure>
