@@ -86,7 +86,7 @@ The **Chat** section is a conversation with an agent that works for you across K
 
 You can attach files to a chat from its first message on: use **Attach a file**, drop files onto the composer, or paste them.
 
-**Spending fast.** When a chat spends faster than the alert line in **Settings → Tasks → Budgets and spending**, a **Spending fast** notice appears in the chat, with **Wrap up** (while a turn that can wrap up is running), **Stop**, and **Keep going**. See [When a task spends fast](/kepler/kepler-task-budgets#when-a-task-spends-fast).
+**Spending fast.** When a chat spends faster than the alert line in **Settings → Tasks → Budgets and spending**, a **Spending fast** notice appears in the chat. While the chat's turn runs, it offers **Wrap up** (when the turn can wrap up), **Stop**, and **Keep going**. See [When a task spends fast](/kepler/kepler-task-budgets#when-a-task-spends-fast).
 
 ### Starter prompts
 

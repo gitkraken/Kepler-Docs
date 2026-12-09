@@ -50,7 +50,7 @@ The top bar holds the following controls, from the leading edge:
 In the middle:
 
 - **Search Kepler**, which shows what needs you and opens the palette. See [Tasks that need you](#tasks-that-need-you). While you dictate, the field shows **Listening…** with your words. While Kepler reads a reply aloud, it shows **Reading aloud** with the sentence. Click the field to stop either one. See [Read aloud](/kepler/voice-input#read-aloud).
-- **Usage Saver is active**, a gauge button before **Ask**. It shows while Usage Saver has tasks on standby or a task is finishing its step before standby. [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) puts lower-priority tasks on standby when an account's usage is on pace to run out before its limit resets. The button's **Usage Saver** menu lists each account with its tasks on standby and when they come back. An account with tasks on standby has **Resume all**, which keeps Usage Saver off for that account until its limit resets. The menu ends with **Show tasks on standby** and **Usage Saver settings**. See [Usage limits](/kepler/settings-agents#usage-limits).
+- **Usage Saver is active**, a gauge button before **Ask**. It shows while Usage Saver has tasks on standby or a task is finishing its step before standby. [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) puts lower-priority tasks on standby when an account's usage is on pace to run out before its limit resets. With **Switch accounts**, the work moves to another account instead. The button's **Usage Saver** menu lists each account with its tasks on standby and when they come back. An account with tasks on standby has **Resume all**, which keeps Usage Saver off for that account until its limit resets. The menu ends with **Show tasks on standby** and **Usage Saver settings**. See [Usage limits](/kepler/settings-agents#usage-limits).
 - **Ask Kepler** (**Ctrl/⌘ + K** or **Ctrl/⌘ + L**), the **Ask** button with Kep, Kepler's mascot. It opens a chat and quick terminals in a panel beside the page. See [Ask Kepler](/kepler/ask-kepler).
 
 At the trailing end:
@@ -95,7 +95,7 @@ Menu items and button tooltips show a command's keyboard shortcut, including a k
 
 ### Tasks that need you
 
-The **Search Kepler** field in the top bar counts the tasks that need you and the unread ones, and shows work waiting on your other machines. Hover it to see how many need you, are unread, and are working, with a row for each other machine that has work waiting. While Usage Saver has tasks on standby, the field also shows a **{count} on standby** chip.
+The **Search Kepler** field in the top bar counts the tasks that need you and the unread ones, and shows work waiting on your other machines. Hover it to see how many need you, are unread, are working, and are on standby, with a row for each other machine that has work waiting. While Usage Saver has tasks on standby, the field also shows a **{count} on standby** chip.
 
 - Click the field, or press **Ctrl/⌘ + Shift + P**, to open the palette on **All**, with the tasks that need you first. See [Go to a task or file](#go-to-a-task-or-file).
 - Press **F8** (**Go to what needs you next**) to open the next task that needs you, at the session that waits. **Shift + F8** (**Go back to what needed you**) steps back. Both keys also work from a focused terminal.
@@ -361,7 +361,7 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - A **Usage** submenu, with the task's budget and priority. See [Task Budgets](/kepler/kepler-task-budgets).
 - **Add to group**, or **Change group** for a task already in a group. See [Your groups](/kepler/arranging-your-work#your-groups).
 - **Move up**, **Move down**, and **Move to top of {section}**, while the list is sorted by **Manual**. See [Arranging Your Work](/kepler/arranging-your-work#sort).
-- **Manage resources…**, which opens the task's **Resources** screen
+- **Manage resources…**, which opens the task's **Resources** screen, on a task that is not archived
 - **Refresh**, which re-reads the task's worktrees and its linked pull requests and issues
 - **Copy task link** (**Ctrl/⌘ + C** on a focused row), a `kepler://` link to the task
 - **Copy task prompt**
@@ -479,7 +479,7 @@ You can change all of these defaults. See [Actions](/kepler/actions).
 - The window has room for the pane beside the list.
 - The view is not showing its empty state.
 
-Select a task on the left to open it there, or describe a new one in the pane's **New task** composer. That composer keeps the same draft as the one the **New task** button opens. To hide the pane, clear **Show a start pane beside the Tasks list** in [Settings → Advanced](/kepler/settings-app#advanced). The pane is not shown in the phone layout.
+Select a task on the left to open it there, or describe a new one in the pane's composer. That composer keeps the same draft as the one the **New task** button opens. To hide the pane, clear **Show a start pane beside the Tasks list** in [Settings → Advanced](/kepler/settings-app#advanced). The pane is not shown in the phone layout.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/ade-tasks-start-pane-dec-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -573,7 +573,7 @@ If you start a task from **New task** while you're on the list, the new task ope
 - When a task in the hidden list needs you and has no panel open, the toggle shows its status dot.
 - **Dock list**, or **Ctrl/⌘ + B** again, brings the list back beside the panels.
 
-On a **Tasks** or **Todo** view with the **Board** layout, the list stays a board when you hide it. Its controls then read **Hide board**, **Dock board**, **Show board**, and **Resize board**, and the board floats as the **Task board** or **Todo board**.
+On a **Tasks** or **Todo** view with the **Board** layout, the list stays a board when you hide it. Its controls then read **Hide board**, **Dock board**, **Show board**, **Close board**, and **Resize board**, and the board floats as the **Task board** or **Todo board**.
 
 From a terminal, **⌘ + B** works on macOS; on Windows and Linux a focused shell keeps **Ctrl + B**.
 
@@ -716,10 +716,10 @@ To rename a task, choose **Rename task** from its **⋮** menu, or press **F2** 
 To fold the header, click the chevron beside the title (**Collapse header** or **Expand header**). Each click moves the header to its next stop:
 
 1. The worktree list
-2. One [worktree row](#worktree-rows)
-3. The title row alone, with the task's linked items as chips
+2. The title row alone, with the task's linked items as chips
+3. One [worktree row](#worktree-rows)
 
-From the title row, the next click opens the header again. You can also drag the worktree list's divider up to fold it. The title-row stop is on desktop only, for a task that has a worktree row to hide. At that stop, when one of the task's active worktrees has conflicts or is behind, a red chip such as **2 conflicts** or **3 behind** shows the worst of them. Click the chip to bring that worktree's row back.
+From 1 worktree row, the next click opens the worktree list again. You can also drag the worktree list's divider up to fold it. The title-row stop is on desktop only, for a task that has a worktree row to hide. At that stop, when one of the task's active worktrees has conflicts or is behind, a red chip such as **2 conflicts** or **3 behind** shows the worst of them. Click the chip to bring that worktree's row back.
 
 Until you fold or open a panel's header yourself, a panel that shows a Chat or Terminal session or a draft opens at the title row when **Show worktree status above the message box and the terminal** is on in [Settings → Chat and terminal](/kepler/settings-app#all-sessions). Otherwise, it opens with 1 worktree row.
 
@@ -751,7 +751,7 @@ To move a tab to another cell, use one of these:
 - In a grid of 2 cells, choose **Move to other side** from the tab's menu.
 - In a larger grid, choose **Move to** from the tab's menu, then pick a cell, such as **Left** or **Top right**.
 
-To resize the cells, drag the dividers (**Resize session columns** and **Resize session rows**). When the panel gets too narrow or short for its cells, the extra cells fold into their neighbors. They come back when there is room.
+To resize the cells, drag the dividers between them, such as **Resize sessions split** in a grid of 2 cells. When the panel gets too narrow or short for its cells, the extra cells fold into their neighbors. They come back when there is room.
 
 A terminal tab can join the sessions too. While **What's running** holds sessions, choose **Move to sessions** from a terminal tab's menu, or drag the tab into **What's running**. To move it back to **Terminals**, choose **Move to terminal panel** from its menu.
 
@@ -798,14 +798,14 @@ On the focused panel, 2 shortcuts show or hide the pane:
 - The **Show** chips narrow the list to one kind, such as pull requests or notes.
 - A long group shows its first 5 rows, with a button for the rest, such as **Show all 7 notes**.
 - To add a resource, click **Add** (**+**) in the list's title row and pick a kind, such as **Note**, **Link**, or **Pull requests…**, or click the **+** on a group's heading.
-- Each row has a **⋮** menu. Its items depend on the kind, and include **Edit note**, **Edit link**, **Rename** (**F2**), **Add description…** on a file, and **Archive**, which you can undo.
+- Each row has a **⋮** menu. Its items depend on the kind, and include **Edit note** or **Edit link**, a rename item (**F2**) such as **Rename note**, **Add description…** on a file, and **Archive**, which you can undo.
 - A web link opens in your browser. To change a web link's address, click the address under its name.
 
 To act on several resources in one group:
 
 1. Click the group's select button, such as **Select notes**.
 2. Select the rows you want.
-3. Choose **Archive**, **Delete**, or **Copy links**.
+3. Choose **Archive**, or the remove button, which reads **Delete**, **Detach**, or **Remove** depending on what you selected. For links and artifacts, the bar's **⋮** menu also has **Copy links**.
 
 The select button shows on a group of notes, artifacts, files, folders, links, or missing worktrees that holds 2 or more resources. Selected missing worktrees can only be detached.
 
@@ -858,7 +858,7 @@ When a task has more than one checkout, the terminal strip's **+** opens a choos
 
 #### The worktree menu
 
-The worktree menu is the same wherever a worktree appears, on a worktree row and on the task page. It includes:
+The worktree menu, on a worktree row or on the task page, includes:
 
 - **Open changes**, and on the Dashboard, **Open commit graph beside**, which opens the repository's commit graph as a panel beside the task. See [Repos and the Commit Graph](/kepler/kepler-repos).
 - The worktree's pull request, **Open in**, and **Run**, which lists the repository's commands
@@ -893,7 +893,7 @@ To switch tabs, click a tab, press **←** or **→** while the search field is 
 **All** opens with these groups, in this order:
 
 - **Waiting on you**: the tasks that need you, including unread replies and work waiting on your other machines. Pick a task on another machine to switch to its window.
-- **Recent tasks**: the tasks you opened lately on this device, archived ones included, except the one you're in and those under **Waiting on you**.
+- **Recent tasks**: the tasks you opened lately on this device, archived ones included, then other recently active tasks and running tasks, except the one you're in and those under **Waiting on you**.
 - The commands.
 
 To answer a permission or approval request without opening the session, highlight its row on **All**. The row shows the request with **Allow** (or **Approve**) and **Deny**. Press **Ctrl/⌘ + Enter** to allow it, or **Ctrl/⌘ + Shift + Enter** to deny it. The menu beside **Allow** has broader answers, such as allowing it for the rest of the session or always.

@@ -517,7 +517,7 @@ The **Navigation** group moves you between tasks, tabs, and regions:
 
 **Go to next in Needs attention** opens the next session waiting on you, and **Go to next unread** opens the next unread reply. **Go to what needs you next** (**F8**) does both, waiting sessions first, and skips what is already on screen. **Go back to what needed you** (**Shift + F8**) steps back through the same list. **F8** and **Shift + F8** work even from a focused terminal.
 
-**Split tab right** and **Split tab down** split a Dashboard task panel's sessions into a grid, while focus is in that panel's sessions and the panel has room for another cell that way. See [Split sessions into a grid](/kepler/kepler-interface#split-sessions-into-a-grid).
+**Split tab right** and **Split tab down** split a Dashboard task panel's sessions into a grid, while focus is in that panel's sessions, the focused cell holds 2 or more tabs, and the panel has room for another cell that way. See [Split sessions into a grid](/kepler/kepler-interface#split-sessions-into-a-grid).
 
 #### Dashboard shortcuts
 
@@ -629,7 +629,7 @@ The **Code views** list works in any code view, such as a diff or a file you hav
 Some keys do different things depending on where you are:
 
 - **Ctrl/⌘ + 1**, **Ctrl/⌘ + 2**, and **Ctrl/⌘ + 3** focus a panel on the Dashboard but a column on the task page.
-- **Ctrl + Tab** switches panels on the Dashboard and sessions on the task page. While focus is in the Ask Kepler panel's chat and the panel has 2 or more chats to switch between, it opens **Recent chats** there instead.
+- **Ctrl + Tab** switches panels on the Dashboard and sessions on the task page. While focus is in the Ask Kepler panel's chat and the panel has 2 or more chats to switch between, it opens a switcher of the panel's recent chats there instead.
 - **Ctrl/⌘ + Shift + [** and **Ctrl/⌘ + Shift + ]** step through the Dashboard's views on the Dashboard, and through a panel's tabs when the panel or the task page has focus. **Ctrl/⌘ + Alt/⌥ + [** and **Ctrl/⌘ + Alt/⌥ + ]** move the current view or tab.
 - **Ctrl/⌘ + Shift + J** maximizes the panel's terminals on the Dashboard and the terminal drawer on the task page.
 - **Ctrl/⌘ + B** shows or hides the file tree in the Changes view. On the Dashboard it docks or hides the task list, and on the task page it docks or hides the context panel.

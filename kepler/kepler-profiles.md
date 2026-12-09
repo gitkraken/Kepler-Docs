@@ -43,7 +43,7 @@ A profile in Kepler by GitKraken is a separate Kepler setup on the same computer
 
 ## Manage your profiles
 
-To see and manage your profiles, open **Settings → Profiles**, right under **Account**. You can also choose **Manage profiles…** from the account menu. **This computer's profiles** shows each profile with its color, and marks the one this window belongs to as **Current profile**. Each row has a menu with **Edit**, **Open**, **Copy launch command**, and **Delete…**. **Copy launch command** copies a command that starts Kepler in that profile.
+To see and manage your profiles, open **Settings → Profiles**, right under **Account**. You can also choose **Manage profiles…** from the account menu. **This computer's profiles** shows each profile with its color, and marks the one this window belongs to as **Current profile**. Each row has a menu with **Edit**, **Open**, **Copy launch command**, **Move profile up**, **Move profile down**, and **Delete…**. The current profile's menu has no **Open**, the **Default** profile's has no move items or **Delete…**, and a window connected to another machine has no **Copy launch command**. **Copy launch command** copies a command that starts Kepler in that profile.
 
 **When Kepler opens** chooses which profiles Kepler opens at launch:
 
@@ -61,9 +61,9 @@ Each profile can also stop reading a provider's issues and pull requests: turn o
 
 ### Profiles on your other machines
 
-Each profile that connects to a [remote machine](/kepler/remote-environments) gets its own server there, and other computers can share it. In **Settings → Profiles**, **Servers** under a profile lists its servers on the SSH or WSL machines you have connected to, and any profile with the same name on those machines. Each server row names its machine and the GitKraken account it is signed in to, or reads **Not signed in**. The row also shows the server's number of tasks and when it was last used. The server the profile uses reads **In use**. Every other row has these controls:
+Each profile that connects to a [remote machine](/kepler/remote-environments) gets its own server there, and other computers can share it. In **Settings → Profiles**, **Servers** under a profile other than **Default** lists its servers on the SSH or WSL machines you have connected to, and any profile with the same name on those machines. Each server row names its machine and the GitKraken account it is signed in to, or reads **Not signed in**. The row also shows the server's number of tasks and when it was last used. The server the profile uses reads **In use**. Every other row has these controls:
 
-- **Switch** moves the profile to that server on every machine, after you confirm. Nothing is merged. A running profile closes and reopens. To undo the switch, click **Switch back** in the notification that follows.
+- **Switch** moves the profile to that server, after you confirm. On a machine that server is not on, the profile keeps its current server. Nothing is merged. A running profile closes and reopens. If the profile was using another server, click **Switch back** in the notification that follows to undo the switch.
 - **Open as a new profile**, in the row's menu, opens that server here as a profile of its own, when your plan allows another profile.
 - **Remove from *machine*…**, in the row's menu, deletes the server on that machine, with its tasks, conversations, and settings there, for every computer that uses it. Task folders on the machine stay.
 
@@ -75,7 +75,7 @@ In a window connected to another machine, these actions ask for your confirmatio
   <a href="/wp-content/uploads/profiles-host-profiles-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
     <img src="/wp-content/uploads/profiles-host-profiles-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="Settings › Profiles: Default, marked Current profile, then Work with its Servers on dev-server, one In use as alex.lee@example.com and one with Switch as alex.lee@acme.example, whose menu is open on Open as a new profile and Remove from dev-server…. Below, Only on dev-server lists Experiments.">
   </a>
-  <figcaption style="text-align:center; color:#888">A profile from another computer, listed under the machine that serves it.</figcaption>
+  <figcaption style="text-align:center; color:#888">A profile's servers on another machine, one in use and one to switch to, and below them a profile that is only on that machine.</figcaption>
 </figure>
 
 If a machine's server is signed in to a different GitKraken account than this computer, Kepler asks which account to keep when you connect. See [When the server uses another GitKraken account](/kepler/remote-environments#when-the-server-uses-another-gitkraken-account).
