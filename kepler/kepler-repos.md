@@ -106,7 +106,7 @@ A [Kepler link](#links-to-commits-branches-and-changes) to a set of 2 to 25 comm
 Right-click a commit, a branch, or a working-changes row in the graph for what you can do with it.
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-repos-commit-menu-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The right-click menu of a commit on the kepler/fix-cart-total branch in the commit graph, Clamp the discount at the subtotal: Open changes, Start a task for this commit, Ask about this commit, Copy SHA and Copy message.">
+  <img src="/wp-content/uploads/ade-repos-commit-menu-dec-2026-v3@2x.png" class="help-center-img img-bordered" alt="The right-click menu of a commit on the kepler/fix-cart-total branch in the commit graph, Clamp the discount at the subtotal: Open changes, Open changes in overlay, Start a task for this commit, Ask about this commit, Copy SHA, Copy message and Copy link.">
 </figure>
 
 A commit's menu includes **Open changes**, **Open changes in overlay**, **Start a task for this commit**, **Ask about this commit** in Ask Kepler, **Copy SHA**, **Copy message**, and **Copy link**. With a task's agent working in that checkout, **Ask *task* about this commit** takes the place of **Start a task for this commit**.

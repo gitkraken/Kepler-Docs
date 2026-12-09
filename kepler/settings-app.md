@@ -282,8 +282,8 @@ The other **Chat** settings set how wide a session's conversation grows and how 
 | **Scrolling** › **Return to where I left off when I reopen a session** | Whether a session reopens where you left it | On |
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-send-key-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-send-key-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Chat section of Settings › Chat and terminal: Send messages with, set to Enter rather than Ctrl+Enter; Conversation width, with Narrow chosen over Wide and Full width; Widen the message box with the conversation, not ticked; Show branch status above the message box, ticked; and Scrolling, with While an agent replies set to Follow new output and Return to where I left off when I reopen a session ticked.">
+  <a href="/wp-content/uploads/settings-send-key-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-send-key-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Chat section of Settings › Chat and terminal at its defaults: Send messages with set to Enter, Conversation width set to Narrow and Widen the message box with the conversation unticked. Under Scrolling, While an agent replies is set to Follow new output and Return to where I left off when I reopen a session is ticked.">
   </a>
   <figcaption style="text-align:center; color:#888">The Chat settings, at their defaults.</figcaption>
 </figure>
@@ -309,8 +309,8 @@ The request cards appear in a Terminal session while the agent waits on a reques
 While the message box is hidden, a Terminal session's status bar has a microphone that dictates into the agent's own input. See [Dictation](#dictation).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-terminal-links-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-terminal-links-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Terminal section of Settings › Chat and terminal: Font family, Size 13 and Line height 1.2 above a sample terminal, then Show the message box under terminal sessions (unticked), Show changes next to the branch in the status bar (ticked), Open links with a click (unticked) and Show images in terminals (ticked), each with its help line.">
+  <a href="/wp-content/uploads/settings-terminal-links-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-terminal-links-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Terminal section of Settings › Chat and terminal: Font family, Size 13 and Line height 1.2 above a sample terminal, then Show the message box under terminal sessions (unticked), Show questions, plans and permission requests expanded over terminal sessions (ticked), Open links with a click (unticked) and Show images in terminals (ticked), each with its help line.">
   </a>
   <figcaption style="text-align:center; color:#888">The Terminal settings, at their defaults.</figcaption>
 </figure>
@@ -361,8 +361,8 @@ These settings appear under the grid:
 To silence desktop notifications from one remote machine only, use **Mute notifications from *host*** on that machine in [Remote environments](/kepler/settings-environment#remote-environments).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ade-settings-notifications-01-01-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v6@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: Replies, Questions, Permission requests, Approval requests, Budgets, Paused tasks, Spending fast, Errors, Usage limits and Offers against Desktop and In Kepler, with every box ticked except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are ticked, and Notify even for the task you're looking at is not.">
+  <a href="/wp-content/uploads/ade-settings-notifications-01-01-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v7@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: Replies, Questions, Permission requests, Approval requests, Budgets, Usage Saver, Spending fast, Errors, Usage limits and Offers against Desktop and In Kepler, with every box ticked except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are ticked, and Notify even for the task you're looking at is not.">
   </a>
   <figcaption style="text-align:center; color:#888">What to notify you about, at the desktop app's defaults.</figcaption>
 </figure>

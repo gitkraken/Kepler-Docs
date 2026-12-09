@@ -333,8 +333,8 @@ To change a pull request, open its **Pull request actions** (**⋮**) menu: in t
 A merge that is not possible yet shows as a locked row that says why, such as **Draft** or **Blocked**. To change a GitHub pull request's title or description, use GitHub.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/github-pr-manage-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/github-pr-manage-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The panel of pull request #51, Apply discounts before tax in the cart total, with the Pull request actions (…) button beside its title open on a menu of the actions GitHub allows now: Merge pull request and Close pull request.">
+  <a href="/wp-content/uploads/github-pr-manage-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/github-pr-manage-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The panel of pull request #51, Apply discounts before tax in the cart total, with the Pull request actions (⋮) button beside its title open on a menu of the actions GitHub allows now: Merge pull request and Close pull request.">
   </a>
   <figcaption style="text-align:center; color:#888">The actions GitHub allows on an open pull request.</figcaption>
 </figure>

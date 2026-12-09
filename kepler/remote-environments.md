@@ -153,8 +153,8 @@ Use **Settings → Remote environments** to add, connect, edit, and remove machi
 - To open the host's page, click the row.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/remote-environments-hosts-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/remote-environments-hosts-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="Settings › Remote environments: Your machines with Add machine and dev-server (SSH, Not connected, alex@dev.acme.example) with Connect, Found on this machine listing build-box and staging-db from the SSH config with Add and hide buttons and Show hidden (1), and Remote windows with Always use this app's interface ticked.">
+  <a href="/wp-content/uploads/remote-environments-hosts-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/remote-environments-hosts-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="Settings › Remote environments: Your machines with Add machine and dev-server (SSH, Not connected, alex@dev.acme.example) with Connect, then Found on this machine listing build-box and staging-db from the SSH config with Add and hide buttons and Show hidden (1).">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Remote environments, with a saved host.</figcaption>
 </figure>

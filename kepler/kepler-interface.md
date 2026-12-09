@@ -482,8 +482,8 @@ You can change all of these defaults. See [Actions](/kepler/actions).
 Select a task on the left to open it there, or describe a new one in the pane's **New task** composer. That composer keeps the same draft as the one the **New task** button opens. To hide the pane, clear **Show a start pane beside the Tasks list** in [Settings → Advanced](/kepler/settings-app#advanced). The pane is not shown in the phone layout.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ade-tasks-start-pane-dec-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-tasks-start-pane-dec-2026.png" class="help-center-img img-bordered" alt="The Tasks view with the task list on the left and the Start a task pane beside it, which reads Select a task on the left to open it here, or describe a new one and holds a composer with Describe a task or ask a question…">
+  <a href="/wp-content/uploads/ade-tasks-start-pane-dec-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-tasks-start-pane-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Tasks view with the task list on the left and the Start a task pane beside it, which reads Select a task on the left to open it here, or describe a new one and holds a composer with Describe a task or ask a question…">
   </a>
   <figcaption style="text-align:center; color:#888">The Start a task pane, beside the Tasks list with no panel open.</figcaption>
 </figure>
@@ -732,8 +732,8 @@ An archived task reads **Archived** where its status control would be, in both i
 In Kepler, a Dashboard task panel can split the sessions in **What's running** into a grid of cells, each with its own tabs, so you can watch several sessions side by side. The grid is available on desktop only, and not in issue or pull request panels.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ade-session-grid-dec-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-session-grid-dec-2026.png" class="help-center-img img-bordered" alt="The Add product search task panel split into three columns, each with its own session tab and conversation: Search should match product tags, Profile the product search and report what is slow and Write tests for tag matching in products.js.">
+  <a href="/wp-content/uploads/ade-session-grid-dec-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-session-grid-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Add product search task panel split into three columns, each with its own session tab and conversation: Search should match product tags, Profile the product search and report what is slow and Write tests for tag matching in products.js.">
   </a>
   <figcaption style="text-align:center; color:#888">A task panel with its sessions split into 3 columns.</figcaption>
 </figure>
@@ -788,8 +788,8 @@ On the focused panel, 2 shortcuts show or hide the pane:
 **The Resources list** holds everything the task carries: pull requests, issues, notes, files, folders, links, and related tasks.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ade-resources-list-dec-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-resources-list-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Resources side tab open in Fix the cart total's panel: the Resources title with the Show chips All 7, pull requests 1 (with a dot), issues 1, notes 3 and links 2, then Add and the list menu. Needs you leads with pull request #51, Changes requested, above the Issues, Notes and Links groups, each with its add button.">
+  <a href="/wp-content/uploads/ade-resources-list-dec-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-resources-list-dec-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Resources side tab open in Fix the cart total's panel: the Resources title with the Show chips All 7, pull requests 1 (with a dot), issues 1, notes 3 and links 2, then Add. Needs you leads with pull request #51, Changes requested, above the Issues, Notes and Links groups, each with its add button, and Notes and Links also with Select.">
   </a>
   <figcaption style="text-align:center; color:#888">The Resources list, with Needs you on top and the Show chips.</figcaption>
 </figure>
@@ -884,8 +884,8 @@ To jump to a task, a pull request or issue, a file, or something said in a chat,
 To switch tabs, click a tab, press **←** or **→** while the search field is empty, or press **Shift + Tab**. In an empty field, you can also type **@** for **Files**, **?** for **Chats**, or **>** to show only commands. Press **Backspace** to return to **All**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/palette-all-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/palette-all-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The palette's All view as it opens, with the All, Tasks, Todo, Chats, Repos and Files tabs under its search field, and Waiting on you (2) listing Add product search expanded to its Run npm test request with Deny (Ctrl + Shift + Enter) and Allow (Ctrl + Enter), then Fix the cart total. Below come Frequent tasks, the Suggested commands with their keys, and a footer naming the Open, Allow and Deny keys.">
+  <a href="/wp-content/uploads/palette-all-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/palette-all-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The palette's All view as it opens, with the All, Tasks, Todo, Chats, Repos and Files tabs under its search field, and Waiting on you (2) listing Add product search expanded to its Run npm test request with Deny (Ctrl + Shift + Enter) and Allow (Ctrl + Enter), then Fix the cart total. Below come Recent tasks, the Suggested commands with their keys, and a footer naming the Open, Allow and Deny keys.">
   </a>
   <figcaption style="text-align:center; color:#888">The palette as it opens, on All, with a request ready to answer.</figcaption>
 </figure>

@@ -38,8 +38,8 @@ To open Settings, click the gear icon in the top bar, or press **Ctrl/⌘ + ,**.
 To make Settings taller or shorter, drag its top or bottom edge. In the desktop app, **Open in new window** in its header moves Settings into a window of its own.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-general-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-general-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="Settings open as an overlay over the dimmed Dashboard, with the sidebar listing Setup and Account; Agents, Agent tools, Approvals and Actions; Tasks, Repositories and Integrations; the app pages ending with Insights; Remote environments and Remote Access; and Updates and Help. The Agents page shows Defaults and the top of Your agents, with Claude Code marked Default.">
+  <a href="/wp-content/uploads/settings-general-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-general-oct-2026-v7@2x.png" class="help-center-img img-bordered" alt="Settings open as an overlay over the dimmed Dashboard, with the sidebar listing Setup and Account; Agents, Agent tools, Approvals, Actions and Insights; Tasks, Repositories and Integrations; the app pages ending with Advanced; Remote environments and Remote Access; and Updates and Help. The Agents page shows Defaults and the top of Your agents, with Claude Code marked Default.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings, open over the Dashboard on Agents.</figcaption>
 </figure>

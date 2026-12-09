@@ -53,8 +53,8 @@ To see and manage your profiles, open **Settings → Profiles**, right under **A
 Each profile can also stop reading a provider's issues and pull requests: turn off **Read issues and PRs in this profile** on the provider's row in [Settings → Integrations](/kepler/settings-integrations#issues-and-pull-requests).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/profiles-settings-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/profiles-settings-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Profiles settings page under its description: This computer's profiles, with Add profile beside the title, lists Default, marked This profile, and Client work, each with a row menu; below them, When Kepler opens is set to Continue where you left off, which reopens the profiles that had windows when Kepler last quit.">
+  <a href="/wp-content/uploads/profiles-settings-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/profiles-settings-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Profiles settings page: This computer's profiles, with Add profile beside the title, lists Default, marked Current profile, and Client work, each with a row menu. Below them, When Kepler opens is set to Continue where you left off.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Profiles, with a second profile added.</figcaption>
 </figure>
@@ -72,8 +72,8 @@ A profile on a machine whose name matches none of your profiles is listed under 
 In a window connected to another machine, these actions ask for your confirmation on this computer. Where that is not possible, they are unavailable and read **Available in a window on this machine**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/profiles-host-profiles-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/profiles-host-profiles-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Settings › Profiles: Default, marked This profile, then On dev-server listing Work, Last used 2d ago, with its menu open on Open on this computer and Remove from dev-server….">
+  <a href="/wp-content/uploads/profiles-host-profiles-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/profiles-host-profiles-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="Settings › Profiles: Default, marked Current profile, then Work with its Servers on dev-server, one In use as alex.lee@example.com and one with Switch as alex.lee@acme.example, whose menu is open on Open as a new profile and Remove from dev-server…. Below, Only on dev-server lists Experiments.">
   </a>
   <figcaption style="text-align:center; color:#888">A profile from another computer, listed under the machine that serves it.</figcaption>
 </figure>

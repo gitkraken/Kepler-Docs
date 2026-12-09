@@ -68,8 +68,8 @@ The organization you are acting as decides what a feature costs.
 Under a profile, **Servers** lists its servers on the SSH or WSL machines you have connected to. From there, you can switch the profile to another server, open a server as a new profile, or remove a server from its machine. A profile on a machine whose name matches none of yours is listed under **Only on *machine***. See [Use Profiles in Kepler](/kepler/kepler-profiles).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/profiles-settings-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/profiles-settings-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Profiles settings page under its description: This computer's profiles, with Add profile beside the title, lists Default, marked This profile, and Client work, each with a row menu; below them, When Kepler opens is set to Continue where you left off, which reopens the profiles that had windows when Kepler last quit.">
+  <a href="/wp-content/uploads/profiles-settings-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/profiles-settings-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Profiles settings page: This computer's profiles, with Add profile beside the title, lists Default, marked Current profile, and Client work, each with a row menu. Below them, When Kepler opens is set to Continue where you left off.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Profiles.</figcaption>
 </figure>

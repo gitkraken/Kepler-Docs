@@ -88,8 +88,8 @@ Expand the warning to see which file the account copied, with the paths of **Thi
 If 2 or more accounts are signed in, the **Agent** list shows one row per account, labeled with the account name. Open it from the **Agent** row of the composer's **Agent settings** menu. You pick the agent and the account in one click, in the **New task** composer or in a draft session tab.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/account-multiple-selector-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/account-multiple-selector-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Agent list, the Agent row's flyout in the New task composer's Agent settings, with Search agents… at the top. Under a Claude Code heading sit two account rows, CLI with the login alex.lee@example.com and an Acme badge (checked) and Personal, then Codex CLI, GitHub Copilot CLI, OpenCode, Pi and Auggie CLI, three of them Not signed in, with more agents further down, above Add another Claude Code account and Install another agent.">
+  <a href="/wp-content/uploads/account-multiple-selector-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/account-multiple-selector-oct-2026-v7@2x.png" class="help-center-img img-bordered" alt="The Agent list, the Agent row's flyout in the New task composer's Agent settings, with Search agents… at the top. Under a Claude Code heading sit two account rows, CLI with the login alex.lee@example.com and an Acme badge (checked) and Personal, then Codex CLI, GitHub Copilot CLI, OpenCode, Pi and Auggie CLI, three of them Not signed in, with more agents further down, above Add another account and Install another agent.">
   </a>
   <figcaption style="text-align:center; color:#888">The Agent list, with one row per account and Add another account.</figcaption>
 </figure>
@@ -225,8 +225,8 @@ Kepler also notifies you when an agent reaches an account's usage limit, and say
 To choose what Kepler does on its own when a limit is reached, open **Settings → Agents → Usage limits → When a usage limit is reached**. The choice applies to every agent in both Chat and Terminal sessions.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/show-token-usage-aug-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/show-token-usage-aug-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Usage limits section of Settings › Agents: When a usage limit is reached, set to Wait for the reset (The session continues when the limit resets), which applies to every agent in chat and in the terminal; Pause low-priority tasks when a usage limit runs low, ticked, with its help text; and the line Alerts for tasks that spend fast are in Tasks with Change in Tasks.">
+  <a href="/wp-content/uploads/show-token-usage-aug-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/show-token-usage-aug-2026-v7@2x.png" class="help-center-img img-bordered" alt="The Usage limits section of Settings › Agents, with When a usage limit is reached set to Wait for the reset and Usage Saver ticked. Below them, the line Alerts for tasks that spend fast are in Tasks has a Change in Tasks link.">
   </a>
   <figcaption style="text-align:center; color:#888">The Usage limits section of Settings → Agents.</figcaption>
 </figure>
