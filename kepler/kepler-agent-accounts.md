@@ -81,7 +81,7 @@ Expand the warning to see which file the account copied, with the paths of **Thi
   <figcaption style="text-align:center; color:#888">An added account that stopped sharing your settings.</figcaption>
 </figure>
 
-**Removing an account tells you what it will remove.** The **Remove {name}?** dialog counts the running sessions it will stop and the sessions it will permanently delete, because their conversations are stored only in this account. To keep those sessions, first click **Move to CLI account** under **Keep these conversations**. The sessions stay in their tasks, and removing the account then deletes nothing. If you do not move them, **Continue to remove** asks you to confirm the deletion once more.
+**Removing an account tells you what it will remove.** The **Remove {name}?** dialog counts the running sessions it will stop and the sessions it will permanently delete, because their conversations are stored only in this account. To keep those sessions, stop the account's running sessions, then click **Move to CLI account** under **Keep these conversations**. The sessions stay in their tasks, and removing the account then deletes nothing. If you do not move them, **Continue to remove** asks you to confirm the deletion once more.
 
 ### Choosing an account for a session
 
@@ -247,18 +247,18 @@ A Claude Code account can read 100% while the agent still answers, for example o
 
 #### Usage Saver
 
-**Usage Saver** is in the same section and on by default. In earlier versions, it was called **Pause low-priority tasks when a usage limit runs low**. When an account's usage is on pace to run out before its limit resets, Usage Saver puts only as many lower-priority tasks on standby as the account needs to last until the reset. It brings them back as room returns. A running task finishes its step before it goes on standby. Usage Saver acts only on an account that reports plan usage, and only while that account's running tasks have different priorities and no other account of the agent has room. With **Switch accounts** chosen above, the work moves to another account instead.
+**Usage Saver** is in the same section and on by default. In earlier versions, it was called **Pause low-priority tasks when a usage limit runs low**. When an account's usage is on pace to run out before its limit resets, Usage Saver puts only as many lower-priority tasks on standby as the account needs to last until the reset. It brings them back as room returns. A running task finishes its step before it goes on standby. Usage Saver acts only on an account that reports plan usage, and only while that account's running tasks have different priorities. With **Switch accounts** chosen above, if another account of the agent has room, the work moves there instead.
 
 Usage Saver never puts these on standby:
 
 - A chat that belongs to no task
 - A task set to **High priority**
-- A task or session you resumed, until the next reset
+- A task or session you resumed with **Resume now** or **Resume standby sessions**, until the next reset
 - A task you sent a message to in the last 15 minutes
 
-A session on standby reads **Usage Saver put this on standby until ~{time}.** and **Sending a message resumes it.** A message resumes the session only when you send it from the session's own message box. The notice offers **Continue on {account}** when another signed-in account of the agent has usage left, **Resume now**, and **More standby options** with **Never put on standby**.
+A session on standby reads **Usage Saver put this on standby until ~{time}.**, or **until {limit} resets.** when Kepler has no time for the reset, and **Sending a message resumes it.** A message resumes the session only when you send it from the session's own message box. The notice offers **Continue on {account}** when another signed-in account of the agent has usage left, **Resume now**, and **More standby options** with **Never put on standby**.
 
-While a task is on standby, a **Usage Saver** button in the top bar lists the tasks on standby for each account, with **Resume all**. **Resume all** keeps Usage Saver off for that account until its limit resets.
+While a task is on standby, a gauge button in the top bar, **Usage Saver is active**, shows each account with how many tasks are on standby and when they come back, with **Resume all**. **Show tasks on standby** lists the tasks. **Resume all** keeps Usage Saver off for that account until its limit resets.
 
 To set a task's **Priority** (**High priority**, **Automatic**, or **Low priority**), use the **Usage** submenu of its task actions. **Automatic** puts starred tasks and the tasks you are working in first.
 

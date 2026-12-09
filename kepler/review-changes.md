@@ -131,7 +131,7 @@ To open the Changes overlay, click a file, or choose **Open changes** from the w
 
 In the desktop app, you can review on a second screen: click **Open in new window** in the overlay's header. The review moves to a window of its own, on the same files and view, and your comments still go to the same session. **Close window** closes it. A file in the file overlay offers **Open in new window** too. See [Files that open in an overlay](/kepler/task-view#files-that-open-in-an-overlay).
 
-A commit's or compare's files, opened from the commit graph, show in the same viewer in the graph's place, with **Back to graph**. For a commit on a checked-out branch, **Open in changes overlay** moves them here. On a phone, they open here straight away. See [Commit details and compare](/kepler/kepler-repos#commit-details-and-compare).
+A commit's or compare's files, opened from the commit graph, show in the same viewer in the graph's place, with **Back to graph**. For a commit made on a checked-out branch since its base, **Open in changes overlay** moves them here. On a phone, they open here straight away. See [Commit details and compare](/kepler/kepler-repos#commit-details-and-compare).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/changes-overlay-maximize-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
@@ -160,7 +160,7 @@ With the tree hidden, the overlay's header also adds a Comments menu, with the c
   <figcaption style="text-align:center; color:#888">The Comments menu, with the file tree hidden.</figcaption>
 </figure>
 
-A file's header has **File** and **Changes**, **Find**, the diff layout button (**Stacked** or **Split**), **Wrap lines**, **Copy contents**, **Open in**, and a menu that includes **Add to task**. When the header is narrow, its tools move into that menu. **Copy contents** copies the whole file. It shows only while the header shows one file whole, such as in **File** view, and only when Kepler can use the clipboard. It is unavailable while the file has an unsaved edit or is only partly loaded. Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. A file shown from a commit shows **As of {sha}**: the file as that commit left it, with **Edit** to switch to its working copy. See [Editing in place](#editing-in-place).
+A file's header has **File** and **Changes**, **Find in this view**, the diff layout button (**Stacked** or **Split**), **Wrap lines**, **Copy contents**, **Open in**, and a menu. For a file on disk that is not yet on the task, the menu includes **Add to task**. When the header is narrow, its tools move into that menu. **Copy contents** copies the whole file. It shows only while the header shows one file whole, such as in **File** view, and only when Kepler can use the clipboard. It is unavailable while the file has an unsaved edit or is only partly loaded. Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. A file shown from a commit shows **As of {sha}**: the file as that commit left it, with **Edit** to switch to its working copy. See [Editing in place](#editing-in-place).
 
 An unsaved edit goes with you when you switch between **File** and **Changes**. If the switch is unavailable, save or discard your edit first.
 
@@ -203,14 +203,16 @@ The header counts what you are reading as **{index} of {total}**.
 
 Hover a row to show its own buttons. A file still on disk has **Open in {editor}**. In **Working changes**, a row also has **Discard changes**, and a conflicted file has **Mark resolved**. In commit mode, **Stage file** or **Unstage file** takes the place of **Open in {editor}**.
 
-Right-click a file row for its menu. It includes these items:
+Right-click a file row for its menu. It includes these items, in this order:
 
-- **Discard changes** and **Delete**, and in commit mode **Stage file** or **Unstage file**.
 - **Edit working copy**, on a file shown from a commit. See [Editing in place](#editing-in-place).
+- In commit mode, **Stage file** or **Unstage file**.
+- **Discard changes**.
 - **Open in editor**.
 - An **Open in** submenu with your editors, **Open in default app**, **Show in Finder** (macOS), **Show in Explorer** (Windows) or **Show in file manager** (Linux), and **Open file on {provider}** when the file exists on a supported host.
 - **Save as…**, which saves a copy of the file. It is offered for a single file in your uncommitted changes that is on disk and is not a submodule. In a window connected to another machine, it reads **Download…**.
 - **Copy path** and **Copy relative path**.
+- **Delete**.
 
 If you select several rows, the menu items act on all of them.
 
@@ -758,7 +760,7 @@ The Changes pane in a Dashboard task panel opens with a ship line: the 4 steps f
 </figure>
 
 - **Create**, on the Pull request step, opens your host's page for a new pull request. See [Opening a pull request](#opening-a-pull-request).
-- On the Merge target step, **Update** opens the [Sync view](#updating-from-the-base), and **Choose…** sets a merge target when the branch has none. The step's menu includes **See what's new on {target}**, **Fetch**, and **Change merge target…**. While the branch is behind and the step's action is neither **Update** nor **Review conflicts**, the menu also offers **Update from {target}…**.
+- On the Merge target step, **Update** opens the [Sync view](#updating-from-the-base), and **Choose…** sets a merge target when the branch has none. The step's menu includes **Fetch** and **Change merge target…**. While the branch is behind, the menu also offers **See what's new on {target}**, and **Update from {target}…** when the step's action is neither **Update** nor **Review conflicts**.
 - A merged worktree says what merged it and, when nothing on it would be lost, **Safe to delete**.
 
 A file or folder in a worktree opens in the Changes overlay too, wherever you open it by its path, such as a file path in a terminal or **Open in Changes** on an attached file's tab. On the task page, only the task's attached files and folders open as tabs; any other file in a worktree opens here. A file opens in **File** view, at its line: on **Working changes** when it has uncommitted changes, and on **Files** otherwise. A folder opens on **Files**, with its changed files stacked.

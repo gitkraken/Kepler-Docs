@@ -150,7 +150,7 @@ To reorder the list, drag a row by its handle, or use **Move to top**, **Move up
 
 If `ANTHROPIC_API_KEY` or `ANTHROPIC_AUTH_TOKEN` is set in the environment Kepler started from, a Claude Code account shows a warning that it can override the account's sign-in, so sessions can fail, for example with a credit error. Remove the variable from your environment and restart Kepler.
 
-Removing an account stops its running sessions and deletes the sessions stored only in that account. To keep those sessions, click **Move to CLI account** first. See [Several accounts for one agent](/kepler/kepler-agent-accounts#several-accounts-for-one-agent).
+Removing an account stops its running sessions and deletes the sessions stored only in that account. To keep those sessions, stop the account's running sessions, then click **Move to CLI account** before you remove it. See [Several accounts for one agent](/kepler/kepler-agent-accounts#several-accounts-for-one-agent).
 
 ### When an added account stops sharing your settings
 
@@ -275,7 +275,7 @@ When you change a preset, running sessions that use it keep the earlier version 
 - **Wait for the reset**: the session continues when the limit resets.
 - **Switch accounts**: the session continues on the agent's next account with usage left, in [the order on its page](#use-several-accounts-for-one-agent), or after the reset if no account has any.
 
-**Usage Saver** was **Pause low-priority tasks when a usage limit runs low** in earlier versions. It acts only on an account that reports plan usage, while that account's running tasks have different priorities and no other account of the agent has room. Some work never goes on standby, such as a chat that belongs to no task or a **High priority** task. See [Usage Saver](/kepler/kepler-agent-accounts#usage-saver).
+**Usage Saver** was **Pause low-priority tasks when a usage limit runs low** in earlier versions. It acts only on an account that reports plan usage, while that account's running tasks have different priorities. With **Switch accounts**, if another account of the agent has room, the work moves there instead. Some work never goes on standby, such as a chat that belongs to no task or a **High priority** task. See [Usage Saver](/kepler/kepler-agent-accounts#usage-saver).
 
 A task's priority is in the **Usage** submenu of its task actions menu: **High priority**, **Automatic**, or **Low priority**. **Automatic** puts starred tasks and the ones you are working in first, then tasks in review. The **Usage Saver** event in [Notifications](/kepler/settings-app#what-to-notify-you-about) tells you when Usage Saver puts a task on standby or brings it back. The alerts for tasks that spend fast are in [Settings → Tasks](/kepler/settings-tasks#budgets-and-spending).
 

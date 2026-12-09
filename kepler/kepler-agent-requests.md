@@ -71,13 +71,9 @@ Answered requests stay in the transcript, showing the tier you picked: **Allowed
 
 ### Requests that arrive through hooks
 
-A session in **Terminal** mode and a session that Kepler **detected outside itself** both ask through the agent's own hooks. You still answer in Kepler, without switching to the CLI's own prompt.
+A session in **Terminal** mode asks through the agent's own hooks. You still answer in Kepler, without switching to the CLI's own prompt. A session that Kepler **detected outside itself** asks in its own CLI, so you answer it there. Kepler shows the session as waiting and tells you to answer it where it's running.
 
-In a **Terminal** session, a waiting permission request, plan, or question floats as a card over the bottom of the terminal. A permission card names what the agent wants to do, such as **{agent} wants to run a command**. Below that, it shows the command or the diff of a file edit. Its buttons are **Reject**, **Allow always**, and **Allow**, each with a number you can press to answer. **Allow always** takes the narrowest scope the hook suggests. When the hook suggests more than one, **More always-allow options** beside it lists the wider ones.
-
-Each card folds to a one-line bar, **Permission needed**, **Plan waiting for review**, or **Question waiting**, so the terminal stays in view. Click **Hide permission request** to fold the card and **Show permission request** to open it again. While a card waits and focus is in that session, **Ctrl/⌘ + Shift + H** (**Go to the waiting question, plan or permission request**) opens and focuses it. To have every card arrive folded, clear **Show questions, plans and permission requests expanded over terminal sessions** in [Settings → Chat and terminal → Terminal](/kepler/settings-app#terminal). It is on by default, and Kepler saves it on this machine.
-
-A session detected outside Kepler asks on the same card a Chat request uses: the agent's description with the command beneath it, or the diff of a file edit. Its buttons are **Reject**, **Allow**, and one **Allow always** for each scope the hook suggests, narrowest first:
+In a **Terminal** session, a waiting permission request, plan, or question floats as a card over the bottom of the terminal. A permission card names what the agent wants to do, such as **{agent} wants to run a command**. Below that, it shows the command or the diff of a file edit. Its buttons are **Reject**, **Allow always** when the hook suggests a rule, and **Allow**, each with a number you can press to answer. **Allow always** takes the narrowest scope the hook suggests. When the hook suggests more than one, **More always-allow options** beside it lists the wider ones. The scopes, narrowest first:
 
 | Scope | Meaning |
 |---|---|
@@ -88,9 +84,11 @@ A session detected outside Kepler asks on the same card a Chat request uses: the
 
 When the hook suggests a change instead of a rule, the button names the change, such as **Allow and switch to {mode} mode** or **Allow and add {folders}**.
 
+Each card folds to a one-line bar, **Permission needed**, **Plan waiting for review**, or **Question waiting**, so the terminal stays in view. Click **Hide permission request** to fold the card and **Show permission request** to open it again. While a card waits and focus is in that session, **Ctrl/⌘ + Shift + H** (**Go to the waiting question, plan or permission request**) opens and focuses it. To have every card arrive folded, clear **Show questions, plans and permission requests expanded over terminal sessions** in [Settings → Chat and terminal → Terminal](/kepler/settings-app#terminal). It is on by default, and Kepler saves it on this machine.
+
 A Claude Code Terminal session's plan also comes to Kepler for review; see [Reviewing a plan](#reviewing-a-plan).
 
-Above the buttons, Kepler shows the rule each button would write. A rule with no command pattern is marked **(this tool)**, which means it covers every call to that tool, not one command.
+Above the buttons, Kepler shows the rule **Allow always** would write, and each wider option shows its own. A rule with no command pattern is marked **(this tool)**, which means it covers every call to that tool, not one command.
 
 Kepler never approves a hook request for you, with one exception: a Claude Code Terminal session can read a file attached or linked to its task without asking. If Kepler stops holding a request before you answer, because the turn ended or the conversation moved elsewhere, the CLI asks in its own dialog. Quitting or restarting Kepler does the same, except for Claude Code: a Claude Code request waits, and shows in Kepler again when Kepler is back. You can also answer a Claude Code request in its terminal, and the card in Kepler closes.
 
@@ -192,7 +190,7 @@ These requests offer neither answer, and each one asks on its own:
 - A setting change, including an Action's prompt.
 - Adopting a task.
 - Deleting a pull request, an issue, a Linear issue, a Trello card, or an Asana task, declining a Bitbucket Cloud pull request, or replacing a GitHub issue's parent.
-- Merging a GitHub Enterprise Server pull request, or adding it to the merge queue.
+- Merging a GitHub Enterprise Server pull request or adding it to the merge queue, or merging a GitLab Self-Managed merge request or adding it to the merge train.
 - Changing a task's budget, raising its priority, or replacing a priority someone else set.
 - Adding, replacing, or starting a Run command.
 - Starting a session in a more permissive mode.
@@ -272,7 +270,7 @@ By default, Kepler sends no notification for the task open in the window you are
 
 While you are working in any Kepler window on a computer, that computer posts no desktop notifications. The window you are in shows them in Kepler instead, and several windows on one computer post a single alert.
 
-To choose which events notify you, and whether each one appears as a **Desktop** notification, **In Kepler**, or both, open **Settings → Notifications**. The same page has **Play a sound with desktop notifications**. The **Usage limits** row covers usage-limit notifications. Three rows cover tasks: **Budgets** (a task has nearly spent its budget, or stopped to report), **Usage Saver** (Usage Saver put a lower-priority task on standby, or brought it back), and **Spending fast**. Until you set them, these 3 rows follow **Approval requests**. See [Task Budgets](/kepler/kepler-task-budgets).
+To choose which events notify you, and whether each one appears as a **Desktop** notification, **In Kepler**, or both, open **Settings → Notifications**. The same page has **Play a sound with desktop notifications**. The **Usage limits** row covers usage-limit notifications. Three rows cover tasks and chats: **Budgets** (a task has nearly spent its budget, or stopped to report), **Usage Saver** (Usage Saver put a lower-priority task on standby, or brought it back), and **Spending fast** (a task or chat is spending fast, or Kepler stopped it for that). Until you set them, these 3 rows follow **Approval requests**. See [Task Budgets](/kepler/kepler-task-budgets).
 
 In the desktop app, every event except **Replies** and **Offers** notifies on the desktop until you change it. In a browser, desktop notifications start off. After your first session starts, the desktop app sends a one-time **Notifications are on** notification. Click it to open **Settings → Notifications**. See [Settings](/kepler/settings-app#notifications).
 
