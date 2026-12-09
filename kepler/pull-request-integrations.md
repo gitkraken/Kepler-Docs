@@ -96,7 +96,7 @@ If your browser did not open, copy the **Connection link** from the dialog Keple
 2. Find the provider in **Issues and pull requests** and click **Connect**. The **Connect *provider*** dialog opens.
 3. In **Server URL**, enter the server's address, including the port and installation path when your server uses them.
 4. In **Personal access token**, paste a token with access to the repositories you need.
-5. To keep the server URL and the token on this device, tick **Keep PAT on this device only**. Kepler then never sends them to GitKraken, and the connection is not available on your other devices or in other GitKraken products.
+5. To keep the server URL and the token on this device, select **Keep PAT on this device only**. Kepler then never sends them to GitKraken, and the connection is not available on your other devices or in other GitKraken products.
 6. Click **Save connection**.
 
 The address must be `http` or `https`, without credentials, a query, or a fragment. Kepler checks the token against the server from your machine and saves it on this device. Unless you kept it on this device only, Kepler also adds the connection to your GitKraken account. The dialog reports how the check went:
@@ -222,7 +222,7 @@ Kepler reads these fields from a pull request:
 |---|---|
 | **Number and title** | |
 | **Description** | The pull request body |
-| **State** | **Open**, **Draft**, **Merged**, or **Closed**. A GitHub.com pull request in the merge queue reads **Queued**, in orange |
+| **State** | **Open**, **Draft**, **Merged**, or **Closed**. A GitHub.com pull request in the merge queue reads **Queued**, in amber |
 | **Repository** | Name, owner, and host |
 | **Author** | When the provider reports one. A row shows **Yours** for a pull request you authored, and **Review** for someone else's |
 | **Head and base branch** | When the provider reports them |
@@ -309,7 +309,7 @@ Kepler opens your Git host's page for a new pull request, and on GitLab, Bitbuck
 1. Open the task's **Resources** screen on its **Pull requests** tab.
 2. Pick the provider in the provider filter, then click **Create pull request** beside it (**Create merge request** on GitLab).
 3. Pick the repository (the **Project** on GitLab), and click **Next**. Each entry names the account Kepler creates the pull request with.
-4. Choose the source and target branches, add a title and a description, and create the pull request. On GitLab and Bitbucket Data Center, tick **Create as a draft** to open it as a draft.
+4. Choose the source and target branches, add a title and a description, and create the pull request. On GitLab and Bitbucket Data Center, select **Create as a draft** to open it as a draft.
 
 On Azure DevOps, creating and changing pull requests needs an account connected with **Connect**, not a personal access token.
 
@@ -320,7 +320,7 @@ On Azure DevOps, creating and changing pull requests needs an account connected 
   <figcaption style="text-align:center; color:#888">Creating a GitLab merge request from the Pull requests tab.</figcaption>
 </figure>
 
-To change a pull request, open its **Pull request actions** (**…**) menu: in the pull request's panel header or link preview, on its row on the **Resources** screen, or by right-clicking its chip or its link in a conversation. The menu lists only what the host allows now, and Kepler asks you to confirm the one you pick:
+To change a pull request, open its **Pull request actions** (**⋮**) menu: in the pull request's panel header or link preview, on its row on the **Resources** screen, or by right-clicking its chip or its link in a conversation. The menu lists only what the host allows now, and Kepler asks you to confirm the one you pick:
 
 | Host | Actions |
 |---|---|

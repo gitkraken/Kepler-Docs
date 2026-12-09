@@ -129,7 +129,7 @@ The icon at the far left of the composer's footer picks whether the session runs
 
 **The composer remembers the repositories you last started a task with** and stages them again the next time you open it. The branch and worktree settings reset to their defaults.
 
-**The composer also remembers an unsent draft.** If you close the dialog with a prompt half written, the prompt is still there when you reopen it. Kepler asks before it discards a draft.
+**The composer also remembers an unsent draft.** If you close the dialog with a prompt half written, the prompt is still there when you reopen it. Kepler asks before it discards a draft. While **Show a start pane beside the Tasks list** is on in [Settings → Advanced](/kepler/settings-app#advanced), the composers in the [Start a task pane](/kepler/kepler-interface#open-a-panel) and on an empty Tasks list share this draft with the **New task** composer.
 
 **Kepler also remembers which repository you pick for a tracker project.** When you pick a Jira, Linear, or Azure issue, the repository you used for that project before appears under it, with the same branch and worktree chip as any repository. To drop it, click the X on the chip. To choose one when none is shown, click **Add its repository**.
 
@@ -232,7 +232,7 @@ When the conversation's folder already belongs to a task, Kepler asks under the 
 
 Starting a task from an external session anywhere else, such as from a Kepler link, asks the same question in the **Add to existing task?** dialog. **Add to task** adds the conversation to the task you pick, and **Create a new task** creates a new one anyway. When several tasks include the folder, the dialog marks the **closest**.
 
-For what happens to the conversation once it's on a task, including forking, continuing, and what Kepler will and will not answer on its behalf, see [Agent Sessions](/kepler/kepler-external-sessions).
+For what happens to the conversation once it's on a task, including forking, continuing, and what Kepler will and will not answer on its behalf, see [Sessions Started Outside Kepler](/kepler/kepler-external-sessions).
 
 ***
 

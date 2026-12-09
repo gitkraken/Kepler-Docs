@@ -159,13 +159,15 @@ Archived groups are listed under **Archived**, where their menu has **Restore gr
 
 ## Budgets and spending
 
-**Budgets and spending** sets where a task with a budget stops to report, and when Kepler warns that a task is spending fast. Pick **Pay-as-you-go** or **Plan** at the top to see the values for that kind of account. To give a task a budget, see [Task Budgets](/kepler/kepler-task-budgets).
+**Budgets and spending** sets where a task with a budget stops to report, and when Kepler warns that a task or chat is spending fast. Pick **Pay-as-you-go** or **Plan** at the top to see the values for that kind of account. To give a task a budget, see [Task Budgets](/kepler/kepler-task-budgets).
 
 | Setting | What it controls | Default |
 |---|---|---|
 | **Budget sizes** | The **Small**, **Medium**, and **Large** budgets, in API dollars on pay-as-you-go accounts or as a share of the weekly limit on plan accounts. Each size must cost more than the one before it | $5, $25, and $100; or 0.25%, 1%, and 4% of the weekly limit |
-| **Alert when a task spends faster than** | The rate at which a task raises a **Spending fast** alert: $30 to $150 an hour on pay-as-you-go, or 1% to 8% of the weekly limit an hour on a plan | $75 an hour, or 3% of the weekly limit an hour |
-| **Stop tasks that spend unusually fast** | Stops the task's turn and waits for you, instead of only alerting you | Off |
+| **Alert when a task or chat spends faster than** | A checkbox, and the rate at which a task or chat raises a **Spending fast** alert: $30 to $150 an hour on pay-as-you-go, or 1% to 8% of the weekly limit an hour on a plan | Selected, at $75 an hour, or 3% of the weekly limit an hour |
+| **Stop tasks and chats that spend unusually fast** | Stops the turn and waits for you, instead of only alerting you | Off |
+
+These settings also cover chats in Chat mode that belong to no task and are not archived, such as Ask Kepler and [repository chats](/kepler/kepler-repos#chat-about-a-repository). To turn the alerts off, clear **Alert when a task or chat spends faster than**. No task or chat then raises a **Spending fast** alert or is stopped, and the rate and **Stop tasks and chats that spend unusually fast** become unavailable. See [When a task spends fast](/kepler/kepler-task-budgets#when-a-task-spends-fast).
 
 On a plan account, Kepler starts from an estimate until it learns how fast the account uses its limit. What happens when a usage limit is reached is in [Settings → Agents](/kepler/settings-agents#usage-limits).
 

@@ -85,6 +85,8 @@ With Pi 1.x, a session gets the task's context and Kepler's workspace tools, and
 - OpenCode 2.1.1 or newer
 - Google Antigravity 1.5.3 or newer
 
+**Claude Code's background worker.** If you move a Claude Code **Terminal** session's conversation to Claude's background worker with `/background`, the session shows **Kepler tools offline**. The agent has no Kepler tools while the conversation runs there. To bring them back, restart the session with **Restart agent**. See [When a session drops](/kepler/agent-sessions#when-a-session-drops).
+
 **Waking an idle Terminal session.** When a new report reaches an idle Claude Code, Codex, GitHub Copilot, OpenCode, Pi, or Auggie session in Terminal mode, Kepler wakes it to read the report. Kepler does not wake a session whose status bar shows **No Kepler tools**. To wake a session, Kepler can type a one-line note into the agent's input, but only when the input is empty. To turn this off, clear **Type a note to wake idle terminal agents for new reports** in **Settings → Agents → Idle agents**. Claude Code, Pi, and OpenCode wake on their own either way.
 
 **Folder trust.** In a repository, worktree, or folder you marked **Trusted** in Kepler, these sessions skip the CLI's own trust question:

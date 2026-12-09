@@ -48,6 +48,193 @@ New to Kepler? [Getting Started with Kepler](/kepler/kepler-getting-started) tak
 
 ***
 
+<a id="v0-27-0"></a>
+## Version 0.27.0
+
+<kbd>Tuesday, December 8th, 2026</kbd>
+
+### Highlights
+
+- **Make a usage limit last, and see what is on standby.** A tight usage limit no longer stops everything at once. Kepler holds back only the work it has to, shows you what it held, and lets you bring any of it back in one step.
+- **Split a task's sessions into a side-by-side grid.** Watch several sessions of one task at once. A task's panel on the Dashboard is no longer one session at a time.
+- **Rename, edit and clear a task's resources in place.** Tidy a task where you are looking at it. The Resources pane used to open or delete a resource, and everything else meant a trip to Manage resources.
+
+### Features
+
+#### Usage Saver
+
+A tight usage limit no longer stops everything at once. Kepler holds back only the work it has to, shows you what it held, and lets you bring any of it back in one step.
+
+- When an account's limit runs tight, Usage Saver puts only as many lower-priority tasks on standby as the account's pace requires, never one you messaged in the last 15 minutes, and brings them back as usage allows.
+- See what is waiting from any page: an "on standby" count in the title bar opens a Usage Saver menu with each account's usage, when its tasks return and Resume all. The Dashboard lists them in an On hold section, and the palette has commands for both.
+- A task on standby says when it returns ("On standby until ~Wed 9:40 PM"). Sending a message resumes it, as does Resume now, and Continue on another account moves the session to one that isn't being saved.
+- Set a task to High priority or Low priority from its Usage menu, or pick Never put on standby from the notice.
+- Usage Saver is on by default, in Settings next to the other usage limit choices.
+
+#### Session grid
+
+Watch several sessions of one task at once. A task's panel on the Dashboard is no longer one session at a time.
+
+- Split a task panel's sessions into up to four cells: drag a tab to a cell's right or bottom edge, or pick Split right or Split down from the tab's menu. Move to sends a tab to another cell.
+- A wide panel fits three sessions across. The grid folds when the panel gets narrow or short and comes back when there is room.
+- Move a terminal out of the Terminals panel into a cell with Move to sessions, and back with Move to terminal panel.
+- With sessions split, Changes and Resources cover one cell while the others stay live.
+
+#### Task resources
+
+Tidy a task where you are looking at it. The Resources pane used to open or delete a resource, and everything else meant a trip to Manage resources.
+
+- Rename a resource from its menu or with F2, edit a note, describe a file and archive with Undo, all in the pane.
+- Clear a dozen files in one go: Select on a section's heading gives its rows checkboxes, with Archive, Delete and Copy links, and Detach for missing worktrees.
+- Fix a web link's address with Edit link instead of deleting and re-adding it, which lost its name.
+- Add lists what you can attach: Note, Link, Pull requests, Issues, File, and Repo or folder.
+
+#### Agents & terminals
+
+- An agent's question, permission request or plan in a terminal session floats over the terminal's bottom edge instead of shrinking it. A permission request shows the command or diff with Reject, Always allow and Allow, answered by click or number key. A setting shows them as a one-line bar instead.
+- A terminal session shows the same worktree status row as a chat: branch, changes, pull request and what to push or pull. Switch the task's worktree from it. One setting, "Show worktree status above the message box and the terminal", covers both.
+- Weigh what each login has left before picking it: account rows in the agent picker and the account menus show that account's usage and its next reset.
+- A stopped or archived session shows its account's usage, so you can tell whether resuming there will work before you do.
+- Chats that belong to no task, such as repository and Ask Kepler chats, get the Spending fast alert and stop. A new setting in Settings → Tasks turns spending-fast alerts off altogether.
+- When Claude's own settings turn Artifacts off, Kepler's Artifacts switches say so instead of appearing to do nothing.
+
+#### Repos
+
+- Copy link on a commit, a branch, the uncommitted-changes row or a compare copies a Kepler link that selects it, to paste into any chat or note.
+- Kepler can point at several commits at once: a link to a set of commits highlights them in the graph, with a strip to step through them or show only them.
+- Ask about a repository, a branch, uncommitted changes or a range of commits, and it travels with the request as a link, like a single commit does. Ask task lists the task's live sessions when it has several.
+- A branch's warning icon offers Explain warning, which asks Kepler what overlaps or what moved.
+- Open a commit's changes in the full overlay from its menu, or with Alt+click on Open changes.
+- A repository chat can start in a checkout an agent is working in, with a warning that both would edit the same files.
+
+#### Pull requests and issues
+
+- Agents can create, update and delete Linear issues, Trello cards and Asana tasks. Deleting one asks for your approval.
+- Agents can create, update and merge pull requests on GitHub Enterprise Server. A merge asks for your approval each time.
+
+#### Everything else
+
+- Start a task without opening an overlay: with no task open, the empty side of the Tasks list holds the new-task composer, and the task opens in the same place. Turn it off in Settings → Advanced.
+- Settings → Advanced lists options that are still settling, with a filter, a reset beside each changed setting and Reset all.
+- Copy contents, in the file viewer's toolbar and the Changes file header, copies a file's whole text with its own line endings.
+- File menus offer Save as in the desktop app, where only remote windows had Download.
+- On a phone, a worktree file opens in the changes viewer, so you can edit it and comment on lines by touch.
+- Ctrl+Tab and Ctrl+Shift+Tab step through Ask Kepler's recent chats while you are in it.
+- About shows Update ready with Restart to update once an update has downloaded, so the place you check your version also offers the update.
+- Right-click an automation's row for Edit, Duplicate, Pause or Resume and Delete.
+
+### Improvements
+
+#### Performance
+
+- Saving a file with the Changes pane or a task panel open does less work: Kepler runs fewer git commands and redraws only the figures that changed.
+- Worktrees behind the switcher and Dashboard columns that are off screen no longer read git on every edit.
+- A filtered commit graph keeps up with busy repositories, reading only the branches it shows.
+- An open file that changes many times in a row is read fewer times.
+- In a remote window, a session's conversation loads before its usage chip.
+
+#### Task preview
+
+- The merge target has one menu everywhere it appears: what is new on the target, Update, and Change merge target, with Review conflicts first when an update would conflict.
+- Fold a task panel's header down to its title row by dragging the worktree row's edge or clicking the chevron. Folded, one chip shows the worst state among the task's worktrees.
+- The header shows one pull request, one issue and one artifact chip, the one that most needs you, and counts the rest on Resources, so a task with many links no longer crowds it.
+- The worktree switcher counts the other worktrees and groups them by repository, in an order that no longer shifts as their status changes.
+- A task's planned worktrees show in its panel before its first session, with the reason when creating one failed and a Remove.
+- Ctrl+click (Cmd+click on macOS) a worktree row's pull request badge to open it in a tab.
+- Renaming a task in a crowded header gives the name room instead of squeezing it to a few characters.
+
+#### Agents & terminals
+
+- An account's nickname stands in for its login in pickers, menus, usage chips and session cards, and the CLI account can take a nickname too.
+- Usage tips name when the window closest to its limit resets, and show pace forecasts.
+- With several agents that take more than one login, the Agent menu has one Add another account row instead of one per agent.
+
+#### Repos
+
+- A commit's message takes the height it needs, up to a limit you set by dragging, instead of a fixed share of the panel.
+- A commit's files are listed in the same tree as the changes viewer, and every commit file opens in that viewer.
+- A repository panel remembers hidden details and its chat column across restarts.
+- The Repos tab shows when a repository chat is waiting on you, failed or finished unread.
+- A pull request's card in the graph names its title and author.
+
+#### Everything else
+
+- The palette's Recent tasks leads with the tasks you opened last, so switching between a few keeps them on top, and includes archived tasks you opened lately.
+- Menus, pickers and chip menus open the moment the mouse button goes down. On touch they open on the tap, so a scroll that starts on a chip no longer opens its menu.
+- Pull requests use the arrowed icon GitHub draws, and a queued one shows GitHub's merge-queue icon in amber instead of a color that read as blocked.
+- With reduced motion on, small status cues such as running dots and the Saved check keep playing, and large entrances fade instead of sliding.
+- Settings → Profiles lists each profile's servers with their machine, account, task count and last use, and any window can switch a profile's server.
+
+### Fixes
+
+#### Security
+
+- Updated Electron to pick up Chromium and V8 security fixes.
+- Updated bundled libraries to pick up their security fixes.
+- A repository chat no longer takes new messages once you stop trusting its repository.
+
+#### Agents & terminals
+
+- A failed Grok turn no longer freezes the app.
+- Agents get your login shell's PATH even when Kepler starts slowly, so tools installed through nvm, fnm or asdf are found and `node` MCP servers start.
+- A Claude turn that finishes on its usage limit shows the limit banner and offers a fallback, instead of ending as if nothing happened.
+- Continuing a Claude conversation on another account in a terminal no longer stops at Claude's account dialog.
+- Answering Claude's request to read artifact comments in Kepler answers it in the terminal too, instead of leaving Claude waiting.
+- Restart on a tab attached to a backgrounded Claude conversation brings Kepler's tools back.
+- A terminal session's plan no longer opens empty, and a plan approved in Claude's own prompt reads Approved.
+- A terminal scrolled back into view no longer shows interleaved text or a doubled status line.
+- A terminal an agent starts is selected in the task's Dashboard panel, not only on the task page.
+
+#### Git and tasks
+
+- A branch no longer reads as landed, and its worktree as safe to delete, when the target only happens to hold the same lines or hasn't moved since the branch forked.
+- In a partial clone, Kepler's background checks no longer download the files the clone left out.
+- A pull request's checks and merge state no longer differ between lists, worktree rows and hover cards.
+- Closing the New task overlay untouched no longer overwrites the draft you had saved.
+- A Jira link whose issue was deleted, or that you can no longer see, says so instead of showing its last known state.
+- A GitHub merge that was waiting for checks when Kepler quit is reported as possibly not sent, not as sent.
+- Default folders saved in Settings show after you switch settings sections.
+
+#### Repos
+
+- Compare selected commits includes the oldest commit's own changes.
+- A link to a commit lands on it when the link opens the repository's panel.
+- A bare repository no longer shows errors for a working tree it doesn't have.
+- A changes overlay opened on a commit closes with one Escape.
+- A commit link you declined with Keep editing no longer opens on your next visit to the Dashboard.
+
+#### Remote and profiles
+
+- When a server is newer than this app, the screen says how to update installs that can't update themselves, such as Snap and Flatpak, and no longer offers a Replace that would be refused.
+- Check for updates is no longer offered where it can't work, and an empty check no longer reads as up to date.
+- Deleting a profile names the folder it actually removes, with a button to open it.
+- A remote window takes its profile's color when its machine has none.
+- A file open in a window that was hidden during a reconnect is re-read when the window is shown.
+
+#### Everything else
+
+- The caret and selection line up with the text in file and diff editors, including with proportional fonts and combining characters.
+- A terminal taking focus in the background no longer selects what you typed in the palette, so the next key doesn't replace it.
+- A click on a Dashboard panel cut off at the edge works the first time, then the panel slides into view.
+- The panel strip stays on the same panel when the window is resized.
+- Widening the window while you type in the side pane no longer moves focus to a new-session draft.
+- A Board tab's hidden list stays a board and is named one.
+- Resting the pointer on a Ctrl+Tab switcher no longer changes which row opens.
+- Tab moves through a task panel in the order it is drawn, pickers name their lists for screen readers, and a settings checkbox is announced by its label alone.
+
+### Breaking changes
+
+- Remote windows always use this app's interface, and the "Always use this app's interface" setting is gone. Connecting updates an outdated server unless agents or terminals are running on it.
+- Update, Rebase onto and Merge into are one "Update from…" row, and you pick rebase or merge in the dialog it opens. The Changes pane's Update, Review conflicts, Fetch and Merge buttons no longer have a dropdown.
+- A click on a worktree row's pull request badge opens the pull request in the side pane. Its menu moved to right-click.
+- A worktree whose folder Kepler can't find reads Missing instead of Gone.
+- The palette's Frequent tasks section is now Recent tasks.
+- A terminal's changes chip is replaced by the worktree status row, and its setting merged into the chat one.
+- The Resources pane's Manage resources moved from the three-dot menu into Add.
+- Usage pausing is now Usage Saver, and a paused task reads On standby.
+
+***
+
 <a id="v0-26-0"></a>
 ## Version 0.26.0
 

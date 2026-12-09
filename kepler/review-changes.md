@@ -59,17 +59,18 @@ When you open a worktree from the context panel's **Changes** group, it opens in
 | Control | What it does |
 |---|---|
 | The **branch** | Shows the branch this checkout is on. **⋮** at the end of the header row, or a right-click on the branch, opens the worktree's menu, the same menu the worktree has in the context panel and on the Dashboard. On a task with several worktrees, the branch name also switches between them |
-| The **merge target** chip | Names the branch this one merges into. Its menu holds **Update**, **See what's new on {target}**, **Rebase onto {target}**, **Merge {target} into this branch**, and **Change merge target…** ([Merge targets](#merge-targets)) |
+| The **merge target** chip | Names the branch this one merges into. Its menu includes **Review conflicts**, **See what's new on {target}**, **Compare this branch with {target}**, **Update from {target}…**, and **Change merge target…**, as they apply ([Merge targets](#merge-targets)) |
 | The **sync control** | One button whose label follows the branch's state (**Publish**, **Push**, **Pull**, **Fetch**, or **Force push**), with the counts beside it. See [Publishing and syncing the branch](#publishing-and-syncing-the-branch) |
 | **Open in** | Opens the checkout in another app. The split button runs your default; the chevron lists the others, ending with **Open on {provider}** when the branch is on a supported host |
 | **Run a command** | Lists the repository's configured commands, and **Manage commands…**. See [Settings](/kepler/settings-repositories#per-repository-commands) |
 
-The worktree's menu has these items:
+The worktree's menu includes these items:
 
-- **Open changes**, **Open commit graph**, **Open in**, and **Open pull request** when one is linked.
+- **Open changes** and **Open commit graph**.
+- **Open pull request** when one is linked, **Open in**, and **Run**, which lists the repository's commands.
 - **Continue {operation}** and **Abort {operation}…**, during a stopped rebase or merge.
-- A **Branch** submenu: **Rename branch**, the upstream (see [Set or change the upstream](#set-or-change-the-upstream)), and **Change merge target…**. When the branch is behind its merge target, it also lists **Rebase onto {target}** and **Merge {target} into this branch**. When they apply, it lists **Push**, **Pull**, and **Fetch**.
-- **New session here**, **New terminal here**, and **Run command here**.
+- A **Branch** submenu: **Rename branch**, the upstream (see [Set or change the upstream](#set-or-change-the-upstream)), and **Change merge target…**. When the branch is behind its merge target, it also lists **Update from {target}…**, which opens the [Sync view](#updating-from-the-base). When they apply, it lists **Push**, **Pull**, and **Fetch**.
+- **New session here**, where the worktree can start a session, and **New terminal here**.
 - **Copy branch name**, **Copy worktree path**, and **Copy remote URL**.
 - **Refresh**, **Detach worktree…**, and **Delete worktree…**.
 
@@ -126,11 +127,11 @@ A wholly untracked folder with hundreds of files, such as a build output nobody 
 
 ## The Changes overlay
 
-To open the Changes overlay, click a file, or choose **Open changes** from the worktree's menu. The overlay opens over the page at a width for one column of code, or two if you last used **Split**. Drag its edges to resize it. At that default width, **Maximize** in its header fills the window, and **Restore** returns it to the default width.
+To open the Changes overlay, click a file, or choose **Open changes** from the worktree's menu. The overlay opens over the page at a width for one column of code, or two when the window's diff layout is **Split** (see [Stacked or split](#stacked-or-split)). Drag its edges to resize it. At that default width, **Maximize** in its header fills the window, and **Restore** returns it to the default width.
 
 In the desktop app, you can review on a second screen: click **Open in new window** in the overlay's header. The review moves to a window of its own, on the same files and view, and your comments still go to the same session. **Close window** closes it. A file in the file overlay offers **Open in new window** too. See [Files that open in an overlay](/kepler/task-view#files-that-open-in-an-overlay).
 
-A file you open from the commit graph shows in the same viewer inside the graph, with **Back to graph**, and **Open in changes overlay** to move it here. See [Commit details and compare](/kepler/kepler-repos#commit-details-and-compare).
+A commit's or compare's files, opened from the commit graph, show in the same viewer in the graph's place, with **Back to graph**. For a commit on a checked-out branch, **Open in changes overlay** moves them here. On a phone, they open here straight away. See [Commit details and compare](/kepler/kepler-repos#commit-details-and-compare).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/changes-overlay-maximize-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
@@ -159,7 +160,7 @@ With the tree hidden, the overlay's header also adds a Comments menu, with the c
   <figcaption style="text-align:center; color:#888">The Comments menu, with the file tree hidden.</figcaption>
 </figure>
 
-A file's header has **File** and **Changes**, **Find**, the diff layout button (**Stacked** or **Split**), **Wrap lines**, **Open in**, and a menu that includes **Add to task**. When the header is narrow, its tools move into that menu. Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. A file shown from a commit shows **As of {sha}**: the file as that commit left it, with **Edit** to switch to its working copy. See [Editing in place](#editing-in-place).
+A file's header has **File** and **Changes**, **Find**, the diff layout button (**Stacked** or **Split**), **Wrap lines**, **Copy contents**, **Open in**, and a menu that includes **Add to task**. When the header is narrow, its tools move into that menu. **Copy contents** copies the whole file. It shows only while the header shows one file whole, such as in **File** view, and only when Kepler can use the clipboard. It is unavailable while the file has an unsaved edit or is only partly loaded. Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. A file shown from a commit shows **As of {sha}**: the file as that commit left it, with **Edit** to switch to its working copy. See [Editing in place](#editing-in-place).
 
 An unsaved edit goes with you when you switch between **File** and **Changes**. If the switch is unavailable, save or discard your edit first.
 
@@ -202,13 +203,14 @@ The header counts what you are reading as **{index} of {total}**.
 
 Hover a row to show its own buttons. A file still on disk has **Open in {editor}**. In **Working changes**, a row also has **Discard changes**, and a conflicted file has **Mark resolved**. In commit mode, **Stage file** or **Unstage file** takes the place of **Open in {editor}**.
 
-Right-click a file row for its menu:
+Right-click a file row for its menu. It includes these items:
 
 - **Discard changes** and **Delete**, and in commit mode **Stage file** or **Unstage file**.
 - **Edit working copy**, on a file shown from a commit. See [Editing in place](#editing-in-place).
 - **Open in editor**.
 - An **Open in** submenu with your editors, **Open in default app**, **Show in Finder** (macOS), **Show in Explorer** (Windows) or **Show in file manager** (Linux), and **Open file on {provider}** when the file exists on a supported host.
-- **Copy path** and **Copy relative path**, at the end of the menu.
+- **Save as…**, which saves a copy of the file. It is offered for a single file in your uncommitted changes that is on disk and is not a submodule. In a window connected to another machine, it reads **Download…**.
+- **Copy path** and **Copy relative path**.
 
 If you select several rows, the menu items act on all of them.
 
@@ -261,7 +263,7 @@ When you edit a file through a symbolic link, Kepler saves the file the link poi
 
 ### Stacked or split
 
-**Stacked** shows removals and additions in one column. **Split** shows the old and new file side by side. To switch, open the diff layout button on a file's header and pick **Stacked** or **Split**. **Diff layout**, in **Settings → Appearance**, sets which layout the overlay starts with.
+**Stacked** shows removals and additions in one column. **Split** shows the old and new file side by side. **Diff layout**, in **Settings → Appearance**, sets the layout each window's diffs start in. To switch, open the diff layout button on a file's header and pick **Stacked** or **Split**. Your pick applies to every diff in that window. The window keeps your pick instead of the setting.
 
 **Split** needs room for 2 columns of code. When the viewer is too narrow, the diff shows as **Stacked** and **Split** is unavailable.
 
@@ -347,7 +349,9 @@ To finish the draft, follow these steps:
 
 Queued comments show as a **{count} comments** chip in that session's composer and go out with its next prompt. The header's **Send comments ({count})** sends every queued comment on the task, in one prompt for each session. When the session is not on screen, a notification offers **Open** to go to it. Each comment reaches the agent with its file, lines, the code, and your note.
 
-On a task with no session yet, **Send now** reads **Start a session**, which opens a new session's draft with the comments as its first prompt. Changes that no task holds, such as a file opened from the commit graph, send their comments to **Ask Kepler**.
+On a task with no session yet, **Send now** reads **Start a session**, which opens a new session's draft with the comments as its first prompt. Changes that no task holds send their comments to **Ask Kepler**.
+
+In a repository's panel in the Repos view, comments on working changes that no task holds, and on any commit or compare you open there, go to that [repository's chat](/kepler/kepler-repos#chat-about-a-repository) instead, even when a task holds the checkout. **To** reads **Repository chat**, and **Ask in chat** adds the comment to the chat. In a task's graph tab, a commit's or compare's files take no review comments.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/ade-review-comments-01-v6@2x.png" target="_blank" rel="noopener noreferrer">
@@ -490,7 +494,7 @@ When a merge, rebase, cherry-pick, or revert stops on conflicts, the conflicted 
 
 | To resolve a file | Do this |
 |---|---|
-| By hand | Edit it in the viewer, save, then choose **Mark resolved**, or tick its checkbox in commit mode. If conflict markers are still in it, Kepler asks first |
+| By hand | Edit it in the viewer, save, then choose **Mark resolved**, or select its checkbox in commit mode. If conflict markers are still in it, Kepler asks first |
 | Take one side whole | **Use current version** or **Use incoming version** from the row menu. Your hand-merged copy goes to the Trash first |
 
 When no file is conflicted, finish the operation:
@@ -525,7 +529,7 @@ The **sync control** in the worktree tab's header is one button that keeps the b
 
 The counts change only when Kepler fetches, so the control shows when it last checked: **Checked {time}**.
 
-To update the branch from its merge target, use the **merge target** chip beside the sync control: its menu holds **Update**, which reads **Review conflicts** when updating would conflict. See [Updating from the base](#updating-from-the-base).
+To update the branch from its merge target, use the **merge target** chip beside the sync control: its menu holds **Update from {target}…** while the branch is behind, or **Review conflicts** when updating would conflict. See [Updating from the base](#updating-from-the-base).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/sync-control-push-oct-2026.png" target="_blank" rel="noopener noreferrer">
@@ -579,15 +583,17 @@ The Sync view rebases or merges the branch onto its merge target. It works on a 
 
 To sync the branch with its merge target, follow these steps:
 
-1. Open the Sync view: choose **Update** from the merge target chip's menu in the worktree tab, or click **Update** on the Merge target step of a Dashboard task panel's [ship line](#the-ship-line). Kepler picks the detected base. To use another base, choose it from the picker.
+1. Open the Sync view: choose **Update from {target}…** from the merge target chip's menu in the worktree tab, or click **Update** on the Merge target step of a Dashboard task panel's [ship line](#the-ship-line). Kepler picks the detected base. To use another base, choose it from the picker.
 2. Choose **Rebase** or **Merge** in the **Sync method** control beside the base. It starts on the repository's default. See [Repository Settings](/kepler/settings-repositories#edit-a-repository).
-3. To push the result when you apply it, tick **Push after update** beside the method. It also starts on the repository's setting.
+3. To push the result when you apply it, select **Push after update** beside the method. It also starts on the repository's setting.
 4. Press **Sync**. To abandon a run in progress, press **Stop**. Your branch is not touched, and any earlier result stays available.
 5. When the copy reaches **Ready to apply**, apply it:
    - With **Push after update** selected, the button is **Apply & push**. A branch you never pushed gets **Apply**.
    - Otherwise the main button is **Apply**, with **Apply & push** in its menu when the branch can push.
 
-**Apply** moves your branch to the result, and the view reads **Branch synced**. You can check the branch before you push it. On a branch already on the remote, **Push** is then the main button. On a branch you never pushed, the main button is **Roll back**, with **Push** in its menu. After a rebase, the push replaces the remote's old commits. A push from the Sync view never overwrites work someone else pushed in the meantime.
+**Apply** moves your branch to the result, and the view reads **Branch synced**. You can check the branch before you push it.
+
+On a branch already on the remote, **Push** is then the main button. On a branch you never pushed, the main button is **Roll back**, with **Push** in its menu. After a rebase, the push replaces the remote's old commits. A push from the Sync view never overwrites work someone else pushed in the meantime.
 
 To undo an applied sync, press **Roll back**. The branch returns to how it was, and the result stays ready to apply again. When the remote holds exactly the applied result, **Roll back & push** also replaces the published branch with the restored one, after you confirm. The push stops if someone else changed the remote branch.
 
@@ -604,7 +610,7 @@ A result waiting to be applied does not lock the branch. If the branch or its ba
 
 After an applied sync, when the branch or its base moves on, press **Sync** to prepare the next result. A run that fails says why, under **Sync failed**. Press **Sync** to try again.
 
-When syncing would conflict, **Update** reads **Review conflicts**, and the Sync view lists the conflicting files. Pick a file to see its conflicting hunks.
+When syncing would conflict, **Review conflicts** takes the place of **Update from {target}…** and **Update**, and the Sync view lists the conflicting files. Pick a file to see its conflicting hunks.
 
 You can resolve the conflicts in 2 ways:
 
@@ -701,8 +707,9 @@ A branch's **merge target** is the branch it will merge into: what its commits, 
 | Change it | Choose **Change merge target…** from the merge target chip's menu, the worktree's **Branch** submenu, or the ship line's Merge target step on the Dashboard. The picker lists remote branches only, and choosing one saves it |
 | Go back to the detected one | **Reset to automatic ({ref})** in the picker |
 | Find a branch someone else just pushed | **Refresh branches**, beside the picker's search field, fetches from every remote. The pickers list only branches already fetched |
-| Update the branch from its merge target | **Rebase onto {target}** or **Merge {target} into this branch** from the merge target chip's menu, or from the worktree's **Branch** submenu. Both open the [Sync view](#updating-from-the-base) with that method chosen |
+| Update the branch from its merge target | **Update from {target}…**, while the branch is behind, from the merge target chip's menu, the worktree's **Branch** submenu, or the ship line's Merge target step. It opens the [Sync view](#updating-from-the-base), where you choose **Rebase** or **Merge** |
 | See what landed on the merge target | **See what's new on {target}** from the merge target chip's menu, while the merge target is ahead. See [What's new on the merge target](#whats-new-on-the-merge-target) |
+| Compare the branch with its merge target | **Compare this branch with {target}** from the merge target chip's menu, when the branch has commits of its own |
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/save-merge-target-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
@@ -738,7 +745,7 @@ The files show as they are on the merge target, so you cannot edit or comment on
 
 ## Where else changes show up
 
-A task's panel on the Dashboard lists each of the task's worktrees as a row, with its branch, its pull request, and cells for **Changes**, **Remote**, **Pull request**, and **Merge target**. Click a cell to open that worktree's changes on that step. A task with several worktrees shows a few rows at a time. Folded to 1 row, the switcher on the branch ends with **Show all**, and **Follow the active worktree** makes the row follow whichever worktree is busiest. See [The Kepler Interface](/kepler/kepler-interface).
+A task's panel on the Dashboard lists each of the task's worktrees as a row, with its branch, its pull request, and cells for **Changes**, **Remote**, **Pull request**, and **Merge target**. Click a cell to open that worktree's changes on that step. A task with several worktrees shows a few rows at a time. Folded to 1 row, the branch shows **+{count}** for the task's other active worktrees. A red dot on the count means one of them is stopped in a rebase, merge, revert, or cherry-pick. The branch's switcher starts with a **Follow the active worktree** checkbox, which makes the row follow whichever worktree is busiest, and ends with **Show all**. When the worktrees come from 2 or more repositories, the switcher lists them under each repository's name. See [The Kepler Interface](/kepler/kepler-interface).
 
 The **Changes** tab, at the end of the panel's session tabs, opens the changes in a pane beside the session, without going to the task page first. Its files open the same Changes overlay. Click the tab again, or press **Ctrl/⌘ + Shift + G**, to show or hide the pane.
 
@@ -751,7 +758,7 @@ The Changes pane in a Dashboard task panel opens with a ship line: the 4 steps f
 </figure>
 
 - **Create**, on the Pull request step, opens your host's page for a new pull request. See [Opening a pull request](#opening-a-pull-request).
-- On the Merge target step, **Update** opens the [Sync view](#updating-from-the-base), and **Choose…** sets a merge target when the branch has none.
+- On the Merge target step, **Update** opens the [Sync view](#updating-from-the-base), and **Choose…** sets a merge target when the branch has none. The step's menu includes **See what's new on {target}**, **Fetch**, and **Change merge target…**. While the branch is behind and the step's action is neither **Update** nor **Review conflicts**, the menu also offers **Update from {target}…**.
 - A merged worktree says what merged it and, when nothing on it would be lost, **Safe to delete**.
 
 A file or folder in a worktree opens in the Changes overlay too, wherever you open it by its path, such as a file path in a terminal or **Open in Changes** on an attached file's tab. On the task page, only the task's attached files and folders open as tabs; any other file in a worktree opens here. A file opens in **File** view, at its line: on **Working changes** when it has uncommitted changes, and on **Files** otherwise. A folder opens on **Files**, with its changed files stacked.
@@ -778,7 +785,7 @@ Once the pull request exists, Kepler tracks it as a task resource. A pull reques
 |---|---|
 | **The agent publishes it** | When an agent publishes a pull request on one of the worktree's remotes, Kepler attaches it to the task. You do not need to do anything |
 | **The agent attaches it** | Agents can attach and detach the task's links themselves, including a link you attached. Kepler shows each one as a pull request, an issue, or a plain link, with its title and status where it can |
-| **You attach an existing one** | **Manage resources**, at the bottom of the task's context panel, opens the **Resources** screen. On its **Pull requests** tab, tick the pull request, then click **Save changes** |
+| **You attach an existing one** | **Manage resources…**, at the bottom of the task's context panel, opens the **Resources** screen. On its **Pull requests** tab, select the pull request, then click **Save changes** |
 
 Only the task's own pull request is attached, not every link the agent reads along the way. Anything the agent attaches shows up in the task right away.
 

@@ -139,6 +139,8 @@ Each account row has the following controls:
 - **Sign in**.
 - An account menu with **Rename**, **Share history with the CLI**, **Sign in another way**, **Sign out**, and **Remove account**. On a signed-in Claude Code account, the menu also has **Switch account…**, which signs that account in with a different Claude login. See [Switch the account a Claude Code login uses](#switch-the-account-a-claude-code-login-uses).
 
+**Rename** is on every account row, including the default account's. A renamed account shows its name without its login in pickers, menus, the usage bar, and session cards. Its own row on the agent's page still shows the login under the name.
+
 Once an agent has 2 or more accounts, Kepler uses them in list order, top first:
 
 - A new session you start without picking an account starts on the first account with usage left.
@@ -148,7 +150,7 @@ To reorder the list, drag a row by its handle, or use **Move to top**, **Move up
 
 If `ANTHROPIC_API_KEY` or `ANTHROPIC_AUTH_TOKEN` is set in the environment Kepler started from, a Claude Code account shows a warning that it can override the account's sign-in, so sessions can fail, for example with a credit error. Remove the variable from your environment and restart Kepler.
 
-Removing an account stops its running sessions and deletes the sessions stored only in that account. To keep those sessions, click **Move to CLI account** first. See [Agent Sessions](/kepler/kepler-agent-accounts#several-accounts-for-one-agent).
+Removing an account stops its running sessions and deletes the sessions stored only in that account. To keep those sessions, click **Move to CLI account** first. See [Several accounts for one agent](/kepler/kepler-agent-accounts#several-accounts-for-one-agent).
 
 ### When an added account stops sharing your settings
 
@@ -173,6 +175,8 @@ The following setting is on Claude Code's page:
 | **Artifacts in new sessions** | Gives new sessions the Artifact tools, which publish pages and designs and add about 12k tokens to each session's context | Off |
 
 A running Chat session has its own **Artifacts** switch in its agent settings. When you turn it on, Kepler asks first, then restarts the session and resumes the conversation. Once a conversation has artifacts on, they stay on for that conversation. See [Agent Sessions](/kepler/agent-sessions).
+
+Claude Code's own configuration can turn Artifacts off for an account, in a managed policy or in that account's Claude settings. **Artifacts in new sessions** then lists the account as *turned off in the global Claude configuration*. When every Claude Code account has Artifacts turned off this way, the setting is unavailable. A session on such an account has its **Artifacts** option unavailable, with the same reason.
 
 ### Let artifact comments start turns
 
@@ -263,7 +267,7 @@ When you change a preset, running sessions that use it keep the earlier version 
 | Setting | What it controls | Default |
 |---|---|---|
 | **When a usage limit is reached** | What happens to a session that a usage limit cuts off, for every agent, in Chat and in Terminal. See the options below | Wait for the reset |
-| **Pause low-priority tasks when a usage limit runs low** | When an account's limit is on pace to run out, Kepler asks lower-priority tasks to wrap up and pauses them until the limit resets, to keep higher-priority tasks going. With **Switch accounts**, the work moves to another account instead | On |
+| **Usage Saver** | When an account's usage is on pace to run out before its limit resets, puts lower-priority tasks on standby so the limit lasts. With **Switch accounts**, the work moves to another account instead | On |
 
 **When a usage limit is reached** has these options:
 
@@ -271,7 +275,9 @@ When you change a preset, running sessions that use it keep the earlier version 
 - **Wait for the reset**: the session continues when the limit resets.
 - **Switch accounts**: the session continues on the agent's next account with usage left, in [the order on its page](#use-several-accounts-for-one-agent), or after the reset if no account has any.
 
-A task's priority is in the **Usage** submenu of its task actions menu: **High**, **Automatic**, or **Low**. **Automatic** puts starred tasks and the ones you are working in first, then tasks in review. **Paused tasks** in [Notifications](/kepler/settings-app#what-to-notify-you-about) tells you when Kepler pauses or resumes a task. The alerts for tasks that spend fast are in [Settings → Tasks](/kepler/settings-tasks#budgets-and-spending).
+**Usage Saver** was **Pause low-priority tasks when a usage limit runs low** in earlier versions. It acts only on an account that reports plan usage, while that account's running tasks have different priorities and no other account of the agent has room. Some work never goes on standby, such as a chat that belongs to no task or a **High priority** task. See [Usage Saver](/kepler/kepler-agent-accounts#usage-saver).
+
+A task's priority is in the **Usage** submenu of its task actions menu: **High priority**, **Automatic**, or **Low priority**. **Automatic** puts starred tasks and the ones you are working in first, then tasks in review. The **Usage Saver** event in [Notifications](/kepler/settings-app#what-to-notify-you-about) tells you when Usage Saver puts a task on standby or brings it back. The alerts for tasks that spend fast are in [Settings → Tasks](/kepler/settings-tasks#budgets-and-spending).
 
 Kepler reads each account's plan usage from its provider, through the agent's own sign-in, and never changes that sign-in. If an account row on an agent's page shows **Turn on usage checks**, click it to turn those checks back on.
 

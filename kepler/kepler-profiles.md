@@ -43,7 +43,7 @@ A profile in Kepler by GitKraken is a separate Kepler setup on the same computer
 
 ## Manage your profiles
 
-To see and manage your profiles, open **Settings → Profiles**, right under **Account**. You can also choose **Manage profiles…** from the account menu. **This computer's profiles** shows each profile with its color, and marks the one this window belongs to as **This profile**. Each row has a menu with **Edit**, **Open**, **Copy launch command**, and **Delete…**. **Copy launch command** copies a command that starts Kepler in that profile.
+To see and manage your profiles, open **Settings → Profiles**, right under **Account**. You can also choose **Manage profiles…** from the account menu. **This computer's profiles** shows each profile with its color, and marks the one this window belongs to as **Current profile**. Each row has a menu with **Edit**, **Open**, **Copy launch command**, and **Delete…**. **Copy launch command** copies a command that starts Kepler in that profile.
 
 **When Kepler opens** chooses which profiles Kepler opens at launch:
 
@@ -61,12 +61,15 @@ Each profile can also stop reading a provider's issues and pull requests: turn o
 
 ### Profiles on your other machines
 
-Each profile that connects to a [remote machine](/kepler/remote-environments) gets its own server there, and other computers can share it. When a machine you connect to already has profiles from another computer, **Settings → Profiles** lists them under **On *machine***. Each row's menu has these items:
+Each profile that connects to a [remote machine](/kepler/remote-environments) gets its own server there, and other computers can share it. In **Settings → Profiles**, **Servers** under a profile lists its servers on the SSH or WSL machines you have connected to, and any profile with the same name on those machines. Each server row names its machine and the GitKraken account it is signed in to, or reads **Not signed in**. The row also shows the server's number of tasks and when it was last used. The server the profile uses reads **In use**. Every other row has these controls:
 
-- **Open on this computer** opens that profile here as a profile of its own, with the tasks your other computer made on that machine.
-- **Remove from *machine*…** deletes the profile's server on that machine, with its tasks, conversations, and settings there, for every computer that uses it. Task folders on the machine stay.
+- **Switch** moves the profile to that server on every machine, after you confirm. Nothing is merged. A running profile closes and reopens. To undo the switch, click **Switch back** in the notification that follows.
+- **Open as a new profile**, in the row's menu, opens that server here as a profile of its own, when your plan allows another profile.
+- **Remove from *machine*…**, in the row's menu, deletes the server on that machine, with its tasks, conversations, and settings there, for every computer that uses it. Task folders on the machine stay.
 
-To have one of your profiles use a profile on another machine instead, choose **Use a profile from another machine…** from its row menu. The profile reopens with that profile's tasks and sessions. Its local tasks and settings stay.
+A profile on a machine whose name matches none of your profiles is listed under **Only on *machine***, with the same menu. **Switch** replaces **Use a profile from another machine…** from earlier versions. **Open as a new profile** was called **Open on this computer** in earlier versions.
+
+In a window connected to another machine, these actions ask for your confirmation on this computer. Where that is not possible, they are unavailable and read **Available in a window on this machine**.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/profiles-host-profiles-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -117,7 +120,7 @@ Once you have more than 1 profile, each window's title names its profile.
 
 ## Rename, recolor, or reorder a profile
 
-To rename a profile or change its color, choose **Edit** from its row menu. To color the top of every window in that profile, turn on **Tint this profile's windows**. A window connected to a remote machine shows that machine's color instead.
+To rename a profile or change its color, choose **Edit** from its row menu. To color the top of every window in that profile, turn on **Tint this profile's windows**. A window connected to a remote machine shows that machine's color instead, when the machine has a **Color**.
 
 To reorder your profiles, drag a row by its handle, use **Move profile up** and **Move profile down** in its menu, or press **Alt/⌥ + ↑** or **Alt/⌥ + ↓**.
 
@@ -129,7 +132,7 @@ To reorder your profiles, drag a row by its handle, use **Move profile up** and 
 
 1. Quit the profile if it is running.
 2. In **Settings → Profiles**, choose **Delete…** from its row menu.
-3. To also delete the profile's folder in your home folder, select **Also delete its folder**. That folder holds the repositories the profile cloned, its worktrees, and its task folders. Work there may exist nowhere else and cannot be recovered.
+3. To also delete the profile's folder, select **Also delete its folder, *path***, which names the folder. That folder holds the repositories the profile cloned, its worktrees, and its task folders. Work there may exist nowhere else and cannot be recovered. While the folder exists, you can look in it first with **Open in Finder**, **Open in Explorer**, or **Open in file manager**, depending on your system. A profile whose folder was never created has no checkbox.
 4. Click **Delete *profile*** to confirm.
 
 Deleting a profile removes its tasks, conversations, settings, and repository list from this computer, and signs it out of GitKraken and its agents. Its servers on remote machines stay, with their tasks, so other computers using the profile keep working. To remove one, use **Remove from *machine*…** in [Profiles on your other machines](#profiles-on-your-other-machines). Your accounts, your other profiles, and repositories added from elsewhere are not affected.

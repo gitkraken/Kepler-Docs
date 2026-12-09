@@ -71,7 +71,13 @@ Answered requests stay in the transcript, showing the tier you picked: **Allowed
 
 ### Requests that arrive through hooks
 
-A session in **Terminal** mode and a session that Kepler **detected outside itself** both ask through the agent's own hooks. You still answer in Kepler, without switching to the CLI's own prompt, on the same card a Chat request uses: the agent's description with the command beneath it, or the diff of a file edit. The buttons are **Reject**, **Allow**, and one **Allow always** for each scope the hook suggests, narrowest first:
+A session in **Terminal** mode and a session that Kepler **detected outside itself** both ask through the agent's own hooks. You still answer in Kepler, without switching to the CLI's own prompt.
+
+In a **Terminal** session, a waiting permission request, plan, or question floats as a card over the bottom of the terminal. A permission card names what the agent wants to do, such as **{agent} wants to run a command**. Below that, it shows the command or the diff of a file edit. Its buttons are **Reject**, **Allow always**, and **Allow**, each with a number you can press to answer. **Allow always** takes the narrowest scope the hook suggests. When the hook suggests more than one, **More always-allow options** beside it lists the wider ones.
+
+Each card folds to a one-line bar, **Permission needed**, **Plan waiting for review**, or **Question waiting**, so the terminal stays in view. Click **Hide permission request** to fold the card and **Show permission request** to open it again. While a card waits and focus is in that session, **Ctrl/⌘ + Shift + H** (**Go to the waiting question, plan or permission request**) opens and focuses it. To have every card arrive folded, clear **Show questions, plans and permission requests expanded over terminal sessions** in [Settings → Chat and terminal → Terminal](/kepler/settings-app#terminal). It is on by default, and Kepler saves it on this machine.
+
+A session detected outside Kepler asks on the same card a Chat request uses: the agent's description with the command beneath it, or the diff of a file edit. Its buttons are **Reject**, **Allow**, and one **Allow always** for each scope the hook suggests, narrowest first:
 
 | Scope | Meaning |
 |---|---|
@@ -122,7 +128,7 @@ A restored session shows the question and the answers you gave as a read-only re
 
 When an agent in plan mode proposes a plan, Kepler opens it for review in a **Plan** panel beside the chat, with **Preview** and **Edit** tabs. The transcript shows the plan with **Open plan**. Claude Code, Codex, GitHub Copilot, Cursor, OpenCode, and Grok Build Chat sessions offer plan review. Cursor holds its plan request open while you review it, so the session waits with the reason **Plan review**.
 
-A Claude Code **Terminal** session's plan shows as a **Plan ready for review** row above the terminal. Click **Review plan** to open the same **Plan** panel, or click **Approve & implement**, whose chevron picks the mode the agent continues in.
+A Claude Code **Terminal** session's plan shows as a **Plan ready for review** card over the terminal. Click **Review plan** to open the same **Plan** panel, or click **Approve & implement**, whose chevron picks the mode the agent continues in.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/plan-review-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -153,7 +159,7 @@ Some actions that an agent asks Kepler itself to do, through Kepler's workspace 
 - Archiving or restoring another task's resources, or archiving a task.
 - Adopting another task into a session's work, or dropping it.
 - Deleting a worktree.
-- Merging a pull request, deleting a pull request or an issue, or declining a Bitbucket Cloud pull request. Agents can create, edit, close, and reopen pull requests and issues on your connected hosts and trackers as one of your accounts without asking.
+- Merging a pull request, deleting a pull request or an issue, or declining a Bitbucket Cloud pull request.
 - Changing a task's budget, raising its priority, or replacing a priority someone else set.
 - Changing a repository's sync settings, or adding, replacing, or deleting one of its Run commands.
 - Starting a Run command in a new terminal, when the repository is not trusted or the command is set to ask first, or stopping a terminal you opened.
@@ -162,6 +168,8 @@ Some actions that an agent asks Kepler itself to do, through Kepler's workspace 
 - Syncing a branch with its target, or rewriting its commits.
 - Overwriting a theme file.
 - Changing a Kepler setting that affects your accounts, your privacy, other tools, what runs, or where files go. Only **Ask Kepler** can change settings. See [Ask Kepler](/kepler/ask-kepler#finding-and-changing-settings).
+
+Agents can create, edit, close, and reopen pull requests and issues on your connected hosts and trackers as one of your accounts without asking. That includes Linear issues, Trello cards, Asana tasks, and pull requests on GitHub Enterprise Server. Deleting a Linear issue, a Trello card, or an Asana task always asks. So does merging a GitHub Enterprise Server pull request or adding it to the merge queue. A deleted Trello card is gone for good. A deleted Linear issue or Asana task goes to its trash, where it can be restored for 30 days.
 
 Kepler tells the agent that the request is waiting, and the agent can keep working; your answer reaches the agent's inbox later. Meanwhile, the session reads **Approval needed** or **Approval needed, destructive**.
 
@@ -183,7 +191,8 @@ These requests offer neither answer, and each one asks on its own:
 
 - A setting change, including an Action's prompt.
 - Adopting a task.
-- Deleting a pull request or an issue, declining a Bitbucket Cloud pull request, or replacing a GitHub issue's parent.
+- Deleting a pull request, an issue, a Linear issue, a Trello card, or an Asana task, declining a Bitbucket Cloud pull request, or replacing a GitHub issue's parent.
+- Merging a GitHub Enterprise Server pull request, or adding it to the merge queue.
 - Changing a task's budget, raising its priority, or replacing a priority someone else set.
 - Adding, replacing, or starting a Run command.
 - Starting a session in a more permissive mode.
@@ -211,7 +220,7 @@ Agents that work together report to each other through Kepler. Each session has 
 
 When an item arrives for an idle session, Kepler wakes the session to read its inbox, and the conversation shows a row such as **2 new items to read**. Kepler wakes a busy session once its turn ends.
 
-When a session has unread reports, the band above its composer says how many, such as *OpenCode hasn't read 3 reports from other agents*. To have the agent read them, click **Have it read them**.
+When a session has unread reports, the band above its composer says how many, such as *OpenCode hasn't read 3 reports from other agents*. To have the agent read them, click **Have it read them**. If [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) put the session on standby, the band reads *On standby. The reports will be read when it's back.*, with **Resume and read**.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/agent-reports-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
@@ -232,7 +241,7 @@ A task's agent can offer to show you a task, session, note, or setting. The offe
 
 ## Notifications
 
-Kepler notifies you when a session replies, needs you, fails, or reaches a usage limit, and when a task's budget, a pause, or fast spending needs your attention. Each notification has one of these statuses:
+Kepler notifies you when a session replies, needs you, fails, or reaches a usage limit, and when a task's budget, Usage Saver, or fast spending needs your attention. Each notification has one of these statuses:
 
 | Status | When |
 |---|---|
@@ -263,7 +272,7 @@ By default, Kepler sends no notification for the task open in the window you are
 
 While you are working in any Kepler window on a computer, that computer posts no desktop notifications. The window you are in shows them in Kepler instead, and several windows on one computer post a single alert.
 
-To choose which events notify you, and whether each one appears as a **Desktop** notification, **In Kepler**, or both, open **Settings → Notifications**. The same page has **Play a sound with desktop notifications**. The **Usage limits** row covers usage-limit notifications. Three rows cover tasks: **Budgets** (a task has nearly spent its budget, or stopped to report), **Paused tasks** (Kepler paused a low-priority task until a usage limit resets), and **Spending fast**. Until you set them, these 3 rows follow **Approval requests**. See [Task Budgets](/kepler/kepler-task-budgets).
+To choose which events notify you, and whether each one appears as a **Desktop** notification, **In Kepler**, or both, open **Settings → Notifications**. The same page has **Play a sound with desktop notifications**. The **Usage limits** row covers usage-limit notifications. Three rows cover tasks: **Budgets** (a task has nearly spent its budget, or stopped to report), **Usage Saver** (Usage Saver put a lower-priority task on standby, or brought it back), and **Spending fast**. Until you set them, these 3 rows follow **Approval requests**. See [Task Budgets](/kepler/kepler-task-budgets).
 
 In the desktop app, every event except **Replies** and **Offers** notifies on the desktop until you change it. In a browser, desktop notifications start off. After your first session starts, the desktop app sends a one-time **Notifications are on** notification. Click it to open **Settings → Notifications**. See [Settings](/kepler/settings-app#notifications).
 

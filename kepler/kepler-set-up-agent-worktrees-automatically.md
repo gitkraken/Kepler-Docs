@@ -49,7 +49,7 @@ Kepler by GitKraken repeats your worktree setup every time it creates a worktree
 1. At the root of your repository, create a file named `.worktreeinclude` and list the Git-ignored files each worktree needs, such as `.env`, in `.gitignore` syntax.
 2. In Kepler, open **Settings → Repositories** and open the repository's page.
 3. Under **Commands**, click **Add command**. Name it, such as *Install deps*, and enter the install command, such as `pnpm install`.
-4. Tick **Run on worktree creation** and click **Add command** to save it.
+4. Select **Run on worktree creation** and click **Add command** to save it.
 5. Start a task with Claude Code or Codex. Kepler creates the worktree, copies the files from `.worktreeinclude`, and runs your setup commands in it.
 
 ***
@@ -85,12 +85,18 @@ A new worktree has no `node_modules`, virtual environment, or build output. Save
 1. Open **Settings → Repositories** and open the repository's page.
 2. Under **Commands**, click **Add command**.
 3. Enter a name, such as *Install deps*, and the command, such as `pnpm install`.
-4. Tick **Run on worktree creation**.
+4. Select **Run on worktree creation**.
 5. Click **Add command**, or press **Ctrl/⌘ + Enter**. The command shows a **Runs on creation** chip.
 
 Add one command for each step, and drag the rows into the order they need to run. Each time Kepler creates a worktree for the repository, it runs these commands one at a time, in list order, in the new worktree's folder.
 
-The commands run in the background, so the agent can start while an install is still running. If a command fails, Kepler shows **Worktree setup failed** with the command's name and its error, and skips the commands after it. The worktree stays. To fix it, correct the command, then right-click the worktree in the task's context panel and choose **Run command here**. On Windows, **Run command here** runs the command in a PowerShell terminal, while setup commands run in Command Prompt.
+The commands run in the background, so the agent can start while an install is still running. If a command fails, Kepler shows **Worktree setup failed** with the command's name and its error, and skips the commands after it. The worktree stays. To fix it:
+
+1. Correct the command.
+2. In the task's context panel, right-click the worktree.
+3. Point to **Run** and choose the command.
+
+On Windows, a command you choose from **Run** runs in a PowerShell terminal. Setup commands run in Command Prompt.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/repo-commands-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
@@ -134,7 +140,7 @@ This setup prepares a Node.js repository for parallel agents. Adjust the file na
 config/local.json
 ```
 
-Commands in **Settings → Repositories**, each with **Run on worktree creation** ticked, in this order:
+Commands in **Settings → Repositories**, each with **Run on worktree creation** selected, in this order:
 
 | Name | Command |
 |---|---|
@@ -142,7 +148,7 @@ Commands in **Settings → Repositories**, each with **Run on worktree creation*
 | Worktree settings | `node -e "const p=require('path');require('fs').appendFileSync('.env.local','PORT='+(3000+Math.floor(Math.random()*1000))+'\nDATABASE_NAME=app_'+p.basename(process.cwd())+'\n')"` |
 | Create database | `pnpm db:create` |
 
-A command such as `pnpm dev` that you want to run by hand stays unticked. You run it from **Run command here** when you need it.
+For a command such as `pnpm dev` that you want to run by hand, leave **Run on worktree creation** cleared. Run it from the worktree's **Run** menu when you need it.
 
 ***
 
@@ -170,7 +176,7 @@ List `.env` in a `.worktreeinclude` file at the repository's root. Kepler copies
 
 ### Can Kepler run npm install or pnpm install when it creates a worktree?
 
-Yes. Add the install as a repository command in **Settings → Repositories**, and tick **Run on worktree creation**.
+Yes. Add the install as a repository command in **Settings → Repositories**, and select **Run on worktree creation**.
 
 ### Does the agent wait for the install to finish?
 
@@ -178,7 +184,7 @@ No. Setup commands run in the background, and the agent can start before they fi
 
 ### What happens when a setup command fails?
 
-Kepler shows **Worktree setup failed** with the command and its error, and skips the commands after it. The worktree stays. Fix the command, then run it again with **Run command here**. On Windows, that runs it in PowerShell.
+Kepler shows **Worktree setup failed** with the command and its error, and skips the commands after it. The worktree stays. Fix the command, then run it again from the worktree's **Run** menu. On Windows, that runs it in PowerShell.
 
 ### Does this work for Claude Code, Codex, and other agents?
 

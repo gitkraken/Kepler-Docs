@@ -63,7 +63,7 @@ On a phone, tap Kep in the Dashboard bar. The panel opens full screen, so it has
 
 **Floating or docked.** By default, the panel floats as a card over the right edge of the page, and you can still use the page behind it. To make the panel a column of the window, with the page narrowed beside it, click **Dock panel** in the panel's header. Click it again to float the panel. **Close Ask Kepler** beside it puts the panel away.
 
-Right-click the panel's header, or press the keyboard's context-menu key on it, for the panel's menu: **Dock panel** and **Auto-hide panel**. With **Auto-hide panel** on, the floating panel closes when you click or move focus elsewhere in Kepler. A docked panel stays open. **Auto-hide panel** is off by default. You can also set it in [Settings → Chat and terminal](/kepler/settings-app#ask-kepler-panel).
+Right-click the panel's header, or press the keyboard's context-menu key on it, for the panel's menu: **Dock panel** and **Auto-hide panel**. With **Auto-hide panel** on, the floating panel closes when you click or move focus elsewhere in Kepler. A docked panel stays open. **Auto-hide panel** is off by default. You can also set it in [Settings → Chat and terminal](/kepler/settings-app#ask-kepler).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/ask-kepler-docked-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
@@ -86,6 +86,8 @@ The **Chat** section is a conversation with an agent that works for you across K
 
 You can attach files to a chat from its first message on: use **Attach a file**, drop files onto the composer, or paste them.
 
+**Spending fast.** When a chat spends faster than the alert line in **Settings → Tasks → Budgets and spending**, a **Spending fast** notice appears in the chat, with **Wrap up** (while a turn that can wrap up is running), **Stop**, and **Keep going**. See [When a task spends fast](/kepler/kepler-task-budgets#when-a-task-spends-fast).
+
 ### Starter prompts
 
 A new chat offers starting points you can send with one click:
@@ -107,7 +109,7 @@ The chat keeps up with what you have on screen. With each message, the agent kno
 
 So you can ask *what's this one stuck on?* about the task in front of you. Kepler also tells the agent which sessions are waiting on you, such as approvals, permission requests, questions, and failed or unread sessions. To get that list, ask **What needs me right now?**
 
-When you ask about a commit from the [commit graph](/kepler/kepler-repos#act-on-commits-and-branches), the commit goes into your message as a chip. Click the chip to open the commit in its repository's graph.
+When you ask about something from the [commit graph](/kepler/kepler-repos#act-on-commits-and-branches) or the Repos view, such as a commit, a branch, uncommitted changes, or a repository, it goes into your message as a chip. If the Ask Kepler chat that's open can take a message, the chip joins it. Otherwise, a new chat starts. While that repository's own chat is showing, the chip goes there instead. Where Kepler cannot make a link, the item goes in as text. Click a chip to open that place in the repository's graph.
 
 The agent can read your tasks and sessions and act on them through Kepler's own tools. Before the agent starts a session on a task that it did not create, Kepler asks you first. When it mentions a task, a session, a task note, or a setting, it names it as a link you can click; a setting link shows the setting's name and opens it in **Settings**.
 
@@ -173,6 +175,8 @@ To switch chats, open the chat's title in the panel header. To find a chat, type
 </figure>
 
 The **New chat** button beside the title starts a new chat. The **Archive** button before it archives the chat that's open.
+
+**Switch chats from the keyboard.** While the panel's chat is open with more than one chat to switch between and focus is in the panel, press **Ctrl + Tab** (**Switch Ask Kepler chats**), on every platform, macOS included. The **Recent chats** switcher lists the chats the panel has shown, most recently shown first, each with its status. **Ctrl + Shift + Tab** (**Switch Ask Kepler chats, oldest first**) steps through them the other way. Chats about one repository are left out while the Repos view is available. With focus elsewhere, **Ctrl + Tab** keeps its usual job on the Dashboard and on a task's page.
 
 When a chat reaches a usage limit, **New session as *account*** or **Continue in *agent*** on the limit bar opens a new chat rather than sending anything. The new chat holds your draft and a **Continues from** card naming the chat it picks up from. Choose **Include** or **Don't send that conversation**, then send the message yourself.
 

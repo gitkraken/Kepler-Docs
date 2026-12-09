@@ -50,7 +50,7 @@ To give a new task a budget, click **Set a budget** (the piggy bank) in the **Ne
 - **Large**: a long build or a deep investigation
 - **Custom…**: an amount of your own
 
-Each size shows what it is worth on the selected account. **Add a priority for the agent…** tells the agent what to do first within the budget, such as *get the tests green first*. Once set, the row reads **Priority**. This priority is only a note to the agent. It is separate from the task's own **Priority**, which decides whether the task keeps going or pauses when a usage limit runs low.
+Each size shows what it is worth on the selected account. **Add a priority for the agent…** tells the agent what to do first within the budget, such as *get the tests green first*. Once set, the row reads **Priority**. This priority is only a note to the agent. It is separate from the task's own **Priority**, which decides whether [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) keeps the task going or puts it on standby first when a usage limit runs low.
 
 <figure style="text-align:center">
   <img src="/wp-content/uploads/ade-budget-menu-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Budget menu from the New task composer, headed Limit how much this task can spend: Small (~$5, A quick fix or a question), Medium (~$25, A feature or a bug hunt), Large (~$100, A long build or a deep investigation), Custom…, and Add a priority for the agent….">
@@ -85,9 +85,13 @@ Once the budget is spent, the task stops before the agent's next turn, and the t
 
 ## When a task spends fast
 
-Kepler compares how fast each task spends with your alert line: the rate set in **Alert when a task spends faster than** in **Settings → Tasks → Budgets and spending**. When a task spends faster than that, a **Spending fast** alert appears on the task, and Kepler notifies you. Choose **Keep going**, **Wrap up** to have the agent finish and report, or **Stop**. **Change** in the alert takes you to the alert line in Settings.
+Kepler compares how fast each task spends with your alert line: the rate set under **Alert when a task or chat spends faster than** in **Settings → Tasks → Budgets and spending**. When a task spends faster than that, a **Spending fast** alert appears on the task, and Kepler notifies you. Choose **Keep going**, **Wrap up** to have the agent finish and report, or **Stop**. **Change** in the alert takes you to the alert line in Settings.
 
-To have Kepler stop such a task's turn on its own instead of alerting you, turn on **Stop tasks that spend unusually fast** in **Settings → Tasks → Budgets and spending**. It is off by default.
+The same alert line covers chats that belong to no task, such as Ask Kepler and repository chats, in Chat mode while they are not archived. A **Spending fast** notice appears in the chat with **Wrap up** (while a turn that can wrap up is running), **Stop**, and **Keep going**. Once the chat's turn has ended, the notice says so. Kepler keeps watching the chat's next turn.
+
+**Alert when a task or chat spends faster than** is a checkbox, selected by default. When you clear it, no task or chat raises a **Spending fast** alert or is stopped for spending fast.
+
+To have Kepler stop such a turn on its own instead of alerting you, turn on **Stop tasks and chats that spend unusually fast** in **Settings → Tasks → Budgets and spending**. It is off by default. You can turn it on only while the alert checkbox is selected. After Kepler stops a chat's turn, send a message to keep going.
 
 ***
 

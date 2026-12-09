@@ -59,6 +59,7 @@ The header holds these controls, from left to right:
 - **Back to dashboard**, a back chevron, which returns you to the Dashboard as you left it. With the views on the left side, it sits at the top of the views column instead.
 - **The task switcher**, the task's name as a chip, which jumps to another task without going back first. Type to search it. Right-click the name for the same actions as the **⋮** menu, or double-click it to rename the task.
 - **The Status control**, which shows the task's status, such as **In Development** or **Done**. Click it to set the status yourself, to put the task on hold, or to set it back to **Automatic**. See [Arranging your work](/kepler/arranging-your-work). In earlier versions this control was called Progress.
+- **A standby status**, such as **On standby until ~{time}** or **Standby after this step**, while [Usage Saver](/kepler/settings-agents#usage-limits) has put one of the task's sessions on standby or is about to.
 - **The budget gauge**, when the task has a budget, which shows how much of it the task has spent. Click it to change the budget, stop the task, or read its report. See [Task Budgets](/kepler/kepler-task-budgets).
 - **Terminal**, at the right, which shows and hides the [terminal drawer](#the-terminal-drawer) and counts the terminals running in it.
 - **⋮ Task actions**, at the right edge, a menu of actions on the whole task. See [Task actions](#task-actions).
@@ -76,9 +77,10 @@ The **⋮ Task actions** menu holds these items:
 - **Star** or **Unstar**.
 - **Rename task**.
 - The task's **Status** submenu.
-- The **Usage** submenu, which sets, changes, or removes the task's budget and sets its **Priority**. See [Task Budgets](/kepler/kepler-task-budgets).
+- **Resume standby sessions**, while Usage Saver has one of the task's sessions on standby and the task is not archived.
+- The **Usage** submenu, which sets, changes, or removes the task's budget and sets its **Priority**: **High priority**, **Automatic**, or **Low priority**. A **Low priority** task goes on standby first when a usage limit runs low. See [Task Budgets](/kepler/kepler-task-budgets).
 - **Add to group**.
-- **Manage resources**, which opens the task's **Resources** screen. See [What a task holds](/kepler/tasks-and-resources#what-a-task-holds).
+- **Manage resources…**, which opens the task's **Resources** screen. See [What a task holds](/kepler/tasks-and-resources#what-a-task-holds).
 - **Refresh**, which reads the task's worktrees and its pull requests and issues again.
 - **Copy task link**, which copies a Kepler link that opens this task, and **Copy task prompt**.
 - **Shut down all agents**, while any are running. When an agent is still working, Kepler asks you to confirm first.
@@ -176,7 +178,7 @@ The task's worktrees are listed under **Changes**. Each row shows the checkout's
 
 The context panel also has these controls and rows:
 
-- **Manage resources**, at the bottom of the context panel, opens the task's **Resources** screen. See [What a task holds](/kepler/tasks-and-resources#what-a-task-holds).
+- **Manage resources…**, at the bottom of the context panel, opens the task's **Resources** screen. See [What a task holds](/kepler/tasks-and-resources#what-a-task-holds).
 - The **+** on a group header opens that kind's tab of the **Resources** screen, for example **Add issues** or **Add notes**. On **Changes**, the **+** is **Add worktree**. On **Sessions**, it's **New session**, which opens a draft session. See [Starting a session](#starting-a-session).
 - A session you have not started yet shows as a **Draft** row in **Sessions**. Right-click it for **Discard draft**.
 - Sessions that are not live, because they're archived or have ended, collect under a **{count} archived** fold below the live ones. Click an archived session to restore and open it in a single step, or pick **Restore** in its menu.
@@ -247,7 +249,7 @@ Each kind of row adds its own items to the menu:
 
 | Row | Menu also holds |
 |---|---|
-| A worktree that's on disk | **Open changes**, **Open commit graph**, **Open in**, the **Branch** submenu, **New session here**, **New terminal here**, **Run command here**, the copy actions, and **Refresh** |
+| A worktree that's on disk | **Open changes**, **Open commit graph**, **Open in**, **Run**, the **Branch** submenu, **New session here**, **New terminal here**, the copy actions, and **Refresh** |
 | A folder | **New session here**, **New terminal here**, **Open in**, and **Copy path** |
 | A file | **Open in default app**, a way to show it in your file manager, **Save as…**, and **Copy path** |
 | A note | **Rename note**, **Copy note**, **Copy link to note**, and **Save as…**, which saves the note as a Markdown file |
@@ -257,13 +259,15 @@ Each kind of row adds its own items to the menu:
 | A plain link | **Open in browser** and the copy actions |
 | A terminal that's closing | **Force close terminal** |
 
-The worktree's **Branch** submenu holds the actions that change the branch itself: **Rename branch**, the upstream (**Set upstream**, **Change upstream**, **Unset upstream**, or **Publish as {remote}/{branch}…**), and **Change merge target…**. When they apply, it also lists **Rebase onto {target}**, **Merge {target} into this branch**, and **Push**, **Pull**, and **Fetch**. A stopped rebase or merge adds rows to continue or abort it.
+A session that Usage Saver put on standby leads its row and tab menu with **Resume from standby**.
+
+The worktree's **Branch** submenu holds the actions that change the branch itself: **Rename branch**, the upstream (**Set upstream**, **Change upstream**, **Unset upstream**, or **Publish as {remote}/{branch}…**), and **Change merge target…**. While the branch is behind its merge target, it also lists **Update from {target}…**. It opens the Sync view, where you pick how to update. See [Updating from the base](/kepler/review-changes#updating-from-the-base). When they apply, **Push**, **Pull**, and **Fetch** follow. A stopped rebase or merge adds rows to continue or abort it.
 
 **Open commit graph** opens a **{branch} · graph** tab with the repository's commit graph, scoped to that branch. Select a commit to see its details beside the graph, and open its files in the graph's own changes viewer. See [Repos and the Commit Graph](/kepler/kepler-repos#the-commit-graph).
 
 **Move to task…** moves a session to another of your active tasks, or to a **New task…**. The session keeps its conversation. Its terminals and its worktree move with it. A worktree that other sessions or terminals still use stays on both tasks. An Ask Kepler chat, a session working in the task folder, and an archived session cannot move. When the agent must restart to finish the move, Kepler asks first.
 
-**Run command here** lists the repository's commands, and so does the **Run a command** control on the row and on the worktree's own strip. Pick a command to run it in that worktree. Its terminal appears in the drawer without taking your focus. Picking a running command stops it.
+**Run** lists the repository's commands, and so does the **Run a command** control on the row and on the worktree's own strip. Pick a command to run it in that worktree. Its terminal appears in the drawer without taking your focus. Picking a running command stops it.
 
 - **Create command…**, at the end of the menu, adds a command without leaving the task.
 - **Manage commands…** opens the repository's page in **Settings → Repositories**, and brings you back to the task when you leave it.
@@ -426,7 +430,7 @@ The task page has these keyboard shortcuts:
 
 | Keys | What they do |
 |---|---|
-| **Ctrl + Tab** / **Ctrl + Shift + Tab** | Switch between the task's sessions, most recently used first |
+| **Ctrl + Tab** / **Ctrl + Shift + Tab** | Switch between the task's sessions, most recently used first. While focus is in Ask Kepler and it has more than 1 chat, these keys switch [its chats](/kepler/ask-kepler#past-chats-and-new-chats) instead |
 | **F6** / **Shift + F6** | Move focus to the next or previous region of the page |
 | **Ctrl/⌘ + 1**, **2**, **3** | Focus the Sessions, Changes, or Resources column (tabs off) |
 | **Ctrl/⌘ + Shift + [** and **Ctrl/⌘ + Shift + ]** | Previous and next tab. Also **Ctrl + PageUp** and **Ctrl + PageDown** on Windows and Linux |
@@ -475,7 +479,7 @@ The place chip has 3 segments. The first segment opens a menu of places in these
 
 The second segment picks the branch the session works on. The third is a checkbox: select it to start on a new branch in a new worktree of the session's own, or leave it clear to work in the place as it is.
 
-If the place is a worktree that's gone from disk, **Start** recreates it, after Kepler asks you to confirm. On a task with no place to run, click **Add worktree or folder** first. On a task with a [planned worktree](#the-context-panel), a new draft starts on the planned branch. On a task with more than 1 worktree or folder, a new draft can start on **All worktrees and folders**. To narrow the session to one place, pick it from the place chip.
+If the place is a worktree that's missing from disk, **Start** recreates it, after Kepler asks you to confirm. On a task with no place to run, click **Add worktree or folder** first. On a task with a [planned worktree](#the-context-panel), a new draft starts on the planned branch. On a task with more than 1 worktree or folder, a new draft can start on **All worktrees and folders**. To narrow the session to one place, pick it from the place chip.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/new-session-flyout-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
@@ -494,7 +498,7 @@ If no agent is set up, the agent control reads **Set up an agent**, and **Start*
 
 **When a session cannot start.** If the agent fails after launch, the task page shows **{agent} was unable to start** with the agent's message. Press **Retry** to launch it again, or **Open agent settings** to fix the problem.
 
-**Start from an existing session.** On a session's row or tab menu, point to **Continue in new session** and pick the agent and account. Kepler opens a draft in the same working directory, with a **Continues from** card naming the source conversation. Add your prompt and send the draft yourself. To leave the source conversation out, click **Don't send that conversation** on the card. **New session from here**, on a message in a conversation, does the same but cuts the source off at that message.
+**Start from an existing session.** On a session's row or tab menu, choose **Continue in new session**. Kepler opens a draft in the same working directory, on the source session's agent, account, and mode. A **Continues from** card in the draft names the source conversation. Kepler also copies any text and attachments you had not yet sent in the source session's message box into the draft, unless a message from that box is still on its way. To use another agent, change it in the draft's composer before you send. Add your prompt and send the draft yourself. To leave the source conversation out, click **Don't send that conversation** on the card. **New session from here**, on a message in a conversation, does the same but cuts the source off at that message.
 
 The new session shows a **Continues from** divider naming its source; **Open source session** in its menu takes you back. If the source session is archived, the divider marks it **(archived)**, and clicking it opens the archived session.
 
@@ -543,6 +547,8 @@ The file viewer shows each kind of file in its own way:
 - **Markdown**, rendered, with a **Preview** / **Source** toggle. A Markdown file opened at a line, such as from a path an agent wrote, opens in **Source** so you see the line.
 - **Images and SVG**, fitted to the pane, with **Fit** and **100%**.
 - Anything else gets a **No preview for this file** card with the options available in this window: **Open in default app**, **Show in Finder** (macOS), **Show in Explorer** (Windows), or **Show in file manager** (Linux), and **Copy path**.
+
+**Copy contents**, on the viewer's toolbar beside **Wrap lines**, copies the file's whole text once it has loaded. It shows only when the window can write to the clipboard, and it's unavailable while the file has an unsaved edit or only part of a very large file is loaded.
 
 In a window connected to another machine, file menus offer **Download…** in place of **Save as…**, and the **No preview for this file** card adds **Download…**.
 
@@ -594,7 +600,7 @@ In the file overlay:
 - **Show file tree** and **Hide file tree** toggle the tree, and the tree's edge resizes it. On a narrow window, widen the window to show the tree.
 - **Filter files** narrows the tree. Right-click a tree row for the ways to open it and copy its path.
 - Each folder in the breadcrumb lists its folders and files, and can open the folder in your file manager.
-- **Add to task**, in **More file actions**, attaches the file to the task.
+- **Add to task**, in **More file actions** on the toolbar above the file, attaches the file to the task.
 - Drag either edge of the overlay to widen it, or use **Maximize**.
 - **Open in new window**, in the desktop app, moves the file into a window of its own.
 
@@ -617,14 +623,14 @@ To show the drawer or open a terminal, use one of these:
 |---|---|
 | **Ctrl/⌘ + J**, or the header's **Terminal** | Shows and hides the drawer |
 | **New terminal here**, on a worktree or folder row | A shell in that checkout |
-| **Run command here**, on a worktree row | The command you pick, running in that checkout, revealed without taking your focus |
+| **Run**, on a worktree row | The command you pick, running in that checkout, revealed without taking your focus |
 | The strip's **+** | A shell. With several checkouts it becomes **New terminal in…**, listing them by branch |
 
 Every terminal also has a row in the context panel's **Terminals** group. Click the row to open the drawer on that terminal. Click the row of the terminal already showing to hide the drawer. Drag the drawer's tabs to reorder them.
 
 **Maximize terminal pane**, or **Ctrl/⌘ + Shift + J**, takes the whole height; **Restore terminal pane** brings it back.
 
-Programs such as Claude Code can draw images in a terminal, except on Windows. To turn this off, clear **Show images in terminals** in **Settings → Chat and terminal**. It applies to terminals started after the change.
+Programs such as Claude Code can draw images in a terminal, except on Windows. To turn this off, clear **Show images in terminals** in **Settings → Chat and terminal → Terminal**. It applies to terminals started after the change.
 
 If a terminal or a command cannot start, Kepler shows **Unable to open the terminal** or **Unable to run the command**, with the reason when it knows it, such as a full disk or security software that blocks Kepler. Fix the cause, then click **Retry**. If it keeps failing and the notice offers **Copy diagnostics**, include them in a support request.
 
@@ -697,7 +703,7 @@ Each kind of resource opens in its own pane:
 | **Link** | Every plain link (one that is not a pull request or issue) shares one **Links** pane, scrolled to the link you picked |
 | **Note** | The note itself, with **Copy**, **Save as…**, and **Edit**, plus **History** on the line that says who edited it and when. The **Prompt** note edits the task's prompt |
 
-**The worktree strip.** The **⋮** at the end of the strip, and a right-click on the branch, both open the worktree's full [row menu](#the-row-menu). With more than 1 worktree, the branch name also switches between the task's worktrees. Its list shows the live worktrees first, then the **Merged** and **Gone from disk** groups. **Detach worktree…** leaves the worktree on disk, and **Delete worktree…** removes it from disk.
+**The worktree strip.** The **⋮** at the end of the strip, and a right-click on the branch, both open the worktree's full [row menu](#the-row-menu). With more than 1 worktree, the branch name also switches between the task's worktrees. Its list shows the live worktrees first, then the **Merged** group. A worktree that's missing from disk is not in the list. **Detach worktree…** leaves the worktree on disk, and **Delete worktree…** removes it from disk.
 
 **Files.** A description you edit saves as you type, and **Done** closes the field. **Rename** on an uploaded copy renames its file on disk. A linked file has no **Rename**.
 

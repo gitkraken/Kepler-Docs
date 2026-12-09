@@ -64,10 +64,12 @@ Everything attached to a task is a **resource**.
 
 To see and change what a task holds, use one of these controls on the task page:
 
-- **Manage resources**, at the bottom of the context panel or in the **Task actions** (**⋮**) menu, opens the **Resources** screen.
+- **Manage resources…**, at the bottom of the context panel or in the **Task actions** (**⋮**) menu, opens the **Resources** screen.
 - The **+** on a group header in the context panel opens the same screen on that kind's tab.
 
-In a Dashboard task panel, the **Resources** side tab lists the same resources. What needs you, such as a pull request with failing checks, sits on top under **Needs you**. The **Show** chips filter the list by kind, and the **Add** menu adds a note, folder, file, pull request, issue, or link. A web link opens in your browser. See [the Kepler interface](/kepler/kepler-interface).
+In a Dashboard task panel, the **Resources** side tab lists the same resources. What needs you, such as a pull request with failing checks, sits on top under **Needs you**. The **Show** chips filter the list by kind. The **Add** menu lists **Note**, **Link**, **Pull requests…**, **Issues…**, **File…**, and **Repo or folder…**, and ends with **Manage resources…**. When the title row is narrow, **Add** shows as a **+**. A web link opens in your browser. See [the Kepler interface](/kepler/kepler-interface).
+
+You can change a resource in that list without leaving it. A row's **⋮** menu includes, as the resource's kind allows, **Edit note**, **Edit link**, **Rename** (**F2**), **Add description…** or **Edit description** on a file, **Archive**, and **Delete**. After **Archive**, **Undo** brings the resource back.
 
 The **Resources** screen has a tab for each kind of resource: **Repos & folders**, **Issues**, **Pull requests**, **Notes**, **Links**, and **Files**. Each tab lists what the task already holds, along with the way to add more.
 
@@ -137,7 +139,7 @@ You can use the list from the keyboard:
 
 ### Pasting an issue link
 
-To add a link, click **Add link** on the **Links** tab, paste a URL, and press **Enter**. To change a web link's label later, click the pencil on its row, or press **F2**.
+To add a link, click **Add link** on the **Links** tab, paste a URL, and press **Enter**. To change a web link's label later, click the pencil on its row, or press **F2**. To change a web link's address, click the address under the link's name, on the **Links** tab or in a Dashboard task panel's **Resources** list. In that list, **Edit link** on the row's menu does the same. The link keeps its name. If the task already holds the new address, the two links become one.
 
 When you paste an issue's URL, Kepler looks up the issue and adds the link as that issue, under its title. To add it as a plain link anyway, click **Add as plain link**. If Kepler cannot find the issue, it adds a plain link instead.
 
@@ -201,6 +203,8 @@ A GitLab work item that belongs to a group rather than a project stays a plain l
 
 Kepler refreshes a task's pull requests and issues when they could have changed, such as when an agent ends a turn or someone pushes one of the task's branches. A Jira or Linear issue that moves to a new key stays attached.
 
+When a refresh finds that a Jira or Jira Server / Data Center issue is no longer on its site, the issue shows a dimmed **Unavailable**. It may have been deleted, or you may no longer have access to it. The issue keeps its last state, and returns to normal when a later refresh finds it. See [Issue Tracker Integrations](/kepler/issue-tracker-integrations#where-your-issues-turn-up).
+
 To refresh by hand, click the refresh button on the **Pull requests** or **Issues** group header, or choose **Refresh** in the task's **⋮** menu.
 
 ***
@@ -255,7 +259,7 @@ Kepler suggests branch names from the task's own context. A suggested name start
 
 ### When a worktree goes missing
 
-A worktree deleted outside Kepler **stays bound to its task**, so the task keeps its record of where the work was, even after a `git worktree prune`. The row is flagged **Gone from disk**, and the pane shows the details Kepler recorded: **Current branch**, **Base branch**, and **Recorded path**.
+A worktree deleted outside Kepler **stays bound to its task**, so the task keeps its record of where the work was, even after a `git worktree prune`. The row is flagged **Missing from disk**. In a Dashboard task panel's **Resources** list, the worktree is under **Missing worktrees**. The pane shows the details Kepler recorded: **Current branch**, **Base branch**, and **Recorded path**.
 
 To bring the worktree back, click **Recreate worktree** on the pane, or choose it from the worktree's menu. Kepler recreates the worktree at the recorded path. If the branch was deleted too, Kepler restores the branch where it can, otherwise recreates it from its base, and tells you which.
 
@@ -265,14 +269,15 @@ An attached folder that was removed stays on the task the same way. If you start
 
 A new worktree is a clean checkout. It has no `node_modules`, no build output, and none of the files your setup script would normally create. An agent that starts there has to install dependencies first, or its first build fails.
 
-To prepare new worktrees automatically, use **Commands**. Save a repository's setup steps once, such as `pnpm install` or a code generation step, and select **Run on worktree creation**. Each time Kepler creates a worktree for that repository, it runs those commands in order in the new worktree's folder, in the background. The agent can start before they finish. To run a command that is not set to run on creation, right-click a worktree in the context panel and choose **Run command here**.
+To prepare new worktrees automatically, use **Commands**. Save a repository's setup steps once, such as `pnpm install` or a code generation step, and select **Run on worktree creation**. Each time Kepler creates a worktree for that repository, it runs those commands in order in the new worktree's folder, in the background. The agent can start before they finish. To run a command that is not set to run on creation, right-click a worktree in the context panel, point to **Run**, and choose the command.
 
 **Copy ignored files such as `.env` into new worktrees.** A new worktree has none of the Git-ignored files in your checkout. List the ones a worktree needs in a `.worktreeinclude` file at the repository's root, in `.gitignore` syntax. Kepler copies the matching files from your checkout into each new worktree, before any **Run on worktree creation** command runs, and never overwrites a file that is already there. Lines that start with `!` are skipped.
 
 The worktree's menu has the same entries wherever the worktree appears:
 
-- **Run command here**, **New session here**, which opens a draft session in that worktree, and **New terminal here**.
-- The **Branch** submenu, with **Rename branch**, the upstream, **Change merge target…**, and **Rebase onto {target}** or **Merge {target} into this branch**. For the upstream and updating the branch, see [Review What a Coding Agent Changed](/kepler/review-changes#publishing-and-syncing-the-branch).
+- **Run**, which lists the repository's commands.
+- The **Branch** submenu, with **Rename branch**, the upstream, **Change merge target…**, and, while the branch is behind its merge target, **Update from {target}…**, which opens the Sync view. For the upstream and updating the branch, see [Review What a Coding Agent Changed](/kepler/review-changes#publishing-and-syncing-the-branch).
+- **New session here**, which opens a draft session in that worktree, and **New terminal here**.
 - The copy actions, **Refresh**, **Detach worktree…**, and **Delete worktree…**.
 
 <figure style="text-align:center">
@@ -385,7 +390,7 @@ Removing a resource from a task leaves the resource itself intact, unless only t
 
 - **Detach** removes something that lives elsewhere, such as a folder or a pull request, from the task.
 - **Delete** removes something that only the task holds, such as a note or an uploaded copy.
-- **Archive**, on the **Resources** screen, sets a resource aside without removing it. See [Archiving a resource](#archiving-a-resource).
+- **Archive**, on the **Resources** screen or in a Dashboard task panel's **Resources** list, sets a resource aside without removing it. See [Archiving a resource](#archiving-a-resource).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/detach-resource-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -409,9 +414,11 @@ The task's **Prompt** has no remove action.
 
 To remove several resources at once, select their checkboxes, or select **Select all**, then use the buttons in the selection bar.
 
+A Dashboard task panel's **Resources** list works on one section at a time. On a section of notes, artifacts, files, folders, links, or missing worktrees that holds 2 or more resources, click its select button, such as **Select notes**, and select the rows you want. The selection bar can then archive or delete them, copy their links, or detach them, as their kind allows. Pull requests, issues, and related tasks stay one row at a time, and the task's **Prompt** cannot be selected. Missing worktrees can only be detached, and a worktree that a session of the task still runs in is skipped.
+
 ### Archiving a resource
 
-To set a note, link, or file aside without removing it, open the **Resources** screen and choose **Archive** from its row's menu. An archived resource leaves the context panel and the task's shared context.
+To set a note, link, or file aside without removing it, open the **Resources** screen and choose **Archive** from its row's menu. In a Dashboard task panel's **Resources** list, **Archive** is on the row's **⋮** menu, and **Undo** brings the resource back. An archived resource leaves the context panel and the task's shared context.
 
 To see what is archived, click **Archived** in the tab's toolbar. Click **Restore** on a row to put it back on the task.
 
@@ -424,7 +431,7 @@ To see what is archived, click **Archived** in the tab's toolbar. Click **Restor
 
 You cannot archive a worktree, the task's **Prompt**, or the task's own folder. To archive a folder a session works in, archive that session first.
 
-A tab can also offer a one-click cleanup, such as **Archive {count} merged** for merged pull requests, or **Remove {count} missing** for files and folders that are gone from disk.
+A tab can also offer a one-click cleanup, such as **Archive {count} merged** for merged pull requests, or **Remove {count} missing** for files and folders that are missing from disk.
 
 ### Deleting a worktree
 
@@ -470,7 +477,7 @@ To rename, archive, or delete a task, open the **Task actions** (**⋮**) menu o
 | **Mark as read** / **Mark as unread** | **Mark as read** appears while any of the task's sessions is unread, and marks them all read. Otherwise the menu offers **Mark as unread** |
 | **Rename task** | Turns the name into a field. **Auto-name** suggests a name from the task's prompt and resources |
 | **Add to group** | Puts the task in one of [your groups](/kepler/arranging-your-work#your-groups) or a **New group…**, or takes it out with **Remove from group** |
-| **Manage resources** | Opens the task's **Resources** screen. See [What a task holds](#what-a-task-holds) |
+| **Manage resources…** | Opens the task's **Resources** screen. See [What a task holds](#what-a-task-holds) |
 | **Copy task link** | Copies a Kepler link to the task. **Ctrl/⌘ + C** on a focused task row does the same |
 | **Refresh** | Reads the task's worktrees and its pull requests and issues again |
 | **Archive task** | Moves the task out of the active list and stops its running agents. Its sessions and resources are kept, and prompting it puts it back |
@@ -611,9 +618,9 @@ An agent cannot type into a terminal, or run a command that is not one of the re
 | `repo_command_create` / `repo_command_update` / `repo_command_delete` | Add, replace, or delete a repository's Run commands. Each one asks you first |
 | `action_update` | Change the prompt of an Action you created, when you ask it to. Each change asks you first |
 | `issue_list` / `issue_search` / `issue_get` / `pull_request_list` / `pull_request_get` | Find and read issues and pull requests on your connected providers |
-| `issue_create` / `issue_update` / `issue_delete` | Create, edit, close, reopen, or delete an issue on GitHub, GitHub Enterprise, GitLab, Jira, or Azure DevOps, as one of your connected accounts. Deleting one always asks you first |
+| `issue_create` / `issue_update` / `issue_delete` | Create, edit, close, reopen, or delete an issue on GitHub, GitHub Enterprise, GitLab, Jira, or Azure DevOps, as one of your connected accounts, and a Linear issue, Trello card, or Asana task through an account whose reads are on in this profile. Deleting one always asks you first, and a deleted item shows as **Deleted** on the task |
 | `issue_relationships` / `issue_relationship_update` | Read a GitHub issue's parent and sub-issues, and change them on GitHub.com. Replacing an issue's existing parent asks you first |
-| `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen, and merge a pull request on GitHub.com, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging and deleting ask you first |
+| `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen, and merge a pull request on GitHub.com, GitHub Enterprise, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging and deleting ask you first |
 
 ### What runs at once, and what asks you
 
@@ -637,7 +644,9 @@ These requests wait for your approval:
 - Starting a Run command whose **Agents can start this without asking** is cleared, or any Run command in a repository that is not trusted
 - Stopping a terminal you opened
 - Changing an Action's prompt
-- Merging a pull request, deleting an issue or a pull request, or declining a Bitbucket Cloud pull request
+- Merging a pull request or adding it to a merge queue
+- Deleting an issue, a Trello card, an Asana task, or a pull request
+- Declining a Bitbucket Cloud pull request
 - Replacing a GitHub issue's parent
 - Deleting any note
 - Detaching an uploaded file, because Kepler deletes its saved copy
@@ -650,7 +659,7 @@ These requests wait for your approval:
 
 A session that an agent starts cannot run in a higher mode than the session that started it unless you approve.
 
-The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. **Always approve** is not offered for adopting a task, changing an Action's prompt, any delete, declining a Bitbucket Cloud pull request, replacing an issue's parent, changing a task's budget or priority, or adding or replacing a Run command. A pull request merge can be approved for the session or always, except on GitLab Self-Hosted, where each merge asks you. See [Answering Your Agent](/kepler/kepler-agent-requests#approval-requests).
+The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. **Always approve** is not offered for adopting a task, changing an Action's prompt, any delete, declining a Bitbucket Cloud pull request, replacing an issue's parent, changing a task's budget or priority, or adding or replacing a Run command. A pull request merge can be approved for the session or always, except on GitLab Self-Hosted and GitHub Enterprise, where each merge asks you. See [Answering Your Agent](/kepler/kepler-agent-requests#approval-requests).
 
 A request to start a Run command offers **Always allow** instead, which selects **Agents can start this without asking** for that command. No other rule covers starting a Run command.
 
@@ -663,7 +672,7 @@ A request to start a Run command offers **Always allow** instead, which selects 
 
 The agent does not wait for you to answer the card. Kepler tells the agent the request is awaiting your approval, the agent continues, and the outcome arrives in its inbox. Before an approved request runs, Kepler checks again. If the target changed in the meantime, such as a worktree that has new commits, nothing runs.
 
-`worktree_delete` has the same protection as your own delete. It refuses while a live session is running in the worktree, including the agent's own session. A worktree it deletes stays on the task, marked as gone, until someone detaches it.
+`worktree_delete` has the same protection as your own delete. It refuses while a live session is running in the worktree, including the agent's own session. A worktree it deletes stays on the task, marked **Missing from disk**, until someone detaches it.
 
 ### Reports between sessions
 

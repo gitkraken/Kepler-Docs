@@ -1,8 +1,8 @@
 ---
 title: Environment Settings in Kepler
-description: Save the machines your Kepler agents run on over SSH or WSL, choose how remote windows load, and open Kepler from a browser or your phone with Remote Access.
+description: Save the machines your Kepler agents run on over SSH or WSL, and open Kepler from a browser or your phone with Remote Access.
 post_date: "2026-10-30 22:32:33"
-post_excerpt: "Save the machines your Kepler agents run on over SSH or WSL, choose how remote windows load, and open Kepler from a browser or your phone with Remote Access."
+post_excerpt: "Save the machines your Kepler agents run on over SSH or WSL, and open Kepler from a browser or your phone with Remote Access."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -24,11 +24,11 @@ custom_fields:
     nav_order: 40
     nav_parent: "settings"
     page_type: "content"
-    rank_math_description: "Save the machines your Kepler agents run on over SSH or WSL, choose how remote windows load, and open Kepler from a browser or your phone with Remote Access."
+    rank_math_description: "Save the machines your Kepler agents run on over SSH or WSL, and open Kepler from a browser or your phone with Remote Access."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use **Settings → Remote environments** in Kepler by GitKraken to save the machines your agents can run on over SSH or WSL, and to choose how remote windows load. Use **Settings → Remote Access** to open this computer's Kepler from a browser or your phone. To learn how to work in a remote environment day to day, see [Remote Environments](/kepler/remote-environments).
+Use **Settings → Remote environments** in Kepler by GitKraken to save the machines your agents can run on over SSH or WSL. Use **Settings → Remote Access** to open this computer's Kepler from a browser or your phone. To learn how to work in a remote environment day to day, see [Remote Environments](/kepler/remote-environments).
 
 ***
 
@@ -38,13 +38,12 @@ Run your agents on another machine, such as a dev server or cloud VM, while you 
 
 To open this page from anywhere, press **Ctrl/⌘ + Shift + R**, or click **Manage remote environments…** in the remote chip's popover. Kepler saves the machine list on this computer, whichever machine a window is connected to.
 
-The Remote environments page has 3 sections:
+The Remote environments page has 2 sections:
 
 | Section | What it holds |
 |---|---|
 | **Your machines** | Your saved machines. Each row shows whether the machine is connected and how many windows have it open |
 | **Found on this machine** | Machines from your SSH config and WSL that you have not added yet. The section appears only while Kepler finds one |
-| **Remote windows** | How a window connected to another machine loads its interface. See [Remote windows](#remote-windows) |
 
 In **Your machines**, you can do the following:
 
@@ -79,13 +78,7 @@ A window connected to a machine shows the other machines read-only. To add, edit
 
 If a window cannot reconnect to its machine, it shows a full-screen recovery screen instead of this page. See [The recovery screen](/kepler/remote-environments#the-recovery-screen).
 
-### Remote windows
-
-When another machine runs a different version of Kepler, a window connected to it still uses this app's interface. To show that machine's interface instead, turn off the following setting, in the desktop app only:
-
-| Setting | What it controls | Default |
-|---|---|---|
-| **Always use this app's interface** | Offers to update the server or this app instead of showing the server's interface. An outdated server then updates when you connect, even while other devices use it | On |
+A window connected to another machine uses this app's interface. If that machine runs a different version of Kepler, the window offers to update the server or this app. See [When the server and the window disagree](/kepler/remote-environments#when-the-server-and-the-window-disagree).
 
 To learn how to connect, forward ports, and how sessions behave on a machine, see [Remote environments](/kepler/remote-environments).
 

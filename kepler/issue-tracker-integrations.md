@@ -93,7 +93,7 @@ If your browser did not open, copy the **Connection link** from the dialog Keple
 2. Find the provider in **Issues and pull requests** and click **Connect**. The **Connect *provider*** dialog opens.
 3. In **Server URL**, enter the server's address, including the port and installation path when your server uses them.
 4. In **Personal access token**, paste a token with access to the issues you need.
-5. To keep the server URL and the token on this device, tick **Keep PAT on this device only**. Kepler then never sends them to GitKraken, and the connection is not available on your other devices or in other GitKraken products.
+5. To keep the server URL and the token on this device, select **Keep PAT on this device only**. Kepler then never sends them to GitKraken, and the connection is not available on your other devices or in other GitKraken products.
 6. Click **Save connection**.
 
 <figure style="text-align:center">
@@ -314,7 +314,9 @@ Kepler recognizes an issue from its URL when you paste or attach one, including 
 
 **Jira keys in commits and branches.** With Jira or Jira Server / Data Center connected, Kepler links Jira issue keys in commit messages and branch names, so `OPS-42` in a commit message links to that issue. Right-click a commit in a worktree's commit list for **Open issue *key*** and **Copy issue URL for *key*** (see [Review What a Coding Agent Changed](/kepler/review-changes#the-changes-panel)), and the **Worktrees and branches** page shows the keys as chips on branch and worktree rows (see [Repository Settings](/kepler/settings-repositories#worktrees-and-branches)). Only Jira keys are linked this way.
 
-**Add from the list with the keyboard.** In the issue list on the **Resources** screen, the arrows move between rows, and **Space** or **Enter** ticks the row. Ticked issues go onto the task when you click **Save changes**. **Show preview** in the screen's header shows the focused row beside the list. See [Picking issues and pull requests](/kepler/tasks-and-resources#picking-issues-and-pull-requests).
+**Jira issues Kepler can no longer find.** When Kepler refreshes a task's Jira or Jira Server / Data Center issue link, and the site the link points to answers that the issue is not there, the link shows a dimmed **Unavailable** on its chip and card. Its tip reads *It may have been deleted, or you may no longer have access to it.* The link keeps its last state until a later read finds the issue again. A read that gets no answer, such as one whose sign-in is rejected, does not mark the link. An issue already marked **Deleted** stays **Deleted**.
+
+**Add from the list with the keyboard.** In the issue list on the **Resources** screen, the arrows move between rows, and **Space** or **Enter** selects the row. Selected issues go onto the task when you click **Save changes**. **Show preview** in the screen's header shows the focused row beside the list. See [Picking issues and pull requests](/kepler/tasks-and-resources#picking-issues-and-pull-requests).
 
 **Paste a link on the Links tab.** An issue URL pasted on the **Links** tab of the **Resources** screen is looked up and added as that issue, with **Add as plain link** to keep it a plain link. See [Pasting an issue link](/kepler/tasks-and-resources#pasting-an-issue-link).
 
@@ -337,6 +339,6 @@ Closing keeps the discussion and lets you reopen the issue later, so close an is
   <figcaption style="text-align:center; color:#888">The Manage GitHub issue menu on an open issue.</figcaption>
 </figure>
 
-Agents can change issues too, as one of your connected accounts: they create, edit, and delete issues on GitHub, GitHub Enterprise, GitLab, Jira, and Azure DevOps. Deleting an issue always asks you first. See [What an agent can do with a task's resources](/kepler/tasks-and-resources#repositories-and-actions).
+Agents can change issues too, as one of your connected accounts: they create, edit, and delete issues on GitHub, GitHub Enterprise, GitLab, Jira, Azure DevOps, and Linear, cards on Trello, and tasks on Asana. For Linear, Trello, and Asana, the account must be connected in **Settings → Integrations**, with **Read issues and PRs in this profile** on. Deleting an issue, card, or task always asks you first. Its approval card has only **Approve** and **Deny**, so you cannot approve a delete in advance. Trello deletes a card permanently. Linear and Asana move the item to their trash, where it can be restored for 30 days. A deleted Linear, Trello, or Asana item reads **Deleted** on the task. See [What an agent can do with a task's resources](/kepler/tasks-and-resources#repositories-and-actions).
 
 ---

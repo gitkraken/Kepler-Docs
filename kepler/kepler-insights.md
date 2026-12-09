@@ -105,4 +105,4 @@ To talk a card through with an agent, open the card's (i) popover or right-click
 
 ## Your data stays on this computer
 
-Kepler keeps the data behind Insights on this computer and does not send it to GitKraken. The view shows **Stored locally** at the top as a reminder. To change how long Kepler keeps it, or to clear it, open **Settings → Insights**. See [Insights settings](/kepler/settings-app#insights).
+Kepler keeps the data behind Insights on this computer and does not send it to GitKraken. The view shows **Stored locally** at the top as a reminder. To change how long Kepler keeps it, or to clear it, open **Settings → Insights**. See [Insights settings](/kepler/kepler-settings-insights).
