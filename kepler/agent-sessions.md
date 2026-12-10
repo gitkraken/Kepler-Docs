@@ -187,7 +187,7 @@ When the menu cannot offer the usual choices, it shows one of these messages:
 
 To set one up from **Set up a coding agent**, click **Install or locate {name}** for an agent. If you installed an agent yourself, click **Rescan**. If your agents are on another machine, click **Choose** to open **Settings → Remote environments**.
 
-If you have more than one account, the **Agent** list groups accounts under their agent. Where the list offers it, an add-account row above **Install another agent** opens Settings to add another account. See [Choosing an account for a session](/kepler/kepler-agent-accounts#choosing-an-account-for-a-session).
+If you have more than one account, the **Agent** list groups accounts under their agent. Where the list offers it, an add-account row above **Install another agent** opens Settings to add another account, after you pick the agent if the row lists several. See [Choosing an account for a session](/kepler/kepler-agent-accounts#choosing-an-account-for-a-session).
 
 By default, a new task, the Dashboard composer, and a new draft tab start with the agent, model, and mode you last picked. To always start with one agent instead, open **Settings → Agents → Defaults** and pick the agent and its settings in **New sessions start with**. Then clear **Start each session on the agent you used last**. To start one session with other settings, change them in the draft's **Agent settings**. See [Settings](/kepler/settings-agents).
 

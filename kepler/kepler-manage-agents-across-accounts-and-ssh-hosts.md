@@ -85,7 +85,7 @@ See [Several accounts for one agent](/kepler/kepler-agent-accounts#several-accou
 
 When an agent has 2 or more accounts, the **Agent** list shows 1 row per account, labeled with the account name. Pick the row in the **New task** window or in a new session tab, and the session runs under that account. On a session that already started, picking another account in its **Agent** list moves the conversation instead. See [How to move a conversation to another account](#how-to-move-a-conversation-to-another-account).
 
-To add another account from the list, use the add-account row above **Install another agent** at the foot of the list, where the list offers it. It opens Settings to add the account. See [Choosing an account for a session](/kepler/kepler-agent-accounts#choosing-an-account-for-a-session).
+To add another account from the list, use the add-account row above **Install another agent** at the foot of the list, where the list offers it. It opens Settings to add the account. When it reads **Add another account**, pick the agent first. See [Choosing an account for a session](/kepler/kepler-agent-accounts#choosing-an-account-for-a-session).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/account-multiple-selector-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
