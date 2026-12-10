@@ -1,6 +1,8 @@
 ---
-title: Agent Tool Settings
+title: Agent Tool Settings in Kepler
 description: Manage the MCP servers your Kepler agents load, and let your agents use Kepler's built-in tools for rebasing, merging, and cleaning up commits.
+post_date: "2026-11-23 20:27:41"
+post_excerpt: "Manage the MCP servers your Kepler agents load, and let your agents use Kepler's built-in tools for rebasing, merging, and cleaning up commits."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -10,16 +12,26 @@ os_support: [Windows, macOS, Linux]
 git_hosts: [generic]
 integrations: [claude-code, codex, copilot, cursor, antigravity, opencode, pi, auggie, grok]
 hosted_variant: both
-status: GA
-last_verified: 2026-11
+status: preview
+last_verified: 2026-12
 llms_include: true
 tags: [settings, agent-tools, mcp-servers, built-in-tools]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-configuration"
+    nav_label: "Agent Tool Settings"
+    nav_order: 60
+    nav_parent: "kepler-behavior-and-integration-settings"
+    page_type: "content"
+    card_icon: "tool"
+    card_color: "amber"
+    card_description: "Manage MCP servers and the built-in tools your agents can use"
+    rank_math_description: "Manage the MCP servers your Kepler agents load, and let your agents use Kepler's built-in tools for rebasing, merging, and cleaning up commits."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Agent tools** to manage the tools your agents can use beyond the ones they come with: [MCP servers](#mcp-servers) and Kepler's [built-in tools](#built-in-tools).
+Use **Settings → Agent tools** in Kepler by GitKraken to manage the tools your agents can use beyond the ones they come with: [MCP servers](#mcp-servers) and Kepler's [built-in tools](#built-in-tools).
 
 ## MCP servers
 
@@ -38,7 +50,7 @@ Below the list, one more setting applies across every agent:
 |---|---|---|
 | **Keep the GitKraken MCP server installed in every agent** | *Gives every command-line agent Git tools and your issues and pull requests through GitKraken. Turn off to manage it yourself.* | On |
 
-Every session Kepler starts also gets Kepler's own workspace tools, which are always on and have no setting. With them, an agent can work with your tasks and their notes, links, files, and worktrees, and with sessions, approvals, and [themes](/kepler/settings-app#theme). With [Built-in tools](#built-in-tools) on, it can also rebase, merge, and compose commits. An agent can name a repository by one of its [aliases](/kepler/settings-repositories#edit-a-repository). For the full list of tools, see [Tasks and Resources](/kepler/tasks-and-resources).
+Every session Kepler starts also gets Kepler's own workspace tools, which are always on and have no setting. With them, an agent can work with your tasks and their notes, links, files, and worktrees, and with sessions, approvals, and [themes](/kepler/settings-app#theme). It can also create and change pull requests and issues on your connected Git hosts and issue trackers, as one of your connected accounts. With [Built-in tools](#built-in-tools) on, it can also rebase, merge, and compose commits. An agent can name a repository by one of its [aliases](/kepler/settings-repositories#edit-a-repository). For the full list of tools, see [Tasks and Resources](/kepler/tasks-and-resources).
 
 In both Chat and Terminal, workspace tools run without the agent's own permission prompt. Instead, an action that needs your approval, such as deleting a worktree or changing another task, waits for you on an approval card. See [Approval Settings](/kepler/settings-approvals).
 

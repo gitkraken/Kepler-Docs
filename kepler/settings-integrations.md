@@ -1,25 +1,37 @@
 ---
-title: Integration Settings
+title: Integration Settings in Kepler
 description: Connect issue trackers and Git hosts to Kepler, keep a self-hosted server's personal access token on this device only, and choose what each provider brings in.
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Connect issue trackers and Git hosts to Kepler, keep a self-hosted server's personal access token on this device only, and choose what each provider brings in."
 product: Kepler
 feature: Settings
 content_type: reference
 audience: developer
 plan_required: all
 os_support: [Windows, macOS, Linux]
-git_hosts: [github, github-enterprise, gitlab, gitlab-self-hosted, bitbucket, bitbucket-data-center, azure-devops, azure-devops-server]
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, bitbucket-data-center, azure-devops, azure-devops-server]
 integrations: [github, gitlab, bitbucket, azure-devops, jira, jira-data-center, linear, trello, asana]
 hosted_variant: both
-status: GA
-last_verified: 2026-11
+status: preview
+last_verified: 2026-12
 llms_include: true
 tags: [settings, integrations, issue-trackers, git-hosts, self-hosted, personal-access-token]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-configuration"
+    nav_label: "Integration Settings"
+    nav_order: 40
+    nav_parent: "kepler-behavior-and-integration-settings"
+    page_type: "content"
+    card_icon: "plug-connected"
+    card_color: "amber"
+    card_description: "Connect issue trackers and Git hosts, and choose what each brings in"
+    rank_math_description: "Connect issue trackers and Git hosts to Kepler, keep a self-hosted server's personal access token on this device only, and choose what each provider brings in."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Integrations** to connect the issue trackers and Git hosts you start tasks from, and to choose what each one brings in.
+Use **Settings → Integrations** in Kepler by GitKraken to connect the issue trackers and Git hosts you start tasks from, to choose what each one brings in, and to pick the connection your agents' GitKraken MCP tools use.
 
 ## Issues and pull requests
 
@@ -31,15 +43,20 @@ Each provider row shows these controls and states:
 |---|---|
 | **Connect** | Connects a provider you have not connected |
 | **Connected** | Marks a working connection |
-| **Reconnect** | Refreshes a token on a row marked **Sign-in expired** |
+| **Reconnect** | Refreshes a token on a row marked **Sign-in expired**. A provider with several accounts offers **Add account** instead |
+| **Read issues and PRs in this profile** | On by default. Off pauses reads of that provider in the current profile: the row reads **Reads paused**, and its items leave Todo, the pickers, and the add dialog until you turn it back on |
 | **Cannot connect to server** | The server did not answer; the integration stays connected and the state clears on its own |
 | **Unexpected response** | Kepler could not read the provider's answer, so some items may be missing; reconnecting does not fix it |
-| **Disconnect** | Disconnects the account from every GitKraken product that uses it; other accounts stay connected |
+| **Disconnect** | Disconnects the account from every GitKraken product that uses it. With several accounts, each has its own **Disconnect**, and the others stay connected |
 | **Refresh** | Checks every provider's connection again, from the section header |
 
 If a row shows **Cannot connect to server**, check that the server is reachable from your network or VPN. If **Unexpected response** stays, check for a proxy or gateway between Kepler and the provider.
 
 Providers connect through your GitKraken account, so you sign in to GitKraken before you can manage them.
+
+### GitKraken MCP connection
+
+**GitKraken MCP connection**, at the top of the **Issues and pull requests** section, chooses which provider connection new Claude Code and Codex launches use for the GitKraken MCP server's issue and pull request tools. **Use account defaults** uses each provider's primary connection. Other agents use their own MCP configuration. Each [profile](/kepler/kepler-profiles) keeps its own choice. See [MCP servers](/kepler/settings-agent-tools#mcp-servers).
 
 ### Self-hosted providers
 
@@ -56,11 +73,13 @@ A connected self-hosted provider lists each server on its own row. Each server k
 
 ### Choose what's visible
 
-To hide organizations, repositories, or tracker projects you do not want in Kepler, click **Choose what's visible…** under the provider's row, then untick the items to hide. Every connected provider except Trello and Asana has it. A connection kept on this device only does not. Hidden items leave the dashboard, the launcher, and pickers, and tasks and branches already linked to them keep working. The choice is saved on your GitKraken account.
+To hide organizations, repositories, or tracker projects you do not want in Kepler, click **Choose what's visible…** under the provider's row, then clear the items to hide. Every connected provider except Trello and Asana has it. A connection kept on this device only does not. Hidden items leave the dashboard, the launcher, and pickers, and tasks and branches already linked to them keep working. The choice is saved on your GitKraken account.
 
 ### Accounts and organizations
 
-When a provider has more than 1 account, an **Accounts** block lists them. **Set as primary** chooses which account Kepler acts as, and **Read from this account** chooses which account Kepler reads issues and pull requests from. These can be different accounts, but agents' GitKraken MCP server always acts as the primary account. A self-hosted connection kept on this device only cannot be set as primary. See [MCP servers](/kepler/settings-agent-tools#mcp-servers).
+When a provider has more than 1 account, an **Accounts** block lists them. Kepler reads issues and pull requests from every account with **Read issues and pull requests from this account** selected, all of them by default, and at least one must stay selected. Kepler acts on each item through the account that read it. **Set as primary** chooses the provider's default account, which agents' GitKraken MCP server uses unless you pick another under [GitKraken MCP connection](#gitkraken-mcp-connection). A self-hosted connection kept on this device only cannot be set as primary.
+
+If one account fails to sign in, the **Accounts** block names it and suggests clearing its checkbox or reconnecting it. In Todo, the sign-in warning for such a provider offers **Review accounts**, which opens its row here.
 
 When an organization refuses a working connection, because it blocks third-party OAuth apps or has not approved GitKraken, the row names the organization and says that its items are not shown. The row links to a fix, such as **Request access on GitHub**.
 

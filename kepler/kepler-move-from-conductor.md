@@ -1,6 +1,8 @@
 ---
 title: Move from Conductor to Kepler
 description: In Kepler, import your Conductor workspaces on macOS as tasks, in the same folders and branches, with their Claude Code and Codex chats ready to continue.
+post_date: "2026-11-17 20:08:11"
+post_excerpt: "In Kepler, import your Conductor workspaces on macOS as tasks, in the same folders and branches, with their Claude Code and Codex chats ready to continue."
 product: Kepler
 feature: Tasks
 content_type: how-to
@@ -16,6 +18,16 @@ llms_include: true
 tags: [conductor, import, migrate, switch, parallel-agents, workspaces, tasks, worktrees, claude-code, codex, orca, t3-code, herdr, vibe-kanban]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-agent-workflows"
+    nav_label: "Move from Conductor"
+    nav_order: 10
+    nav_parent: "kepler-agent-workflows"
+    page_type: "content"
+    card_icon: "transfer-in"
+    card_color: "red"
+    card_description: "Import your Conductor workspaces on macOS as tasks, with their chats ready to continue"
+    rank_math_description: "In Kepler, import your Conductor workspaces on macOS as tasks, in the same folders and branches, with their Claude Code and Codex chats ready to continue."
 ---
 <kbd>Last updated: November 2026</kbd>
 

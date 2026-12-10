@@ -1,25 +1,37 @@
 ---
 title: The Kepler Interface
-description: "Kepler's Dashboard shows the issues and pull requests that involve you, alongside the tasks you already have running. Learn how to read it, work several items side by side, and start work from it."
+description: "The Dashboard in Kepler shows the issues and pull requests that involve you beside your running tasks, so you can hand one to an agent from its row."
+post_date: "2026-08-15 00:37:55"
+post_excerpt: "The Dashboard in Kepler shows the issues and pull requests that involve you beside your running tasks, so you can hand one to an agent from its row."
 product: Kepler
 feature: Kepler Interface
 content_type: how-to
 audience: developer
 plan_required: all
 os_support: [Windows, macOS, Linux]
-git_hosts: [github, github-enterprise, gitlab, gitlab-self-hosted, bitbucket, azure-devops]
-integrations: [github, github-enterprise, gitlab, gitlab-self-hosted, bitbucket, azure-devops, jira, linear, trello, asana]
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, azure-devops]
+integrations: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, azure-devops, jira, linear, trello, asana]
 hosted_variant: both
-status: GA
-last_verified: 2026-11
+status: preview
+last_verified: 2026-12
 llms_include: true
-tags: [interface, dashboard, todo, tasks, draft-sessions, issues, pull-requests, actions, sessions, panel, preview, worktrees, progress, keyboard, navigation, go-to-task, command-palette, automations, windows, updates]
+tags: [interface, dashboard, todo, tasks, draft-sessions, issues, pull-requests, actions, sessions, panel, preview, worktrees, status, keyboard, navigation, go-to-task, command-palette, automations, windows, updates]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-core-concepts"
+    nav_label: "The Kepler Interface"
+    nav_order: 10
+    nav_parent: "kepler-core-concepts"
+    page_type: "content"
+    card_icon: "layout-dashboard"
+    card_color: "purple"
+    card_description: "Read the Dashboard of issues, pull requests and tasks, and start work from any row"
+    rank_math_description: "The Dashboard in Kepler shows the issues and pull requests that involve you beside your running tasks, so you can hand one to an agent from its row."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Kepler's Dashboard shows your work: the issues and pull requests that involve you across your connected trackers and Git hosts, beside the tasks you already have running. To start work, pick an item from the list instead of describing it from scratch.
+The Dashboard in Kepler by GitKraken shows your work: the issues and pull requests that involve you across your connected trackers and Git hosts, beside the tasks you already have running. To start work, pick an item from the list instead of describing it from scratch.
 
 You can arrange the Dashboard to fit how you work. See [Arranging Your Work](/kepler/arranging-your-work).
 
@@ -32,7 +44,7 @@ The top bar holds the following controls, from the leading edge:
 - The application menu, on Windows and Linux
 - **New task**
 - The remote indicator: the environment chip that shows which machine this window works on
-- **Remote Access**, a monitor-and-phone button whose color shows whether Remote Access is on. Hover it to turn Remote Access on or off and, while it's on, to scan its QR code or copy its link. See [Remote access](/kepler/remote-environments#remote-access-reach-kepler-from-another-device).
+- **Remote Access**, a monitor-and-phone button whose color shows whether Remote Access is on. Hover it to turn Remote Access on or off and, while it's on, to scan its QR code or copy its link. See [Remote access](/kepler/kepler-remote-access).
 - **Back** and **Forward**, in the desktop app only
 
 In the middle:
@@ -85,7 +97,7 @@ Menu items and button tooltips show a command's keyboard shortcut, including a k
 The **Search Kepler** field in the top bar counts the tasks that need you and the unread ones, and shows work waiting on your other machines. Hover it to see how many need you, are unread, and are working, with a row for each other machine that has work waiting.
 
 - Click the field, or press **Ctrl/⌘ + Shift + P**, to open the palette on **All**, with the tasks that need you first. See [Go to a task or file](#go-to-a-task-or-file).
-- Press **F8** (**Go to what needs you next**) to open the next task that needs you, at the session that waits.
+- Press **F8** (**Go to what needs you next**) to open the next task that needs you, at the session that waits. **Shift + F8** (**Go back to what needed you**) steps back. Both keys also work from a focused terminal.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/search-kepler-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
@@ -124,15 +136,15 @@ On Windows and Linux, click the icon to open the window that needs you. The icon
 - The tasks that need you, under **Needs Attention** and **Unread**, each with what it needs, such as **Question** or **Failed**. Click a task to open it. When the list is long, the rest are under **{count} More**.
 - **Open Kepler**
 - **Windows**, a submenu with **New Window**, **New Local Window** when the window you used last is remote, and every open window, with a check beside the one you used last
-- **Quit** and **Quit & End Sessions**
+- **Quit**, and **Quit & End Sessions** while **Keep agents and terminals running after Kepler quits or restarts** is on
 
-With more than one [profile](/kepler/kepler-profiles), the menu lists each profile in place of **Windows**, with its windows and **Quit {name}**, and **Quit** reads **Quit All**. Each other profile that is running reads *name* **(Running)**.
+With more than one [profile](/kepler/kepler-profiles), the menu lists each profile in place of **Windows**. Each other profile that is running reads *name* **(Running)**, and its submenu holds **New Window**, its windows, and **Quit** *name*. While another profile is running, **Quit** reads **Quit All**. **Quit All** quits every profile, and **Quit & End Sessions** ends the sessions in all of them.
 
-<!-- TODO(screenshot): Add — ade-tray-menu-01: the Kepler tray icon's menu with the tasks that need you under Needs Attention and Unread, then Open Kepler, the Windows submenu open on New Window and the open windows, the current one checked, then Quit and Quit & End Sessions. -->
+<!-- TODO(screenshot): Add: ade-tray-menu-01: the Kepler tray icon's menu with the tasks that need you under Needs Attention and Unread, then Open Kepler, the Windows submenu open on New Window and the open windows, the current one checked, then Quit and Quit & End Sessions. -->
 
 ### The app icon
 
-The app icon shows how many tasks need you: as a badge on the macOS Dock icon, on the Windows taskbar button, and on the Linux launcher where the desktop shows counts. To turn it off, untick **Show a count on the app icon** in [Settings → Notifications](/kepler/settings-app#what-to-notify-you-about).
+The app icon shows how many tasks need you: as a badge on the macOS Dock icon, on the Windows taskbar button, and on the Linux launcher where the desktop shows counts. To turn it off, clear **Show a count on the app icon** in [Settings → Notifications](/kepler/settings-app#what-to-notify-you-about).
 
 ### New task
 
@@ -145,34 +157,43 @@ The app icon shows how many tasks need you: as a badge on the macOS Dock icon, o
 The Dashboard shows your work in views. To move between them, click a view in the row of views, which sits below the top bar by default.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/todo-task-in-progress-agent-graph-sep-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/todo-task-in-progress-agent-graph-sep-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Dashboard's row of views below the title bar: Todo and Tasks, selected, with Kepler's own Todo and Task icons, and Agent Graph with its graph icon, then New view. Tasks and Agent Graph carry an orange mark on their icons for a task waiting on you.">
+  <a href="/wp-content/uploads/todo-task-in-progress-agent-graph-sep-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/todo-task-in-progress-agent-graph-sep-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Dashboard's row of views: Todo, Tasks (selected), Agent Graph and Repos, each with its icon, then New view. Tasks and Agent Graph carry an orange mark for a task waiting on you.">
   </a>
-  <figcaption style="text-align:center; color:#888">The Dashboard's starting views: Todo, Tasks, and Agent Graph.</figcaption>
+  <figcaption style="text-align:center; color:#888">The Dashboard's row of views.</figcaption>
 </figure>
 
-Kepler starts you with 3 views:
+Kepler starts you with these views:
 
 | View | What it shows |
 |---|---|
 | **Todo** | Issues and pull requests from your connected integrations |
 | **Tasks** | The tasks you already have running in Kepler |
 | **Agent Graph** | A live graph of every task, session, turn, tool call, and file. See [The Agent Graph](/kepler/agent-graph) |
+| **Repos** | Your repositories, each with its commit graph (Experimental, and not shown on a phone). See [Repos and the Commit Graph](/kepler/kepler-repos) |
 
 Each view keeps its own layout, grouping, sort, filters, search, and, on a Todo view, scope. Changes you make in the view's **View** menu save automatically, and switching to another view and back restores its open panels. See [Arranging Your Work](/kepler/arranging-your-work).
 
-The **Automations** tab, after the views, opens your automations: agents that run on a schedule or when new GitHub or Jira activity matches a query. A count on the tab shows the runs that need you. See [Automations](/kepler/kepler-automations).
+**Automations** and **Insights** come after the views. Both are marked **Experimental**:
 
-To work with views:
+- **Automations** opens your automations: agents that run on a schedule or when new GitHub or Jira activity matches a query. A count on **Automations** shows the runs that need you. See [Automations](/kepler/kepler-automations).
+- **Insights** opens the Insights view, with cards about your agent work over a period you choose. See [Insights](/kepler/kepler-insights).
 
-- **New view** adds a **Todo**, **Tasks**, or **Agent Graph** view, or a copy of the one you're on. Name it, pick its **Icon** and layout, then choose **Done**.
-- Click the view you're on, or right-click any view, for its menu, with **View options**, **Rename** (**F2**), **Change icon**, **Duplicate view**, **Views position**, **Delete view**, and more.
+To add a view:
+
+1. Click **New view**, then choose **Todo**, **Tasks**, **Agent Graph**, or **Repos**, or **Duplicate current view** for a copy of the one you're on.
+2. Name the view, and pick its **Icon** and layout.
+3. Choose **Done**.
+
+To work with your views:
+
+- Click the view you're on, or right-click any view, for its menu, with **View options**, **Rename** (**F2**), **Change icon**, **Duplicate view**, **Move left** and **Move right** (**Move up** and **Move down** when the views sit on the left), a **Views** group with **Position** and **Show counts**, and **Delete view**.
 - Double-click a view to rename it. Drag a view to reorder the row.
 - You always keep at least 1 **Todo** and 1 **Tasks** view.
 
 The views show on every page. Pick one to go back to the Dashboard on that view.
 
-Views can also sit down the left side of the window. Choose **Top** or **Left** in the view menu's **Views position**, or in [Settings → Appearance → Dashboard views](/kepler/settings-app#dashboard). At the top, views show as **Tabs** or **Pills**.
+Views can also sit down the left side of the window. Choose **Top** or **Left** under **Position** in the view menu, or in [Settings → Appearance → Dashboard views](/kepler/settings-app#dashboard). At the top, views show as **Tabs** or **Pills**, which you choose with **Style** in [Settings → Appearance → Tabs](/kepler/settings-app#tabs).
 
 What a Todo view lists depends on its **Scope**, a switch in its **View** menu:
 
@@ -210,7 +231,7 @@ To fill **Todo**, connect at least one provider. See [Issue Tracker Integrations
 
 Todo lists only issues and pull requests. To pick up an agent conversation you started outside Kepler, open **New task** and use **Continue a session started outside Kepler**. See [Create a task](/kepler/create-task#from-a-session-you-already-started).
 
-To learn what external sessions are and what you can do with them, see [Agent Sessions](/kepler/agent-sessions#sessions-started-outside-kepler).
+To learn what external sessions are and what you can do with them, see [Agent Sessions](/kepler/kepler-external-sessions).
 
 ***
 
@@ -264,7 +285,7 @@ Right-click a Todo row to open its menu. It holds:
 
 On the **Board** layout, a pull request's card also shows its branch.
 
-**Create a pull request.** With GitHub connected, click **Create pull request** at the top right of the Todo list to open a pull request on GitHub.com. Its head and base branches must already exist in the repository. See [Create and manage GitHub pull requests](/kepler/pull-request-integrations#create-and-manage-github-pull-requests).
+**Create a pull request.** To open a pull request for a task's branch, push the branch, then click **Create** on the **Pull request** step of a Dashboard task panel's [ship line](/kepler/review-changes#the-ship-line). Kepler opens your host's new pull request page. See [Opening a pull request](/kepler/review-changes#opening-a-pull-request).
 
 The **Your role** grouping and filter sort items by your part in them:
 
@@ -278,8 +299,8 @@ The **Your role** grouping and filter sort items by your part in them:
 ### Task rows
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/task-row-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-row-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Unread group of the Tasks view with Fix the cart total, Update checkout copy and Upgrade the payment SDK, each row showing its title, the acme-web repository, its progress stage, New reply, a blue session dot and its age. Fix the cart total has a filled Star before its title, and the hovered Update checkout copy row shows an empty Star before its title, the Quick look eye button after it and the ⋮ button in place of its age, while the group header shows its open-in-panels button and Select.">
+  <a href="/wp-content/uploads/task-row-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/task-row-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Unread group with Fix the cart total, Update checkout copy and Upgrade the payment SDK, each row showing its title, acme-web, its status, New reply, a session dot and its age. Fix the cart total has a filled Star, and the hovered Update checkout copy row shows an empty Star before its title and the Quick look eye and ⋮ buttons at its end.">
   </a>
   <figcaption style="text-align:center; color:#888">Task rows, with the hovered row showing its Star, Quick look and ⋮ buttons.</figcaption>
 </figure>
@@ -290,25 +311,26 @@ Each task row shows:
 - The repository, or every repository when the task spans several
 - The task's pull request and issue as chips, each with its state
 - Its group, when it's in one: a colored bar on the **List** layout, or a chip on a **Board** card
-- A progress control
+- A status control
 - What the task needs from you
 - Session activity, and a pill for its running terminals
 - Time
-- A **Star** button before the title, **Quick look** (the eye) after it while a panel is open, and a **⋮** menu over the time. They show when you hover or focus the row. A starred task keeps its **Star** in view, and on a touch screen the **⋮** menu stays in view.
+- A **Star** button before the title, and at the row's end **Quick look** (the eye), **Archive** on a task that's ready to archive, and a **⋮** menu. They show when you hover or focus the row. A starred task keeps its **Star** in view, and on a touch screen the **⋮** menu stays in view.
+- A budget gauge, on a task with a budget. See [Task Budgets](/kepler/kepler-task-budgets).
 - An **Automation** badge, on a task an automation started. Hover it to see the automation's query. See [Automations](/kepler/kepler-automations).
 
 Star a task to mark it important. In the **Inbox** grouping, a starred task lists under **Important**, and in every sort except **Manual**, starred tasks list first in their section. To take the star off, click **Unstar**. On a touch screen, use **Star** in the task's menu.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/task-row-needs-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-row-needs-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="Two task rows grouped by progress: Add product search, In Development, shows Approval needed for Run npm test in orange. Fix the cart total, In Review, shows its #51 pull request and #38 issue chips, Changes requested in red, and a square for its running terminal.">
+    <img src="/wp-content/uploads/task-row-needs-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="Two task rows grouped by status: Add product search, In Development, shows Approval needed for Run npm test in orange. Fix the cart total, In Review, shows its #51 pull request and #38 issue chips, Changes requested in red, and a square for its running terminal.">
   </a>
   <figcaption style="text-align:center; color:#888">Task rows that say what they need from you, with pull request, issue and terminal chips.</figcaption>
 </figure>
 
-The needs cell gives the most pressing reason first, such as **Approval needed for {tool}**, **Waiting for you**, **Turn failed**, **Agent stopped**, or **CI failing**. **Turn failed** means an agent's turn ended in an error. **Agent stopped** means the agent itself stopped with an error. On a task on hold, it says what the hold waits for, or why the hold lifted.
+The needs cell gives the most pressing reason first, such as **Approval needed for {tool}**, **Waiting for you**, **Turn failed**, **Agent stopped**, or **CI failing**. **Turn failed** means an agent's turn ended in an error. **Agent stopped** means the agent itself stopped with an error. On a task on hold, it says what the hold waits for, or why the hold lifted. A task that spent its budget says **Stopped to report**. A finished task says **Ready to archive** last; hover the row for its **Archive** button.
 
-A failed turn, a stopped agent, failing CI, a new **Changes requested** review, or a hold that lifted on bad news moves the task into **Needs attention**. Once you open the task, it moves back to its usual place and keeps its reason on the row. A question, an approval request, or a terminal that waits on you keeps the task in **Needs attention** until you answer.
+A failed turn, a stopped agent, failing CI, a new **Changes requested** review, or a hold that lifted on bad news moves the task into **Needs attention**. The task stays there while you have it open, and moves back to its usual place once you move on, keeping its reason on the row. A question, an approval request, or a terminal that waits on you keeps the task in **Needs attention** until you answer.
 
 Hover **Approval needed for {tool}** to answer the request, such as with **Allow** or **Reject**, without opening the task.
 
@@ -325,19 +347,17 @@ Hover a pull request or issue chip to see its card, or click the chip to keep th
 
 On a **Board** card, hover the group chip to see a summary of the group's tasks. Click the chip for **Open group**, **Show only this group**, **Change group**, and the grouping options. See [Arranging Your Work](/kepler/arranging-your-work).
 
-A Done task that's ready to archive also gets an **Archive task** button on its row.
-
 When the list is grouped by repository, a task that spans several repositories appears under each of them.
 
 To manage a task, hover its row and open its **⋮** menu, or right-click the row. The menu holds:
 
 - **Open task page** and **Open in new window**
-- **Quick look**, while a panel is open
 - **Reopen**, while the task is Done
 - **Mark as read** or **Mark as unread**
 - **Star** or **Unstar**
 - **Rename task** (**F2** on a focused panel)
-- A **Progress** submenu. See [Arranging Your Work](/kepler/arranging-your-work).
+- A **Status** submenu. See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
+- A **Usage** submenu, with the task's budget and priority. See [Task Budgets](/kepler/kepler-task-budgets).
 - **Add to group**, or **Change group** for a task already in a group. See [Your groups](/kepler/arranging-your-work#your-groups).
 - **Move up**, **Move down**, and **Move to top of {section}**, while the list is sorted by **Manual**. See [Arranging Your Work](/kepler/arranging-your-work#sort).
 - **Manage resources**, which opens the task's **Resources** screen
@@ -349,11 +369,11 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Archive task**, or **Restore task** when the task is already archived
 - **Delete task**
 
-**Act on several tasks at once.** Open 2 or more tasks with **Shift-click** or **Ctrl/⌘-click** (see [Open a panel](#open-a-panel)), then right-click any of them. The menu acts on the whole selection, and each label counts the tasks:
+**Act on several tasks at once.** Open 2 or more tasks with Shift + click or Ctrl/⌘ + click (see [Open a panel](#open-a-panel)), then right-click any of them. The menu acts on the whole selection, and each label counts the tasks:
 
-- **Progress of {count} tasks**, which sets the stage of every selected task
 - **Mark {count} tasks as read** or **Mark {count} tasks as unread**
 - **Star {count} tasks** or **Unstar {count} tasks**
+- **Status of {count} tasks**, which sets the status of every selected task
 - **New group with {count} tasks…**
 - **Add {count} tasks to group**
 - **Remove {count} tasks from group**
@@ -362,11 +382,11 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Restore {count} tasks**
 - **Delete {count} tasks**
 
-The menu shows only the items that apply, and grouping and **Progress** leave archived tasks out. **Archive**, **Restore**, and **Delete** ask first, with the same confirmation as a section's **Select** bar. If you right-click a task outside the selection, or use a row's **⋮** menu, the action applies to that task alone.
+The menu shows only the items that apply, and grouping and **Status** leave archived tasks out. **Archive**, **Restore**, and **Delete** ask first, with the same confirmation as a section's **Select** bar. If you right-click a task outside the selection, or use a row's **⋮** menu, the action applies to that task alone.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/task-selection-menu-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-selection-menu-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Tasks list grouped by your groups: the Checkout and Payments sections, then Ungrouped, where Add product search and Write the 2.4 release notes are selected and outlined, with the selection's right-click menu open below them: Progress of 2 tasks, Mark 1 task as read and Star 2 tasks, then New group with 2 tasks… and Add 2 tasks to group, then Shut down agents in 1 task, Archive 2 tasks and Delete 2 tasks.">
+  <a href="/wp-content/uploads/task-selection-menu-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/task-selection-menu-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Tasks list grouped by your groups, with Add product search and Write the 2.4 release notes selected under Ungrouped and the selection's right-click menu open below them: Mark 1 task as unread, Star 2 tasks and Status of 2 tasks, then New group with 2 tasks… and Add 2 tasks to group, then Shut down agents in 1 task, Archive 2 tasks and Delete 2 tasks.">
   </a>
   <figcaption style="text-align:center; color:#888">The menu for two selected tasks.</figcaption>
 </figure>
@@ -379,21 +399,23 @@ Task rows and Todo rows both show a status, but the 2 statuses mean different th
 
 | Where | Values | What it means |
 |---|---|---|
-| **Task rows** | **Exploration**, **In Development**, **In Review**, **On hold**, **Later**, **Done**, **Archived** | How far the *work* has got. Kepler derives it from the task's checkouts and pull requests, unless you or an agent set it by hand |
-| **Todo rows** | **Open**, **Draft**, **Merged**, **Closed** for a pull request; the tracker's own state for an issue | The provider's own state on the pull request, and the workflow state your tracker uses for the issue (such as a Linear *In Progress* or a Jira *To Verify*) rather than a flat Open |
+| **Task rows** | **Exploration**, **In Development**, **In Review**, **Merged**, **Done**, **On hold**, **Later**, **Archived** | How far the *work* has got. Kepler derives it from the task's checkouts and pull requests, unless you or an agent set it by hand |
+| **Todo rows** | **Open**, **Draft**, **Queued**, **Merged**, **Closed** for a pull request; the tracker's own state for an issue | The provider's own state on the pull request, and the workflow state your tracker uses for the issue (such as a Linear *In Progress* or a Jira *To Verify*) rather than a flat Open. **Queued**, in orange, marks a GitHub.com pull request in the merge queue |
 
-Kepler derives a task's stage from this evidence:
+Kepler derives a task's status from this evidence:
 
 - **In Development**: uncommitted changes, or commits not yet merged into the base branch.
 - **In Review**: an open or draft pull request of the task's own.
-- **Done**: at least one of the task's branches has landed, the task has no open pull request of its own, and no checkout still carries commits that have not landed.
+- **Merged**: the task's own work has landed, the task has no open pull request of its own, and no checkout still carries commits that have not landed.
 - **On hold**, **Later**, and **Archived**: filing decisions, not evidence.
 
-A task sits at the furthest stage any of its checkouts reached, except **Done**, which follows its own rule.
+A task sits at the furthest status any of its checkouts reached, except **Merged**, which follows its own rule. **Merged** waits for the work to land, however it got there, including a rebase or squash merge, or a merge with no pull request.
 
-**Done** waits for the work to land, however it got there, including a rebase or squash merge, or a merge with no pull request. A task that's done but still has uncommitted changes or unpushed commits in a checkout reads **Done · local changes**, so you can decide whether to keep them before you archive.
+**Done** means the task is finished. You, an agent, or an automation can mark a task **Done**. By default, Kepler also marks a task **Done** as soon as its work merges, so a merged task reads **Done**. To have tasks stop at **Merged** instead, or wait for their linked issues to close, change **Mark tasks Done** in [Settings → Tasks](/kepler/settings-tasks). The first time Kepler marks a task **Done** this way, a callout on the task explains why.
 
-To set the stage yourself, click the progress control on its row. The same menu puts a task **On hold**, which pauses it until something happens, or sets it aside for **Later**. A Done task offers neither. See [Set a task's progress](/kepler/arranging-your-work#set-a-tasks-progress).
+A finished task that still has uncommitted changes or unpushed commits in a checkout adds **· local changes** to its status, so you can decide whether to keep them before you archive. When Kepler is unable to read a task's pull request or git history, the status shows the last known status, and its tooltip says so.
+
+To set the status yourself, click the status control on its row. The same menu puts a task **On hold**, which pauses it until something happens, or sets it aside for **Later**. A Done task offers neither. See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
 
 Each task row also shows one dot for each distinct session state, with a count of each.
 
@@ -403,11 +425,11 @@ Each task row also shows one dot for each distinct session state, with a count o
   </a>
   <figcaption style="text-align:center; color:#888">The status pill and session-state dots, with the breakdown on hover.</figcaption>
 </figure>
-<!-- TODO(screenshot): Replace — ade-session-dots-01: a v0.15 task row with two or more session states and a count above 1, one of them dormant so its dot is an outline, with the hover card open (its {count} agent sessions title and per-state tallies, for example 2 Waiting (ended), 1 Ready). The current figure stays until it's replaced. -->
+<!-- TODO(screenshot): Replace: ade-session-dots-01: a v0.15 task row with two or more session states and a count above 1, one of them dormant so its dot is an outline, with the hover card open (its {count} agent sessions title and per-state tallies, for example 2 Waiting (ended), 1 Ready). The current figure stays until it's replaced. -->
 
 The dots show what the *agents* are doing, which is separate from where the work stands, such as **Running**, **Waiting**, **Unread**, or **Error**.
 
-A waiting session also says what it's waiting on, such as **Permission** or **Question**. A session with an unanswered Kepler approval request reads **Approval needed**, even while its agent keeps working. A session that stopped after a failed turn, such as a rate limit, reads **Error**.
+A waiting session also says what it's waiting on, such as **Permission** or **Question**. A session with an unanswered Kepler approval request reads **Approval needed**, even while its agent keeps working. A session that stopped after a failed turn reads **Error**. A session that Kepler will continue when a usage limit resets reads **Waits until {time}**, or **Waits for the limit reset** when the agent does not report a time. See [Agent Sessions](/kepler/agent-sessions#session-status).
 
 When a session's turn ends but something it started keeps going in the background, such as a shell, the session reads **Background task running**, with a solid green dot. See [Agent Sessions](/kepler/agent-sessions).
 
@@ -444,9 +466,10 @@ You can change all of these defaults. See [Actions](/kepler/actions).
 </figure>
 
 - **Click a row** to select it and open the side panel. A plain click replaces whatever was open, except for panels you've pinned. When only that row's panel is open, click the row again to close it.
-- **Shift-click** a second row to open both side by side. The panel holds one column per open item, each with its own chat, so you can work several tasks at once without leaving the list.
-- **Ctrl/⌘-click** to add one row to the open set, or to close it again.
+- Shift + click a second row to open both side by side. The panel holds one column per open item, each with its own chat, so you can work several tasks at once without leaving the list.
+- Ctrl/⌘ + click to add one row to the open set, or to close it again.
 - **Double-click a row** to open the item's full task page. From a Todo row that's the page of the task behind it. A Todo row with no task yet has no page, so a double-click only opens its panel.
+- Ctrl/⌘ + click a task or session link, such as one in a chat, to open the task as a panel beside the open ones, whatever **Where tasks open** says in [Settings → Tasks](/kepler/settings-tasks#task-page-and-panels). **Ctrl/⌘ + Enter** on a focused link does the same.
 
 **From the keyboard**, the list is a single tab stop. Move through it like a tree with these keys:
 
@@ -472,7 +495,7 @@ On a focused task row, these keys act on that task, or on every selected task:
 | **U** | Mark the task read or unread |
 | **E** | Archive or restore the task |
 | **H** | Put the task on hold, or back to automatic |
-| **S** | Set the task's progress |
+| **S** | Set the task's status |
 | **G** | Add the task to a group, or change its group |
 | **R** | Rename the task |
 | **O** | Open the task page |
@@ -493,11 +516,11 @@ A new task appears in the list as soon as you press **Start** in the **New task*
   <figcaption style="text-align:center; color:#888">A new task while Kepler prepares it, with Kep narrating in its panel.</figcaption>
 </figure>
 
-Shift-click selects a range from your last plain click, as it does in Finder or VS Code. You can open up to 16 panels at once. Once they're all open, opening another closes the unpinned panel you opened longest ago. To arrange the panels in rows, see [Lay panels out in a grid](#lay-panels-out-in-a-grid).
+Shift + click selects a range from your last plain click, as it does in Finder or VS Code. You can open up to 16 panels at once. Once they're all open, opening another closes the unpinned panel you opened longest ago. To arrange the panels in rows, see [Lay panels out in a grid](#lay-panels-out-in-a-grid).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/multi-task-panels-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/multi-task-panels-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="Two task panels open side by side beside the Tasks list: Fix the cart total (In Development, pinned, with its Unpin panel button) and Upgrade the payment SDK (In Review, the active panel, outlined), each with its worktree card, session tab, conversation and message box. Both tasks are highlighted in the list's Recent group, and the row of views and the toolbar run across the top.">
+  <a href="/wp-content/uploads/multi-task-panels-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/multi-task-panels-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="Two task panels open side by side beside a narrow Tasks list: Fix the cart total (In Development, pinned, with its Unpin panel button) and Upgrade the payment SDK (In Review, the active panel, outlined), each with its worktree row, session tab, conversation and message box. Both tasks are highlighted in the list's Unread group.">
   </a>
   <figcaption style="text-align:center; color:#888">Several panels open side by side, each with its own chat.</figcaption>
 </figure>
@@ -506,7 +529,7 @@ Shift-click selects a range from your last plain click, as it does in Finder or 
 
 **Scroll.** Once the panel strip grows wider than the window, it scrolls instead of squeezing the columns below a readable width. Scroll it sideways with **Shift** and the mouse wheel, or a sideways trackpad swipe, even over a terminal.
 
-**Reorder.** Drag a panel by its header to a new place in the strip. A panel's **Panel actions** menu (**⋮**) offers **Move panel left** and **Move panel right**, and so do **Ctrl/⌘ + Alt/⌥ + Shift + ←** and **Ctrl/⌘ + Alt/⌥ + Shift + →**.
+**Reorder.** Drag a panel by its header to a new place in the strip. A panel's **Panel actions** menu (**⋮**) offers **Move panel left** and **Move panel right**, and so do **Ctrl/⌘ + Alt/⌥ + Shift + ←** and **Ctrl/⌘ + Alt/⌥ + Shift + →**. **Move panel to start** and **Move panel to end** (**Ctrl/⌘ + Alt/⌥ + Shift + Home** and **Ctrl/⌘ + Alt/⌥ + Shift + End**) move it to either end of the strip.
 
 **Solo.** Once 2 or more panels are open, **Solo panel** in the **⋮** menu (or **Ctrl/⌘ + Shift + M**) widens one panel across the strip. Drag the soloed panel's edges to resize it, or click **Maximize** in its header to fill the space. Click outside it, or click **Unsolo panel** in its header, to put the layout back.
 
@@ -516,11 +539,11 @@ If you start a task from **New task** while you're on the list, the new task ope
 
 **Open several at once.** Hover a section's header, except **Archived**, for a button that opens that section's rows in panels, up to the panel limit. A group's chip offers **Open group** for its tasks.
 
-**Quick look.** While panels are open, hover a task row and click **Quick look** (the eye button) to read the task in a card over the panels, without replacing them. To keep it, click **Open as panel**. Press **Escape** or click outside the card to close it.
+**Quick look.** Hover a task row and click **Quick look** (the eye button at the row's end) to read the task in a card over the panels, without replacing them. To keep it, click **Open as panel**. Press **Escape** or click outside the card to close it.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/quick-look-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/quick-look-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Dashboard with Fix the cart total open as a panel, dimmed behind a Quick look card of Update checkout copy whose header holds Open as panel, ringed, beside Terminal and Close. The card shows the task's branch, its session and its Changes column, while the task list stays on the left.">
+  <a href="/wp-content/uploads/quick-look-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/quick-look-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Dashboard with Fix the cart total open as a panel, dimmed behind a Quick look card of Update checkout copy whose header holds Open as panel, ringed, beside its ⋮ menu and Close. The card shows the task's worktree row, its session and its Changes pane, while the task list stays on the left.">
   </a>
   <figcaption style="text-align:center; color:#888">A task in Quick look, over the open panel.</figcaption>
 </figure>
@@ -571,8 +594,8 @@ A grid holds up to 16 panels, fewer in smaller windows. In a grid:
 ### Pin a panel
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/pin-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/pin-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="A task panel's Task actions menu, open from the ⋮ at the right end of its header between Terminal and Close: Open task page; Mark as unread, Star, Rename task (F2) and Progress (In Development); Add to group; Manage resources and Refresh; Copy task link and Copy task prompt; Panel, open on its submenu to the left with Pin panel highlighted; then Shut down all agents, Archive task and Delete task.">
+  <a href="/wp-content/uploads/pin-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/pin-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="A task panel's Task actions menu, open from the ⋮ beside Close at the right end of its header, with Panel open on its submenu to the left and Pin panel highlighted. Below Panel come Mark as unread, Star, Rename task, Status (In Development), Usage, Add to group, and the copy, archive and delete rows.">
   </a>
   <figcaption style="text-align:center; color:#888">Pin panel, in the Panel submenu of a task panel's ⋮ menu.</figcaption>
 </figure>
@@ -586,8 +609,8 @@ An unpinned panel is for browsing: a plain click on another row replaces it. To 
 Kepler always keeps one panel unpinned for browsing, so once every other panel is pinned, you cannot pin another. To release a pinned panel, click **Unpin panel** in its header.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/unpin-panel-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/unpin-panel-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="A pinned panel's header for Fix the cart total, with the Unpin panel button showing its tooltip between Terminal and the close button, above the task's worktree button.">
+  <a href="/wp-content/uploads/unpin-panel-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/unpin-panel-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A pinned panel's header for Fix the cart total, with the Unpin panel button showing its tooltip beside the ⋮ menu and Close, above the task's worktree row.">
   </a>
   <figcaption style="text-align:center; color:#888">Unpin panel, in a pinned panel's header.</figcaption>
 </figure>
@@ -613,7 +636,7 @@ A section appears only when it has something to show:
 | **Related ({count})** | Every task linked to the issue or pull request, archived ones included | An issue or pull request with at least one linked task |
 | **What's running** | The chat: session tabs and draft session tabs | Always, on an item you can start work on. You can resize it but not fold it |
 | **Plan** | The plan the conversation on screen has proposed | The agent produced one |
-| **Changes** | The checkout's commits, working changes, and file diffs, in the [side pane](#the-side-pane) | You opened a worktree's changes from its worktree button |
+| **Changes** | The checkout's commits, working changes, and file diffs, in the [side pane](#the-side-pane) | You opened a worktree's changes from the **Changes** tab or a [worktree row](#worktree-rows) |
 | **Terminals** | Terminal tabs across the task's checkouts, each with its program's status when it reports one | While a terminal is open. **Ctrl/⌘ + J** shows or hides it without stopping the shells |
 
 In **Related**, click a live task to open it in the panel, or an archived one to open its task page without restoring it. A task shows its own pull requests and issues as chips instead.
@@ -635,8 +658,8 @@ If you created a task with a prompt but have not started it, a **Task prompt** c
 The side panel's header holds:
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/task-preview-header-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-preview-header-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A task's side panel header: the fold chevron, the task title Upgrade the payment SDK, Open task page, the In Review progress control, then at the right end the Terminal button, the ⋮ Task actions menu and Close.">
+  <a href="/wp-content/uploads/task-preview-header-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/task-preview-header-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="A task's side panel header: the title Upgrade the payment SDK, Open task page and the In Review status control, with the ⋮ Task actions menu and Close at the right end. Below it, the worktree row for kepler/payment-sdk-v5 in acme-web shows 1 uncommitted file (+1 −1), the Remote, Pull request and Merge target cells, then Open in, Run, Terminal and its ⋮ menu.">
   </a>
   <figcaption style="text-align:center; color:#888">The side panel's header, on a task.</figcaption>
 </figure>
@@ -644,79 +667,90 @@ The side panel's header holds:
 - The item's badges and reference
 - On an issue or pull request, the people on it: a pull request's author, assignees, and reviewers, each reviewer marked with the state of their review, or an issue's assignee
 - The title, with a dot when a session needs you: blue for an unread turn, orange for one waiting on you
-- The progress control, on a task
-- The terminal control, on a task
-- **Manage pull request** (**…**) on a GitHub.com pull request, or **Manage GitHub issue** (a pencil after the title) on a GitHub.com issue
+- The status control, on a task
+- **Pull request actions** (**…**) on a pull request, or **Manage GitHub issue** (a pencil after the title) on a GitHub.com issue
 - **Unsolo panel** and **Maximize**, while the panel is soloed
 - **Unpin panel**, when the panel is pinned
-- **Panel actions** (**⋮**): **Close panel**, **Open task page**, **Open on {provider}** for an issue or pull request, **Pin panel**, **Solo panel**, **Move panel left**, **Move panel right**, **Close other panels**, and **Close all panels**. On a task, these items are part of its **Task actions** menu
+- **Panel actions** (**⋮**): **Close panel**, **Open task page**, **Open on {provider}** for an issue or pull request, **Pin panel**, **Solo panel**, **Move panel left**, **Move panel right**, **Move panel to start**, **Move panel to end**, **Close other panels**, and **Close all panels**. On a task, these items are part of its **Task actions** menu
 - **Close panel** (**Ctrl/⌘ + W** on the focused panel), at the end of the row
 
 Right-click a blank part of a task panel's header, or its title, to open the task's **Task actions** menu.
 
 An issue or pull request also has a status line with its provider state, session dots, repository, and last activity.
 
-**Manage a GitHub.com pull request or issue from its panel.** **Manage pull request** offers one button for each action GitHub allows, such as **Edit title and description**, **Close pull request**, and **Merge pull request**. **Manage GitHub issue** closes, reopens, or deletes the issue, and asks you to confirm a delete. See [Create and manage GitHub pull requests](/kepler/pull-request-integrations#create-and-manage-github-pull-requests) and [Close, reopen, or delete a GitHub issue](/kepler/issue-tracker-integrations#close-reopen-or-delete-a-github-issue).
+**Act on a pull request or GitHub.com issue from its panel.** **Pull request actions** lists the actions your host allows on the pull request now, such as **Merge pull request**, **Close pull request**, or **Reopen pull request**, and asks you to confirm the one you pick. An action that is unavailable shows locked, and says why. **Manage GitHub issue** closes, reopens, or deletes the issue, and asks you to confirm a delete. See [Create and manage pull requests](/kepler/pull-request-integrations#create-and-manage-pull-requests) and [Close, reopen, or delete a GitHub issue](/kepler/issue-tracker-integrations#close-reopen-or-delete-a-github-issue).
 
-Each pull request, issue, or artifact linked to a task has a chip under the header. While a pull request is open or in draft, its chip ends with its CI status: failing, pending, or passing. Hover a chip to see its card, or click it to read the item in the side pane. The **Resources** chip opens the task's **Resources** list in the [side pane](#the-side-pane), or closes it.
+Each pull request, issue, or artifact linked to a task has a chip in the header. While a pull request is open or in draft, its chip ends with its CI status: failing, pending, or passing. Hover a chip to see its card, or click it to read the item in the [side pane](#the-side-pane).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/artifact-chip-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/artifact-chip-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="The artifact attached to the task as a link chip, Acme gift cards, under the task's worktree button, with its hover card open showing the artifact's title, its link, Open and Copy link.">
+  <a href="/wp-content/uploads/artifact-chip-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/artifact-chip-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The artifact attached to Draft the gift-card landing page as a link chip, Acme gift cards, in the panel's title row above the kepler/gift-card-page worktree row, with its hover card open: the artifact's title, its link, Open, Copy link, and Ctrl+click to open in a tab.">
   </a>
-  <figcaption style="text-align:center; color:#888">A linked item's chip under the header, with its hover card.</figcaption>
+  <figcaption style="text-align:center; color:#888">A linked item's chip in the header, with its hover card.</figcaption>
 </figure>
 
 Hover a task's title to read its prompt. To copy the whole prompt, use **Copy task prompt** in the **⋮** menu. The prompt also appears first among the task's notes, labeled **Prompt**, and you cannot delete it.
 
 To rename a task, choose **Rename task** from its **⋮** menu, or press **F2** on its focused panel, then edit the name in place. Press **Enter** to save the change. Press **Escape** or click away to discard it.
 
-To fold the header down to its title row, use the chevron beside the title. A folded task header has a run control, and a row of icons that each open a view in the side pane.
-
-The run control runs the worktree's command, or opens the worktree in your editor when it has no commands. Its menu lists every command and an **Open in** submenu. The icons are:
-
-- **Show changes**: the changes of the worktree on its worktree button
-- **Show pull request**: the pull request that asks the most of you
-- **Show issue**: the unfinished issue updated last
-- **Show resources**: the **Resources** list
+To fold the header, use the chevron beside the title. A folded header keeps the title row, with the task's linked items as chips, and 1 [worktree row](#worktree-rows).
 
 A Done task with no unpushed work, and no agent working or waiting on you, shows *Ready to archive?* in its header. If an agent still keeps background work alive, such as a dev server, archiving stops that work and keeps the sessions. See [Arranging Your Work](/kepler/arranging-your-work).
 
-An archived task reads **Archived** where its progress control would be, in both its panel and its task page. Hover it to see when the task was archived. In place of the terminal control, the header shows **Restore** and **Delete**.
+An archived task reads **Archived** where its status control would be, in both its panel and its task page. Hover it to see when the task was archived. The header shows **Restore** and **Delete**.
 
 ### The side pane
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/dashboard-side-pane-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/dashboard-side-pane-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="A wide task panel for Fix the cart total with the Prompt note open in its side pane, right of the session. The panel's header reads In Review and holds the worktree card (kepler/fix-cart-total, its #51 pull request marked Changes requested, 2 uncommitted, main) and the #51 Open and #38 Open chips; the session shows its conversation and composer; the side pane's title row holds the resource switcher on Prompt, Copy, Edit and Close side pane, with the note's text below.">
+  <a href="/wp-content/uploads/dashboard-side-pane-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/dashboard-side-pane-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A wide task panel for Fix the cart total with the Prompt note open in its side pane, right of the session, and the Resources side tab selected beside Changes at the end of the session strip. The pane's title row holds Back to Resources, Prompt and the note's actions, over its author chip and text, while the header above shows the worktree row and the #38 Open, pull request and notes chips.">
   </a>
   <figcaption style="text-align:center; color:#888">A note open in a task panel's side pane, beside the session.</figcaption>
 </figure>
 
-A task panel opens its linked items, resources, and changes in a **side pane**, so you can read them without leaving the list for the task page. The following open in the side pane:
+A task panel opens its changes, resources, and linked items in a **side pane**, so you can read them without leaving the list for the task page. The **Changes** and **Resources** tabs, at the end of the session tabs, open the pane, each with a count. These also open in the side pane:
 
 - A linked pull request or issue chip
-- The **Resources** list, from the **Resources** chip, and any row in it
-- The uncommitted or commits chip on a worktree button
+- A cell of a [worktree row](#worktree-rows)
+- A link to one of the task's own notes
 
-The **Resources** list holds everything the task carries: **Pull requests**, **Issues**, notes, files, folders, links, and **Related tasks**. Click a group's heading to fold the group. Each row has a **⋮** menu. To add a resource of one kind, click the **+** on its group's heading. To add or change resources, click **Manage resources**, which opens the task's **Resources** screen.
+In a wide panel, the pane opens beside the sessions. Drag its edge (**Resize side pane**) to resize it, and Kepler remembers the width for each task. In a narrower panel, the pane opens over the sessions. Click the open tab again to close the pane. An item you opened from the **Resources** list shows **Back to Resources** in its title row, and one opened from **Changes** shows **Back to Changes**.
 
-A link to one of the task's own notes also opens the note in the side pane.
+To keep a pull request, issue, note, file, or artifact open beside your sessions, choose **Open in tab**, or Ctrl/⌘ + click it in the list. It opens as a tab beside the session tabs.
 
-In a wide panel, the pane opens beside the sessions. Drag its edge to resize it, and close it with **Close side pane** or **Escape**. In a narrower panel, the pane takes the sessions' place, with **Back to sessions** to return.
+A blue dot on the **Changes** or **Resources** tab, on a worktree row, or on a resource marks what an agent changed or attached since you last looked. The dot clears once you look.
 
 A wide task panel opens the side pane on its own when the worktree has changes. Once you close the pane, it stays closed for that task in that view. To choose when it opens on its own, set **Open the side pane in Dashboard panels** to **Always**, **Only when there are changes**, or **Never** in [Settings → Tasks](/kepler/settings-tasks#task-page-and-panels).
 
-Click the same chip again to close the pane. To move between the task's linked items and resources without closing the pane, use the switcher in the pane's title row. On the focused panel, 2 shortcuts show or hide the pane:
+On the focused panel, 2 shortcuts show or hide the pane:
 
 - **Ctrl/⌘ + Shift + G** shows or hides the worktree's changes.
 - **Ctrl/⌘ + Shift + E** shows or hides the **Resources** list.
 
+**The Changes pane** opens with a ship line of 4 steps, **Changes**, **Remote**, **Pull request**, and **Merge target**. Each step says where the branch stands and offers the action that moves it on, such as **Push** or **Create**. See [The ship line](/kepler/review-changes#the-ship-line).
+
+**The Resources list** holds everything the task carries: pull requests, issues, notes, files, folders, links, and related tasks.
+
+<figure style="text-align:center">
+  <a href="/wp-content/uploads/ade-resources-list-dec-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-resources-list-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Resources side tab open in Fix the cart total's panel: the Resources title with the Show chips All 7, pull requests 1 (with a dot), issues 1, notes 3 and links 2, then Add and the list menu. Needs you leads with pull request #51, Changes requested, above the Issues, Notes and Links groups, each with its add button.">
+  </a>
+  <figcaption style="text-align:center; color:#888">The Resources list, with Needs you on top and the Show chips.</figcaption>
+</figure>
+
+- **Needs you** comes first, with any pull request or issue that waits on you.
+- The **Show** chips narrow the list to one kind, such as pull requests or notes.
+- A long group shows its first 5 rows, with a button for the rest, such as **Show all 7 notes**.
+- To add a resource, click **Add** (**+**) in the list's title row and pick a kind, or click the **+** on a group's heading.
+- Each row has a **⋮** menu. A web link opens in your browser.
+
+To add or change several resources at once, choose **Manage resources** from the task's **⋮** menu, which opens the task's **Resources** screen.
+
 ### Issue comments
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/issue-comments-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/issue-comments-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Fix the cart total panel (In Review, its worktree card with #51 marked Changes requested, and the #51 Open and #38 Open chips) with GitHub issue #38 open in its side pane: Back to sessions, the issue title Cart total ignores discounts when tax is applied, the GITHUB and ISSUE #38 chips, Open, acme-web and the assignee alex-lee, the bug label and the description, then Comments · 3 with Refresh comments: jo-park, sam-ortiz and alex-lee, each with an avatar, an age and the comment text.">
+  <a href="/wp-content/uploads/issue-comments-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/issue-comments-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Fix the cart total panel with GitHub issue #38 open in its side pane: the back button, the issue title, the GITHUB and ISSUE #38 chips, Open, acme-web and the assignee alex-lee, the bug label and the description. Then Comments · 3 with Refresh comments: jo-park, sam-ortiz and alex-lee, each with an avatar, an age and the comment text.">
   </a>
   <figcaption style="text-align:center; color:#888">An issue's comments, under its summary in the side pane.</figcaption>
 </figure>
@@ -725,59 +759,53 @@ An issue you open in a side pane, or on the task page, shows its discussion unde
 
 Comments work for GitHub, GitHub Enterprise, GitLab, GitLab Self-Hosted, Jira, and Jira Server issues. Kepler shows comments to you but does not pass them to the agent as task context.
 
-### The worktree button
+### Worktree rows
 
-Below the header, each of the task's checkouts appears as a **worktree button** with 2 rows: what identifies the checkout on top, and what's in it below.
+Below the title, a task panel's header lists the task's worktrees and folders as rows.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/worktree-button-nov-2026@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/worktree-button-nov-2026@2x.png" class="help-center-img img-bordered" alt="The side panel header for Fix the cart total, with the worktree button below it. The top row reads kepler/fix-cart-total and acme-web, and the bottom row shows 2 uncommitted (+2 −1), the merge target main with a check mark, and Run's + button.">
+  <a href="/wp-content/uploads/worktree-button-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/worktree-button-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The side panel header for Upgrade the payment SDK, expanded to list the task's two worktrees as rows: kepler/payment-sdk-docs and kepler/payment-sdk-v5, both in acme-web. Each row shows its Changes, Remote, Pull request and Merge target cells, then Open in, Run and Terminal with their menus and the row's ⋮, and the selected kepler/payment-sdk-v5 row has 1 uncommitted file (+1 −1).">
   </a>
-  <figcaption style="text-align:center; color:#888">A task's worktree button, below the header.</figcaption>
+  <figcaption style="text-align:center; color:#888">A task's worktree rows, below the title.</figcaption>
 </figure>
 
-The button's rows hold:
+Each row shows:
 
-| Row | What it shows |
-|---|---|
-| **Top** | The branch and repository, the worktree's own pull request with its CI status, and the upstream control |
-| **Bottom** | Chips for uncommitted files, commits, and the merge target, plus **Open in** (in the desktop app) and **Run** |
+- The branch and repository, and the worktree's pull request
+- Cells for the 4 steps from your edits to the merge target: **Changes**, **Remote**, **Pull request**, and **Merge target**. Click a cell to open the worktree's changes on that step in the [side pane](#the-side-pane).
+- **Open in**, which opens the checkout in your default editor. Other editors are in its chevron menu.
+- **Run**, which runs one of the repository's commands. While the repository has none, it adds one.
+- **Terminal**, which opens a terminal in the worktree
+- **⋮**, the [worktree menu](#the-worktree-menu)
 
-The button's controls do the following:
+The uncommitted changes count has its own menu, with **Open working changes**, **Stage all changes**, **Stash changes**, and **Discard all changes…**. A merged worktree's row says **Merged into {target}**.
 
-- **Branch name**: opens or closes the worktree's changes in the side pane. Its **⋮** opens the [worktree menu](#the-worktree-menu).
-- **Upstream control**: runs the action its counts call for. It offers **Pull** when the branch is behind, **Push** when it's ahead, and **Publish** when the branch is not on a remote yet. When the branch has diverged, or after you apply a rebase, it offers **Force push** after a confirmation. **Fetch** and the upstream row are in its chevron menu.
-- **Uncommitted** and **commits** chips: open the worktree's changes in the side pane, on that scope. Click the chip that's showing again to close the side pane, or the other chip to switch scope.
-- **Merge target** chip: shows how the branch compares with its merge target. While the target is ahead, its menu offers **See what's new on {target}**. See [What's new on the merge target](/kepler/review-changes#whats-new-on-the-merge-target). The menu also offers **Rebase onto {target}** and **Merge {target} into this branch**. See [Review What a Coding Agent Changed](/kepler/review-changes#updating-from-the-base).
-- **Open in**: opens the checkout in your default editor. Other editors are in its chevron menu.
-- **Run**: runs one of the repository's commands. While the repository has none, it shows a **+** that adds one.
+Up to 3 rows show at once. To show more or fewer, drag the divider below them (**Resize the worktree list**). In a folded header, 1 row follows the worktree with the latest changes. Its switcher lists the task's other worktrees and ends with **Show all**. Pick a worktree to pin the row to it, or choose **Follow the active worktree** to follow again.
 
-The button also tells you what needs doing, such as unpushed commits, or a paused rebase or merge you can continue or abort from the button. Hover any chip to see what a click does, or right-click the chip for the worktree's menu.
+When a task has more than one checkout, the terminal strip's **+** opens a chooser that lists the checkouts by branch.
 
 #### The worktree menu
 
-The worktree menu is the same wherever a worktree appears, on the worktree button and on the task page. It holds:
+The worktree menu is the same wherever a worktree appears, on a worktree row and on the task page. It holds:
 
 - **Open changes**, **Open in**, and the worktree's pull request
+- **Open commit graph beside**, on the Dashboard, which opens the repository's commit graph as a panel beside the task. See [Repos and the Commit Graph](/kepler/kepler-repos).
 - **Continue {operation}** and **Abort {operation}** during a stopped rebase or merge
-- A **Branch** submenu: **Rename branch**, **Rebase onto {target}** and **Merge {target} into this branch**, **Push**, **Pull**, and **Fetch**, **Set upstream** or **Change upstream**, and **Change merge target…**
+- A **Branch** submenu, with **Rename branch**, **Set upstream** or **Change upstream**, **Change merge target…**, and the branch's sync actions, such as **Push** and **Pull**
 - **New session here**, **New terminal here**, and **Run command here**
 - **Copy branch name**, **Copy worktree path**, and **Copy remote URL**
 - **Detach worktree…** and **Delete worktree…**, or **Recreate worktree** for a checkout that's gone
 
 **Set or change the upstream.** **Set upstream** or **Change upstream** opens a searchable list of remote branches. Any remote branch can be the upstream, under any name, and **Push** then pushes there. See [Set or change the upstream](/kepler/review-changes#set-or-change-the-upstream).
 
-**More than one worktree.** A task's worktrees collapse into one worktree button. Step through them with the switcher on the branch name, or with the up and down arrow keys on the button. The switcher lists the live worktrees first, then the **Merged** and **Gone from disk** groups. Until you pick one, the button shows the worktree with the latest changes. To see them all at once, use the toggle on the button's leading edge (**Show all {count} worktrees**). Worktrees whose branches have merged share a single row, from which you can delete them through the same cleanup list that archiving uses.
-
-From the keyboard, a worktree button is 2 tab stops, one for its changes and one for its actions. Use the left and right arrow keys to move inside each.
-
-When a task has more than one checkout, the terminal strip's **+** opens a chooser that lists the checkouts by branch.
+To rebase onto the merge target or merge it into the branch, use the **Merge target** step. See [Updating from the base](/kepler/review-changes#updating-from-the-base).
 
 ***
 
 ## Go to a task or file
 
-To jump to a task, a pull request or issue, a file, or something said in a chat, or to run a command, open the palette from anywhere. It has 5 tabs: **All**, **Tasks**, **Todo**, **Files**, and **Chats**. To open it:
+To jump to a task, a pull request or issue, a file, or something said in a chat, or to run a command, open the palette from anywhere. It has these tabs: **All**, **Tasks**, **Todo**, **Chats**, **Repos** (while the [Repos view](/kepler/kepler-repos) is available), and **Files**. To open it:
 
 - Click the **Search Kepler** field in the top bar, or press **Ctrl/⌘ + Shift + P** or **F1** (**View › Command Palette…**), to open **Go to task or command**, on **All**.
 - **Ctrl/⌘ + P** (**File › Go to File…**) opens **Go to file**, on **Files**.
@@ -785,26 +813,30 @@ To jump to a task, a pull request or issue, a file, or something said in a chat,
 To switch tabs, click a tab, press **←** or **→** while the search field is empty, or press **Shift + Tab**. In an empty field, you can also type **@** for **Files**, **?** for **Chats**, or **>** to show only commands. Press **Backspace** to return to **All**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/palette-all-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/palette-all-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The palette's All view as it opens, with the All, Tasks, Todo, Files and Chats tabs under its search field, and Needs you (1) listing Add product search expanded to its Run npm test request with Deny (Ctrl + Shift + Enter) and Allow (Ctrl + Enter). Below come Unread (1) with Fix the cart total, the Suggested and General commands with their keys, and a footer naming the Open, Allow and Deny keys.">
+  <a href="/wp-content/uploads/palette-all-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/palette-all-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The palette's All view as it opens, with the All, Tasks, Todo, Chats, Repos and Files tabs under its search field, and Waiting on you (2) listing Add product search expanded to its Run npm test request with Deny (Ctrl + Shift + Enter) and Allow (Ctrl + Enter), then Fix the cart total. Below come Frequent tasks, the Suggested commands with their keys, and a footer naming the Open, Allow and Deny keys.">
   </a>
   <figcaption style="text-align:center; color:#888">The palette as it opens, on All, with a request ready to answer.</figcaption>
 </figure>
 
-**All** opens on the tasks that need you (**Needs you**, then **Unread**), followed by the commands. Work waiting on your other machines is listed under **Other machines**; pick one to switch to its window.
+**All** opens with these groups, in this order:
+
+- **Waiting on you**: the tasks that need you, including unread replies and work waiting on your other machines. Pick a task on another machine to switch to its window.
+- **Frequent tasks**: the tasks you open most.
+- The commands.
 
 To answer a permission or approval request without opening the session, highlight its row on **All**. The row shows the request with **Allow** (or **Approve**) and **Deny**. Press **Ctrl/⌘ + Enter** to allow it, or **Ctrl/⌘ + Shift + Enter** to deny it. The menu beside **Allow** has broader answers, such as allowing it for the rest of the session or always.
 
-On **All**, type to search your tasks, todos, and commands at once. Under **More ways to search**, rows turn what you typed into a search of your chats or files, a new task, or an [Ask Kepler](/kepler/ask-kepler) chat. Paste a pull request or issue link to open it or start a task from it.
+On **All**, type to search your tasks, todos, and commands at once, in one list, with up to 3 matching repositories. Below the matches, rows turn what you typed into a search of all chats or files, a new task, or an [Ask Kepler](/kepler/ask-kepler) chat. Paste a pull request or issue link to open it or start a task from it.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/go-to-task-palette-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/go-to-task-palette-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The palette on its Tasks tab: a search field reading Go to task, or type @ for files, > for commands or ? for chats, the All, Tasks, Todo, Files and Chats tabs with Tasks selected, and your tasks under Needs attention, Unread, Recent and Not started, with Fix the cart total checked as the current task, above the key hints All, Open, Actions, and Switch tab with the left and right arrow keys.">
+  <a href="/wp-content/uploads/go-to-task-palette-nov-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/go-to-task-palette-nov-2026-v6@2x.png" class="help-center-img img-bordered" alt="The palette on its Tasks tab: a search field reading Search tasks by name or number, the All, Tasks, Todo, Chats, Repos and Files tabs with Tasks selected, and your tasks under Needs attention, Unread, Recent and Not started, with Fix the cart total checked as the current task, above the key hints All, Open, Actions, and Switch tab with the left and right arrow keys.">
   </a>
   <figcaption style="text-align:center; color:#888">The Tasks tab, listing your tasks to switch to.</figcaption>
 </figure>
 
-**Tasks** lists your tasks in the same groups as the Dashboard, with a check mark on the one you're in. Type to narrow the list, or paste a Kepler task link. You can also find a task by its pull request or issue, from its link or a number such as #51. Archived tasks follow the live ones. Press **Enter** to switch to the highlighted task. Below the matches, 3 rows turn what you typed into something else:
+**Tasks** lists your tasks in the same groups as the Dashboard, with a check mark on the one you're in. Type to narrow the list, or paste a Kepler task link. You can also find a task by its pull request or issue, from its link or a number such as #51. Archived tasks that match well rank among the live ones. Press **Enter** to switch to the highlighted task. Below the matches, 3 rows turn what you typed into something else:
 
 - **Search files for “{query}”** searches every task's files for it.
 - **New task: “{query}”** puts it in the **New task** composer.
@@ -814,24 +846,26 @@ On **All**, type to search your tasks, todos, and commands at once. Under **More
 
 **Files** searches the files of the task you're in. Before you type, it lists the files **Changed in this task**, then **Recent in this task**. Type a name, or a full path to open it.
 
-**Chats** searches what was said in your agent chats across every task, archived sessions included. Results are grouped by chat, and your own messages show a person icon. Pick a result to open its session at that message.
+**Repos** finds a repository by name, alias, or path, and opens it in the Repos view.
+
+**Chats** searches what was said in your agent chats, archived sessions included. Like **Files**, it starts on the task you're in. Results are grouped by chat, and your own messages show a person icon. Pick a result to open its session at that message.
 
 On **Files** and **Chats**, the scope chip at the end of the tabs names the task being searched, or reads **All tasks**. To search another task, click the chip or press **Alt + S**, or **⌘ + ⌥ + S** on macOS, then pick a task or type to find one. To search every task, pick **All tasks** or click the chip's **×**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/palette-chats-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/palette-chats-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The palette on its Chats tab, searching all tasks (All tasks scope chip) for discount: one chat, Fix the cart total, marked Running with 3 matches, then its three messages with discount highlighted, two from the agent and your own prompt, Fix the cart total: discounts should apply before tax, above the key hints All, Open, Scope (Alt S) and Switch tab (Shift Tab).">
+  <a href="/wp-content/uploads/palette-chats-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/palette-chats-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The palette on its Chats tab, opened from the Fix the cart total task and scoped to it (a Fix the cart total chip with a clear button), searching for discount: one chat, Fix the cart total, marked Running with 3 matches, then its three messages with discount highlighted, two from the agent and your own prompt, above the key hints All, Open, Scope (Alt S) and Switch tab (Shift Tab). The tabs read All, Tasks, Todo, Chats, Repos and Files.">
   </a>
   <figcaption style="text-align:center; color:#888">The Chats tab, with matches grouped by chat.</figcaption>
 </figure>
 
-**Commands.** To show only commands, type **>** in an empty field, or press **Ctrl/⌘ + Shift + P** again while **All** is showing. Before you type, the list starts with **Suggested**, led by the commands you use most. Each command shows its keyboard shortcut. The list also has a row for each Settings page and for actions such as **Switch to window: {name}**. Press **Enter** to run the highlighted command. To give it a different key, click **Change shortcut** on its row.
+**Commands.** To show only commands, type **>** in an empty field, or press **Ctrl/⌘ + Shift + P** again while **All** is showing. Before you type, the commands are grouped under headings, starting with **Suggested commands**, led by the commands you use most, then groups such as **General commands** and **Navigation commands**. Each command shows its keyboard shortcut. The list also has a row for each Settings page and for actions such as **Switch theme: {name}**, **Go to view: {name}**, **Set default agent: {name}**, and **Switch to window: {name}**. Press **Enter** to run the highlighted command. To give it a different key, click **Change shortcut** on its row.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/palette-commands-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/palette-commands-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The palette's All view filtered to commands: a Commands chip with an x in a search field reading Search commands, or type @ for files or ? for chats, the All, Tasks, Todo, Files and Chats tabs with All selected, and the Suggested commands, New task (highlighted, with its Change shortcut keyboard button), Go to what needs you next (F8), Toggle Ask Kepler chat, New Ask Kepler chat, Open settings and others, then the General commands, above the key hints All, Run, and Switch tab with the left and right arrow keys.">
+  <a href="/wp-content/uploads/palette-commands-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/palette-commands-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The palette's All view filtered to commands: a Commands chip with an x before Search commands, the All, Tasks, Todo, Chats, Repos and Files tabs with All selected, and Suggested commands, New task… (highlighted, with its Change shortcut keyboard button), Go to what needs you next (F8), Go to next in Needs attention, Toggle Ask Kepler chat, New Ask Kepler chat, Open settings, Send feedback…, Clean up worktrees and Open release notes, then the General commands from Toggle terminal, above the key hints All, Run, and Switch tab with the left and right arrow keys.">
   </a>
-  <figcaption style="text-align:center; color:#888">The palette showing only commands, with Suggested first.</figcaption>
+  <figcaption style="text-align:center; color:#888">The palette showing only commands, with Suggested commands first.</figcaption>
 </figure>
 
 Each row has a menu of its actions, also on **Alt/⌥ + Enter**. For how a file opens on the task page, see [The Task View](/kepler/task-view#opening-a-file).

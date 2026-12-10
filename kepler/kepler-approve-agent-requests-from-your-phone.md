@@ -1,6 +1,8 @@
 ---
 title: Approve Coding Agent Requests from Your Phone with Kepler
-description: In Kepler, turn on Remote Access and pair your phone to see what Claude Code, Codex, and other agents are doing, get notified, and answer their permission requests.
+description: "In Kepler, turn on Remote Access and pair your phone to see what Claude Code, Codex, and other agents are doing, get notified, and answer permission requests."
+post_date: "2026-11-17 20:12:33"
+post_excerpt: "In Kepler, turn on Remote Access and pair your phone to see what Claude Code, Codex, and other agents are doing, get notified, and answer permission requests."
 product: Kepler
 feature: Remote Access
 content_type: how-to
@@ -11,13 +13,23 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [phone, mobile, remote-access, permissions, permission-requests, approve, approvals, away-from-desk, coding-agents, claude-code, codex, qr-code, plan-review]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-agent-workflows"
+    nav_label: "Approve Agent Requests from Your Phone"
+    nav_order: 60
+    nav_parent: "kepler-agent-workflows"
+    page_type: "content"
+    card_icon: "device-mobile-message"
+    card_color: "red"
+    card_description: "Pair your phone with Remote Access and answer your agents' permission requests"
+    rank_math_description: "In Kepler, turn on Remote Access and pair your phone to see what Claude Code, Codex, and other agents are doing, get notified, and answer permission requests."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken lets you see what your coding agents are doing and approve their requests from your phone. Turn on Remote Access in Kepler on your computer, scan its QR code with your phone, and answer each permission request from Claude Code, Codex, or any other agent in your phone's browser, with the same choices as on your desktop. Your phone can also notify you when an agent needs you.
 
@@ -49,7 +61,7 @@ Remote Access opens this Kepler from another device, such as your phone, through
 2. Click **Turn on Remote Access**.
 3. In **Name this machine**, keep the name Kepler fills in, or enter a name you recognize, then click **Turn on Remote Access** in the dialog.
 
-Remote Access stays on until you turn it off, including after Kepler restarts. By default, Kepler keeps your computer awake while Remote Access is on, so your agents keep working while you are away. To change this, use **Keep this machine awake while agents work** in **Settings → Agents → Keep agents running**. See [Remote Environments](/kepler/remote-environments#turning-on-remote-access).
+Remote Access stays on until you turn it off, including after Kepler restarts. By default, Kepler keeps your computer awake while Remote Access is on, so your agents keep working while you are away. To change this, use **Keep this machine awake while agents work** in **Settings → Agents → Keep agents running**. See [Remote Environments](/kepler/kepler-remote-access#turning-on-remote-access).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/remote-access-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
@@ -139,7 +151,7 @@ A permission request pins to the top of its session. It names the tool the agent
 | **Reject** | Refuses this call |
 | **Reject always** | Refuses it permanently |
 
-You see only the choices the agent offers. A session in Terminal mode shows the same card, with **Reject**, **Allow**, and an **Allow always** button for each scope. The agent continues as soon as you answer. If you already answered on another device, Kepler says **Already answered**. See [Agent Sessions](/kepler/agent-sessions#permission-requests).
+You see only the choices the agent offers. A session in Terminal mode shows the same card, with **Reject**, **Allow**, and an **Allow always** button for each scope. The agent continues as soon as you answer. If you already answered on another device, Kepler says **Already answered**. See [Agent Sessions](/kepler/kepler-agent-requests#permission-requests).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/agent-permission-request-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -174,9 +186,9 @@ You can answer some requests from the phone's notification, even on the lock scr
 
 Other requests wait in the session the same way, and you answer them on the phone as you do on your computer:
 
-- **A plan review.** Read the agent's plan, then **Approve** it or comment and tap **Request changes (*n*)**. See [Reviewing a plan](/kepler/agent-sessions#reviewing-a-plan).
-- **A question.** Pick an option, or type your own answer, and submit. See [Multiple-choice and multi-select questions](/kepler/agent-sessions#multiple-choice-and-multi-select-questions).
-- **An approval request**, when an agent asks Kepler itself to do something, such as delete a worktree. Tap **Approve** or **Deny**. See [Approval requests](/kepler/agent-sessions#approval-requests).
+- **A plan review.** Read the agent's plan, then **Approve** it or comment and tap **Request changes (*n*)**. See [Reviewing a plan](/kepler/kepler-agent-requests#reviewing-a-plan).
+- **A question.** Pick an option, or type your own answer, and submit. To answer in the chat instead, tap **Chat about this**. To decline, tap **Cancel**, which ends the agent's turn. See [Multiple-choice and multi-select questions](/kepler/kepler-agent-requests#multiple-choice-and-multi-select-questions).
+- **An approval request**, when an agent asks Kepler itself to do something, such as delete a worktree. Tap **Approve** or **Deny**. See [Approval requests](/kepler/kepler-agent-requests#approval-requests).
 
 Questions, approval requests, and plan reviews also open in the answer sheet. For a plan review, the sheet shows the plan with **Approve & implement**. To request changes, open the session. To answer from the notification instead, see [Answer from the notification](#answer-from-the-notification).
 
@@ -212,8 +224,8 @@ No. Only your GitKraken account can connect. You can disconnect any single devic
 
 ## Related pages
 
-- [Remote Environments: Remote access](/kepler/remote-environments#remote-access-reach-kepler-from-another-device)
-- [Remote Environments: Using Kepler on a phone](/kepler/remote-environments#using-kepler-on-a-phone)
-- [Agent Sessions: When the agent asks you something](/kepler/agent-sessions#when-the-agent-asks-you-something)
-- [Agent Sessions: Notifications](/kepler/agent-sessions#notifications)
+- [Remote Environments: Remote access](/kepler/kepler-remote-access)
+- [Remote Environments: Using Kepler on a phone](/kepler/kepler-remote-access#using-kepler-on-a-phone)
+- [Agent Sessions: When the agent asks you something](/kepler/kepler-agent-requests)
+- [Agent Sessions: Notifications](/kepler/kepler-agent-requests#notifications)
 - [Kepler Quick Answers: Running Coding Agents](/kepler/quick-answers)

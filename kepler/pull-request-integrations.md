@@ -1,31 +1,43 @@
 ---
-title: Pull Request Integrations
-description: Connect your Git hosts to Kepler, cloud or self-hosted, so the pull requests you authored and the ones waiting on your review land in one list, already matched to the worktrees they belong to.
+title: Pull Request Integrations in Kepler
+description: "Kepler lists the pull requests you authored and the ones waiting on your review, from cloud or self-hosted Git hosts, matched to your worktrees."
+post_date: "2026-06-09 17:11:42"
+post_excerpt: "Kepler lists the pull requests you authored and the ones waiting on your review, from cloud or self-hosted Git hosts, matched to your worktrees."
 product: Kepler
 feature: Pull Request Integrations
 content_type: how-to
 audience: developer
 plan_required: all
 os_support: [Windows, macOS, Linux]
-git_hosts: [github, github-enterprise, gitlab, gitlab-self-hosted, bitbucket, azure-devops]
-integrations: [github, github-enterprise, gitlab, gitlab-self-hosted, bitbucket, azure-devops]
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, bitbucket-data-center, azure-devops, azure-devops-server]
+integrations: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, bitbucket-data-center, azure-devops, azure-devops-server]
 hosted_variant: both
-status: GA
-last_verified: 2026-11
+status: preview
+last_verified: 2026-12
 llms_include: true
 tags: [integrations, pull-requests, github, gitlab, bitbucket, bitbucket-data-center, azure-devops, self-hosted, worktrees, accounts, settings]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-integrations"
+    nav_label: "Pull Request Integrations"
+    nav_order: 40
+    nav_parent: "kepler-integrations"
+    page_type: "content"
+    card_icon: "git-pull-request"
+    card_color: "green"
+    card_description: "Bring pull requests from your Git hosts, cloud or self-hosted, into one list"
+    rank_math_description: "Kepler lists the pull requests you authored and the ones waiting on your review, from cloud or self-hosted Git hosts, matched to your worktrees."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Connect a Git host to see the pull requests you authored, and the ones waiting on your review, in [the Kepler interface](/kepler/kepler-interface). Kepler also matches each pull request to your existing worktrees, so a branch you are working on shows its pull request wherever the branch appears.
+Connect a Git host to Kepler by GitKraken to see the pull requests you authored, and the ones waiting on your review, in [the Kepler interface](/kepler/kepler-interface). Kepler also matches each pull request to your existing worktrees, so a branch you are working on shows its pull request wherever the branch appears.
 
 You manage providers in the **Issues and pull requests** section of **Settings → Integrations**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/provider-integrations-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations: Azure DevOps and GitHub read Connected, each with Disconnect, Reconnect and the visibility line Everything visible with Choose what's visible…, and Azure DevOps lists two accounts, Alex Lee (primary) and Alex Lee (Contoso). Azure DevOps Server, Bitbucket, Bitbucket Data Center, GitHub Enterprise, GitLab, GitLab Self-Hosted, Jira, Jira Server / Data Center, Linear and Trello each offer Connect.">
+  <a href="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/provider-integrations-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Issues and pull requests section of Settings › Integrations, with GitKraken MCP connection set to Use account defaults and the providers not yet connected offering Connect. Azure DevOps and GitHub read Connected, each with Read issues and PRs in this profile turned on, Everything visible, and a checkbox per account under Accounts: Alex Lee (Primary) and Alex Lee (Contoso) for Azure DevOps, and alex-lee for GitHub.">
   </a>
   <figcaption style="text-align:center; color:#888">Issues and pull requests, in Settings → Integrations.</figcaption>
 </figure>
@@ -106,8 +118,8 @@ Once connected, a self-hosted provider lists each server on its own row, with a 
 - To make a server the provider's default connection, click **Set as primary**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/self-hosted-installations-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/self-hosted-installations-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="GitHub Enterprise in Settings › Integrations with Add connection beside its name and one row per server: github.acme.example and ghe.contoso.example, each signed in as alex-lee, marked Connected, with a GitKraken account storage chip, Replace PAT and Disconnect; the first is marked Primary and the second offers Set as primary. Below them, Everything visible with Choose what's visible…, and a notice that agents' GitKraken MCP server acts as alex-lee (https://github.acme.example), the primary connection on your GitKraken account.">
+  <a href="/wp-content/uploads/self-hosted-installations-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/self-hosted-installations-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="GitHub Enterprise in Settings › Integrations with Add connection beside its name, Read issues and PRs in this profile turned on, and one card per server: github.acme.example and ghe.contoso.example, each signed in as alex-lee, marked Connected, with a GitKraken account storage chip, Replace PAT, Disconnect and a ticked Read issues and pull requests from this account; the first is marked Primary and the second offers Set as primary. Below them, Everything visible with Choose what's visible…, and a notice that with account defaults, agents' GitKraken MCP server uses alex-lee (https://github.acme.example), the primary connection.">
   </a>
   <figcaption style="text-align:center; color:#888">A self-hosted provider with 2 servers connected.</figcaption>
 </figure>
@@ -116,8 +128,9 @@ Use these controls to manage connected providers:
 
 | Control | What it does |
 |---|---|
-| **Reconnect** | Runs authorization again. Use it when a sign-in has expired |
-| **Disconnect** | Removes the provider. See [Disconnect a provider](#disconnect-a-provider) |
+| **Reconnect** | Runs authorization again when a sign-in has expired. A cloud provider with several accounts offers **Add account** instead |
+| **Disconnect** | Removes the provider, or one account of it. See [Disconnect a provider](#disconnect-a-provider) |
+| **Read issues and PRs in this profile** | Pauses this provider's reads in the current [profile](/kepler/kepler-profiles). See [More than one account of the same provider](#more-than-one-account-of-the-same-provider) |
 | **Refresh** | At the top of the section, checks every provider again |
 
 A provider's row can show a warning:
@@ -140,7 +153,7 @@ When you start work on a pull request from a repository you have never cloned, K
 | **GitLab**, **GitLab Self-Hosted** | Your connected account's token |
 | **Bitbucket**, **Bitbucket Data Center**, **Azure DevOps**, **Azure DevOps Server** | Your own Git credentials |
 
-A self-hosted repository clones through the account connected to that server. When a provider has more than one account, the clone uses the account Kepler reads from: **Read from this account** where you set one, otherwise the primary.
+A self-hosted repository clones through the account connected to that server. When a provider has more than one account, the clone uses one of the accounts Kepler reads from.
 
 Kepler does not write the token into the clone's `.git/config` or the remote's URL.
 
@@ -150,20 +163,19 @@ If Kepler has no usable token for the host, the clone uses your own Git credenti
 
 ## More than one account of the same provider
 
-You can connect several accounts of the same provider. When a provider has two or more, an **Accounts** list appears under its row with one entry per account.
-
-Each entry carries two independent controls:
+You can connect several accounts of the same provider. To connect another account of a cloud provider, click **Add account** on its row. Each connected provider lists its accounts under **Accounts**, and each account has two independent controls:
 
 | Control | What it changes | How far it reaches |
 |---|---|---|
-| **Read from this account** | Which account Kepler reads this provider's pull requests and issues from | Kepler only, and non-destructive |
+| **Read issues and pull requests from this account** | Whether Kepler reads this provider's pull requests and issues from the account. Every account starts selected, and at least one must stay selected | Kepler only |
 | **Set as primary** / **Primary** | The provider's primary account | Everywhere: other Kepler windows, the `gk` CLI, and GitKraken Desktop |
 
-**Browsing a secondary account does not change your primary.** Selecting **Read from this account** on a second account switches what Kepler shows you and leaves the primary alone. The primary is the default read account, so a provider with no override reads through it.
+How Kepler reads and uses the accounts:
 
-**Agents keep acting as the primary account.** Your agents' GitKraken MCP server always uses the primary connection of your GitKraken account, even when Kepler reads a provider through another account.
-
-Changing either one clears that provider's saved filters.
+- Kepler reads from every selected account. Lists show the pull requests of all of them, and Kepler acts on each pull request through the account that read it. Selecting or clearing an account leaves the primary as it is.
+- To stop reading a provider in the current [profile](/kepler/kepler-profiles), turn off **Read issues and PRs in this profile** on its row. The row reads **Reads paused**, and the provider's items leave Todo and the pickers until you turn it back on.
+- Agents use the primary account by default. For new Claude Code and Codex sessions, you can pick another connection in [GitKraken MCP connection](/kepler/settings-integrations#gitkraken-mcp-connection), at the top of the **Issues and pull requests** section. **Use account defaults** keeps the primary, and other agents use their own MCP configuration.
+- An account that fails to sign in says what to do in its entry under **Accounts**: clear its checkbox to stop the failed reads, or disconnect it and connect it again with **Add account**.
 
 ***
 
@@ -178,10 +190,9 @@ Click **Disconnect** on the provider's row in **Settings → Integrations** and 
   <figcaption style="text-align:center; color:#888">A connected provider's row.</figcaption>
 </figure>
 
-Disconnecting affects more than Kepler: it removes the connection from your GitKraken account, so the `gk` CLI and GitKraken Desktop lose it too. What happens to the provider depends on whether you have another account connected:
+Disconnecting affects more than Kepler: it removes the connection from your GitKraken account, so the `gk` CLI and GitKraken Desktop lose it too.
 
-- **With another account connected**, Kepler promotes it to primary and the provider stays connected under it. Nothing else changes.
-- **With no other account connected**, Kepler removes the provider entirely, with its saved filters and its rows in your lists.
+When a provider has several accounts, each account under **Accounts** has its own **Disconnect**, and the **Disconnect account?** confirmation names the account. Your other accounts of that provider stay connected. Disconnecting the last account disconnects the provider, with its saved filters and its rows in your lists.
 
 Disconnecting a self-hosted server whose token is kept on this device only removes the token from this device alone. Your GitKraken account and your other devices are not affected.
 
@@ -211,7 +222,7 @@ Kepler reads these fields from a pull request:
 |---|---|
 | **Number and title** | |
 | **Description** | The pull request body |
-| **State** | **Open**, **Draft**, **Merged**, or **Closed** |
+| **State** | **Open**, **Draft**, **Merged**, or **Closed**. A GitHub.com pull request in the merge queue reads **Queued**, in orange |
 | **Repository** | Name, owner, and host |
 | **Author** | When the provider reports one. A row shows **Yours** for a pull request you authored, and **Review** for someone else's |
 | **Head and base branch** | When the provider reports them |
@@ -239,7 +250,7 @@ Your pull requests appear in 4 places:
 | [Review What a Coding Agent Changed](/kepler/review-changes) | Reading the diff and the commits behind a pull request |
 | [Tasks and Resources](/kepler/tasks-and-resources) | A pull request is a resource on a task, so you can attach one to work that already exists |
 
-**Todo's scope.** A Todo view's **View** menu sets its **Scope**: **Mine**, the work related to you, or **All**, which adds the open pull requests of the repositories added to Kepler on every Git host above. See [Which issues Kepler lists](/kepler/issue-tracker-integrations#which-issues-kepler-lists).
+**Todo's scope.** A Todo view's **View** menu sets its **Scope**: **Mine**, the work related to you, or **All**, which adds the open pull requests of the repositories added to Kepler on every Git host. See [Which issues Kepler lists](/kepler/issue-tracker-integrations#which-issues-kepler-lists).
 
 Under **Mine**, each provider reports a different set of pull requests related to you, so Todo lists these from each:
 
@@ -251,7 +262,7 @@ Under **Mine**, each provider reports a different set of pull requests related t
 
 The pull request list on a task's **Resources** screen has its own scope menu: **Related to me** or **All in my repos**.
 
-**Review requests come from every host.** Pull requests waiting on your review show up from every Git host above. On a large Bitbucket workspace, review requests can take a while to appear.
+**Review requests come from every host.** Pull requests waiting on your review show up from every Git host. On a large Bitbucket workspace, review requests can take a while to appear.
 
 **Lists stay current while you look at them.** Pull request and issue lists refresh while they are on screen, and again when you come back to the window. When one provider fails to load, the others keep loading, and the failed provider's last loaded pull requests stay in the list.
 
@@ -259,7 +270,7 @@ The pull request list on a task's **Resources** screen has its own scope menu: *
 
 | What went wrong | The fix offered |
 |---|---|
-| The sign-in needs renewing | **Reconnect**, or **Reconnect in settings** for a self-hosted provider, which needs a new token |
+| The sign-in needs renewing | **Reconnect**, or **Reconnect in settings** for a self-hosted provider, which needs a new token. For a cloud provider with several accounts, **Review accounts** opens the provider's row in **Settings → Integrations** |
 | The provider refused part of the request, so some organizations or repositories are missing | **Open settings** |
 | Rate limiting, an unreachable server, an unreadable answer, or a temporary problem | **Retry** |
 
@@ -287,33 +298,43 @@ When nothing you have connected can list issues or pull requests, **Add issue** 
 
 You can also start work on a pull request from GitLens or GitKraken Desktop. See [Create a task](/kepler/create-task).
 
-### Create and manage GitHub pull requests
+### Create and manage pull requests
 
-With GitHub connected, you can open and manage GitHub.com pull requests from Kepler.
+Kepler opens your Git host's page for a new pull request, and on GitLab, Bitbucket, and Azure DevOps it can also create the pull request itself. Once a pull request exists, you can merge or close it from Kepler on every Git host.
 
-To open a pull request, follow these steps:
+**Open a pull request from a task panel.** Push the branch, then click **Create** on the **Pull request** step of a Dashboard task panel's [ship line](/kepler/review-changes#the-ship-line). Kepler opens your host's new pull request page in your browser. If the branch is not on the remote yet, click **Publish** first. An agent can also open the pull request for you. See [Opening a pull request](/kepler/review-changes#opening-a-pull-request).
 
-1. Push your branch. Both branches must already exist in the repository.
-2. Click **Create pull request** at the top right of the **Todo** list.
-3. Choose the **Repository**, and type the **Head branch** and the **Base branch**.
-4. Add a **Title** and a **Description**, and click **Create pull request**.
+**Create one in Kepler on GitLab, Bitbucket, or Azure DevOps.** On GitLab, GitLab Self-Hosted, Bitbucket, Bitbucket Data Center, Azure DevOps, and Azure DevOps Server, follow these steps:
+
+1. Open the task's **Resources** screen on its **Pull requests** tab.
+2. Pick the provider in the provider filter, then click **Create pull request** beside it (**Create merge request** on GitLab).
+3. Pick the repository (the **Project** on GitLab), and click **Next**. Each entry names the account Kepler creates the pull request with.
+4. Choose the source and target branches, add a title and a description, and create the pull request. On GitLab and Bitbucket Data Center, tick **Create as a draft** to open it as a draft.
+
+On Azure DevOps, creating and changing pull requests needs an account connected with **Connect**, not a personal access token.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/github-pr-create-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/github-pr-create-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Create pull request dialog, which asks you to choose a GitHub repository and name two branches that already exist in it: Repository acme/acme-web, Head branch kepler/fix-cart-total, Base branch main, a Title and a Description, with Cancel and Create pull request.">
+  <a href="/wp-content/uploads/ade-gitlab-create-mr-dec-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-gitlab-create-mr-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Pull requests tab with GitLab picked, beside Create merge request, Related to me, Any state and No active task. The Create merge request dialog is open over it, with Project set to acme/acme-web · alex-lee and the Next button enabled.">
   </a>
-  <figcaption style="text-align:center; color:#888">Opening a pull request between two pushed branches.</figcaption>
+  <figcaption style="text-align:center; color:#888">Creating a GitLab merge request from the Pull requests tab.</figcaption>
 </figure>
 
-To change a pull request, click **Manage pull request**, the **…** button in the pull request's panel header. The dialog offers one button for each action GitHub allows you:
+To change a pull request, open its **Pull request actions** (**…**) menu: in the pull request's panel header or link preview, on its row on the **Resources** screen, or by right-clicking its chip or its link in a conversation. The menu lists only what the host allows now, and Kepler asks you to confirm the one you pick:
 
-- **Edit title and description**
-- **Close pull request**, or **Reopen pull request** on a closed one
-- **Merge pull request**, which then asks for the **Merge method**. When the base branch uses a merge queue, **Add to merge queue** takes its place
+| Host | Actions |
+|---|---|
+| **GitHub**, **GitHub Enterprise** | **Merge pull request** (or **Add to merge queue**), **Close pull request**, **Reopen pull request** |
+| **GitLab**, **GitLab Self-Hosted** | **Merge** (or **Add to merge train**), **Close merge request**, **Reopen merge request**, **Delete merge request**. GitLab Self-Hosted also offers **Edit merge request** |
+| **Bitbucket** | **Merge pull request**, **Decline pull request**. A declined pull request cannot be reopened |
+| **Bitbucket Data Center** | **Merge pull request**, **Decline pull request**, **Reopen pull request**, **Delete pull request** |
+| **Azure DevOps**, **Azure DevOps Server** | **Complete pull request**, **Abandon pull request**, **Reactivate pull request** |
+
+A merge that is not possible yet shows as a locked row that says why, such as **Draft** or **Blocked**. To change a GitHub pull request's title or description, use GitHub.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/github-pr-manage-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/github-pr-manage-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Manage pull request dialog for acme/acme-web #51, offering Edit title and description, Close pull request and Merge pull request.">
+  <a href="/wp-content/uploads/github-pr-manage-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/github-pr-manage-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The panel of pull request #51, Apply discounts before tax in the cart total, with the Pull request actions (…) button beside its title open on a menu of the actions GitHub allows now: Merge pull request and Close pull request.">
   </a>
   <figcaption style="text-align:center; color:#888">The actions GitHub allows on an open pull request.</figcaption>
 </figure>

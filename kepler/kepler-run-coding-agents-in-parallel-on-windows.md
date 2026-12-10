@@ -1,6 +1,8 @@
 ---
 title: Run Multiple Coding Agents in Parallel on Windows with Kepler
-description: Kepler has a native Windows installer. Run Claude Code, Codex, and 7 more coding agents side by side on Windows, each task in its own Git worktree.
+description: "Kepler has a native Windows installer, so you can run Claude Code, Codex, and 7 more coding agents side by side on Windows, each task in its own Git worktree."
+post_date: "2026-11-17 20:12:28"
+post_excerpt: "Kepler has a native Windows installer, so you can run Claude Code, Codex, and 7 more coding agents side by side on Windows, each task in its own Git worktree."
 product: Kepler
 feature: Parallel Agents on Windows
 content_type: how-to
@@ -11,13 +13,23 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [windows, parallel-agents, multiple-agents, coding-agents, claude-code, codex, worktrees, worktree-per-task, native-windows, wsl, windows-installer, agent-workspace]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-agent-workflows"
+    nav_label: "Parallel Agents on Windows"
+    nav_order: 20
+    nav_parent: "kepler-agent-workflows"
+    page_type: "content"
+    card_icon: "brand-windows"
+    card_color: "red"
+    card_description: "Run Claude Code, Codex and more side by side on Windows, each task in its own worktree"
+    rank_math_description: "Kepler has a native Windows installer, so you can run Claude Code, Codex, and 7 more coding agents side by side on Windows, each task in its own Git worktree."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken installs natively on Windows, so you can run Claude Code, Codex, and other coding agents in parallel without a Mac or WSL. Each task gets its own worktree, a private Git working copy, so agents that run at the same time never change each other's files.
 
@@ -107,7 +119,7 @@ In Kepler, the unit of work is a task. Each task holds its own sessions, and eac
 
 You can attach the same repository to several tasks. Each task gets its own worktree on its own branch, so 2 agents can change the same repository at the same time.
 
-To follow every agent at once, use the Dashboard. Kepler notifies you when an agent needs you, for example to answer a permission request. See [Agent Sessions](/kepler/agent-sessions#notifications).
+To follow every agent at once, use the Dashboard. Kepler notifies you when an agent needs you, for example to answer a permission request. See [Agent Sessions](/kepler/kepler-agent-requests#notifications).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/new-task-button-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
@@ -126,7 +138,7 @@ A worktree is a private Git working copy for one task. Agents make their changes
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Repos & folders tab, marked as having unsaved changes, with the search field, Open folder… and Clone…. The acme-web row is ticked and reads Will be added, with a chip for a new branch from main and the worktree option on, a remove button and an add button for another branch. The footer shows the repositories folder with Scan and Change, and 1 to add with Discard and Save changes.">
+    <img src="/wp-content/uploads/isolated-worktree-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Resources screen on its Repos & folders tab, where the ticked acme-web row reads Will be added, with a chip for a new branch from main and the worktree option on. The footer shows the repositories folder and 1 to add with Discard and Save changes.">
   </a>
   <figcaption style="text-align:center; color:#888">Adding a repository to a task creates a new worktree for it.</figcaption>
 </figure>

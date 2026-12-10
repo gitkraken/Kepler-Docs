@@ -1,6 +1,8 @@
 ---
-title: Setup and Account Settings
+title: Setup and Account Settings in Kepler
 description: Reopen Kepler's setup checklist, see who you are signed in as, switch organizations, track your GitKraken AI credits, and manage your profiles.
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Reopen Kepler's setup checklist, see who you are signed in as, switch organizations, track your GitKraken AI credits, and manage your profiles."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -11,15 +13,22 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [settings, setup, account, organization, ai-credits, gitkraken-dev, profiles]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-configuration"
+    nav_label: "Setup and Account Settings"
+    nav_order: 10
+    nav_parent: "settings"
+    page_type: "content"
+    rank_math_description: "Reopen Kepler's setup checklist, see who you are signed in as, switch organizations, track your GitKraken AI credits, and manage your profiles."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Use **Setup** to get back to Kepler's first-run checklist. Use **Account** to see who you are signed in as, which organization you are acting as, and how you are using your GitKraken AI credits. Use **Profiles** to keep separate sets of work on this computer.
+Use **Setup** to get back to the first-run checklist in Kepler by GitKraken. Use **Account** to see who you are signed in as, which organization you are acting as, and how you are using your GitKraken AI credits. Use **Profiles** to keep separate sets of work on this computer.
 
 ## Setup
 
@@ -54,11 +63,11 @@ The organization you are acting as decides what a feature costs.
 
 ## Profiles
 
-**Profiles**, right under **Account** in the desktop app, lists the profiles on this computer. Each profile has its own tasks, repositories, settings, and sign-ins, and runs side by side with the others. Click **Add profile** to add one, or use a profile's row menu to edit, open, or delete it. When a remote machine you connect to has profiles from your other computers, they are listed under **On *machine***. From there, you can open one on this computer or remove it from the machine. See [Use Profiles in Kepler](/kepler/kepler-profiles).
+**Profiles**, right under **Account** in the desktop app, lists the profiles on this computer. Each profile has its own tasks, repositories, settings, and sign-ins, and runs side by side with the others. Click **Add profile** to add one, or use a profile's row menu to edit, open, or delete it. **When Kepler opens** chooses whether Kepler reopens the profiles that had windows when it last quit, or always opens one profile. When a remote machine you connect to has profiles from your other computers, they are listed under **On *machine***. From there, you can open one on this computer or remove it from the machine. See [Use Profiles in Kepler](/kepler/kepler-profiles).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/profiles-settings-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/profiles-settings-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Profiles settings page, with Add profile above two profiles: Default, marked This profile, and Client work, each with a row menu.">
+  <a href="/wp-content/uploads/profiles-settings-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/profiles-settings-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Profiles settings page under its description: This computer's profiles, with Add profile beside the title, lists Default, marked This profile, and Client work, each with a row menu; below them, When Kepler opens is set to Continue where you left off, which reopens the profiles that had windows when Kepler last quit.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Profiles.</figcaption>
 </figure>
