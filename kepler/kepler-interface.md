@@ -533,7 +533,7 @@ A new task appears in the list as soon as you press **Start** in the **New task*
   <figcaption style="text-align:center; color:#888">A new task while Kepler prepares it, with Kep narrating in its panel.</figcaption>
 </figure>
 
-Shift + click selects a range from your last plain click, as it does in Finder or VS Code. You can open up to 16 panels at once. Once they're all open, opening another closes the unpinned panel you opened longest ago. To arrange the panels in rows, see [Lay panels out in a grid](#lay-panels-out-in-a-grid).
+Shift + click selects a range from the active panel to the row you click, as it does in Finder or VS Code. You can open up to 16 panels at once. Once they're all open, opening another closes the unpinned panel you opened longest ago. To arrange the panels in rows, see [Lay panels out in a grid](#lay-panels-out-in-a-grid).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/multi-task-panels-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">

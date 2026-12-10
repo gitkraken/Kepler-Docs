@@ -594,7 +594,7 @@ The **Chat** group works in a session's conversation:
 | Toggle dictation | Ctrl/⌘ + Shift + Space |
 | Toggle reading last reply aloud | None |
 
-**Toggle reading mode** switches a Terminal session between the terminal and its read-only, searchable reading mode, and works even from a focused terminal. **Go to the waiting question, plan or permission request** opens and focuses the request card waiting over a Terminal session, while focus is in that session. **Toggle dictation** starts or stops dictation in the focused message box that has a microphone, including the **New task** composer and a Terminal session. **Toggle reading last reply aloud** works on the focused session.
+**Toggle reading mode** switches a Claude Code, Codex, GitHub Copilot, or Pi Terminal session between the terminal and its read-only, searchable reading mode, and works even from a focused terminal. **Go to the waiting question, plan or permission request** opens and focuses the request card waiting over a Terminal session, while focus is in that session. **Toggle dictation** starts or stops dictation in the focused message box that has a microphone, including the **New task** composer and a Terminal session. **Toggle reading last reply aloud** works on the focused session.
 
 #### Changes and code view shortcuts
 
