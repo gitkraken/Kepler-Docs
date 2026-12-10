@@ -1,6 +1,8 @@
 ---
 title: Keep Track of Several Claude Code and Codex Sessions in Kepler
 description: In Kepler, track several Claude Code and Codex sessions at once, with a worktree per task, a Dashboard of who needs you, and each worktree's changes.
+post_date: "2026-11-17 20:09:40"
+post_excerpt: "In Kepler, track several Claude Code and Codex sessions at once, with a worktree per task, a Dashboard of who needs you, and each worktree's changes."
 product: Kepler
 feature: Agent Sessions
 content_type: how-to
@@ -11,13 +13,23 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [claude-code, codex, multiple-sessions, parallel-agents, worktrees, dashboard, terminal-sessions, agent-graph]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-agent-workflows"
+    nav_label: "Track Several Agent Sessions"
+    nav_order: 50
+    nav_parent: "kepler-agent-workflows"
+    page_type: "content"
+    card_icon: "list-details"
+    card_color: "red"
+    card_description: "See which session needs you, and each worktree's changes"
+    rank_math_description: "In Kepler, track several Claude Code and Codex sessions at once, with a worktree per task, a Dashboard of who needs you, and each worktree's changes."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken keeps track of several Claude Code and Codex sessions in 1 Dashboard, including sessions you start in your own terminal. Give each piece of work its own task, so each one gets its own worktree and branch. The Dashboard then shows which session needs you, and each task's **Changes** group shows what its agent changed.
 
@@ -72,7 +84,7 @@ To carry the session on in Kepler, use the bar under its transcript. You can fir
 | **Fork** | Copies the conversation into a new Kepler session. Your terminal keeps the original |
 | **Continue here** | Carries on the same conversation in Kepler. Close it in your terminal first |
 
-See [Sessions started outside Kepler](/kepler/agent-sessions#sessions-started-outside-kepler).
+See [Sessions started outside Kepler](/kepler/kepler-external-sessions).
 
 ***
 
@@ -115,7 +127,7 @@ Each task row adds a line that says what its session needs, such as **Approval n
 
 The **Search Kepler** field in the top bar shows how many tasks need you and how many have unread replies. Click it, or press **Ctrl/⌘ + Shift + P**, to open the palette with those tasks first, under **Needs you** and **Unread**, each with what it needs. Click a task to open it at that session, or answer a waiting request from its row. Work waiting on your other machines is listed under **Other machines**. See [Go to a task or file](/kepler/kepler-interface#go-to-a-task-or-file).
 
-To go straight to the next thing, press **F8** (**Go to what needs you next**). Each press opens the next session across your tasks: sessions waiting on you first, then unread replies.
+To go straight to the next thing, press **F8** (**Go to what needs you next**). Each press opens the next session across your tasks: sessions waiting on you first, then unread replies. To step back, press **Shift + F8** (**Go back to what needed you**). Both keys work even from inside a terminal.
 
 ### Session status
 
@@ -123,7 +135,7 @@ Every session shows a colored status on its tab and rows. **Waiting** means it i
 
 ### Notifications
 
-Kepler notifies you when a session needs you, replies, or fails. Choose which events notify you in **Settings → Notifications**. See [Notifications](/kepler/agent-sessions#notifications).
+Kepler notifies you when a session needs you, replies, or fails. Choose which events notify you in **Settings → Notifications**. See [Notifications](/kepler/kepler-agent-requests#notifications).
 
 ### The Agent Graph
 

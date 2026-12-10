@@ -1,6 +1,8 @@
 ---
-title: Agent Integrations
-description: Kepler runs the coding agent you already have. Connect Claude Code, Codex, GitHub Copilot, Cursor, Auggie, OpenCode, Grok Build, Pi, or Google Antigravity, or add your own custom agent.
+title: Agent Integrations in Kepler
+description: "Kepler supports 9 coding agents, including Claude Code, Codex, GitHub Copilot, and Cursor, and you can add your own as a custom agent."
+post_date: "2026-06-09 17:11:32"
+post_excerpt: "Kepler supports 9 coding agents, including Claude Code, Codex, GitHub Copilot, and Cursor, and you can add your own as a custom agent."
 product: Kepler
 feature: Agent Integrations
 content_type: how-to
@@ -10,16 +12,26 @@ os_support: [Windows, macOS, Linux]
 git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
-status: GA
-last_verified: 2026-11
+status: preview
+last_verified: 2026-12
 llms_include: true
 tags: [agent-integrations, claude-code, codex, copilot, cursor, auggie, opencode, grok, pi, antigravity, acp, terminal, custom-agents, setup, settings, mcp-servers]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-integrations"
+    nav_label: "Agent Integrations"
+    nav_order: 10
+    nav_parent: "kepler-integrations"
+    page_type: "content"
+    card_icon: "robot"
+    card_color: "green"
+    card_description: "Connect Claude Code, Codex, GitHub Copilot, Cursor, Auggie and more, or add a custom agent"
+    rank_math_description: "Kepler supports 9 coding agents, including Claude Code, Codex, GitHub Copilot, and Cursor, and you can add your own as a custom agent."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Agents** to install the coding agents you already use, sign in to them, and choose how they run in Kepler. You sign in with your own agent account, and Kepler adds no markup on the agents you bring.
+Use **Settings → Agents** to install the coding agents you already use, sign in to them, and choose how they run in Kepler by GitKraken. You sign in with your own agent account, and Kepler adds no markup on the agents you bring.
 
 Kepler supports 9 agents. You can also add any other agent that speaks the Agent Client Protocol (ACP), or whose command-line interface you want to run inside a task.
 
@@ -48,11 +60,13 @@ Each agent has a row under **Settings → Agents → Your agents**. Click a row 
 | **Cursor** | Cursor | Your installed `cursor-agent` CLI | Chat or Terminal | No |
 | **Grok Build** | Grok Build | Your installed `grok` CLI | Chat or Terminal | Yes |
 
-**Auggie** is Augment's coding agent. Like Claude Code and Codex, it reports plan usage back to Kepler, but only as a credit balance rather than usage windows. Google Antigravity reports a percentage used for each limit on the selected model. Those limits include its 5-hour and weekly windows. To learn about the plan usage meter, see [Agent Sessions](/kepler/agent-sessions#usage-indicators).
+**Auggie** is Augment's coding agent. Like Claude Code and Codex, it reports plan usage back to Kepler, but only as a credit balance rather than usage windows. Google Antigravity reports a percentage used for the 5-hour and weekly limits of every model group, with Antigravity CLI 1.1.11 or newer. Grok Build reports its plan's usage too. To learn about the plan usage meter, see [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators).
 
 Kepler asks each agent's provider for plan usage, through the agent's own sign-in. If an account row on the agent's page shows **Turn on usage checks**, click it to turn these checks back on.
 
-**Grok Build** is xAI's coding agent. It signs in through your browser, or you can supply an xAI API key.
+**Grok Build** is xAI's coding agent. Grok Build 2.x signs in with a Cursor account or an xAI account, through your browser.
+
+**A Cursor CLI that now runs Grok Build counts as Grok Build.** If your `cursor-agent` has been switched to Grok Build, Cursor leaves the agent pickers, and its row in **Settings → Agents** reads **Runs as Grok Build** with the command to switch back. Saved defaults and Actions that name Cursor start Grok Build, and an existing Cursor session offers **Continue in Grok Build**.
 
 **Google Antigravity runs the `agy` CLI in both modes.** Chat needs Antigravity CLI 1.5.0 or newer. With an older CLI, Kepler asks you to update it in **Settings → Agents**.
 
@@ -71,7 +85,7 @@ With Pi 1.x, a session gets the task's context and Kepler's workspace tools, and
 - OpenCode 2.1.1 or newer
 - Google Antigravity 1.5.3 or newer
 
-**Waking an idle Terminal session.** When a new report reaches an idle Claude Code, Codex, GitHub Copilot, OpenCode, Pi, or Auggie session in Terminal mode, Kepler wakes it to read the report. Kepler does not wake a session whose status bar shows **No Kepler tools**. To wake a session, Kepler can type a one-line note into the agent's input, but only when the input is empty. To turn this off, clear **Wake idle terminal agents to read new reports** in **Settings → Agents → Idle agents**.
+**Waking an idle Terminal session.** When a new report reaches an idle Claude Code, Codex, GitHub Copilot, OpenCode, Pi, or Auggie session in Terminal mode, Kepler wakes it to read the report. Kepler does not wake a session whose status bar shows **No Kepler tools**. To wake a session, Kepler can type a one-line note into the agent's input, but only when the input is empty. To turn this off, clear **Type a note to wake idle terminal agents for new reports** in **Settings → Agents → Idle agents**. Claude Code, Pi, and OpenCode wake on their own either way.
 
 **Folder trust.** In a repository, worktree, or folder you marked **Trusted** in Kepler, these sessions skip the CLI's own trust question:
 
@@ -204,7 +218,7 @@ An installed agent shows **Sign in** until it has a credential, and **Sign out**
 | **Cursor CLI** | Cursor's own browser sign-in, driven from the modal, or **Paste an API key** from the Cursor dashboard. On a remote, only the API key works |
 | **Auggie** | **Sign in with browser**, or **Paste session token** |
 | **OpenCode** | **OpenCode account (Go or Console)**: sign in through your browser with a one-time code. OpenCode also resolves providers from its own config file and provider environment variables |
-| **Grok Build** | Browser sign-in, or **Paste an API key** for a deployment with no local browser |
+| **Grok Build** | Browser sign-in with a Cursor or xAI account. On a remote, **Sign in with Cursor** or **Sign in with Grok** |
 | **Google Antigravity** | **Sign in in Terminal**: sign in, type `/exit` in the terminal, then confirm in the modal. The modal also lists the Google sign-in methods the CLI offers |
 | **Pi** | Nothing to do in Kepler. Sign in inside the CLI itself, or set the provider environment variables it reads |
 
@@ -255,6 +269,7 @@ This also works on a [remote environment](/kepler/remote-environments):
 - **Claude Code** on a remote offers **Sign in with Claude.ai**, which opens Claude's sign-in in your *local* browser and takes the code you paste back. Kepler saves the credential on the remote machine. **Sign in with token (advanced)** is for an account that cannot finish a browser sign-in.
 - **Codex** on a remote offers **ChatGPT (device code)**. Kepler shows the sign-in link and a **One-time code**, and the credential is saved on the remote machine. Some ChatGPT workspaces turn device sign-in off, and Kepler then points you to the alternatives.
 - **Cursor CLI** on a remote offers only **Paste an API key**, because its browser sign-in cannot complete there.
+- **Grok Build** on a remote offers **Sign in with Cursor** and **Sign in with Grok**. Kepler shows the sign-in link to open in your browser.
 
 Wherever Kepler opens a browser sign-in for Claude Code, Codex, or Antigravity, **Open sign-in in browser** appears beside a read-only **Sign-in link** field with **Copy link**. To open the link in another browser or profile, copy it.
 
@@ -300,7 +315,7 @@ Chat sessions show up as Kepler in places such as your Anthropic dashboard.
 
 ### Detecting sessions started outside Kepler
 
-**Settings → General → Sessions outside Kepler → Show them in Kepler** is a separate setting that applies to all agents, and it is **on by default**. It installs GitKraken hooks so sessions you start in your own terminal show up in Kepler. It covers every agent Kepler can track that way: **Claude Code**, **Codex**, **Cursor**, **GitHub Copilot**, **OpenCode**, **Auggie**, **Grok Build**, **Pi**, and **Google Antigravity**. See [Agent Sessions](/kepler/agent-sessions#sessions-started-outside-kepler).
+**Settings → General → Sessions outside Kepler → Show them in Kepler** is a separate setting that applies to all agents, and it is **on by default**. It installs GitKraken hooks so sessions you start in your own terminal show up in Kepler. It covers every agent Kepler can track that way: **Claude Code**, **Codex**, **Cursor**, **GitHub Copilot**, **OpenCode**, **Auggie**, **Grok Build**, **Pi**, and **Google Antigravity**. See [Sessions Started Outside Kepler](/kepler/kepler-external-sessions).
 
 Kepler also follows its own **Terminal** sessions this way. If a running Terminal session stops reporting to Kepler, Kepler warns that **Agent sessions aren't reporting to Kepler**. Click **Repair**, then restart any session that still does not report. To repair sessions running on another computer, use Kepler on that computer.
 
@@ -336,7 +351,7 @@ If your agent is not one of the 9 supported agents, you can add it by its comman
 
 Kepler treats environment values as secrets: it encrypts them at rest and hides them after you save. When you edit a custom agent, leaving a value empty (`KEY=`) keeps the stored secret, and typing a new value replaces it.
 
-Custom agents appear alongside the built-in agents everywhere you can choose an agent. A custom agent that runs in **Terminal** works the same way as a built-in one.
+Custom agents appear alongside the built-in agents everywhere you can choose an agent. A custom agent that runs in **Terminal** works the same way as a built-in one, with one difference: after a restart or reboot, Kepler can resume it only if its program tells Kepler how to relaunch it. Otherwise the ended session offers **Start again**, which opens a new conversation.
 
 ***
 
@@ -352,6 +367,6 @@ After you connect an agent, you run it in a **session** inside a task. To learn 
 
 A task holds resources and does not require a worktree, or even a repository. See [Tasks and Resources](/kepler/tasks-and-resources).
 
-To follow conversations you started outside Kepler, see [Sessions started outside Kepler](/kepler/agent-sessions#sessions-started-outside-kepler).
+To follow conversations you started outside Kepler, see [Sessions started outside Kepler](/kepler/kepler-external-sessions).
 
 ---

@@ -1,6 +1,8 @@
 ---
 title: Getting Started with Kepler
 description: Install Kepler on Windows, macOS, or Linux, connect an agent and your trackers, and put an agent on real work in a few minutes.
+post_date: "2026-06-05 21:00:25"
+post_excerpt: "Install Kepler on Windows, macOS, or Linux, connect an agent and your trackers, and put an agent on real work in a few minutes."
 product: Kepler
 feature: Getting Started
 content_type: how-to
@@ -10,12 +12,19 @@ os_support: [Windows, macOS, Linux]
 git_hosts: [generic]
 integrations: [claude-code, codex, copilot, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
-status: GA
+status: preview
 last_verified: 2026-11
 llms_include: true
 tags: [getting-started, install, setup, dashboard, actions, first-task]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-getting-started"
+    nav_label: "Getting Started with Kepler"
+    nav_order: 10
+    nav_parent: ""
+    page_type: "main-index"
+    rank_math_description: "Install Kepler on Windows, macOS, or Linux, connect an agent and your trackers, and put an agent on real work in a few minutes."
 ---
 <kbd>Last updated: November 2026</kbd>
 
@@ -158,7 +167,7 @@ Expand **More setup options** for optional items:
 - **Set a default repositories folder**: where Kepler clones repositories it does not find locally
 - **Set a default worktree folder**: where Kepler creates one worktree per repository, per task
 - **Connect a remote environment**, covered in [Remote Environments](/kepler/remote-environments)
-- **Control Kepler remotely**, also in [Remote Environments](/kepler/remote-environments)
+- **Control Kepler remotely**, covered in [Remote Access](/kepler/kepler-remote-access)
 - **Add repo commands**, once you have a repository
 
 If your project needs a setup step, use **Add repo commands** early. Save a repository's install or build command once, and Kepler can run it every time it creates a worktree, so each new worktree is set up without you running the command. See [Tasks and Resources](/kepler/tasks-and-resources).

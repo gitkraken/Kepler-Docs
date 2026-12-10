@@ -1,6 +1,8 @@
 ---
-title: MCP Servers
-description: See the MCP servers each agent loads, turn a server or a single tool on or off for one session, per repository, or for every repository, add and remove servers, and sign in to the ones that need it, from inside Kepler.
+title: MCP Servers in Kepler
+description: "See and control the MCP servers each coding agent loads in Kepler, for one session, for one repository, or as a default for every repository."
+post_date: "2026-10-08 17:52:21"
+post_excerpt: "See and control the MCP servers each coding agent loads in Kepler, for one session, for one repository, or as a default for every repository."
 product: Kepler
 feature: MCP Servers
 content_type: how-to
@@ -10,16 +12,26 @@ os_support: [Windows, macOS, Linux]
 git_hosts: [generic]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, opencode, auggie, grok]
 hosted_variant: both
-status: GA
-last_verified: 2026-11
+status: preview
+last_verified: 2026-12
 llms_include: true
 tags: [mcp, mcp-servers, model-context-protocol, tools, agents, claude-code, codex, opencode, copilot, cursor, auggie, grok, settings, composer]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-integrations"
+    nav_label: "MCP Servers"
+    nav_order: 20
+    nav_parent: "kepler-integrations"
+    page_type: "content"
+    card_icon: "server"
+    card_color: "green"
+    card_description: "See and control the MCP servers and tools each agent loads"
+    rank_math_description: "See and control the MCP servers each coding agent loads in Kepler, for one session, for one repository, or as a default for every repository."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Your coding agents load **Model Context Protocol** (**MCP**) servers from their own config files. Kepler reads those files and lists exactly the servers each agent loads. From Kepler, without editing the agent's config by hand, you can:
+Your coding agents load **Model Context Protocol** (**MCP**) servers from their own config files. Kepler by GitKraken reads those files and lists exactly the servers each agent loads. From Kepler, without editing the agent's config by hand, you can:
 
 - See the servers each agent loads.
 - Turn a server, or one of its tools, off where you do not want it.
@@ -40,7 +52,7 @@ You manage MCP servers for one session, per repository, or as global defaults. S
 
 | Where | What a change applies to |
 |---|---|
-| The composer's **Agent settings** pill → **MCP servers** → **Manage** | That session, or the session the **New task** composer starts. For Cursor and Grok Build, this repository |
+| The composer's **Agent settings** pill → **MCP servers** | That session, or the session the **New task** composer starts. For Cursor and Grok Build, this repository |
 | **Settings → Repositories →** *repository* **→ MCP servers** | This repository, for the agent you pick |
 | **Settings → Agent tools → MCP servers** | Every repository, as the default each one inherits |
 
@@ -64,7 +76,7 @@ Each row is a server. The switch on a row turns the server on or off, and clicki
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/mcp-servers-dialog-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/mcp-servers-dialog-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The MCP servers dialog, Tools Claude Code can use in acme-web, with Repo settings in its header. All repos lists acme-issues and acme-analytics, the second marked Sign in needed; This repo · Shared with your team lists acme-design-system, marked Sign in needed, and storybook. Each row has a switch, turned on, and opens its details; Add server is at the bottom.">
+    <img src="/wp-content/uploads/mcp-servers-dialog-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The MCP servers dialog, Tools Claude Code can use in acme-web, with Repo settings in its header and Add server at the bottom. All repos lists acme-issues and acme-analytics, and This repo · Shared with your team lists acme-design-system and storybook, each with its switch turned on.">
   </a>
   <figcaption style="text-align:center; color:#888">The MCP servers dialog, opened from the composer.</figcaption>
 </figure>
@@ -77,19 +89,19 @@ Each row is a server. The switch on a row turns the server on or off, and clicki
 
 To switch servers for one session:
 
-1. In a session or in the **New task** composer, open the **Agent settings** pill.
-2. In the **MCP servers** row, click **Manage**. The **MCP servers** dialog opens.
+1. In a session or in the **New task** composer, click the **Agent settings** pill.
+2. Open the **MCP servers** row, and tick or clear a server in its list.
 
-When you open a server's page, **All servers** takes you back to the list.
+To add servers, sign in to them, or turn off single tools, click **Manage…** at the foot of the list. The **MCP servers** dialog opens. When you open a server's page, **All servers** takes you back to the list.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/mcp-agent-settings-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/mcp-agent-settings-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Agent settings menu from the New task composer with OpenCode chosen as the Agent: Model (Docs Model), Permission mode (Build or Plan), and the MCP servers row reading 2 of 2 enabled beside a Manage button, above the agent settings gear and Save preset.">
+  <a href="/wp-content/uploads/mcp-agent-settings-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/mcp-agent-settings-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Agent settings menu from the New task composer, with Agent (OpenCode), Model (Docs Model), Permission mode (Build), MCP servers reading 2 of 2 enabled, Save as preset… and Open agent settings. The MCP servers flyout beside it lists acme-issues and storybook, both ticked, above Manage….">
   </a>
   <figcaption style="text-align:center; color:#888">The MCP servers row in the Agent settings menu.</figcaption>
 </figure>
 
-For Claude Code, Codex, OpenCode, and GitHub Copilot, turning a server on or off here applies to that session only, or to the session the **New task** composer starts. Your repository and global defaults stay as they are. To reuse the choice, click **Save preset**: the [agent preset](/kepler/settings-agents#agent-presets) keeps it.
+For Claude Code, Codex, OpenCode, and GitHub Copilot, turning a server on or off here applies to that session only, or to the session the **New task** composer starts. Your repository and global defaults stay as they are. To reuse the choice, click **Save as preset…**: the [agent preset](/kepler/settings-agents#agent-presets) keeps it.
 
 A session cannot turn on a server that is off in the agent's own settings. To use it, turn it on in Settings first.
 
@@ -125,6 +137,8 @@ Turning off a single tool works for Claude Code, Codex, and Grok Build. For the 
 **Settings → Agent tools → MCP servers** is the same manager with no repository. Use the **Agent** picker at the top to choose the agent, and the account when that agent has more than one.
 
 **Keep the GitKraken MCP server installed in every agent**, on by default, gives every command-line agent Git tools and your issues and pull requests through GitKraken. Turn it off to manage that server yourself.
+
+By default, the GitKraken MCP server reaches your issues and pull requests through the primary connection of each provider on your GitKraken account. To have new Claude Code and Codex sessions use another connection, pick it in **GitKraken MCP connection**, at the top of the **Issues and pull requests** section of **Settings → Integrations**. See [Integration Settings](/kepler/settings-integrations).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/mcp-global-defaults-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">

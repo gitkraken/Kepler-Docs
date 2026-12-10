@@ -1,25 +1,37 @@
 ---
-title: The Task View
-description: Open a task to see its resources, agent sessions, changes, and files side by side. Use the header, the context panel, columns or tabs, the file viewer, and the terminal drawer, and start sessions from a draft tab.
+title: The Task View in Kepler
+description: "Open a task in Kepler to see its resources, agent sessions, changes, and files side by side, and start new sessions from a draft tab."
+post_date: "2026-08-15 00:42:28"
+post_excerpt: "Open a task in Kepler to see its resources, agent sessions, changes, and files side by side, and start new sessions from a draft tab."
 product: Kepler
 feature: Tasks
 content_type: how-to
 audience: developer
 plan_required: all
 os_support: [Windows, macOS, Linux]
-git_hosts: [github, github-enterprise, gitlab, gitlab-self-hosted, bitbucket, azure-devops]
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, azure-devops]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode]
 hosted_variant: both
-status: GA
-last_verified: 2026-11
+status: preview
+last_verified: 2026-12
 llms_include: true
 tags: [tasks, task-page, sessions, draft-sessions, terminals, worktrees, resources, tabs, tab-groups, split-panes, drawer, file-viewer, keyboard-shortcuts]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-core-concepts"
+    nav_label: "The Task View"
+    nav_order: 50
+    nav_parent: "kepler-core-concepts"
+    page_type: "content"
+    card_icon: "layout-columns"
+    card_color: "purple"
+    card_description: "A task's resources, sessions, changes and files side by side"
+    rank_math_description: "Open a task in Kepler to see its resources, agent sessions, changes, and files side by side, and start new sessions from a draft tab."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Each task has its own screen, the **task page**. The context panel lists everything attached to the task. Beside it, the content area shows the sessions, working copies, files, and details you open.
+Each task in Kepler by GitKraken has its own screen, the **task page**. The context panel lists everything attached to the task. Beside it, the content area shows the sessions, working copies, files, and details you open.
 
 To open the task page, double-click a task's row in [the Kepler interface](/kepler/kepler-interface), or click **Open task page** in the task's side panel. For what a task is and what you can attach to one, see [Tasks and Resources](/kepler/tasks-and-resources).
 
@@ -36,7 +48,7 @@ To open the task page, double-click a task's row in [the Kepler interface](/kepl
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/task-header-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-header-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The task header from left to right: the context panel toggle, the back chevron, the Fix the cart total task chip with its switcher chevron, the In Development progress control, then at the far right the Terminal button and the ⋮ Task actions menu.">
+    <img src="/wp-content/uploads/task-header-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The task header from left to right: the context panel toggle, the back chevron, the Fix the cart total task chip with its switcher chevron, the In Development status control, then at the far right the Terminal button and the ⋮ Task actions menu.">
   </a>
   <figcaption style="text-align:center; color:#888">The task header, with Terminal and the ⋮ menu at its right end.</figcaption>
 </figure>
@@ -46,7 +58,8 @@ The header holds these controls, from left to right:
 - **Hide context panel** or **Show context panel**, which hides and shows the context panel. See [The context panel](#the-context-panel).
 - **Back to dashboard**, a back chevron, which returns you to the Dashboard as you left it. With the views on the left side, it sits at the top of the views column instead.
 - **The task switcher**, the task's name as a chip, which jumps to another task without going back first. Type to search it. Right-click the name for the same actions as the **⋮** menu, or double-click it to rename the task.
-- **The Progress control**, which shows the task's stage, such as **In Development** or **Done**. Click it to set the stage yourself, to put the task on hold, or to set it back to **Automatic**. See [Arranging your work](/kepler/arranging-your-work).
+- **The Status control**, which shows the task's status, such as **In Development** or **Done**. Click it to set the status yourself, to put the task on hold, or to set it back to **Automatic**. See [Arranging your work](/kepler/arranging-your-work). In earlier versions this control was called Progress.
+- **The budget gauge**, when the task has a budget, which shows how much of it the task has spent. Click it to change the budget, stop the task, or read its report. See [Task Budgets](/kepler/kepler-task-budgets).
 - **Terminal**, at the right, which shows and hides the [terminal drawer](#the-terminal-drawer) and counts the terminals running in it.
 - **⋮ Task actions**, at the right edge, a menu of actions on the whole task. See [Task actions](#task-actions).
 
@@ -62,7 +75,8 @@ The **⋮ Task actions** menu holds these items:
 - **Mark as read** while any of the task's sessions is unread, which marks them all read. Otherwise the menu offers **Mark as unread**.
 - **Star** or **Unstar**.
 - **Rename task**.
-- The task's **Progress** submenu.
+- The task's **Status** submenu.
+- The **Usage** submenu, which sets, changes, or removes the task's budget and sets its **Priority**. See [Task Budgets](/kepler/kepler-task-budgets).
 - **Add to group**.
 - **Manage resources**, which opens the task's **Resources** screen. See [What a task holds](/kepler/tasks-and-resources#what-a-task-holds).
 - **Refresh**, which reads the task's worktrees and its pull requests and issues again.
@@ -89,34 +103,33 @@ The name turns into an editable field. **Auto-name** fills the field with a name
 
 ### On a phone
 
-At phone width, for example in a phone browser connected through [Remote Access](/kepler/remote-environments#remote-access-reach-kepler-from-another-device), the task page replaces its header with a single bar:
+At phone width, for example in a phone browser connected through [Remote Access](/kepler/kepler-remote-access), the task page replaces its header with a single bar:
 
 - **Back**, on the left.
-- The **Search Kepler** chip, which shows a count while something waits on you. Tap it to search, with what needs you listed first.
-- The task's name as a chip, which opens the task switcher. Swipe sideways on the name to go back to the previous task.
+- The task's name as a chip, which shows a count while something waits on you. Tap it to open the Go to palette, with what needs you listed first, or hold it to open **Everything in this task**. Swipe sideways on the name to go back to the previous task.
 - A segment for each of **Sessions**, **Changes**, and **Terminal**, plus **Resources** when the bar has room. When it has no room, the task's resources are in **Everything in this task**, the sheet you pull down from the bar.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/phone-task-view-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/phone-task-view-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The task page in a phone-width browser: one bar holds Back, the Search Kepler chip with an orange mark and 1, the Fix the cart total chip, and the Sessions, Changes and Terminal segments as icons. Below it, the folded details row reads In Review with branch, pull request, issue and attachment icons, above the agent's session and the composer.">
+  <a href="/wp-content/uploads/phone-task-view-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/phone-task-view-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The task page in a phone-width browser: one bar holds Back, the Fix the cart total chip with an orange mark and 1, and the Sessions, Changes and Terminal segments as icons with their counts. Below it, the folded details row reads In Review with branch, pull request, issue and attachment icons, above the agent's session and the message box.">
   </a>
   <figcaption style="text-align:center; color:#888">The task page on a phone, with its single bar and details row.</figcaption>
 </figure>
 
 Tap a segment to go to what needs you in that group, or else to the last session you had open. Each segment has a picker that lists that group's rows, where you can archive or close a row, or add one with **New session**, **New terminal**, or **Add resource**. On a phone, a terminal fills the whole column instead of a drawer.
 
-Below the bar, a details row holds the Progress control and **Refresh**. Unfold it to see the checkout and its pull request and issue chips.
+Below the bar, a details row holds the Status control and **Refresh**. Unfold it to see the checkout and its pull request and issue chips.
 
-Pull down on the bar, or long-press a segment, to open **Everything in this task**. This sheet takes the place of the context panel: it lists every session, checkout, terminal, and resource, each with its own actions menu. The sheet also offers **New session**, **Add resource**, **New terminal**, and the archived sessions. A long press opens it on that segment's group only.
+Pull down on the bar, hold the task's name, or long-press a segment, to open **Everything in this task**. This sheet, headed by the task's name, takes the place of the context panel: it lists every session, checkout, terminal, and resource, each with its own actions menu. The sheet also offers **New session**, **Add resource**, **New terminal**, and the archived sessions. A long press opens it on that segment's group only.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/phone-context-sheet-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/phone-context-sheet-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Everything in this task sheet pulled up over the task page in a phone-width browser, listing the task's sessions, changes, terminals, and resources, each row with an actions menu. Its rows include New session, New terminal, and, at the end, Add resource.">
+  <a href="/wp-content/uploads/phone-context-sheet-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/phone-context-sheet-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The task's sheet, headed Fix the cart total, pulled up over the task page in a phone-width browser: Sessions (1) with the agent's session ticked and New session, Changes (2) with kepler/fix-cart-total and kepler/cart-rounding in acme-web, Terminals (0) with New terminal, and Resources (4) grouped as Pull requests, Issues and Notes (note.md and Coding conventions), each row with an actions menu, ending with Add resource.">
   </a>
   <figcaption style="text-align:center; color:#888">Everything in this task, which takes the place of the context panel on a phone.</figcaption>
 </figure>
 
-On a phone, the task switcher is a sheet that lists every task. Its header holds the current task's actions menu.
+To switch tasks on a phone, tap the task's name and pick another task in the Go to palette.
 
 ***
 
@@ -146,7 +159,7 @@ The task's worktrees are listed under **Changes**. Each row shows the checkout's
 
 **Merged** holds the worktrees whose branch has been merged, so they do not crowd the work still in progress. Each row says where it was merged. To delete all the merged worktrees at once, click **Delete all…** on the group header and confirm. **Delete all…** skips a locked worktree. Delete that one on its own: Kepler names what locked it and offers to unlock and delete it.
 
-**Related tasks** lists the tasks linked to this one, each with its stage and its relation, such as **Sub-task** or **Follow-up**. Hover a row to see the reason for the link. Click the row to go to that task.
+**Related tasks** lists the tasks linked to this one, each with its status and its relation, such as **Sub-task** or **Follow-up**. Hover a row to see the reason for the link. Click the row to go to that task.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/task-rail-merged-related-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
@@ -221,11 +234,11 @@ The row whose item is on screen is highlighted. A ring marks the column that has
 
 ### The row menu
 
-Right-click any row for its menu. Every row menu starts with **Open**. When there's somewhere for the item to go, **Open to the side** (tabs off) or **Open beside** (tabs on) follows. See [Columns or tabs](#columns-or-tabs). A worktree row adds **Open changes**.
+Right-click any row for its menu. Every row menu starts with **Open**. When there's somewhere for the item to go, **Open to the side** (tabs off) or **Open beside** (tabs on) follows. See [Columns or tabs](#columns-or-tabs). A worktree row adds **Open changes** and **Open commit graph**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/worktree-row-menu-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the context panel, with its Branch submenu open on Rename branch, Set upstream, Change merge target… (main), Rebase onto main and Merge main into this branch. The menu also lists Open, Open changes, Open in, New session here, New terminal here, Run command here, Copy branch name, Copy worktree path, Copy remote URL, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session is using the worktree.">
+  <a href="/wp-content/uploads/worktree-row-menu-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/worktree-row-menu-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="A worktree row's right-click menu in the task's context panel: Open, Open changes, Open commit graph, Open in, Branch, New session here, New terminal here, Run command here, Copy branch name, Copy worktree path, Copy remote URL, Refresh, and Detach worktree… and Delete worktree…, unavailable while a session uses the worktree. Its Branch submenu is open on Rename branch, Set upstream and Change merge target… (main).">
   </a>
   <figcaption style="text-align:center; color:#888">A worktree row's context menu, with its Branch submenu open.</figcaption>
 </figure>
@@ -234,17 +247,21 @@ Each kind of row adds its own items to the menu:
 
 | Row | Menu also holds |
 |---|---|
-| A worktree that's on disk | **Open changes**, **Open in**, the **Branch** submenu, **New session here**, **New terminal here**, **Run command here**, the copy actions, and **Refresh** |
+| A worktree that's on disk | **Open changes**, **Open commit graph**, **Open in**, the **Branch** submenu, **New session here**, **New terminal here**, **Run command here**, the copy actions, and **Refresh** |
 | A folder | **New session here**, **New terminal here**, **Open in**, and **Copy path** |
 | A file | **Open in default app**, a way to show it in your file manager, **Save as…**, and **Copy path** |
 | A note | **Rename note**, **Copy note**, **Copy link to note**, and **Save as…**, which saves the note as a Markdown file |
-| A session | **Rename session**, **Copy session link**, **Show Agent Graph**, the ways to continue it, such as **Continue in new session**, then **Restart agent** and **Shut down agent** |
+| A session | **Rename session**, **Copy session link**, **Show Agent Graph**, the ways to continue it, such as **Continue in new session**, then **Move to task…**, **Restart agent**, and **Shut down agent** |
 | A session started outside Kepler | **Open preview**, **Continue in this task**, **Create task**, and the copy actions |
 | A pull request or issue | **Open**, which opens it in Kepler, **Open on {provider}**, the copy actions, **Refresh**, and **Go to worktree** when its branch is checked out |
 | A plain link | **Open in browser** and the copy actions |
 | A terminal that's closing | **Force close terminal** |
 
-The worktree's **Branch** submenu holds the actions that change the branch itself: **Rename branch**, the upstream (**Set upstream**, **Change upstream**, **Unset upstream**, or **Publish as {remote}/{branch}…**), **Change merge target…**, **Rebase onto {target}**, **Merge {target} into this branch**, and the sync control. A stopped rebase or merge adds rows to continue or abort it.
+The worktree's **Branch** submenu holds the actions that change the branch itself: **Rename branch**, the upstream (**Set upstream**, **Change upstream**, **Unset upstream**, or **Publish as {remote}/{branch}…**), and **Change merge target…**. When they apply, it also lists **Rebase onto {target}**, **Merge {target} into this branch**, and **Push**, **Pull**, and **Fetch**. A stopped rebase or merge adds rows to continue or abort it.
+
+**Open commit graph** opens a **{branch} · graph** tab with the repository's commit graph, scoped to that branch. Select a commit to see its details beside the graph, and open its files in the graph's own changes viewer. See [Repos and the Commit Graph](/kepler/kepler-repos#the-commit-graph).
+
+**Move to task…** moves a session to another of your active tasks, or to a **New task…**. The session keeps its conversation. Its terminals and its worktree move with it. A worktree that other sessions or terminals still use stays on both tasks. An Ask Kepler chat, a session working in the task folder, and an archived session cannot move. When the agent must restart to finish the move, Kepler asks first.
 
 **Run command here** lists the repository's commands, and so does the **Run a command** control on the row and on the worktree's own strip. Pick a command to run it in that worktree. Its terminal appears in the drawer without taking your focus. Picking a running command stops it.
 
@@ -255,13 +272,13 @@ The worktree's **Branch** submenu holds the actions that change the branch itsel
 
 **Picking an editor or a command does not make it your default.** To make one your default, use the set/unset toggle at the end of its row.
 
-**Rename branch** opens a dialog for the new name. Tick **Also rename remote branch** to rename it on its remote too. **Change merge target…** opens a picker of remote branches; see [Review What a Coding Agent Changed](/kepler/review-changes).
+**Rename branch** opens a dialog for the new name. Select **Also rename remote branch** to rename it on its remote too. **Change merge target…** opens a picker of remote branches; see [Review What a Coding Agent Changed](/kepler/review-changes).
 
 **Rename session** lets you name a Chat session yourself. Automatic titles never overwrite a name you chose.
 
 **Copy session link** copies a Kepler link that opens the session. When the window is connected to a remote machine, the link names that machine, so it opens there. With the row focused, **Ctrl/⌘ + C** copies the same link. See [Agent Sessions](/kepler/agent-sessions#pointing-an-agent-at-another-session).
 
-**Switch account** moves the conversation to another signed-in account of the same agent: pick the account from its submenu. The agent restarts under that account and keeps the conversation. **Continue in Terminal** and **Continue in Chat** move the conversation between the 2 ways a session runs. When the session is still running, Kepler asks first, and warns when queued messages would be discarded. **Stop and switch** stops the session and moves it. See [Moving a session to another account](/kepler/agent-sessions#moving-a-session-to-another-account) and [How a session runs](/kepler/agent-sessions#how-a-session-runs).
+**Switch account** moves the conversation to another signed-in account of the same agent: pick the account from its submenu. The agent restarts under that account and keeps the conversation. **Continue in Terminal** and **Continue in Chat** move the conversation between the 2 ways a session runs. When the session is still running, Kepler asks first, and warns when queued messages would be discarded. **Stop and switch** stops the session and moves it. See [Moving a session to another account](/kepler/kepler-agent-accounts#moving-a-session-to-another-account) and [How a session runs](/kepler/agent-sessions#how-a-session-runs).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/switch-mode-confirm-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -344,7 +361,7 @@ To close a column, click **Close panel** (**X**) on its strip.
 
 **Split a column to see 2 items of the same kind.** Ctrl/⌘ + click a row in the context panel, or pick **Open to the side** in its menu. The item opens beside what that column already shows. While a column is split, a plain click replaces only the focused pane and leaves the others alone.
 
-**Shift-click to open a range of rows.** Use a range to watch several agents at once. Click one session, then shift-click another, and every session from the first to the second opens side by side in the Sessions column.
+**Shift + click to open a range of rows.** Use a range to watch several agents at once. Click one session, then Shift + click another, and every session from the first to the second opens side by side in the Sessions column.
 
 The close control on a session's strip depends on the session:
 
@@ -356,8 +373,8 @@ The close control on a session's strip depends on the session:
 With tabs on, anything you open from the context panel, including sessions, worktrees, files, and every other resource, opens as a tab. Tabs sit in **groups** that you arrange freely, like editor tabs in VS Code.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/tabs-preview-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/tabs-preview-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="Two tab groups side by side on the task page for Fix the cart total, with the left group's tabs ringed: they start with the pinned session tab, shrunk to its icon, beside the Prompt note in an italic preview tab, the note open below it, with a line saying when it was created and the Copy, Save as…, What changed and Edit buttons above its text; the right group holds the kepler/fix-cart-total worktree tab on Changes 2, beside Files and Comments, with the Working changes row above cart.js and cart.test.js. Each tab is a card rising to the top of its strip.">
+  <a href="/wp-content/uploads/tabs-preview-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/tabs-preview-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="Two tab groups side by side on the task page for Fix the cart total, with the left group's tabs ringed: the pinned session tab, shrunk to its icon, beside the Prompt note in an italic preview tab, the note open below with You, created just now and the History button, then Copy, Save as… and Edit above its text; the right group holds the kepler/fix-cart-total worktree tab on Changes 2, beside Files and Comments, with All changes and Working changes above cart.js and cart.test.js.">
   </a>
   <figcaption style="text-align:center; color:#888">An italic preview tab beside a session tab.</figcaption>
 </figure>
@@ -365,7 +382,7 @@ With tabs on, anything you open from the context panel, including sessions, work
 - **Drag a tab** to reorder it, onto another group to move it there, or to a group's edge to split off a new group there. Drag the divider between groups to resize them.
 - **A single click opens a preview.** A resource opened with one click shows in an italic preview tab that the next single click replaces. Double-click a row, or start editing in the tab, to keep it open. A session always opens as a tab you keep. Turn **Preview tabs** off in **Settings → Tasks → Task page and panels** to have every click keep its tab.
 - **Ctrl/⌘ + click a row** in the context panel, or pick **Open beside** in its menu, to open it in a new group beside the one you're reading.
-- **Shift-click opens a range** of rows, each as its own tab.
+- Shift + click opens a range of rows, each as its own tab.
 - Clicking the row of something already open just brings its tab forward. Close a tab from the tab itself.
 
 To open a tab's menu, right-click the tab, or press **Shift + F10** or the Menu key on a focused tab. The menu starts with the tab's own actions, such as **Keep open** on a preview, **Pin tab**, **Close others**, and **Close all**, followed by everything the item's row menu offers. A pinned tab shrinks to its icon at the front of its group and has no close control; unpin it to close it.
@@ -392,7 +409,7 @@ A closed session keeps running and stays in the context panel. To archive a sess
 
 When every tab is closed, the content area offers **New session**, so you can start something right away.
 
-To bring in an agent conversation you started outside Kepler, start a new session, then click **Continue a session started outside Kepler** under its composer. The card shows only while Kepler lists [sessions started outside Kepler](/kepler/agent-sessions#sessions-started-outside-kepler). Each conversation you open gets its own tab. **Back to the new session** returns to the composer.
+To bring in an agent conversation you started outside Kepler, start a new session, then click **Continue a session started outside Kepler** under its composer. The card shows only while Kepler lists [sessions started outside Kepler](/kepler/kepler-external-sessions). Each conversation you open gets its own tab. **Back to the new session** returns to the composer.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/new-session-external-card-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
@@ -456,20 +473,20 @@ The place chip has 3 segments. The first segment opens a menu of places in these
 | **Repositories** | The repositories the task has worktrees of |
 | **Add a repository or folder** | A picker over all your repositories and folders. A folder you pick joins the task right away; a repository joins it when the session starts |
 
-The second segment picks the branch the session works on. The third is a checkbox: tick it to start on a new branch in a new worktree of the session's own, or leave it clear to work in the place as it is.
+The second segment picks the branch the session works on. The third is a checkbox: select it to start on a new branch in a new worktree of the session's own, or leave it clear to work in the place as it is.
 
 If the place is a worktree that's gone from disk, **Start** recreates it, after Kepler asks you to confirm. On a task with no place to run, click **Add worktree or folder** first. On a task with a [planned worktree](#the-context-panel), a new draft starts on the planned branch. On a task with more than 1 worktree or folder, a new draft can start on **All worktrees and folders**. To narrow the session to one place, pick it from the place chip.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/new-session-flyout-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/new-session-flyout-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A task's side panel with a New session draft tab and the place chip's menu open under its composer: Attached to this task with the kepler/fix-cart- total worktree, Repositories with acme-web, and Add a repository or folder. The chip reads acme-web, kepler/fix-cart-total and worktree.">
+    <img src="/wp-content/uploads/new-session-flyout-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="A task's side panel with a New session draft tab and the place chip's menu open under its composer: Attached to this task with the kepler/fix-cart-total worktree, Repositories with acme-web, and Add a repository or folder. The chip reads acme-web, kepler/fix-cart-total and worktree.">
   </a>
   <figcaption style="text-align:center; color:#888">Choosing where a new session runs.</figcaption>
 </figure>
 
 **Task context** is a checkbox chip in the composer's footer, beside the place chip. It's on by default and gives the agent the task's prompt and notes, and later changes to them reach the agent with your next message. Turn it off when you want the session to form its own view without them. See [Starting a session without the task's context](/kepler/tasks-and-resources#starting-a-session-without-the-tasks-context).
 
-**Which agent a draft starts with is a setting.** By default, each session starts on the agent you used last. **New sessions start with**, in **Settings → Agents → Defaults**, sets the agent for your first session, and for every session once you untick **Start each session on the agent you used last** under it. **New sessions start in**, in the same section, sets whether new sessions start in Chat or Terminal. See [Settings](/kepler/settings-agents#defaults).
+**Which agent a draft starts with is a setting.** By default, each session starts on the agent you used last. **New sessions start with**, in **Settings → Agents → Defaults**, sets the agent for your first session, and for every session once you clear **Start each session on the agent you used last** under it. **New sessions start in**, in the same section, sets whether new sessions start in Chat or Terminal. See [Settings](/kepler/settings-agents#defaults).
 
 If no agent is set up, the agent control reads **Set up an agent**, and **Start** opens a panel where you can install an agent or tell Kepler where yours is. See [Agent Integrations](/kepler/agent-integrations). If the agent is signed out, sign in to it before you start.
 
@@ -540,7 +557,7 @@ In a window connected to another machine, file menus offer **Download…** in pl
 
 A very large file shows its start first, with **Load the rest**.
 
-**Review comments work in the file viewer too.** Hover a line and click the gutter's **+** to leave a comment, the same way you do in the Changes overlay, then click **Send comments** in the tab's actions. From the keyboard, move to a line with **↑** and **↓**, hold **Shift** to select a range, and press **C** to comment. To send comments on a file outside the task's worktrees, open it from the conversation. See [Review comments](/kepler/review-changes#review-comments).
+**Review comments work in the file viewer too.** Hover a line and click the gutter's **+** to leave a comment, the same way you do in the Changes overlay, then click **Send comments** in the tab's actions. From the keyboard, move to a line with **↑** and **↓**, hold **Shift** to select a range, and press **C** to comment. Comments on a file that no conversation on the task owns go to a new **Ask Kepler** chat instead. See [Review comments](/kepler/review-changes#review-comments).
 
 **Open in** on the viewer's header opens the file in your pinned editor, or else the one you used last. Its chevron lists the rest, including your computer's **Default app**, and any of them can be pinned with **Set as default**.
 
@@ -563,7 +580,7 @@ Every code view, the file viewer and the diffs in the Changes overlay alike, has
 A file that is not one of the task's files or folders opens in an overlay rather than a tab. So does any file opened away from the task page, such as from the Dashboard or a conversation link outside a task:
 
 - A file or folder inside a worktree opens in the Changes overlay on File view. A changed file opens on **Working changes**. Any other file opens in the **Files** view, the worktree's whole tree. A folder opens the **Files** view with its changed files selected.
-- Any other file opens in the file overlay, beside a file tree rooted at the attached folder or worktree that holds it, or else at the file's own folder.
+- Any other file opens in the file overlay, beside a file tree rooted at the attached folder or worktree that holds it, or else at the file's own folder. You can edit a text file there and save it in place: an unsaved edit shows **Unsaved** with **Save** and **Discard**, and Kepler asks before it drops one.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/file-overlay-tree-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -607,9 +624,11 @@ Every terminal also has a row in the context panel's **Terminals** group. Click 
 
 **Maximize terminal pane**, or **Ctrl/⌘ + Shift + J**, takes the whole height; **Restore terminal pane** brings it back.
 
+Programs such as Claude Code can draw images in a terminal, except on Windows. To turn this off, clear **Show images in terminals** in **Settings → Chat and terminal**. It applies to terminals started after the change.
+
 If a terminal or a command cannot start, Kepler shows **Unable to open the terminal** or **Unable to run the command**, with the reason when it knows it, such as a full disk or security software that blocks Kepler. Fix the cause, then click **Retry**. If it keeps failing and the notice offers **Copy diagnostics**, include them in a support request.
 
-On a phone, a terminal takes the whole column, with a row of the keys a phone keyboard lacks beneath it, and you select text with a long press. See [Remote Access](/kepler/remote-environments#remote-access-reach-kepler-from-another-device).
+On a phone, a terminal takes the whole column, with a row of the keys a phone keyboard lacks beneath it, and you select text with a long press. See [Remote Access](/kepler/kepler-remote-access).
 
 ### When a terminal reconnects
 
@@ -649,9 +668,11 @@ Kepler task and session links in a terminal are links too. Ctrl/⌘ + click one 
 
 A `#N` in a terminal that matches one of the task's pull requests or issues links to it. Hover it to see its card, or Ctrl/⌘ + click it to open it.
 
+Hovering other links shows a card too: a pull request or issue URL shows its state, and an image path or URL shows a thumbnail. An agent's image chip, such as `[Image #1]`, shows the image you pasted, and Ctrl/⌘ + click opens it.
+
 To open file, folder, and web links in a terminal with a plain click, turn on **Open links with a click** in **Settings → Chat and terminal → Terminal**.
 
-On a phone, long-press a path or link instead, then pick **Open** from the small menu over the selection, which also offers **Copy**, **Paste**, and **Select all**. See [Remote Access](/kepler/remote-environments#remote-access-reach-kepler-from-another-device).
+On a phone, long-press a path or link instead, then pick **Open** from the small menu over the selection, which also offers **Copy**, **Paste**, and **Select all**. In an agent session that runs in Terminal, the menu adds **Ask**, which quotes the selected text into the message box. See [Remote Access](/kepler/kepler-remote-access).
 
 ### Closing a busy terminal
 
@@ -667,13 +688,14 @@ Each kind of resource opens in its own pane:
 
 | Resource | Details |
 |---|---|
-| **Worktree**, on disk | A strip of actions (the branch, the sync control, **Open in**, **Run a command**) over its changed files, which lead into the Changes overlay, plus a **Comments** view that lists the task's review comments with how many are open and unread. See [Review What a Coding Agent Changed](/kepler/review-changes) |
+| **Worktree**, on disk | A strip of actions (the branch, the merge target chip, the sync control, **Open in**, **Run a command**) over its changed files, which lead into the Changes overlay, plus a **Comments** view that lists the task's review comments with how many are open and unread. See [Review What a Coding Agent Changed](/kepler/review-changes) |
+| **Commit graph** | The **{branch} · graph** tab that **Open commit graph** opens: the repository's graph for that branch, with the selected commit's details or the working changes beside it. See [Repos and the Commit Graph](/kepler/kepler-repos#the-commit-graph) |
 | **Worktree**, missing | Its branch, base branch, and recorded path, with a way to recreate it. See [When a worktree goes missing](/kepler/tasks-and-resources#when-a-worktree-goes-missing) |
 | **Folder** | The folder's name and its **Path** |
 | **File** | The file itself, in the [file viewer](#opening-a-file), with its description, where it came from, and its size on the viewer's toolbar. An uploaded copy says it's a copy in the task folder, and has **Rename** in **File actions** |
 | **Pull request** / **Issue** | Status, who it involves, the item's description, and its labels. An issue adds its comments |
 | **Link** | Every plain link (one that is not a pull request or issue) shares one **Links** pane, scrolled to the link you picked |
-| **Note** | The note itself, with **Copy**, **Save as…**, **What changed**, and **Edit**. The **Prompt** note edits the task's prompt |
+| **Note** | The note itself, with **Copy**, **Save as…**, and **Edit**, plus **History** on the line that says who edited it and when. The **Prompt** note edits the task's prompt |
 
 **The worktree strip.** The **⋮** at the end of the strip, and a right-click on the branch, both open the worktree's full [row menu](#the-row-menu). With more than 1 worktree, the branch name also switches between the task's worktrees. Its list shows the live worktrees first, then the **Merged** and **Gone from disk** groups. **Detach worktree…** leaves the worktree on disk, and **Delete worktree…** removes it from disk.
 
@@ -686,15 +708,15 @@ A pull request's **People** section shows its author, its **Assignees**, and eac
 An issue from GitHub, GitHub Enterprise, GitLab, GitLab Self-Hosted, Jira, or Jira Server also shows its latest comments under **Comments · {count}**. **Show earlier comments** pages back, and **Refresh comments** reads them again. Kepler shows the comments for you to read. It does not pass them to the agent.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/issue-comments-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/issue-comments-oct-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Fix the cart total panel (In Review, its worktree card with #51 marked Changes requested, and the #51 Open and #38 Open chips) with GitHub issue #38 open in its side pane: Back to sessions, the issue title Cart total ignores discounts when tax is applied, the GITHUB and ISSUE #38 chips, Open, acme-web and the assignee alex-lee, the bug label and the description, then Comments · 3 with Refresh comments: jo-park, sam-ortiz and alex-lee, each with an avatar, an age and the comment text.">
+  <a href="/wp-content/uploads/issue-comments-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/issue-comments-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Fix the cart total panel with GitHub issue #38 open in its side pane: the back button, the issue title, the GITHUB and ISSUE #38 chips, Open, acme-web and the assignee alex-lee, the bug label and the description. Then Comments · 3 with Refresh comments: jo-park, sam-ortiz and alex-lee, each with an avatar, an age and the comment text.">
   </a>
   <figcaption style="text-align:center; color:#888">An issue's comments, in the same reader the task page uses, here in a Dashboard panel.</figcaption>
 </figure>
 
 **Links.** The **Links** pane lists every plain link on the task with its title and URL, an **Open in browser** button, and **Link actions**, scrolled to the link you clicked.
 
-**Notes.** A note's pane has **Edit**, **Copy**, **Save as…**, and **What changed**, and you can rename the note in place. To rename, edit, or restore a note, see [Notes are how you give standing instructions](/kepler/tasks-and-resources#notes-are-how-you-give-standing-instructions).
+**Notes.** A note's pane has **Edit**, **Copy**, **Save as…**, and **History**, which shows what changed in the note. You can rename the note in place. A new note reads **Untitled note** until you name it. To rename, edit, or restore a note, see [Notes are how you give standing instructions](/kepler/tasks-and-resources#notes-are-how-you-give-standing-instructions).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/note-rename-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">

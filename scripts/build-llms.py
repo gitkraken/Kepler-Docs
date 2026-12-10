@@ -93,7 +93,8 @@ def write(path, text):
 def main():
     nav = json.loads((REPO / "preview" / "nav.json").read_text(encoding="utf-8"))
     listed = [f for s in nav["sections"] for f in s["pages"]]
-    on_disk = {p.name for p in PAGES.glob("*.md")} - SKIP
+    # Git It Write never publishes a file whose name starts with "_" (the page template).
+    on_disk = {p.name for p in PAGES.glob("*.md") if not p.name.startswith("_")} - SKIP
     if missing := sorted(on_disk - set(listed)):
         sys.exit(f"Not in preview/nav.json, so it would be silently dropped: {missing}")
 

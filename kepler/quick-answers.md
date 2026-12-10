@@ -1,6 +1,8 @@
 ---
-title: "Kepler Quick Answers: Running Coding Agents"
-description: In Kepler, run coding agents on Windows, in WSL or over SSH, use several accounts, answer agents from your phone, prepare each worktree and review the work.
+title: "Quick Answers About Running Coding Agents in Kepler"
+description: In Kepler, run coding agents on Windows, in WSL, or over SSH, use several accounts, answer agents from your phone, prepare each worktree, and review the work.
+post_date: "2026-10-30 15:05:16"
+post_excerpt: "In Kepler, run coding agents on Windows, in WSL, or over SSH, use several accounts, answer agents from your phone, prepare each worktree, and review the work."
 product: Kepler
 feature: Quick Answers
 content_type: how-to
@@ -10,16 +12,23 @@ os_support: [Windows, macOS, Linux]
 git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, azure-devops]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
-status: GA
+status: preview
 last_verified: 2026-11
 llms_include: true
 tags: [quick-answers, windows, wsl, ssh, accounts, remote-access, phone, worktrees, setup-commands, automations, permissions, review, actions, pull-requests]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "quick-answers"
+    nav_label: "Quick Answers"
+    nav_order: 20
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "In Kepler, run coding agents on Windows, in WSL, or over SSH, use several accounts, answer agents from your phone, prepare each worktree, and review the work."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-In Kepler, find a short answer to a common question about running coding agents such as Claude Code and Codex, then follow its link for the full details. Start here when you know what you want to do but not where to find it.
+In Kepler by GitKraken, find a short answer to a common question about running coding agents such as Claude Code and Codex, then follow its link for the full details.
 
 ***
 
@@ -35,7 +44,7 @@ Common questions about where and how your agents run:
 | Run Kepler on Windows | Kepler installs natively on Windows 10 and later, on 64-bit and ARM64. It also runs on macOS 12 and later, and on Linux. | [Getting Started → Install Kepler](/kepler/kepler-getting-started#install-kepler), [Run Multiple Coding Agents in Parallel on Windows](/kepler/kepler-run-coding-agents-in-parallel-on-windows) |
 | Run agents in Windows Subsystem for Linux (WSL) | In Kepler, a WSL 2 distro is a remote environment. Kepler finds your version 2 distros and lists them under **Found on this machine** in Settings. | [Remote Environments → WSL environments](/kepler/remote-environments#wsl-environments), [Manage Claude Code and Codex Sessions Across Accounts and SSH Hosts](/kepler/kepler-manage-agents-across-accounts-and-ssh-hosts) |
 | Run agents on another machine | In Kepler, add the machine as an SSH host. Kepler installs itself on the host over SSH, so you do not need to install anything there first. | [Remote Environments → Add an SSH host](/kepler/remote-environments#add-an-ssh-host), [Manage Claude Code and Codex Sessions Across Accounts and SSH Hosts](/kepler/kepler-manage-agents-across-accounts-and-ssh-hosts) |
-| Use several accounts of the same agent | In Kepler, Claude Code, Codex, GitHub Copilot, Auggie, and Grok Build can each hold more than one signed-in account. To add one, open **Settings → Agents**, expand the agent, and click **Add account**. | [Agent Sessions → Several accounts for one agent](/kepler/agent-sessions#several-accounts-for-one-agent), [Manage Claude Code and Codex Sessions Across Accounts and SSH Hosts](/kepler/kepler-manage-agents-across-accounts-and-ssh-hosts) |
+| Use several accounts of the same agent | In Kepler, Claude Code, Codex, GitHub Copilot, Auggie, and Grok Build can each hold more than one signed-in account. To add one, open **Settings → Agents**, expand the agent, and click **Add account**. | [Agent Sessions → Several accounts for one agent](/kepler/kepler-agent-accounts#several-accounts-for-one-agent), [Manage Claude Code and Codex Sessions Across Accounts and SSH Hosts](/kepler/kepler-manage-agents-across-accounts-and-ssh-hosts) |
 
 ***
 
@@ -68,8 +77,8 @@ Common questions about watching and answering your agents:
 |---|---|---|
 | See what every agent is doing | In Kepler, the **Agent Graph** draws every task, session, turn, tool call, subagent, and file the agents touch. It updates live as they work. | [The Agent Graph](/kepler/agent-graph), [Keep Track of Several Claude Code and Codex Sessions](/kepler/kepler-track-multiple-agent-sessions) |
 | Find out what needs you | In Kepler, open **Ask Kepler** and ask. Its chat can see what is on your screen and check on your tasks and sessions. | [Ask Kepler](/kepler/ask-kepler), [Keep Track of Several Claude Code and Codex Sessions → See which session needs you](/kepler/kepler-track-multiple-agent-sessions#how-to-see-which-session-needs-you) |
-| Answer an agent's permission request | In Kepler, the request pins to the top of the session. Choose **Allow**, **Allow for this session**, **Allow always**, **Reject**, or **Reject always**. | [Agent Sessions → Permission requests](/kepler/agent-sessions#permission-requests), [Approve Coding Agent Requests from Your Phone → Answer a permission request](/kepler/kepler-approve-agent-requests-from-your-phone#how-to-answer-a-permission-request) |
-| Check on your agents from your phone | In Kepler, turn on **Remote Access** and scan its QR code with your phone's camera. Kepler opens in your phone's browser, and your work keeps running on your computer. | [Remote Environments → Using Kepler on a phone](/kepler/remote-environments#using-kepler-on-a-phone), [Approve Coding Agent Requests from Your Phone](/kepler/kepler-approve-agent-requests-from-your-phone) |
+| Answer an agent's permission request | In Kepler, the request pins to the top of the session. Choose **Allow**, **Allow for this session**, **Allow always**, **Reject**, or **Reject always**. | [Agent Sessions → Permission requests](/kepler/kepler-agent-requests#permission-requests), [Approve Coding Agent Requests from Your Phone → Answer a permission request](/kepler/kepler-approve-agent-requests-from-your-phone#how-to-answer-a-permission-request) |
+| Check on your agents from your phone | In Kepler, turn on **Remote Access** and scan its QR code with your phone's camera. Kepler opens in your phone's browser, and your work keeps running on your computer. | [Remote Environments → Using Kepler on a phone](/kepler/kepler-remote-access#using-kepler-on-a-phone), [Approve Coding Agent Requests from Your Phone](/kepler/kepler-approve-agent-requests-from-your-phone) |
 
 ***
 

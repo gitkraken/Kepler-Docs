@@ -1,25 +1,41 @@
 ---
-title: Actions
-description: Actions are editable named prompts you fire at a task, issue, or pull request. Learn the 4 built-in Actions, how to change them, how to write your own, and how to have a different agent review the code than the one that wrote it.
+title: Actions in Kepler
+description: "Edit the 4 built-in Actions in Kepler, or write your own named prompts to run on a task, issue, or pull request."
+post_date: "2026-08-15 00:37:55"
+post_excerpt: "Edit the 4 built-in Actions in Kepler, or write your own named prompts to run on a task, issue, or pull request."
 product: Kepler
 feature: Actions
 content_type: how-to
 audience: developer
 plan_required: all
 os_support: [Windows, macOS, Linux]
-git_hosts: [github, github-enterprise, gitlab, gitlab-self-hosted, bitbucket, azure-devops]
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, azure-devops]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
-status: GA
-last_verified: 2026-11
+status: preview
+last_verified: 2026-12
 llms_include: true
 tags: [actions, prompts, agents, tasks, issues, pull-requests, settings, customization]
 taxonomy:
   category: kepler
+custom_fields:
+    entry_title: "Change the prompts, or write your own"
+    entry_role: "Customize"
+    entry_desc: "Edit the built-in Actions, or write your own named prompts"
+    entry_order: 40
+    nav_category: "kepler-core-concepts"
+    nav_label: "Actions"
+    nav_order: 30
+    nav_parent: "kepler-core-concepts"
+    page_type: "content"
+    card_icon: "bolt"
+    card_color: "purple"
+    card_description: "Editable named prompts you fire at a task, issue or pull request"
+    rank_math_description: "Edit the 4 built-in Actions in Kepler, or write your own named prompts to run on a task, issue, or pull request."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-An **Action** is a named prompt that you run on a task, issue, or pull request to start agent work.
+An **Action** in Kepler by GitKraken is a named prompt that you run on a task, issue, or pull request to start agent work.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/actions-drop-down-nov-2026@2x.png" target="_blank" rel="noopener noreferrer">
@@ -140,7 +156,7 @@ Firing into a live session **queues** the prompt behind whatever the agent is cu
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/firing-into-a-running-session-aug-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/firing-into-a-running-session-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="A running session: the agent's plan at 1 of 3, its turn still running on Run npm test, and below it 1 queued with Interrupt & send and Clear queue, holding the prompt Also cover gift card codes with surrounding spaces., marked After this turn with a remove button. The composer, its border tinted while the turn runs, reads Type a message to queue... above Docs Model, Build and Send.">
+    <img src="/wp-content/uploads/firing-into-a-running-session-aug-2026-v3@2x.png" class="help-center-img img-bordered" alt="A running session: the agent's plan at 1 of 3, its turn still running on Run npm test, and below it 1 queued with Interrupt & send and Clear queue, holding the prompt Also cover gift card codes with surrounding spaces, marked After this turn with a remove button. The composer, its border tinted while the turn runs, reads Type a message to queue... above Docs Model, Build and Send.">
   </a>
   <figcaption style="text-align:center; color:#888">A prompt queued into a running session.</figcaption>
 </figure>
@@ -262,7 +278,7 @@ The summary is the agent's own account. Check it against the diff in [Review Wha
 
 This Action has the agent open the pull request, on any Git host: it pushes the branch, writes the title and description, and notes that an agent helped write the change. Fire it after you've reviewed and committed the work.
 
-For a GitHub.com repository, you can also open the pull request yourself with **Create pull request** above the **Todo** list, once the branch is pushed. See [Create and manage GitHub pull requests](/kepler/pull-request-integrations#create-and-manage-github-pull-requests).
+You can also open the pull request yourself: once the branch is pushed, click **Create** on the **Pull request** step of a Dashboard task panel's [ship line](/kepler/review-changes#the-ship-line), and Kepler opens your host's new pull request page. See [Create and manage pull requests](/kepler/pull-request-integrations#create-and-manage-pull-requests).
 
 To create the Action, click **New Action** in **Settings → Actions** and fill in the following fields:
 

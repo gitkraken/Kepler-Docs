@@ -1,33 +1,45 @@
 ---
-title: Settings
-description: Open Kepler's Settings over the page you are on or in its own window, find a setting by name, keep or discard unsaved changes, and change settings in a remote window.
+title: Settings in Kepler
+description: "Open Kepler's Settings over the page you are on or in its own window, find a setting by name, and keep or discard unsaved changes."
+post_date: "2026-06-09 17:12:27"
+post_excerpt: "Open Kepler's Settings over the page you are on or in its own window, find a setting by name, and keep or discard unsaved changes."
 product: Kepler
 feature: Settings
 content_type: reference
 audience: developer
 plan_required: all
 os_support: [Windows, macOS, Linux]
-git_hosts: [github, github-enterprise, gitlab, gitlab-self-hosted, bitbucket, bitbucket-data-center, azure-devops, azure-devops-server]
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, bitbucket-data-center, azure-devops, azure-devops-server]
 integrations: [claude-code, codex, copilot, cursor, antigravity, opencode, pi, auggie, grok, github, gitlab, bitbucket, azure-devops, jira, jira-data-center, linear, trello]
 hosted_variant: both
-status: GA
-last_verified: 2026-11
+status: preview
+last_verified: 2026-12
 llms_include: true
 tags: [settings, configuration, keyboard-shortcuts, appearance, agents, tasks, notifications, updates, mcp-servers, agent-tools, approvals, chat, actions, repositories, worktrees, terminal, voice, dictation, read-aloud, remote, remote-environments, remote-access, logs, gitkraken-dev, integrations, preferences]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-configuration"
+    nav_label: "Settings"
+    nav_order: 10
+    nav_parent: "kepler-configuration"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "amber"
+    card_description: "Open Settings, find a setting by name, and keep or discard changes"
+    rank_math_description: "Open Kepler's Settings over the page you are on or in its own window, find a setting by name, and keep or discard unsaved changes."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Use Settings to change how Kepler, your agents, and your tasks work.
+Use Settings to change how Kepler by GitKraken, your agents, and your tasks work.
 
 To open Settings, click the gear icon in the top bar, or press **Ctrl/⌘ + ,**. Settings opens over the page you are on. To close it, click **Close**, click outside it, or press **Escape**. The gear icon and **Ctrl/⌘ + ,** close it too.
 
 To make Settings taller or shorter, drag its top or bottom edge. In the desktop app, **Open in new window** in its header moves Settings into a window of its own.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-general-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-general-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="Settings open as an overlay over the dimmed Dashboard, with a Close button at its top right and the rail on the left: Search settings, Setup and Account; Agents (open, with its section links Defaults, Your agents, Custom agents, Agent presets, Keep agents running and Idle agents), Tasks, Repositories, Integrations, Actions, Agent tools and Approvals; General, Appearance, Chat and terminal, Notifications, Voice and Keyboard shortcuts; Remote environments and Remote Access; and Updates and Help. The Agents page shows Defaults, where new sessions and new Ask Kepler chats start with Claude Code CLI and new sessions start in Chat, and the top of Your agents, with Update all and Rescan above a list of agents in which Claude Code is marked Default.">
+  <a href="/wp-content/uploads/settings-general-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-general-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="Settings open as an overlay over the dimmed Dashboard, with the sidebar listing Setup and Account; Agents, Agent tools, Approvals and Actions; Tasks, Repositories and Integrations; the app pages ending with Insights; Remote environments and Remote Access; and Updates and Help. The Agents page shows Defaults and the top of Your agents, with Claude Code marked Default.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings, open over the Dashboard on Agents.</figcaption>
 </figure>
@@ -42,19 +54,20 @@ The Settings sidebar starts with a **Search settings** field and [**Setup**](/ke
 |---|---|
 | [**Account**](/kepler/settings-setup-account#account) | Who you're signed in as, your organization, and GitKraken AI credits |
 | [**Profiles**](/kepler/kepler-profiles) | The profiles on this computer, each with its own tasks, settings, and sign-ins. Desktop app only |
-| [**Agents**](/kepler/settings-agents) | Your agents, the agent and mode new sessions start with, custom agents, agent presets, keeping agents running, and idle agents |
-| [**Tasks**](/kepler/settings-tasks) | How new tasks start, where tasks open, how a task's page and Dashboard panels look, and task groups |
-| [**Repositories**](/kepler/settings-repositories) | Where repositories and worktrees go and how branches are named, your repos and folders, worktrees and branches, and Projects |
-| [**Integrations**](/kepler/settings-integrations) | Issue tracker and Git host connections |
-| [**Actions**](/kepler/settings-actions) | Suggested Actions per item kind, and the Action list |
+| [**Agents**](/kepler/settings-agents) | Your agents, the agent and mode new sessions start with, custom agents, agent presets, keeping agents running, usage limits, and idle agents |
 | [**Agent tools**](/kepler/settings-agent-tools) | MCP servers, and Kepler's built-in tools your agents can use |
 | [**Approvals**](/kepler/settings-approvals) | The rules that approve your agents' actions for you |
+| [**Actions**](/kepler/settings-actions) | Suggested Actions per item kind, and the Action list |
+| [**Tasks**](/kepler/settings-tasks) | How new tasks start, where tasks open, how a task's page and Dashboard panels look, task statuses, task groups, and budgets and spending |
+| [**Repositories**](/kepler/settings-repositories) | Where repositories and worktrees go and how branches are named, your repos and folders, worktrees and branches, and Projects |
+| [**Integrations**](/kepler/settings-integrations) | Issue tracker and Git host connections |
 | [**General**](/kepler/settings-app#general) | Language, the default editor, sessions started outside Kepler, and windows |
-| [**Appearance**](/kepler/settings-app#appearance) | Light or dark appearance and themes, the Dashboard's views, the code font, and diff layout |
-| [**Chat and terminal**](/kepler/settings-app#chat-and-terminal) | The chat's send key, width, and scrolling, and the terminal's font, message box, and links |
+| [**Appearance**](/kepler/settings-app#appearance) | Light or dark appearance and themes, the tab style, the Dashboard's views, the code font, and diff layout |
+| [**Chat and terminal**](/kepler/settings-app#chat-and-terminal) | The chat's send key, width, and branch status, and the terminal's font, message box, links, and images |
 | [**Notifications**](/kepler/settings-app#notifications) | Which agent events notify you, on the desktop, in Kepler, and on a phone |
 | [**Voice**](/kepler/settings-app#voice) | A check of your microphone and speaker, dictation with its models and vocabulary, and read aloud, all on this device |
 | [**Keyboard shortcuts**](/kepler/settings-app#keyboard-shortcuts) | Kepler's keyboard shortcuts, and the keys you choose for them |
+| [**Insights**](/kepler/settings-app#insights) | How long Kepler keeps the history behind Insights, and clearing it. Marked **Experimental** |
 | [**Remote environments**](/kepler/settings-environment#remote-environments) | The machines your agents can run on, over SSH or WSL |
 | [**Remote Access**](/kepler/settings-environment#remote-access) | Opening this Kepler from another device |
 | [**Updates**](/kepler/settings-updates-help#updates) | The installed version, app updates, and agent updates |

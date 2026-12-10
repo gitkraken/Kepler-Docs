@@ -1,23 +1,33 @@
 ---
 title: Kepler 0.x
 description: View the latest features, improvements, and fixes shipping in the current version of Kepler.
+post_date: "2026-09-22 16:27:40"
+post_excerpt: "View the latest features, improvements, and fixes shipping in the current version of Kepler."
 product: Kepler
 feature: Release Notes
 content_type: release-notes
 audience: all
 plan_required: all
 os_support: [Windows, macOS, Linux]
-git_hosts: [github, github-enterprise, gitlab, gitlab-self-hosted, bitbucket, azure-devops]
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, azure-devops]
 integrations: [claude-code, codex-cli, copilot-cli, cursor, auggie, opencode]
 hosted_variant: both
-status: GA
-last_verified: 2026-11
+status: preview
+last_verified: 2026-12
 llms_include: true
 tags: [release-notes, changelog, whats-new, upgrades, version-history]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "release-notes-current"
+    nav_label: "Release Notes"
+    nav_order: 70
+    nav_parent: ""
+    page_type: "content"
+    layout: "release-notes"
+    rank_math_description: "View the latest features, improvements, and fixes shipping in the current version of Kepler."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler is GitKraken's **Agentic Development Environment (ADE)**: one place to direct coding agents across every issue and pull request assigned to you, in as many repositories as you need, at the same time. You bring the agent; Kepler attaches the context and carries the result through to a reviewed, mergeable change.
 
@@ -35,6 +45,227 @@ This release notes page tracks what's new and changing in the current version of
 <a href="https://www.gitkraken.com/kepler/download?source=help_center" target="_blank" class="button button--basic ">Download Current Version Now</a>
 
 New to Kepler? [Getting Started with Kepler](/kepler/kepler-getting-started) takes you from install to your first agent-run task.
+
+***
+
+<a id="v0-26-0"></a>
+## Version 0.26.0
+
+<kbd>Saturday, December 5th, 2026</kbd>
+
+### Highlights
+
+- **Browse a repo's commit graph with its agents in it.** See what your agents did in the history itself. Branches, commits and the tasks working on them sit in one commit graph inside Kepler.
+- **See where your agents' time and money go.** Tune how you work with agents from what they actually did. Cost, waiting and pull request progress are gathered in one view.
+- **Give a task a budget and get told when it spends fast.** Keep agent spending in check. A task stops and reports when it spends its budget, and Kepler tells you when one spends unusually fast.
+
+### Features
+
+#### Repos
+
+See what your agents did in the history itself. Branches, commits and the tasks working on them sit in one commit graph inside Kepler.
+
+- A Repos tab on the Dashboard and a commit graph tab in every task show each repository's full history, with the agents and tasks working on each branch marked in it. The Dashboard tab is marked Experimental.
+- Ask Kepler about a commit or start a task from it from its right-click menu, and the commit travels with the request as a link.
+- Repository chats, stars and groups live in the Repos view, and a new repository chat lets you search for the checkout it should run in.
+- Compare selected commits, or a checkout's uncommitted work with its merge target, in a changes viewer built into the graph. It also opens commits that no checkout holds.
+- The palette has a Repos tab that finds a repository and opens its panel.
+
+#### Insights
+
+Tune how you work with agents from what they actually did. Cost, waiting and pull request progress are gathered in one view.
+
+- An Insights view, marked Experimental, shows your tasks with their lifetime cost and pull requests, how long pull requests spend in each stage, what waited on you, approvals and tool calls.
+- Costs include an estimate for turns whose agent reports no price.
+- Discuss a card with Kepler, or attach one to an Ask Kepler message.
+- Settings → Insights sets how long its history is kept.
+
+#### Budgets
+
+Keep agent spending in check. A task stops and reports when it spends its budget, and Kepler tells you when one spends unusually fast.
+
+- Give a task a Small, Medium or Large budget from the new-task composer or at any time after. Sizes follow each account's own usage limit, or dollars for pay-as-you-go keys, and can be changed in Settings.
+- A task stops to report once it has spent its budget.
+- A Spending fast alert names the task and offers Wrap up or Stop. "Stop tasks that spend unusually fast" stops them for you, and is off by default.
+
+#### Task preview
+
+- Take a branch from first edit to merge in the Changes pane: it says where each step stands, from uncommitted changes to the merge target ("2 of 4 commits to push"), and offers the action that moves it on, such as Commit, Push, Pull, Update or Create pull request. Change the merge target from its chip.
+- The header lists the task's worktrees and folders as rows, each with its own Open in, Run, Terminal and menu, its changes against the merge target and its pull request. Fold it to one row from the worktree switcher or by dragging the splitter.
+- Changes and Resources open beside the session instead of in its place, and the width is remembered per task. Pull requests, issues, notes and files open there as preview tabs with Back and Open in tab.
+- Blue dots mark what an agent changed or attached since you last looked, on side tabs, worktree rows and Resources rows, in every window.
+- A merged worktree says which pull request merged it and whether everything is on the target and safe to delete.
+- A chat's message box shows its branch, changes, pull request and what to push or pull, and a terminal's status bar shows the branch with a changes chip. Both can be turned off in Settings.
+
+#### Pull requests and issues
+
+- Merge and close pull requests on GitHub Enterprise, GitLab, Bitbucket Cloud, Bitbucket Data Center and Azure DevOps from Kepler, as on GitHub.com, and reopen them where the provider allows. Create one on GitLab, Bitbucket and Azure DevOps from the add dialog's pull request tab. Azure DevOps Services needs an OAuth connection for these.
+- Every pull request's three-dot menu lists the actions that are available right now, and says why one isn't, such as a draft or a pull request already in the merge queue.
+- Agents can create, update and merge pull requests on GitHub.com, GitLab, Bitbucket and Azure DevOps, and create, edit and delete issues in Jira, GitLab and Azure DevOps. They can also search GitHub issues within a repository and manage their relationships.
+- An agent's pull request merge can be approved once, for the whole session, or always.
+- Read issues and pull requests from several accounts of one provider at once, and pause a provider's reads in a profile, from Settings → Integrations.
+
+#### Task status
+
+- A task whose work has landed reads Merged, and Done means finished. "Mark tasks Done" in Settings → Tasks chooses when a merged task becomes Done: when merged (the default, so nothing changes), when its linked issues close, or only when you say.
+- Rename how each status reads on the board and in menus, in Settings → Tasks → Status names.
+- A Done you set yourself is withdrawn when the task gets new commits or a new pull request, so restarted work doesn't hide in Done.
+- A finished task's row says Ready to archive.
+
+#### Agents & terminals
+
+- Move a session to another task from its menu, keeping its conversation, terminals and worktree.
+- Worktrees Claude Code makes for itself become Kepler worktrees on the session's task, where you can see and review them. Empty ones are cleaned up.
+- Answer or cancel an agent's question in Kepler as in Claude's own dialog. A terminal question can be collapsed to a Question waiting bar, offers Chat about this for Claude, and takes number keys for its options.
+- Prepare for a Break, in the Window menu and the palette, interrupts working sessions and compacts large idle ones in one step. Messages queued behind an interrupt are held for you to send or edit.
+- Terminals draw images inline. Hovering an image chip such as [Image #1] shows the pasted image, and hovering a pull request link shows its state.
+- Claude's context meter marks where it will compact on its own.
+- Prompts Kepler sends to Claude and Pi terminals fold to one line, and a Claude terminal reply can be read aloud from a speaker button on its end-of-turn line.
+- A session waiting for a usage limit to reset says when it will continue instead of showing a failed turn. Agents that report no reset time get their queued prompts retried on a timer.
+- Grok Build 2.x is supported, including sign-in from a remote window. A Cursor CLI that has switched to Grok Build runs as Grok Build, and a Cursor session can continue there.
+- Copilot chat sessions at the auto level run with Copilot's Assisted approvals.
+- Settings warns when an inherited `ANTHROPIC_API_KEY` or token can override a Claude sign-in, and a credit failure points at it.
+- A custom terminal agent that reports how to relaunch itself can be resumed after a restart.
+
+#### Palette
+
+- New commands add or clone a repository, create a project or task group, add a remote machine, open a terminal, switch theme, go to a Dashboard view and set the default agent.
+- Archived tasks rank alongside live ones, and Ask Kepler is placed by the shape of your query.
+- On a phone, tapping the task name opens the palette, and holding it opens the task's menu.
+
+#### Everything else
+
+- Start a new task in a task group from the composer or the group's menu. New tasks from the launcher are filed into a matching group on their own, which "Automatically group new tasks" turns off.
+- Ctrl+click (Cmd+click on macOS) a task or session link to open it as a Dashboard panel beside the others.
+- Move panel to start and Move panel to end, in the panel menu.
+- A Needs attention task you opened stays in its section until you move on.
+- Edit and save a text file outside any worktree in the file viewer.
+- Selecting several files in Changes gives them the single-file bar, with a count and previous and next.
+- Pick a project's repositories and color while creating it.
+- "Widen the message box with the conversation" makes the chat input follow the conversation width.
+- Dictation can keep its model loaded for a faster start, with "Keep model loaded" in Settings → Voice.
+- Kepler reopens every profile that had a window open, or one you choose, and Quit quits them all.
+
+### Improvements
+
+#### Performance
+
+- Kepler opens sooner, and windows and pop-outs open faster.
+- Long streaming replies stay smooth as they grow, and long chats follow the newest line in fewer steps.
+- All 16 terminals of a full Dashboard grid draw on the GPU, for smoother scrolling and typing.
+- A Dashboard with many panels scrolls and resizes more smoothly, switching views is quicker, and panels stop redrawing when another worktree commits.
+- A new task starts sooner, and deleting a task with many sessions finishes faster.
+- The palette shows a full first screen at once, without a loading flash.
+- Kepler uses less CPU while idle and less memory with many tabs open.
+- GitHub pull request lists refresh faster with fewer requests.
+- A remote or phone window loads faster, and a WSL server starts faster.
+
+#### Agents & terminals
+
+- The usage chip names the limit window that is warning, and the account sits in its card, where you can switch it even when a usage read failed.
+- Read aloud is a start and stop toggle, and a speed or voice change applies to the read under way.
+- Antigravity usage is read through the agy CLI (1.1.11 or later).
+- A Stop on a terminal session shows Stopping until the turn ends.
+- Starting a sign-in while an earlier one is still running replaces it instead of being refused.
+- A failed agent install names its cause, such as Windows blocking the installer or an npm install that left the program out.
+
+#### Pull requests and issues
+
+- A pull request's checks and merge state read as plain phrases ("Checks passing", "Blocked by branch rules") with their own icons, and a pull request in the GitHub merge queue shows as Queued.
+- An agent's GitHub merge waits for running checks and is refused when checks already failed.
+
+#### Everything else
+
+- A dropped update download resumes where it stopped, and Windows installers are verified without a PowerShell check that could time out.
+- A window whose page stops responding reloads on its own.
+- Settings names which account's sign-in failed, offers Disconnect for that account, and Add account for providers that allow several.
+- The composer's footer opens agent settings and the budget as menus, with a summary on hover, and sends with an arrow button.
+- On a phone, the new-task launcher fits the screen and a session's composer rests as one row until you tap in.
+- Searchable pickers open a row's choices beside it, and the keyboard reaches every row.
+- Palette commands have short names, and those that open a dialog end in "…".
+- Tooltips switch straight to the next one, and a sideways swipe over a tooltip scrolls what is under it.
+- The Dashboard and the task page work better with screen readers: a main landmark, named controls and one announcer, and toasts over an overlay can be reached by keyboard.
+
+### Fixes
+
+#### Security
+
+- Updated Electron to pick up Chromium and V8 security fixes.
+- On Windows, a session id that could reach outside Kepler's data folder is refused.
+- A run approved by an Always rule no longer runs if you remove the rule before it starts.
+- Kepler no longer passes the terminal resume token of the terminal it was launched from to the shells and agents it starts.
+
+#### Agents & terminals
+
+- After /compact or /clear, the agent gets Kepler's workspace guidance again instead of working without it.
+- A session paused for a usage limit no longer resumes within the minute when its account has no credit left.
+- A question you answered in Kepler is no longer raised a second time.
+- OpenCode no longer runs a prompt Kepler sends it twice, and its MCP servers show the right sign-in state and switch on and off.
+- A Claude terminal keeps the model you switched to with /model instead of reverting to the old one.
+- Kepler notices when you sign in again in an agent's CLI and resumes the sessions waiting on it.
+- Codex accounts with a monthly limit show it as monthly.
+- Copilot chats are named after your prompt, not Kepler's context.
+- Kepler's guidance no longer shows as your words in terminal Reading mode, and Codex no longer gets it twice after a reattach.
+- Messages around a tool call are no longer merged into one bubble with broken code blocks or tables.
+- Pull request links to merged or closed pull requests show their state card.
+- Continue here and Fork work on an imported session whose recorded folder differs from the task's worktree.
+- Apps launched from the Dock or Finder on macOS run agents with your own tools ahead of the system's older ones.
+- Remote sign-in works with Claude CLI 2.1.332.
+- Antigravity signs in on the first try, and picking the Antigravity app instead of its CLI no longer breaks it.
+- Auggie 1.2.3 starts sessions, and Windows no longer offers an Auggie update that could only fail.
+- Grok sessions on Windows no longer fail to start on an unexpected answer from the agent.
+- A terminal is sized correctly after scrolling back into view, a zoom or a display change.
+- Win+V clipboard-history image pastes register in Windows terminals.
+- Agents reading a running terminal session no longer get an empty history.
+
+#### Composer and voice
+
+- Starting a task with an attachment you removed is refused before the task is made, keeps your draft and names the missing file.
+- Pasting or dropping a folder adds it as a reference, and start failures name their cause.
+- Typing a code block with a dead-key backtick no longer breaks the editor.
+- A stopped chat that accepts replies has its composer actions enabled, and one whose worktree was deleted is locked with Resume available.
+- Dictation stops when you send, and the terminal mic works from an unfocused panel.
+
+#### Git and tasks
+
+- Push and pull are no longer cut off after 60 seconds.
+- A task on a same-repository pull request launches when the remote isn't named origin.
+- A base you chose to keep local is no longer fetched or fast-forwarded when a task starts.
+- A new branch in a repository's own checkout starts when its base branch is gone.
+- On Windows, a worktree folder left by a partly failed delete no longer blocks later launches on that branch.
+- A task no longer reads Done before its work has landed, and no longer drops out of Done when a read fails.
+- A failed git command shows git's error instead of line-ending warnings.
+- A paused cherry-pick or rebase chip clears when a commit finishes it.
+- Launching a task opens its real panel at once, without a hitch, and a failed launch no longer offers a Retry that duplicates it.
+- Comments on a task note go to the selected session, then the note's agent.
+- A task's notes that don't fit in the agent's instructions are listed whole instead of cut mid-note.
+
+#### Remote and phone
+
+- iPhone notices close when you answer or read the item, don't ring while Kepler is open on the phone, and the app badge stays current.
+- A tapped notification reaches its task after a page reload, and one for an answered request no longer opens an empty sheet.
+- Touch selection in chat keeps your selection and offers copy.
+- A line comment box fits a phone-width diff.
+- A remote window no longer refetches its startup data on every load.
+
+#### Everything else
+
+- Row commands such as Star and Archive picked in the palette run, and the palette keeps your place when tasks update.
+- The branch menu's choices for each branch can be reached by keyboard.
+- Dragging from a review comment's + across line numbers selects the range.
+- Review comments on a checkout the task doesn't hold reach the task's session.
+- Pasting an abandoned or completed Azure DevOps pull request link finds it.
+- The setup popover stays open when opened from Settings.
+
+### Breaking changes
+
+- Terminal reading mode toggles with F9 instead of Ctrl+Shift+X, as "Toggle reading mode".
+- The Tasks Progress axis is now Status, and the Todo's PR and issue Status is now PR/Issue state. Saved views move over, and typed `progress:` still works.
+- The Todo no longer has a Create pull request button for GitHub. Create in the Changes pane opens the provider's page.
+- Pull request menus no longer edit a title or description, except on GitLab Self-Managed.
+- Ctrl/⌘ + P (Cmd+P on macOS) is Go to file everywhere, so the Changes file filter moved to Ctrl/⌘ + Shift + F (Cmd+Shift+F).
+- Quick look and Archive appear at a task row's end on hover.
+- Remote windows no longer work with servers older than v0.22. They offer to update the server and name the sessions an update would end.
 
 ***
 

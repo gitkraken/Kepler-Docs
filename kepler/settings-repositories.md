@@ -1,25 +1,37 @@
 ---
-title: Repository Settings
-description: Choose where Kepler clones repositories and creates worktrees and how it names branches, add, trust, and edit repositories with their own branch prefixes and commands, update and clean up worktrees and branches, and group repositories into projects.
+title: Repository Settings in Kepler
+description: "Set where Kepler clones repositories and creates worktrees, trust and edit your repositories, and update or clean up worktrees and branches."
+post_date: "2026-10-30 22:32:33"
+post_excerpt: "Set where Kepler clones repositories and creates worktrees, trust and edit your repositories, and update or clean up worktrees and branches."
 product: Kepler
 feature: Settings
 content_type: reference
 audience: developer
 plan_required: all
 os_support: [Windows, macOS, Linux]
-git_hosts: [github, github-enterprise, gitlab, gitlab-self-hosted, bitbucket, bitbucket-data-center, azure-devops, azure-devops-server]
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, bitbucket, bitbucket-data-center, azure-devops, azure-devops-server]
 integrations: []
 hosted_variant: both
-status: GA
-last_verified: 2026-11
+status: preview
+last_verified: 2026-12
 llms_include: true
 tags: [settings, repositories, worktrees, branches, branch-prefix, folder-locations, variables, per-repository-commands, projects, aliases]
 taxonomy:
   category: kepler
+custom_fields:
+    nav_category: "kepler-configuration"
+    nav_label: "Repository Settings"
+    nav_order: 30
+    nav_parent: "kepler-behavior-and-integration-settings"
+    page_type: "content"
+    card_icon: "git-branch"
+    card_color: "amber"
+    card_description: "Clone locations, per-repository commands, worktree cleanup and projects"
+    rank_math_description: "Set where Kepler clones repositories and creates worktrees, trust and edit your repositories, and update or clean up worktrees and branches."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
-Use **Settings → Repositories** to set where Kepler clones repositories and creates worktrees, and how it names branches. Here you also add, trust, and edit the repositories and folders Kepler tracks, clean up worktrees and branches, and group repositories into projects.
+Use **Settings → Repositories** to set where Kepler by GitKraken clones repositories and creates worktrees, and how it names branches. Here you also add, trust, and edit the repositories and folders Kepler tracks, clean up worktrees and branches, and group repositories into projects.
 
 <a id="repositories-folder"></a>
 
@@ -316,9 +328,9 @@ Use **Projects** to group repositories that belong together under one name, such
 | Control | What it does |
 |---|---|
 | A row | Opens the project's page |
-| **New project** | Opens a page where you name a project and pick its repositories. **Add from folder** adds a repository without leaving the page |
+| **New project** | Opens a page where you name a project, pick its repositories, and choose a **Color** or **None**. **Add from folder** adds a repository without leaving the page |
 
-To create the project, give it a name and click **Create**. After that, its page has no **Save** button: its name and each repository you tick or untick save as you change them. A folder's page saves its name and description the same way.
+A long list of repositories gets a **Filter repos** field. To create the project, give it a name and click **Create**. After that, its page has no **Save** button: its name and each repository you tick or untick save as you change them. A folder's page saves its name and description the same way.
 
 To delete a project, click **Delete project** on its page. Its repositories stay in your repository list.
 
