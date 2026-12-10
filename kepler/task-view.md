@@ -77,8 +77,8 @@ The **⋮ Task actions** menu holds these items:
 - **Star** or **Unstar**.
 - **Rename task**.
 - The task's **Status** submenu.
-- **Resume standby sessions**, while Usage Saver has one of the task's sessions on standby and the task is not archived.
-- The **Usage** submenu, which sets, changes, or removes the task's budget and sets its **Priority**: **High priority**, **Automatic**, or **Low priority**. A **Low priority** task goes on standby first when a usage limit runs low. See [Task Budgets](/kepler/kepler-task-budgets).
+- **Resume standby sessions**, while Usage Saver has put, or is putting, one of the task's sessions on standby and the task is not archived.
+- The **Usage** submenu, on a task that is not archived, which sets, changes, or removes the task's budget and sets its **Priority**: **High priority**, **Automatic**, or **Low priority**. A **Low priority** task goes on standby first when a usage limit runs low. See [Task Budgets](/kepler/kepler-task-budgets).
 - **Add to group**.
 - **Manage resources…**, which opens the task's **Resources** screen. See [What a task holds](/kepler/tasks-and-resources#what-a-task-holds).
 - **Refresh**, which reads the task's worktrees and its pull requests and issues again.
@@ -261,7 +261,7 @@ Each kind of row adds its own items to the menu:
 
 A session that Usage Saver put on standby leads its row and tab menu with **Resume from standby**.
 
-The worktree's **Branch** submenu holds the actions that change the branch itself: **Rename branch**, the upstream (**Set upstream**, **Change upstream**, **Unset upstream**, or **Publish as {remote}/{branch}…**), and **Change merge target…**. While the branch is behind its merge target, it also lists **Update from {target}…**. It opens the Sync view, where you pick how to update. See [Updating from the base](/kepler/review-changes#updating-from-the-base). When they apply, **Push**, **Pull**, and **Fetch** follow. A stopped rebase or merge adds rows to continue or abort it.
+The worktree's **Branch** submenu holds the actions that change the branch itself: **Rename branch**, the upstream (**Set upstream**, **Change upstream**, **Unset upstream**, or **Publish as {remote}/{branch}…**), and **Change merge target…**. While the branch is behind its merge target, it also lists **Update from {target}…**. It opens the Sync view, where you pick how to update. See [Updating from the base](/kepler/review-changes#updating-from-the-base). When they apply, **Push**, **Pull**, and **Fetch** follow. During a stopped rebase or merge, the worktree's menu shows rows to continue or abort it, above **Branch**.
 
 **Open commit graph** opens a **{branch} · graph** tab with the repository's commit graph, scoped to that branch. Select a commit to see its details beside the graph, and open its files in the graph's own changes viewer. See [Repos and the Commit Graph](/kepler/kepler-repos#the-commit-graph).
 

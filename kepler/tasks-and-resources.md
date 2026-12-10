@@ -59,7 +59,7 @@ Everything attached to a task is a **resource**.
   <a href="/wp-content/uploads/add-resource-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
     <img src="/wp-content/uploads/add-resource-oct-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Notes group in the task's context panel, led by the task's Prompt row, with a + on the group header and the Manage resources… button below.">
   </a>
-  <figcaption style="text-align:center; color:#888">The + on a group header and the Manage resources button both open the Resources screen.</figcaption>
+  <figcaption style="text-align:center; color:#888">The + on a group header and the Manage resources… button both open the Resources screen.</figcaption>
 </figure>
 
 To see and change what a task holds, use one of these controls on the task page:
@@ -69,7 +69,7 @@ To see and change what a task holds, use one of these controls on the task page:
 
 In a Dashboard task panel, the **Resources** side tab lists the same resources. What needs you, such as a pull request with failing checks, sits on top under **Needs you**. The **Show** chips filter the list by kind. The **Add** menu lists **Note**, **Link**, **Pull requests…**, **Issues…**, **File…**, and **Repo or folder…**, and ends with **Manage resources…**. When the title row is narrow, **Add** shows as a **+**. A web link opens in your browser. See [the Kepler interface](/kepler/kepler-interface).
 
-You can change a resource in that list without leaving it. A row's **⋮** menu includes, as the resource's kind allows, **Edit note**, **Edit link**, **Rename** (**F2**), **Add description…** or **Edit description** on a file, **Archive**, and **Delete**. After **Archive**, **Undo** brings the resource back.
+You can change a resource in that list without leaving it. A row's **⋮** menu includes, as the resource's kind allows, **Edit note** or **Edit link**, a rename item (**F2**) such as **Rename note**, **Add description…** or **Edit description** on a file, **Archive**, and a delete or detach item, such as **Delete note…** or **Detach pull request…**. After **Archive**, **Undo** brings the resource back.
 
 The **Resources** screen has a tab for each kind of resource: **Repos & folders**, **Issues**, **Pull requests**, **Notes**, **Links**, and **Files**. Each tab lists what the task already holds, along with the way to add more.
 
@@ -139,7 +139,7 @@ You can use the list from the keyboard:
 
 ### Pasting an issue link
 
-To add a link, click **Add link** on the **Links** tab, paste a URL, and press **Enter**. To change a web link's label later, click the pencil on its row, or press **F2**. To change a web link's address, click the address under the link's name, on the **Links** tab or in a Dashboard task panel's **Resources** list. In that list, **Edit link** on the row's menu does the same. The link keeps its name. If the task already holds the new address, the two links become one.
+To add a link, click **Add link** on the **Links** tab, paste a URL, and press **Enter**. To change a web link's label later, click the pencil on its row, or press **F2**. To change a web link's address, click the address under the link's name on the **Links** tab. In a Dashboard task panel's **Resources** list, choose **Edit link** on the row's menu. A link that stays a web link keeps its name. If the task already holds the new address, the two links become one.
 
 When you paste an issue's URL, Kepler looks up the issue and adds the link as that issue, under its title. To add it as a plain link anyway, click **Add as plain link**. If Kepler cannot find the issue, it adds a plain link instead.
 
@@ -620,7 +620,7 @@ An agent cannot type into a terminal, or run a command that is not one of the re
 | `issue_list` / `issue_search` / `issue_get` / `pull_request_list` / `pull_request_get` | Find and read issues and pull requests on your connected providers |
 | `issue_create` / `issue_update` / `issue_delete` | Create, edit, close, reopen, or delete an issue on GitHub, GitHub Enterprise, GitLab, Jira, or Azure DevOps, as one of your connected accounts, and a Linear issue, Trello card, or Asana task through an account whose reads are on in this profile. Deleting one always asks you first, and a deleted item shows as **Deleted** on the task |
 | `issue_relationships` / `issue_relationship_update` | Read a GitHub issue's parent and sub-issues, and change them on GitHub.com. Replacing an issue's existing parent asks you first |
-| `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen, and merge a pull request on GitHub.com, GitHub Enterprise, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging and deleting ask you first |
+| `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen (decline only, on Bitbucket Cloud), and merge a pull request on GitHub.com, GitHub Enterprise, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging and deleting ask you first |
 
 ### What runs at once, and what asks you
 
@@ -659,7 +659,7 @@ These requests wait for your approval:
 
 A session that an agent starts cannot run in a higher mode than the session that started it unless you approve.
 
-The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. **Always approve** is not offered for adopting a task, changing an Action's prompt, any delete, declining a Bitbucket Cloud pull request, replacing an issue's parent, changing a task's budget or priority, or adding or replacing a Run command. A pull request merge can be approved for the session or always, except on GitLab Self-Hosted and GitHub Enterprise, where each merge asks you. See [Answering Your Agent](/kepler/kepler-agent-requests#approval-requests).
+The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. **Always approve** is not offered for adopting a task, changing an Action's prompt, deleting an item on a connected provider, such as an issue or a pull request, declining a Bitbucket Cloud pull request, replacing an issue's parent, changing a task's budget or priority, or adding or replacing a Run command. A pull request merge can be approved for the session or always, except on GitLab Self-Hosted and GitHub Enterprise, where each merge asks you. See [Answering Your Agent](/kepler/kepler-agent-requests#approval-requests).
 
 A request to start a Run command offers **Always allow** instead, which selects **Agents can start this without asking** for that command. No other rule covers starting a Run command.
 

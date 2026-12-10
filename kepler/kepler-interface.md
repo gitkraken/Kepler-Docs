@@ -870,7 +870,7 @@ The worktree menu, on a worktree row or on the task page, includes:
 
 **Set or change the upstream.** **Set upstream** or **Change upstream** opens a searchable list of remote branches. Any remote branch can be the upstream, under any name, and **Push** then pushes there. See [Set or change the upstream](/kepler/review-changes#set-or-change-the-upstream).
 
-To bring the merge target's changes into a branch that is behind it, choose **Update from {target}…** from the **Branch** submenu or the **Merge target** step's menu. It opens the Sync view, where you choose to rebase or merge. See [Updating from the base](/kepler/review-changes#updating-from-the-base).
+To bring the merge target's changes into a branch that is behind it, choose **Update from {target}…** from the **Branch** submenu. It opens the Sync view, where you choose to rebase or merge. See [Updating from the base](/kepler/review-changes#updating-from-the-base).
 
 ***
 

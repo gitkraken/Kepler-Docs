@@ -43,7 +43,7 @@ A profile in Kepler by GitKraken is a separate Kepler setup on the same computer
 
 ## Manage your profiles
 
-To see and manage your profiles, open **Settings → Profiles**, right under **Account**. You can also choose **Manage profiles…** from the account menu. **This computer's profiles** shows each profile with its color, and marks the one this window belongs to as **Current profile**. Each row has a menu with **Edit**, **Open**, **Copy launch command**, **Move profile up**, **Move profile down**, and **Delete…**. The current profile's menu has no **Open**, the **Default** profile's has no move items or **Delete…**, and a window connected to another machine has no **Copy launch command**. **Copy launch command** copies a command that starts Kepler in that profile.
+To see and manage your profiles, open **Settings → Profiles**, right under **Account**. You can also choose **Manage profiles…** from the account menu. **This computer's profiles** shows each profile with its color, and marks the one this window belongs to as **Current profile**. Each row has a menu with **Edit**, **Open**, **Copy launch command**, **Move profile up**, **Move profile down**, and **Delete…**. The current profile's menu has no **Open**, the **Default** profile's has no **Delete…**, a move item shows only where the profile can move that way, and a window connected to another machine has no **Copy launch command**. **Copy launch command** copies a command that starts Kepler in that profile.
 
 **When Kepler opens** chooses which profiles Kepler opens at launch:
 
@@ -67,7 +67,7 @@ Each profile that connects to a [remote machine](/kepler/remote-environments) ge
 - **Open as a new profile**, in the row's menu, opens that server here as a profile of its own, when your plan allows another profile.
 - **Remove from *machine*…**, in the row's menu, deletes the server on that machine, with its tasks, conversations, and settings there, for every computer that uses it. Task folders on the machine stay.
 
-A profile on a machine whose name matches none of your profiles is listed under **Only on *machine***, with the same menu. **Switch** replaces **Use a profile from another machine…** from earlier versions. **Open as a new profile** was called **Open on this computer** in earlier versions.
+A profile on a machine whose name matches none of your profiles is listed under **Only on *machine***, with the same menu.
 
 In a window connected to another machine, these actions ask for your confirmation on this computer. Where that is not possible, they are unavailable and read **Available in a window on this machine**.
 

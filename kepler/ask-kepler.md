@@ -176,7 +176,7 @@ To switch chats, open the chat's title in the panel header. To find a chat, type
 
 The **New chat** button beside the title starts a new chat. The **Archive** button before it archives the chat that's open.
 
-**Switch chats from the keyboard.** While the panel's chat is open with more than one chat to switch between and focus is in the panel, press **Ctrl + Tab** (**Switch Ask Kepler chats**), on every platform, macOS included. The **Recent chats** switcher lists the chats the panel has shown, most recently shown first, each with its status. **Ctrl + Shift + Tab** (**Switch Ask Kepler chats, oldest first**) steps through them the other way. Chats about one repository are left out while the Repos view is available. With focus elsewhere, **Ctrl + Tab** keeps its usual job on the Dashboard and on a task's page.
+**Switch chats from the keyboard.** While the panel's chat is open with more than one chat to switch between and focus is in the panel, press **Ctrl + Tab** (**Switch Ask Kepler chats**), on every platform, macOS included. The **Recent chats** switcher lists the panel's chats, the most recently shown first, each with its status. **Ctrl + Shift + Tab** (**Switch Ask Kepler chats, oldest first**) steps through them the other way. Chats about one repository are left out while the Repos view is available. With focus elsewhere, **Ctrl + Tab** keeps its usual job on the Dashboard and on a task's page.
 
 When a chat reaches a usage limit, **New session as *account*** or **Continue in *agent*** on the limit bar opens a new chat rather than sending anything. The new chat holds your draft and a **Continues from** card naming the chat it picks up from. Choose **Include** or **Don't send that conversation**, then send the message yourself.
 
