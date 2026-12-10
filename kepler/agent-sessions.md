@@ -286,7 +286,7 @@ From left to right, the status bar shows the following:
 |---|---|
 | Status dot | The session's state and, once it is idle, how long since the model last replied |
 | **Idle detection** | Shown for an agent that does not report its status to Kepler. Kepler judges activity from the terminal going quiet, so a long pause mid-turn can read as idle |
-| **No Kepler tools** | Shown when the agent cannot use Kepler's workspace tools or inbox in a terminal. Its tip says why and, for an agent that can also run in Chat, points to **Continue in Chat** on the session menu |
+| **No Kepler tools** | Shown when the agent cannot use Kepler's workspace tools or inbox in a terminal. Hover it for what applies to that agent, such as choosing **Continue in Chat** from the session menu |
 | **{count} in background** | Shown while background tasks are running. Hover it to list them |
 | Program status | Shown in place of **Idle detection** when the program in the terminal reports its own status. See below |
 | Branch | Shown here only when the worktree status row is not: the session's branch, with a folder mark when the CLI works in a subfolder or outside the worktree |
