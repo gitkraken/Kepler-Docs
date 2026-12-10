@@ -743,7 +743,7 @@ To split, use one of these:
 - From a tab's menu, choose **Split right** (**Ctrl/⌘ + \\**) or **Split down** (**Ctrl/⌘ + Shift + \\**).
 - Drag a tab onto a session's right or bottom edge.
 
-A panel holds up to 6 cells: 3 across and 2 down. A cell can split only while it holds more than 1 tab and the panel has room for another cell. The shortcuts work with focus in the panel's sessions. On Windows and Linux, a focused shell keeps **Ctrl + \\**.
+A panel holds up to 6 cells: 3 across and 2 down. From a tab's menu or with a shortcut, a cell can split only while it holds more than 1 tab and the panel has room for another cell. Dragging a tab from another cell, or a terminal tab, onto a cell's edge needs only the room. The shortcuts work with focus in the panel's sessions. On Windows and Linux, a focused shell keeps **Ctrl + \\**.
 
 To move a tab to another cell, use one of these:
 

@@ -76,7 +76,7 @@ After you install Kepler, the guided start also offers to import Conductor's wor
       <figcaption style="text-align:center; color:#888">Picking Conductor as the app to import from.</figcaption>
     </figure>
 
-3. In **Import from Conductor**, select the workspaces you want, and click **Import *N* workspaces**. The workspaces are grouped by repository, and each row shows its branch and how long ago it was active. Workspaces active in the last 30 days arrive selected, and older ones are folded under **Older**. To select a whole repository, use its checkbox. The count at the top, such as **9 of 14 selected**, shows how many you picked. To narrow a long list, type in **Filter workspaces**. To clear the selection, click **Select none**. A workspace you already imported is marked **Already a task:** and the task's name.
+3. In **Import from Conductor**, select the workspaces you want, and click **Import *N* workspaces**. The workspaces are grouped by repository, and each row shows its branch and how long ago it was active. Workspaces active in the last 30 days arrive selected, and older ones are folded under **Older**. To select a whole repository, use its checkbox. The count at the top, such as **9 of 14 selected**, shows how many you picked. To narrow a long list, type in **Filter workspaces**. To clear the selection, click **Select none**. A workspace you already imported can't be selected, and its row offers **Open *task*** to go to the task that holds it.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/import-workspaces-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">

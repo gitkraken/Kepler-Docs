@@ -93,7 +93,7 @@ See [Review What a Coding Agent Changed](/kepler/review-changes#the-changes-over
 
 When a line needs work, comment on it instead of fixing it yourself or retyping the location in the chat.
 
-1. In the **Changes** overlay, hover over a line and click the **+** beside its line number. To comment on a range, drag across its line numbers, or click the **+** on the first line and Shift + click the last.
+1. In the **Changes** overlay, hover over a line and click the **+** beside its line number. To comment on a range, drag across its line numbers, then click the **+** at the end of the range.
 2. Type your note.
 3. Click **Add comment** to queue it, or **Send now** to send it to the agent at once.
 4. When you finish the file, click **Send comments (*n*)** in the overlay's header to send every queued comment.

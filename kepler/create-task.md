@@ -244,7 +244,7 @@ To import workspaces from Conductor, take the following steps:
 
 1. On an empty **Tasks** list, click the import card. It names the apps Kepler found, such as **Import from Conductor and Orca**. You can also choose **File → Import from Another App…**.
 2. If Kepler finds more than 1 app, click **Conductor**.
-3. Select the workspaces you want, and click **Import *N* workspaces**. The list is grouped by repository, and workspaces active in the last 30 days start selected. Older ones are folded under **Older**. To narrow a long list, type in **Filter workspaces**. To clear every selection, click **Select none**. A workspace you already imported is marked **Already a task**.
+3. Select the workspaces you want, and click **Import *N* workspaces**. The list is grouped by repository, and workspaces active in the last 30 days start selected. Older ones are folded under **Older**. To narrow a long list, type in **Filter workspaces**. To clear every selection, click **Select none**. A workspace you already imported can't be selected, and its row offers **Open *task*** to go to the task that holds it.
 4. The import runs in the background, and a chip in the title bar shows its progress. When it reads **Imported *N***, hover over or click the chip, and click **View tasks**. The chip's card also has **Stop**, to stop the import, and **Retry**, to try a failed workspace again.
 5. Find the new tasks in **Tasks**. Open one to pick its chat up where it left off.
 

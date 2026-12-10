@@ -164,7 +164,7 @@ A file's header has **File** and **Changes**, **Find in this view**, the diff la
 
 **Copy contents** copies the whole file. It shows only while the header shows one file whole, such as in **File** view, and only when Kepler can use the clipboard. It is unavailable while the file has an unsaved edit or is only partly loaded.
 
-Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. A file shown from a commit shows **As of {sha}**: the file as that commit left it, with **Edit** to switch to its working copy. See [Editing in place](#editing-in-place).
+Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. In **File** view, a file shown from a commit shows **As of {sha}**: the file as that commit left it. While that file is still on disk and shown on its own, **Edit** switches it to its working copy. See [Editing in place](#editing-in-place).
 
 An unsaved edit goes with you when you switch between **File** and **Changes**. If the switch is unavailable, save or discard your edit first.
 
@@ -333,7 +333,7 @@ To start a comment, do one of the following:
 | To comment on | Do this |
 |---|---|
 | One line | Hover it and click the **+** beside its line number |
-| A range | Drag across its line numbers, or click the **+** on the first line, then Shift + click the last. You can also extend a range with **Shift + ↑** / **Shift + ↓** |
+| A range | Select its lines: drag across their line numbers, or click the first line number and Shift + click the last. Then click the **+** at the end of the range. You can also extend a range with **Shift + ↑** / **Shift + ↓** |
 | The line highlight | Move it with **↑** / **↓** in read-only code, then press **C** |
 | What you selected in the editor | **Ctrl/⌘ + Shift + C**, which also works on the line the caret is on |
 

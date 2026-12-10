@@ -239,7 +239,7 @@ A task's agent can offer to show you a task, session, note, or setting. The offe
 
 ## Notifications
 
-Kepler notifies you when a session replies, needs you, fails, or reaches a usage limit, and when a task's budget, Usage Saver, or fast spending needs your attention. Each notification has one of these statuses:
+Kepler notifies you when a session replies, needs you, fails, or reaches a usage limit, and when a task's budget, Usage Saver, or fast spending needs your attention. A session's notification has one of these statuses:
 
 | Status | When |
 |---|---|
