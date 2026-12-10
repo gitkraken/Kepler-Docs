@@ -224,7 +224,7 @@ To have a reply read aloud, use one of these controls:
 - **Read aloud**, the headphones button in the composer and, in Claude Code, Codex, GitHub Copilot, and Pi sessions, on a Terminal session's status bar. It reads the latest reply, then each new one as it arrives, until you click it again (**Stop reading**). Right-click it to change the **Speech model**, **Voice**, or **Speed**, or to open **Voice settings…**.
 - **Read aloud from here**, in the right-click menu of a message, or of a Terminal session for those agents. Kepler reads from the sentence under the pointer through the replies after it.
 - The speaker at the start of a reply's end-of-turn line, in a Claude Code Terminal session with Claude Code 2.1.332 or later. It reads that reply aloud. Click it again to pause or resume.
-- **Toggle reading last reply aloud**, a shortcut for the focused session, with no default key. Assign one in **Settings → Keyboard shortcuts**.
+- **Toggle reading last reply aloud**, a shortcut for the focused Chat session, or a Claude Code, Codex, GitHub Copilot, or Pi Terminal session, with no default key. Assign one in **Settings → Keyboard shortcuts**.
 
 While the headphones button reads, the **Read aloud** bar above the composer shows the sentence being read, with buttons to pause, skip to the next reply, or stop, and a **Continuous reading** toggle.
 

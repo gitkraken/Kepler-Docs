@@ -78,7 +78,7 @@ With Pi 1.x, a session gets the task's context and Kepler's workspace tools, and
 
 **Auggie 1.2.1 and the older 0.36 and 0.37 builds both run in Kepler.** A conversation continues only on the Auggie generation that started it. To continue a conversation from 0.36 or 0.37, which Kepler marks **Auggie legacy**, select an Auggie 0.37.0 program under **Which Auggie Kepler runs** on Auggie's page.
 
-**Kepler's tools in Terminal mode.** If a **Terminal** session shows **No Kepler tools** on its status bar, choose **Continue in Chat** from the session menu to give the agent Kepler's workspace tools. These agents get them in Terminal mode too, without any change to your own config:
+**Kepler's tools in Terminal mode.** If a **Terminal** session shows **No Kepler tools** on its status bar, choose **Continue in Chat** from the session menu to give the agent Kepler's workspace tools, unless the tip says your organization's Claude Code settings block them. These agents get them in Terminal mode too, without any change to your own config:
 
 - Claude Code
 - Pi
