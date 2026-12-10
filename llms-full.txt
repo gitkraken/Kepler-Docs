@@ -310,7 +310,7 @@ The top bar holds the following controls, from the leading edge:
 In the middle:
 
 - **Search Kepler**, which shows what needs you and opens the palette. See [Tasks that need you](#tasks-that-need-you). While you dictate, the field shows **Listening…** with your words. While Kepler reads a reply aloud, it shows **Reading aloud** with the sentence. Click the field to stop either one. See [Read aloud](/kepler/voice-input#read-aloud).
-- **Usage Saver is active**, a gauge button before **Ask**. It shows while Usage Saver has tasks on standby or a task is finishing its step before standby. [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) puts lower-priority tasks on standby when an account's usage is on pace to run out before its limit resets. With **Switch accounts**, the work moves to another account instead. The button's **Usage Saver** menu lists each account with its tasks on standby and when they come back. An account with tasks on standby has **Resume all**, which keeps Usage Saver off for that account until its limit resets. The menu ends with **Show tasks on standby** and **Usage Saver settings**. See [Usage limits](/kepler/settings-agents#usage-limits).
+- **Usage Saver is active**, a gauge button before **Ask**. It shows while Usage Saver has tasks on standby or a task is finishing its step before standby. [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) puts lower-priority tasks on standby when an account's usage is on pace to run out before its limit resets. With **Switch accounts**, the work moves to another account instead. The button's **Usage Saver** menu lists each account with its tasks on standby and when they come back. An account with tasks on standby has **Resume all**, which keeps Usage Saver off for that account until its limit resets. The menu ends with **Show tasks on standby** and **Usage Saver settings**.
 - **Ask Kepler** (**Ctrl/⌘ + K** or **Ctrl/⌘ + L**), the **Ask** button with Kep, Kepler's mascot. It opens a chat and quick terminals in a panel beside the page. See [Ask Kepler](/kepler/ask-kepler).
 
 At the trailing end:
@@ -825,7 +825,7 @@ The side panel's header, on a task.
 - On an issue or pull request, the people on it: a pull request's author, assignees, and reviewers, each reviewer marked with the state of their review, or an issue's assignee
 - The title, with a dot when a session needs you: blue for an unread turn, orange for one waiting on you
 - The status control, on a task
-- The task's standby status, such as **On standby until ~{time}** or **Standby after this step**, while [Usage Saver](/kepler/settings-agents#usage-limits) has one of the task's sessions on standby or finishing its step before standby
+- The task's standby status, such as **On standby until ~{time}** or **Standby after this step**, while [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) has one of the task's sessions on standby or finishing its step before standby
 - **Pull request actions** (**⋮**) on a pull request, or **Manage GitHub issue** (a pencil after the title) on a GitHub.com issue
 - **Unsolo panel** and **Maximize**, while the panel is soloed
 - **Unpin panel**, when the panel is pinned
@@ -871,7 +871,7 @@ To split, use one of these:
 - From a tab's menu, choose **Split right** (**Ctrl/⌘ + \\**) or **Split down** (**Ctrl/⌘ + Shift + \\**).
 - Drag a tab onto a session's right or bottom edge.
 
-A cell can split only while it holds more than 1 tab and the panel has room for another cell. The shortcuts work with focus in the panel's sessions. On Windows and Linux, a focused shell keeps **Ctrl + \\**.
+A panel holds up to 6 cells: 3 across and 2 down. From a tab's menu or with a shortcut, a cell can split only while it holds more than 1 tab and the panel has room for another cell. Dragging a tab from another cell, or a terminal tab, onto a cell's edge needs only the room. The shortcuts work with focus in the panel's sessions. On Windows and Linux, a focused shell keeps **Ctrl + \\**.
 
 To move a tab to another cell, use one of these:
 
@@ -1503,7 +1503,7 @@ GitHub Enterprise and GitLab Self-Hosted get sections of their own. **Milestone*
 - In Todo, it filters each pull request or issue by its task history: *Has an active task*, *Archived tasks only* (worked on before, but every task is archived), or *No tasks ever*.
 - In Tasks, it offers *Has a PR or issue*.
 
-**Activity** matches a task when *any* of its sessions is in that state, so a task with one running session and one unread session matches both **Running** and **Unread**. Its values include **On standby**, for sessions that [Usage Saver](/kepler/settings-agents#usage-limits) put on standby.
+**Activity** matches a task when *any* of its sessions is in that state, so a task with one running session and one unread session matches both **Running** and **Unread**. Its values include **On standby**, for sessions that [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) put on standby.
 
 **Starred** shows the tasks you starred with **Star**.
 
@@ -1915,7 +1915,13 @@ To see and change what a task holds, use one of these controls on the task page:
 
 In a Dashboard task panel, the **Resources** side tab lists the same resources. What needs you, such as a pull request with failing checks, sits on top under **Needs you**. The **Show** chips filter the list by kind. The **Add** menu lists **Note**, **Link**, **Pull requests…**, **Issues…**, **File…**, and **Repo or folder…**, and ends with **Manage resources…**. When the title row is narrow, **Add** shows as a **+**. A web link opens in your browser. See [the Kepler interface](/kepler/kepler-interface).
 
-You can change a resource in that list without leaving it. A row's **⋮** menu includes, as the resource's kind allows, **Edit note** or **Edit link**, a rename item (**F2**) such as **Rename note**, **Add description…** or **Edit description** on a file, **Archive**, and a delete or detach item, such as **Delete note…** or **Detach pull request…**. After **Archive**, **Undo** brings the resource back.
+You can change a resource in that list without leaving it. A row's **⋮** menu includes these items, as the resource's kind allows:
+
+- **Edit note** or **Edit link**
+- A rename item (**F2**), such as **Rename note**
+- **Add description…** or **Edit description**, on a file
+- **Archive**, which **Undo** reverses
+- A delete or detach item, such as **Delete note…** or **Detach pull request…**
 
 The **Resources** screen has a tab for each kind of resource: **Repos & folders**, **Issues**, **Pull requests**, **Notes**, **Links**, and **Files**. Each tab lists what the task already holds, along with the way to add more.
 
@@ -2421,7 +2427,18 @@ These requests wait for your approval:
 
 A session that an agent starts cannot run in a higher mode than the session that started it unless you approve.
 
-The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. Some requests never offer **Always approve**, including adopting a task, changing a Kepler setting or an Action's prompt, starting a session in a more permissive mode or on a task outside its own work, deleting an item on a connected provider, such as an issue or a pull request, declining a Bitbucket Cloud pull request, replacing an issue's parent, changing a task's budget or priority, or adding or replacing a Run command. A pull request merge can be approved for the session or always, except on GitLab Self-Hosted and GitHub Enterprise, where each merge asks you. See [Answering Your Agent](/kepler/kepler-agent-requests#approval-requests).
+The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. Some requests never offer **Always approve**, including:
+
+- Adopting a task
+- Changing a Kepler setting or an Action's prompt
+- Starting a session in a more permissive mode or on a task outside its own work
+- Deleting an item on a connected provider, such as an issue or a pull request
+- Declining a Bitbucket Cloud pull request
+- Replacing an issue's parent
+- Changing a task's budget or priority
+- Adding or replacing a Run command
+
+A pull request merge can be approved for the session or always, except on GitLab Self-Hosted and GitHub Enterprise, where each merge asks you. See [Answering Your Agent](/kepler/kepler-agent-requests#approval-requests).
 
 A request to start a Run command offers **Always allow** instead, which selects **Agents can start this without asking** for that command. No other rule covers starting a Run command.
 
@@ -2474,7 +2491,7 @@ The header holds these controls, from left to right:
 - **Back to dashboard**, a back chevron, which returns you to the Dashboard as you left it. With the views on the left side, it sits at the top of the views column instead.
 - **The task switcher**, the task's name as a chip, which jumps to another task without going back first. Type to search it. Right-click the name for the same actions as the **⋮** menu, or double-click it to rename the task.
 - **The Status control**, which shows the task's status, such as **In Development** or **Done**. Click it to set the status yourself, to put the task on hold, or to set it back to **Automatic**. See [Arranging your work](/kepler/arranging-your-work). In earlier versions this control was called Progress.
-- **A standby status**, such as **On standby until ~{time}** or **Standby after this step**, while [Usage Saver](/kepler/settings-agents#usage-limits) has put one of the task's sessions on standby or is about to.
+- **A standby status**, such as **On standby until ~{time}** or **Standby after this step**, while [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) has put one of the task's sessions on standby or is about to.
 - **The budget gauge**, when the task has a budget, which shows how much of it the task has spent. Click it to change the budget, stop the task, or read its report. See [Task Budgets](/kepler/kepler-task-budgets).
 - **Terminal**, at the right, which shows and hides the [terminal drawer](#the-terminal-drawer) and counts the terminals running in it.
 - **⋮ Task actions**, at the right edge, a menu of actions on the whole task. See [Task actions](#task-actions).
@@ -2631,7 +2648,7 @@ Each kind of row adds its own items to the menu:
 
 A session that Usage Saver put on standby leads its row and tab menu with **Resume from standby**.
 
-The worktree's **Branch** submenu holds the actions that change the branch itself: **Rename branch**, the upstream (**Set upstream**, **Change upstream**, **Unset upstream**, or **Publish as {remote}/{branch}…**), and **Change merge target…**. While the branch is behind its merge target, it also lists **Update from {target}…**. It opens the Sync view, where you pick how to update. See [Updating from the base](/kepler/review-changes#updating-from-the-base). When they apply, **Push**, **Pull**, and **Fetch** follow. During a stopped rebase or merge, the worktree's menu shows rows to continue or abort it, above **Branch**.
+The worktree's **Branch** submenu holds the actions that change the branch itself: **Rename branch**, the upstream (**Set upstream**, **Change upstream**, **Unset upstream**, or **Publish as {remote}/{branch}…**), and **Change merge target…**. While the branch is behind its merge target, it also lists **Update from {target}…**, which opens the Sync view, where you pick how to update. See [Updating from the base](/kepler/review-changes#updating-from-the-base). When they apply, **Push**, **Pull**, and **Fetch** follow. During a stopped rebase or merge, the worktree's menu shows rows to continue or abort it, above **Branch**.
 
 **Open commit graph** opens a **{branch} · graph** tab with the repository's commit graph, scoped to that branch. Select a commit to see its details beside the graph, and open its files in the graph's own changes viewer. See [Repos and the Commit Graph](/kepler/kepler-repos#the-commit-graph).
 
@@ -2827,7 +2844,11 @@ If no agent is set up, the agent control reads **Set up an agent**, and **Start*
 
 **When a session cannot start.** If the agent fails after launch, the task page shows **{agent} was unable to start** with the agent's message. Press **Retry** to launch it again, or **Open agent settings** to fix the problem.
 
-**Start from an existing session.** On a session's row or tab menu, choose **Continue in new session**. Kepler opens a draft in the same working directory, on the source session's agent, account, and mode. A **Continues from** card in the draft names the source conversation. Kepler also copies any text and attachments you had not yet sent in the source session's message box into the draft, unless a message from that box is still on its way. To use another agent, change it in the draft's composer before you send. Add your prompt and send the draft yourself. To leave the source conversation out, click **Don't send that conversation** on the card. **New session from here**, on a message in a conversation, does the same but cuts the source off at that message.
+**Start from an existing session.** On a session's row or tab menu, choose **Continue in new session**. Kepler opens a draft in the same working directory, on the source session's agent, account, and mode. A **Continues from** card in the draft names the source conversation.
+
+Kepler also copies any text and attachments you had not yet sent in the source session's message box into the draft, unless a message from that box is still on its way. To use another agent, change it in the draft's composer before you send. Add your prompt and send the draft yourself.
+
+To leave the source conversation out, click **Don't send that conversation** on the card. **New session from here**, on a message in a conversation, does the same but cuts the source off at that message.
 
 The new session shows a **Continues from** divider naming its source; **Open source session** in its menu takes you back. If the source session is archived, the divider marks it **(archived)**, and clicking it opens the archived session.
 
@@ -3460,7 +3481,7 @@ To import workspaces from Conductor, take the following steps:
 
 1. On an empty **Tasks** list, click the import card. It names the apps Kepler found, such as **Import from Conductor and Orca**. You can also choose **File → Import from Another App…**.
 2. If Kepler finds more than 1 app, click **Conductor**.
-3. Select the workspaces you want, and click **Import *N* workspaces**. The list is grouped by repository, and workspaces active in the last 30 days start selected. Older ones are folded under **Older**. To narrow a long list, type in **Filter workspaces**. To clear every selection, click **Select none**. A workspace you already imported is marked **Already a task**.
+3. Select the workspaces you want, and click **Import *N* workspaces**. The list is grouped by repository, and workspaces active in the last 30 days start selected. Older ones are folded under **Older**. To narrow a long list, type in **Filter workspaces**. To clear every selection, click **Select none**. A workspace you already imported can't be selected, and its row offers **Open *task*** to go to the task that holds it.
 4. The import runs in the background, and a chip in the title bar shows its progress. When it reads **Imported *N***, hover over or click the chip, and click **View tasks**. The chip's card also has **Stop**, to stop the import, and **Retry**, to try a failed workspace again.
 5. Find the new tasks in **Tasks**. Open one to pick its chat up where it left off.
 
@@ -3663,7 +3684,7 @@ When the menu cannot offer the usual choices, it shows one of these messages:
 
 To set one up from **Set up a coding agent**, click **Install or locate {name}** for an agent. If you installed an agent yourself, click **Rescan**. If your agents are on another machine, click **Choose** to open **Settings → Remote environments**.
 
-If you have more than one account, the **Agent** list groups accounts under their agent. Where the list offers to add an account, it ends with an add-account row and **Install another agent**. The add-account row covers agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, it reads **Add another *agent* account**, such as **Add another Claude Code account**, and opens the agent's add-account dialog in Settings. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first.
+If you have more than one account, the **Agent** list groups accounts under their agent. Where the list offers it, an add-account row above **Install another agent** opens Settings to add another account, after you pick the agent if the row lists several. See [Choosing an account for a session](/kepler/kepler-agent-accounts#choosing-an-account-for-a-session).
 
 By default, a new task, the Dashboard composer, and a new draft tab start with the agent, model, and mode you last picked. To always start with one agent instead, open **Settings → Agents → Defaults** and pick the agent and its settings in **New sessions start with**. Then clear **Start each session on the agent you used last**. To start one session with other settings, change them in the draft's **Agent settings**. See [Settings](/kepler/settings-agents).
 
@@ -3737,8 +3758,6 @@ A Terminal session's pane has these parts:
 | The worktree status row | Above the status bar: the branch, its changes, its pull request, and what to push or pull. See [Sending a prompt](#sending-a-prompt) |
 | The status bar | The session at a glance, then your plan usage. See below |
 
-A Terminal session, with Kepler's status bar along the bottom.
-
 From left to right, the status bar shows the following:
 
 | Part | What it shows |
@@ -3754,9 +3773,11 @@ From left to right, the status bar shows the following:
 | Context ring | The share of the context window in use, as in the composer. See [Sending a prompt](#sending-a-prompt) |
 | Plan usage | A gauge of your plan's usage, which reads **Out until {time}** once a window is spent. See [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators) |
 | Microphone (**Dictate**) | Shown while Kepler's message composer is hidden, to dictate straight into the CLI's own input. See [Dictation](#dictation) |
-| **Read aloud** | Shown for Claude Code, Codex, GitHub Copilot, and Pi sessions on a computer with a voice to read with. Reads the latest reply aloud, then each new one, until you click it again (**Stop reading**). See [Read aloud](/kepler/voice-input#read-aloud) |
-| **Reading mode** | Shown for Claude Code, Codex, GitHub Copilot, and Pi sessions. Swaps the terminal for a read-only, searchable view of the conversation, opened where you last read. **F9** switches either way, even from inside the terminal, and **Esc** returns to the terminal |
+| **Read aloud** | Reads the latest reply aloud, then each new one, until you click it again (**Stop reading**). See [Read aloud](/kepler/voice-input#read-aloud) |
+| **Reading mode** | Swaps the terminal for a read-only, searchable view of the conversation, opened where you last read. **F9** switches either way, even from inside the terminal, and **Esc** returns to the terminal |
 | Composer button | Shows or hides Kepler's message composer; its tip reads **Hide the message composer** or **Show the message composer**. Hide it to type straight into the CLI |
+
+**Read aloud** and **Reading mode** show only for Claude Code, Codex, GitHub Copilot, and Pi sessions. **Read aloud** also needs a voice on your computer to read with.
 
 For an agent that cannot tell Kepler it is waiting on you, check the terminal when it goes quiet; the status dot's tip says so.
 
@@ -3783,7 +3804,7 @@ Terminal sessions also differ in these ways:
 - **Kepler never types over a line you started.** A message you did not type, such as another agent's message or a queued send, waits until you send or clear what you typed in the terminal. To send it at once, click **Send anyway**, which clears the terminal's input line first.
 - **Lost keystrokes are never resent.** If Kepler cannot tell whether your last keystrokes reached the terminal, it warns *Your last keystrokes may not have arrived*. Check what the terminal shows before you go on.
 - **A terminal reattaches instead of restarting.** During a reconnect, the last screen stays readable. If the terminal cannot reconnect, click **Retry** under **Unable to restore this terminal**.
-- **Claude Code's background worker takes Kepler's tools offline.** If you move a Claude Code Terminal session's conversation to Claude's background worker, the session shows **Kepler tools offline** while it runs there. To bring the tools back, restart the session with **Restart agent**. See [When a session drops](#when-a-session-drops).
+- **Claude Code's background worker takes Kepler's tools offline.** Claude Code can move a conversation out of its terminal to its background worker, which keeps the conversation running there. If you move a Claude Code Terminal session's conversation there, the session shows **Kepler tools offline** while it runs there. To bring the tools back, restart the session with **Restart agent**. See [When a session drops](#when-a-session-drops).
 - **One view types at a time.** A terminal that another window or a Remote Access device is driving reads **Another view is controlling this terminal**. Click **Take control** to type here.
 
 > **Note:** A terminal session is not the same as a terminal. A terminal session runs an *agent*, lives in the **Sessions** column, and carries the task's context. A plain terminal runs your shell, lives in the drawer beneath the columns, and carries none. See [The Task View](/kepler/task-view#the-terminal-drawer).
@@ -3811,7 +3832,11 @@ The composer has these controls:
 
 Hover the context ring, the plan usage, or the **Agent settings** pill for a short tip, and click it to open its card or menu. For Claude Code, the context ring has a mark where Claude compacts the conversation on its own, and its card shows **Compacts at {tokens}**.
 
-**The worktree status row shows where the session's work stands.** Above a Chat session's message box, and above a Terminal session's status bar, the row names the session's branch and repository. Beside them sit a changes chip with uncommitted files and commits not yet on the merge target, the pull request chip, and what is left to push or pull. The row shows only for a session that works in a repository with a branch. In earlier versions, it was the branch status row. A stopped session's resume bar shows the same row. On the task page, Ctrl/⌘ + click or middle-click the pull request chip of a session in that task to open the pull request as a tab. To hide the row, clear **Show worktree status above the message box and the terminal** in **Settings → Chat and terminal → All sessions**. With the row hidden, a Terminal session shows its branch in its status bar.
+**The worktree status row shows where the session's work stands.** Above a Chat session's message box, and above a Terminal session's status bar, the row names the session's branch and repository. Beside them sit a changes chip with uncommitted files and commits not yet on the merge target, the pull request chip, and what is left to push or pull. The row shows only for a session that works in a repository with a branch. In earlier versions, it was the branch status row. A stopped session's resume bar shows the same row.
+
+On the task page, Ctrl/⌘ + click or middle-click the pull request chip of a session in that task to open the pull request as a tab.
+
+To hide the row, clear **Show worktree status above the message box and the terminal** in **Settings → Chat and terminal → All sessions**. With the row hidden, a Terminal session shows its branch in its status bar.
 
 A Chat session's composer with the worktree status row above the message box: the branch kepler/fix-cart-total in acme-web, then the changes chip (2 uncommitted files and 2 commits), the #51 pull request chip with its review and checks marks, and ↑1 for one commit to push. Below it sit the empty Type a message box and the footer with attach, the Docs Model Build agent pill, the usage meter, the microphone and Send.
 
@@ -4417,7 +4442,7 @@ A task's agent can offer to show you a task, session, note, or setting. The offe
 
 ## Notifications
 
-Kepler notifies you when a session replies, needs you, fails, or reaches a usage limit, and when a task's budget, Usage Saver, or fast spending needs your attention. Each notification has one of these statuses:
+Kepler notifies you when a session replies, needs you, fails, or reaches a usage limit, and when a task's budget, Usage Saver, or fast spending needs your attention. A session's notification has one of these statuses:
 
 | Status | When |
 |---|---|
@@ -4524,7 +4549,7 @@ The Agent list, with one row per account and Add another account.
 
 With one account, the agent keeps a single row, with that account shown beside its name.
 
-Where the list offers to add an account, the row for it sits above **Install another agent** at the foot of the list. It covers the agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, the row reads **Add another *agent* account**, such as **Add another Claude Code account**. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first.
+Where the list offers to add an account, the row for it sits above **Install another agent** at the foot of the list. It covers the agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, the row reads **Add another *agent* account**, such as **Add another Claude Code account**, and opens that agent's add-account dialog in Settings. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first. Pick one to open its add-account dialog.
 
 A session starts on the account you picked, or, if you did not pick one, on the first account in your order with usage left. Later, you can move it to another signed-in account of the same agent and keep the conversation. When more than one account exists, session tabs name the account. If a tab's account has since been removed, the tab reads **(account missing)**.
 
@@ -4926,7 +4951,11 @@ With the tree hidden, the overlay's header also adds a Comments menu, with the c
 
 The Comments menu, with the file tree hidden.
 
-A file's header has **File** and **Changes**, **Find in this view**, the diff layout button (**Stacked** or **Split**) in **Changes** view, **Wrap lines**, **Copy contents** in **File** view, **Open in**, and a menu. For a file on disk that is not yet on the task, the menu includes **Add to task**. When the header is narrow, its tools move into that menu. **Copy contents** copies the whole file. It shows only while the header shows one file whole, such as in **File** view, and only when Kepler can use the clipboard. It is unavailable while the file has an unsaved edit or is only partly loaded. Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. A file shown from a commit shows **As of {sha}**: the file as that commit left it, with **Edit** to switch to its working copy. See [Editing in place](#editing-in-place).
+A file's header has **File** and **Changes**, **Find in this view**, the diff layout button (**Stacked** or **Split**) in **Changes** view, **Wrap lines**, **Copy contents** in **File** view, **Open in**, and a menu. For a file on disk that is not yet on the task, the menu includes **Add to task**. When the header is narrow, its tools move into that menu.
+
+**Copy contents** copies the whole file. It shows only while the header shows one file whole, such as in **File** view, and only when Kepler can use the clipboard. It is unavailable while the file has an unsaved edit or is only partly loaded.
+
+Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. In **File** view, a file shown from a commit shows **As of {sha}**: the file as that commit left it. While that file is still on disk and shown on its own, **Edit** switches it to its working copy. See [Editing in place](#editing-in-place).
 
 An unsaved edit goes with you when you switch between **File** and **Changes**. If the switch is unavailable, save or discard your edit first.
 
@@ -5075,7 +5104,7 @@ To start a comment, do one of the following:
 | To comment on | Do this |
 |---|---|
 | One line | Hover it and click the **+** beside its line number |
-| A range | Click the **+** on the first line, then Shift + click the last, or extend with **Shift + ↑** / **Shift + ↓** |
+| A range | Select its lines: drag across their line numbers, or click the first line number and Shift + click the last. Then click the **+** at the end of the range. You can also extend a range with **Shift + ↑** / **Shift + ↓** |
 | The line highlight | Move it with **↑** / **↓** in read-only code, then press **C** |
 | What you selected in the editor | **Ctrl/⌘ + Shift + C**, which also works on the line the caret is on |
 
@@ -5592,7 +5621,7 @@ In the Repos view, when the task has 2 or more active sessions in that checkout,
 
 ### Links to commits, branches, and changes
 
-**Copy link** copies a Kepler link to what you right-clicked: a branch (not a tag), a checkout's working changes, or a commit (not a stash). With several commits selected, the menu offers **Copy link** when they form one unbroken line, and **Copy links** when they do not.
+**Copy link** copies a Kepler link to what you right-clicked: a branch (not a tag), a checkout's uncommitted changes, or a commit (not a stash). With several commits selected, the menu offers **Copy link** when they form one unbroken line, and **Copy links** when they do not.
 
 The Ask Kepler items, such as **Ask about this commit**, **Ask about *branch***, and **Ask about these changes**, put what you ask about into the prompt as a chip. The chip names a commit with its short SHA and its branch or subject, a branch, **Uncommitted changes** with the branch name, or a set of commits. When Kepler cannot make a link, the item goes in as plain text instead. These items add to the open Ask Kepler chat when that chat can take a message, and start a new chat otherwise. While the repository's panel is showing in the Repos view, they add to its **Chat** instead, even with **Details** in front.
 
@@ -5600,7 +5629,12 @@ Click a chip in the composer or the conversation, or open a link, to go to that 
 
 ### Branch warnings
 
-A branch checked out in one of the repository's worktrees, other than the main checkout, shows a warning mark at its tip when it changes the same files as another worktree's branch (**Overlaps with *branch***, or **Overlaps with *n* branches**), or when its merge target has moved ahead of it (***target* moved, rebase needed**). Hover the mark for details. To have Ask Kepler explain the warning, click the mark, or choose **Explain warning** from the branch's menu. Both are offered when the repository is in Kepler.
+A branch checked out in one of the repository's worktrees, other than the main checkout, shows a warning mark at its tip in either of these cases:
+
+- It changes the same files as another worktree's branch: **Overlaps with *branch***, or **Overlaps with *n* branches**
+- Its merge target has moved ahead of it: ***target* moved, rebase needed**
+
+Hover the mark for details. To have Ask Kepler explain the warning, click the mark, or choose **Explain warning** from the branch's menu. Both are offered when the repository is in Kepler.
 
 ### Squash a branch
 
@@ -5630,7 +5664,7 @@ To chat in a repository, you need to trust it first. See [Trust a repository](/k
 
 The chat runs in the main checkout by default. While the graph shows only one branch or task, it runs in that branch's or task's checkout instead. When an agent is working there, Kepler picks a checkout no agent is working in. To run a new chat in one of the repository's worktrees, click the line that names where it runs (**Change where this chat runs**) and pick the worktree. You can pick a checkout where an agent is working, and the composer then warns **An agent is working here. Both would edit the same files.** A chat keeps its place, so start a new chat to work somewhere else. The chat can read, change, and run things there, under your agent settings.
 
-While the repository's panel is showing, even with **Details** in front, the graph's Ask Kepler items, such as **Ask about this commit**, add to this chat (see [Links to commits, branches, and changes](#links-to-commits-branches-and-changes)). Review comments on a commit or compare opened from this panel, and on working changes that no task holds, go to this chat too. See [Write and send a comment](/kepler/review-changes#write-and-send-a-comment).
+While the repository's panel is showing, even with **Details** in front, the graph's Ask Kepler items, such as **Ask about this commit**, add to this chat (see [Links to commits, branches, and changes](#links-to-commits-branches-and-changes)). Review comments on a commit or compare opened from this panel, and on uncommitted changes that no task holds, go to this chat too. See [Write and send a comment](/kepler/review-changes#write-and-send-a-comment).
 
 While a repository is untrusted, or no longer in Kepler, its chats refuse the messages you send. For example, after you remove its trust in Settings, a notice above the message box reads **Trust this repository to keep chatting in it.**, with **Trust** to trust it again.
 
@@ -6237,7 +6271,7 @@ Step-by-step guides to common coding agent workflows in Kepler by GitKraken: mov
 URL: https://help.gitkraken.com/kepler/kepler-move-from-conductor/
 Description: In Kepler, import your Conductor workspaces on macOS as tasks, in the same folders and branches, with their Claude Code and Codex chats ready to continue.
 
-Last updated: November 2026
+Last updated: December 2026
 
 Kepler by GitKraken imports your Conductor workspaces on a Mac as tasks, in the same folders and branches, with their Claude Code or Codex chats ready to continue. You pick the workspaces to bring over in **Import from another app**, and Kepler leaves your files and branches where they are.
 
@@ -6256,7 +6290,7 @@ Kepler by GitKraken imports your Conductor workspaces on a Mac as tasks, in the 
 
 1. On an empty **Tasks** list, click the import card, such as **Import from Conductor**. You can also choose **File → Import from Another App…**.
 2. If Kepler found more than 1 app, click **Conductor**.
-3. Tick the workspaces you want, and click **Import *N* workspaces**. Workspaces active in the last 30 days arrive ticked.
+3. Select the workspaces you want, and click **Import *N* workspaces**. Workspaces active in the last 30 days arrive selected.
 4. The import runs in the background. When the title bar chip reads **Imported *N***, click it, then click **View tasks**.
 5. Open a new task in **Tasks** to pick its chat up where it left off.
 
@@ -6274,7 +6308,7 @@ The import card names the apps Kepler found.
 
 Picking Conductor as the app to import from.
 
-3. In **Import from Conductor**, tick the workspaces you want, and click **Import *N* workspaces**. The workspaces are grouped by repository, and each row shows its branch and how long ago it was active. Workspaces active in the last 30 days arrive ticked, and older ones are folded under **Older**. To tick a whole repository, use its tick box. The count at the top, such as **9 of 14 selected**, shows how many you picked. To narrow a long list, type in **Filter workspaces**. To clear every tick, click **Select none**. A workspace you already imported is marked **Already a task:** and the task's name.
+3. In **Import from Conductor**, select the workspaces you want, and click **Import *N* workspaces**. The workspaces are grouped by repository, and each row shows its branch and how long ago it was active. Workspaces active in the last 30 days arrive selected, and older ones are folded under **Older**. To select a whole repository, use its checkbox. The count at the top, such as **9 of 14 selected**, shows how many you picked. To narrow a long list, type in **Filter workspaces**. To clear the selection, click **Select none**. A workspace you already imported can't be selected, and its row offers **Open *task*** to go to the task that holds it.
 
 Choosing the Conductor workspaces to import.
 
@@ -6322,7 +6356,7 @@ Short answers about moving from Conductor to Kepler.
 
 ### Can I move my Conductor workspaces to Kepler?
 
-On macOS, choose **File → Import from Another App…**, pick **Conductor**, tick the workspaces, and click **Import *N* workspaces**. Each workspace becomes a task in the same folder and on the same branch.
+On macOS, choose **File → Import from Another App…**, pick **Conductor**, select the workspaces, and click **Import *N* workspaces**. Each workspace becomes a task in the same folder and on the same branch.
 
 ### Do my Conductor chats come with me?
 
@@ -6752,7 +6786,7 @@ See [Several accounts for one agent](/kepler/kepler-agent-accounts#several-accou
 
 When an agent has 2 or more accounts, the **Agent** list shows 1 row per account, labeled with the account name. Pick the row in the **New task** window or in a new session tab, and the session runs under that account. On a session that already started, picking another account in its **Agent** list moves the conversation instead. See [How to move a conversation to another account](#how-to-move-a-conversation-to-another-account).
 
-To add an account without leaving the list, use the row above **Install another agent** at the foot of the list, where the list offers it. It covers agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, the row reads **Add another *agent* account**, such as **Add another Claude Code account**, and opens that agent's add-account dialog in Settings. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first. Pick one to open its add-account dialog.
+To add another account from the list, use the add-account row above **Install another agent** at the foot of the list, where the list offers it. It opens Settings to add the account. When it reads **Add another account**, pick the agent first. See [Choosing an account for a session](/kepler/kepler-agent-accounts#choosing-an-account-for-a-session).
 
 The Agent list, with 1 row per account and Add another account.
 
@@ -7283,7 +7317,7 @@ None of Kepler's built-in Actions opens a pull request. To have the agent open t
 1. Go to **Settings → Actions** and click **New Action**.
 2. For **Title**, type `Open a pull request`.
 3. For **Prompt**, paste the prompt from [Example: Open a pull request](/kepler/actions#example-open-a-pull-request). It tells the agent to push the branch, open a pull request against its base branch, write the title and description, and stop if the worktree has uncommitted changes.
-4. Under **Available on**, tick **Tasks**.
+4. Under **Available on**, select **Tasks**.
 5. Click **Save**.
 
 Then open the task and pick **Open a pull request** from the chevron on the composer's send button. The agent opens the pull request with the tools it has, such as your Git host's command-line tool.
@@ -7406,7 +7440,7 @@ See [Review What a Coding Agent Changed](/kepler/review-changes#the-changes-over
 
 When a line needs work, comment on it instead of fixing it yourself or retyping the location in the chat.
 
-1. In the **Changes** overlay, hover over a line and click the **+** beside its line number. To comment on a range, drag across its line numbers.
+1. In the **Changes** overlay, hover over a line and click the **+** beside its line number. To comment on a range, drag across its line numbers, then click the **+** at the end of the range.
 2. Type your note.
 3. Click **Add comment** to queue it, or **Send now** to send it to the agent at once.
 4. When you finish the file, click **Send comments (*n*)** in the overlay's header to send every queued comment.
@@ -7561,7 +7595,7 @@ With Pi 1.x, a session gets the task's context and Kepler's workspace tools, and
 - OpenCode 2.1.1 or newer
 - Google Antigravity 1.5.3 or newer
 
-**Claude Code's background worker.** If you move a Claude Code **Terminal** session's conversation to Claude's background worker, the session shows **Kepler tools offline**. The agent has no Kepler tools while the conversation runs there. To bring them back, restart the session with **Restart agent**. See [When a session drops](/kepler/agent-sessions#when-a-session-drops).
+**Claude Code's background worker.** Claude Code can move a conversation out of its terminal to its background worker, which keeps the conversation running there. If you move a Claude Code **Terminal** session's conversation there, the session shows **Kepler tools offline**. The agent has no Kepler tools while the conversation runs there. To bring them back, restart the session with **Restart agent**. See [When a session drops](/kepler/agent-sessions#when-a-session-drops).
 
 **Waking an idle Terminal session.** When a new report reaches an idle Claude Code, Codex, GitHub Copilot, OpenCode, Pi, or Auggie session in Terminal mode, Kepler wakes it to read the report. Kepler does not wake a session whose status bar shows the crossed-out wrench (**No Kepler tools**). To wake a session, Kepler can type a one-line note into the agent's input, but only when the input is empty. To turn this off, clear **Type a note to wake idle terminal agents for new reports** in **Settings → Agents → Idle agents**. Claude Code, Pi, and OpenCode wake on their own either way.
 
@@ -7880,7 +7914,7 @@ The MCP servers dialog, opened from the composer.
 To switch servers for one session:
 
 1. In a session or in the **New task** composer, click the **Agent settings** pill.
-2. Open the **MCP servers** row, and tick or clear a server in its list.
+2. Open the **MCP servers** row, and select or clear a server in its list.
 
 To add servers, sign in to them, or turn off single tools, click **Manage…** at the foot of the list. The **MCP servers** dialog opens. When you open a server's page, **All servers** takes you back to the list.
 
@@ -8297,7 +8331,11 @@ Closing keeps the discussion and lets you reopen the issue later, so close an is
 
 The Manage GitHub issue menu on an open issue.
 
-Agents can change issues too, as one of your connected accounts: they create, edit, and delete issues on GitHub, GitHub Enterprise, GitLab, Jira, Azure DevOps, and Linear, cards on Trello, and tasks on Asana. For Linear, Trello, and Asana, the account must be connected in **Settings → Integrations**. For Asana, **Read issues and PRs in this profile** must also be on. Deleting an issue, card, or task always asks you first. Its approval card has only **Approve** and **Deny**, so you cannot approve a delete in advance. Trello deletes a card permanently. Linear and Asana move the item to their trash, where it can be restored for 30 days. A deleted Linear, Trello, or Asana item reads **Deleted** on the task. See [What an agent can do with a task's resources](/kepler/tasks-and-resources#repositories-and-actions).
+Agents can change issues too, as one of your connected accounts: they create, edit, and delete issues on GitHub, GitHub Enterprise, GitLab, Jira, Azure DevOps, and Linear, cards on Trello, and tasks on Asana. For Linear, Trello, and Asana, the account must be connected in **Settings → Integrations**. For Asana, **Read issues and PRs in this profile** must also be on.
+
+Deleting an issue, card, or task always asks you first. Its approval card has only **Approve** and **Deny**, so you cannot approve a delete in advance.
+
+Trello deletes a card permanently. Linear and Asana move the item to their trash, where it can be restored for 30 days. A deleted Linear, Trello, or Asana item reads **Deleted** on the task. See [What an agent can do with a task's resources](/kepler/tasks-and-resources#repositories-and-actions).
 
 ---
 
@@ -9567,7 +9605,7 @@ Providers connect through your GitKraken account, so you sign in to GitKraken be
 
 A self-hosted provider, such as GitHub Enterprise, Azure DevOps Server, Bitbucket Data Center, or Jira Server / Data Center, connects with a personal access token. Click **Connect**, enter the **Server URL** and **Personal access token**, then click **Save connection**. Kepler checks the token against your server and adds the connection to your GitKraken account. Until it finishes, the row shows **Cloud sync pending**.
 
-To keep the token off your GitKraken account, tick **Keep PAT on this device only** before you save. The server URL and token then stay on this device, in its secure storage such as the system keychain, and the connection is not available on your other devices or in other GitKraken products.
+To keep the token off your GitKraken account, select **Keep PAT on this device only** before you save. The server URL and token then stay on this device, the token in its secure storage, such as the system keychain, and the connection is not available on your other devices or in other GitKraken products.
 
 A connected self-hosted provider lists each server on its own row. Each server keeps its own repositories and issues:
 
@@ -10023,7 +10061,7 @@ Use **Notifications** to choose which agent events Kepler tells you about, and w
 | **Permission requests** | *An agent wants permission to do something.* | On | On |
 | **Approval requests** | *An agent asks to do something in Kepler only you can approve, like deleting a worktree or rewriting a branch.* See [Settings → Approvals](/kepler/settings-approvals) | On | On |
 | **Budgets** | *A task has nearly spent its budget, or stopped to report.* See [Task Budgets](/kepler/kepler-task-budgets) | On | On |
-| **Usage Saver** | *Usage Saver put a lower-priority task on standby, or brought it back.* See [Usage limits](/kepler/settings-agents#usage-limits) | On | On |
+| **Usage Saver** | *Usage Saver put a lower-priority task on standby, or brought it back.* See [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) | On | On |
 | **Spending fast** | A task or chat spends faster than the alert line in [Budgets and spending](/kepler/settings-tasks#budgets-and-spending), or Kepler stopped it for that | On | On |
 | **Errors** | *A session stops because something went wrong.* | On | On |
 | **Usage limits** | *When an agent reaches an account's usage limit.* | On | On |
