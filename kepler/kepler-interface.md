@@ -467,7 +467,7 @@ You can change all of these defaults. See [Actions](/kepler/actions).
 </figure>
 
 - **Click a row** to select it and open the side panel. A plain click replaces whatever was open, except for panels you've pinned. When only that row's panel is open, click the row again to close it.
-- Shift + click a second row to open both side by side. The panel holds one column per open item, each with its own chat, so you can work several tasks at once without leaving the list. To show one task's sessions side by side, see [Split sessions into a grid](#split-sessions-into-a-grid).
+- Shift + click another row to open it, the row you have open, and every row between them side by side, up to the panel limit. The panel holds one column per open item, each with its own chat, so you can work several tasks at once without leaving the list. To show one task's sessions side by side, see [Split sessions into a grid](#split-sessions-into-a-grid).
 - Ctrl/⌘ + click to add one row to the open set, or to close it again.
 - **Double-click a row** to open the item's full task page. From a Todo row that's the page of the task behind it. A Todo row with no task yet has no page, so a double-click only opens its panel.
 - Ctrl/⌘ + click a task or session link, such as one in a chat, to open the task as a panel beside the open ones, whatever **Where tasks open** says in [Settings → Tasks](/kepler/settings-tasks#task-page-and-panels). **Ctrl/⌘ + Enter** on a focused link does the same.

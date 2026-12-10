@@ -285,15 +285,15 @@ From left to right, the status bar shows the following:
 | Part | What it shows |
 |---|---|
 | Status dot | The session's state and, once it is idle, how long since the model last replied |
+| Branch | Shown here only when the worktree status row is not: the session's branch, with a folder mark when the CLI works in a subfolder or outside the worktree |
 | Agent | Tinted with the account's color when it has one. Click for the agent's card |
 | Model, effort, and mode | What the *running* CLI reports, not what you picked at launch, so a change made inside the CLI shows here |
 | Context ring | The share of the context window in use, as in the composer. See [Sending a prompt](#sending-a-prompt) |
-| Branch | Shown here only when the worktree status row is not: the session's branch, with a folder mark when the CLI works in a subfolder or outside the worktree |
 | Plan usage | A gauge of your plan's usage, which reads **Out until {time}** once a window is spent. See [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators) |
 | Microphone (**Dictate**) | Shown while Kepler's message composer is hidden, to dictate straight into the CLI's own input. See [Dictation](#dictation) |
+| **Read aloud** | Reads the latest reply aloud, then each new one, until you click it again (**Stop reading**). See [Read aloud](/kepler/voice-input#read-aloud) |
 | **Reading mode** | Swaps the terminal for a read-only, searchable view of the conversation, opened where you last read. **F9** switches either way, even from inside the terminal, and **Esc** returns to the terminal |
 | **Rich input** | Shows or hides Kepler's message composer. Hide it to type straight into the CLI |
-| **Read aloud** | Reads the latest reply aloud, then each new one, until you click it again (**Stop reading**). See [Read aloud](/kepler/voice-input#read-aloud) |
 | **{count} in background** | Shown while background tasks are running. Hover it to list them |
 | **No Kepler tools** | Shown when the agent cannot use Kepler's workspace tools or inbox in a terminal. Its tip points to **Continue in Chat** on the session menu |
 | **Idle detection** | Shown for an agent that does not report its status to Kepler. Kepler judges activity from the terminal going quiet, so a long pause mid-turn can read as idle |
