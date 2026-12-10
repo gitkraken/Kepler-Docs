@@ -190,7 +190,7 @@ These requests offer neither answer, and each one asks on its own:
 - A setting change, including an Action's prompt.
 - Adopting a task.
 - Deleting a pull request, an issue, a Linear issue, a Trello card, or an Asana task, declining a Bitbucket Cloud pull request, or replacing a GitHub issue's parent.
-- Merging a GitHub Enterprise Server pull request or adding it to the merge queue, or merging a GitLab Self-Managed merge request or adding it to the merge train.
+- Merging a GitHub Enterprise Server pull request or adding it to the merge queue, or merging a GitLab Self-Hosted merge request or adding it to the merge train.
 - Changing a task's budget, raising its priority, or replacing a priority someone else set.
 - Adding, replacing, or starting a Run command.
 - Starting a session in a more permissive mode.

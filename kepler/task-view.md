@@ -430,7 +430,7 @@ The task page has these keyboard shortcuts:
 
 | Keys | What they do |
 |---|---|
-| **Ctrl + Tab** / **Ctrl + Shift + Tab** | Switch between the task's sessions, most recently used first. While focus is in Ask Kepler and it has more than 1 chat, these keys switch [its chats](/kepler/ask-kepler#past-chats-and-new-chats) instead |
+| **Ctrl + Tab** / **Ctrl + Shift + Tab** | Switch between the task's sessions, most recently used first. While focus is in Ask Kepler and it has 2 or more chats, these keys switch [its chats](/kepler/ask-kepler#past-chats-and-new-chats) instead |
 | **F6** / **Shift + F6** | Move focus to the next or previous region of the page |
 | **Ctrl/⌘ + 1**, **2**, **3** | Focus the Sessions, Changes, or Resources column (tabs off) |
 | **Ctrl/⌘ + Shift + [** and **Ctrl/⌘ + Shift + ]** | Previous and next tab. Also **Ctrl + PageUp** and **Ctrl + PageDown** on Windows and Linux |

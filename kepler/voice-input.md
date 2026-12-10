@@ -230,7 +230,7 @@ While the headphones button reads, the **Read aloud** bar above the composer sho
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/read-aloud-bar-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/read-aloud-bar-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="Above a session's composer, the Read aloud bar shows Pause reading, Skip to the next reply and Stop reading, the status Reading aloud, the sentence being read and the Continuous reading toggle turned on; in the composer footer, under the branch status row, the Read aloud button (headphones) is pressed.">
+    <img src="/wp-content/uploads/read-aloud-bar-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="Above a session's composer, the Read aloud bar shows Pause reading, Skip to the next reply and Stop reading, the status Reading aloud, the sentence being read and the Continuous reading toggle turned on; in the composer footer, under the worktree status row, the Read aloud button (headphones) is pressed.">
   </a>
   <figcaption style="text-align:center; color:#888">The Read aloud bar while the headphones button reads.</figcaption>
 </figure>

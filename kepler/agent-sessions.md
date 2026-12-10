@@ -187,7 +187,7 @@ When the menu cannot offer the usual choices, it shows one of these messages:
 
 To set one up from **Set up a coding agent**, click **Install or locate {name}** for an agent. If you installed an agent yourself, click **Rescan**. If your agents are on another machine, click **Choose** to open **Settings → Remote environments**.
 
-If you have more than one account, the **Agent** list groups accounts under their agent. Where the list offers to add an account, it ends with an add-account row and **Install another agent**. The add-account row covers agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, it reads **Add another {name} account**, such as **Add another Claude Code account**, and opens the agent's add-account dialog in Settings. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first.
+If you have more than one account, the **Agent** list groups accounts under their agent. Where the list offers to add an account, it ends with an add-account row and **Install another agent**. The add-account row covers agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, it reads **Add another *agent* account**, such as **Add another Claude Code account**, and opens the agent's add-account dialog in Settings. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first.
 
 By default, a new task, the Dashboard composer, and a new draft tab start with the agent, model, and mode you last picked. To always start with one agent instead, open **Settings → Agents → Defaults** and pick the agent and its settings in **New sessions start with**. Then clear **Start each session on the agent you used last**. To start one session with other settings, change them in the draft's **Agent settings**. See [Settings](/kepler/settings-agents).
 
@@ -278,7 +278,7 @@ A Terminal session's pane has these parts:
   </a>
   <figcaption style="text-align:center; color:#888">A Terminal session, with Kepler's status bar along the bottom.</figcaption>
 </figure>
-<!-- TODO(screenshot): Replace: ade-terminal-session-status-bar-01: a Claude Code Terminal session on v0.26.0 with the status bar showing the status dot, the agent, model, effort and mode, the context ring, the branch with its changes chip, the plan usage gauge, Reading mode, Rich input, and Read aloud (needs a real Claude Code CLI signed in). -->
+<!-- TODO(screenshot): Replace: ade-terminal-session-status-bar-01: a Claude Code Terminal session on v0.27.0 with the default layout: the worktree status row (branch, changes, pull request, push/pull) above the status bar, and the status bar showing the status dot, the agent, model, effort and mode, the context ring, the plan usage gauge, Reading mode, Rich input, and Read aloud. Since v0.27.0 the branch shows in the status bar only when the worktree status row is turned off (needs a real Claude Code CLI signed in). -->
 
 From left to right, the status bar shows the following:
 
