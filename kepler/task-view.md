@@ -80,7 +80,7 @@ The **⋮ Task actions** menu holds these items:
 - **Resume standby sessions**, while Usage Saver has put, or is putting, one of the task's sessions on standby and the task is not archived.
 - The **Usage** submenu, on a task that is not archived, which sets, changes, or removes the task's budget and sets its **Priority**: **High priority**, **Automatic**, or **Low priority**. A **Low priority** task goes on standby first when a usage limit runs low. See [Task Budgets](/kepler/kepler-task-budgets).
 - **Add to group**.
-- **Manage resources…**, which opens the task's **Resources** screen. See [What a task holds](/kepler/tasks-and-resources#what-a-task-holds).
+- **Manage resources…**, on a task that is not archived, which opens the task's **Resources** screen. See [What a task holds](/kepler/tasks-and-resources#what-a-task-holds).
 - **Refresh**, which reads the task's worktrees and its pull requests and issues again.
 - **Copy task link**, which copies a Kepler link that opens this task, and **Copy task prompt**.
 - **Shut down all agents**, while any are running. When an agent is still working, Kepler asks you to confirm first.
@@ -249,7 +249,7 @@ Each kind of row adds its own items to the menu:
 
 | Row | Menu also holds |
 |---|---|
-| A worktree that's on disk | **Open changes**, **Open commit graph**, **Open in**, **Run**, the **Branch** submenu, **New session here**, **New terminal here**, the copy actions, and **Refresh** |
+| A worktree that's on disk | **Open changes**, **Open commit graph**, your default editor, **Open pull request** when the worktree has one, **Open in**, **Run**, the **Branch** submenu, **New session here**, **New terminal here**, the copy actions, a way to show it in your file manager, and **Refresh** |
 | A folder | **New session here**, **New terminal here**, **Open in**, and **Copy path** |
 | A file | **Open in default app**, a way to show it in your file manager, **Save as…**, and **Copy path** |
 | A note | **Rename note**, **Copy note**, **Copy link to note**, and **Save as…**, which saves the note as a Markdown file |
@@ -600,7 +600,7 @@ In the file overlay:
 - **Show file tree** and **Hide file tree** toggle the tree, and the tree's edge resizes it. On a narrow window, widen the window to show the tree.
 - **Filter files** narrows the tree. Right-click a tree row for the ways to open it and copy its path.
 - Each folder in the breadcrumb lists its folders and files, and can open the folder in your file manager.
-- **Add to task**, in **More file actions** on the toolbar above the file, attaches the file to the task.
+- **Add to task**, in **More file actions** on the toolbar above the file, attaches the file to the task when it is not attached yet.
 - Drag either edge of the overlay to widen it, or use **Maximize**.
 - **Open in new window**, in the desktop app, moves the file into a window of its own.
 

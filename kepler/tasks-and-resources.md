@@ -276,7 +276,7 @@ To prepare new worktrees automatically, use **Commands**. Save a repository's se
 The worktree's menu has the same entries wherever the worktree appears:
 
 - **Run**, which lists the repository's commands.
-- The **Branch** submenu, with **Rename branch**, the upstream, **Change merge target…**, and, while the branch is behind its merge target, **Update from {target}…**, which opens the Sync view. For the upstream and updating the branch, see [Review What a Coding Agent Changed](/kepler/review-changes#publishing-and-syncing-the-branch).
+- The **Branch** submenu, with **Rename branch**, the upstream, **Change merge target…**, and, while the branch is behind its merge target, **Update from {target}…**, which opens the Sync view. While the branch has an upstream, it also lists **Push**, **Pull**, and **Fetch**. For the upstream and updating the branch, see [Review What a Coding Agent Changed](/kepler/review-changes#publishing-and-syncing-the-branch).
 - **New session here**, which opens a draft session in that worktree, and **New terminal here**.
 - The copy actions, **Refresh**, **Detach worktree…**, and **Delete worktree…**.
 
@@ -618,7 +618,7 @@ An agent cannot type into a terminal, or run a command that is not one of the re
 | `repo_command_create` / `repo_command_update` / `repo_command_delete` | Add, replace, or delete a repository's Run commands. Each one asks you first |
 | `action_update` | Change the prompt of an Action you created, when you ask it to. Each change asks you first |
 | `issue_list` / `issue_search` / `issue_get` / `pull_request_list` / `pull_request_get` | Find and read issues and pull requests on your connected providers |
-| `issue_create` / `issue_update` / `issue_delete` | Create, edit, close, reopen, or delete an issue on GitHub, GitHub Enterprise, GitLab, Jira, or Azure DevOps, as one of your connected accounts, and a Linear issue, Trello card, or Asana task through an account whose reads are on in this profile. Deleting one always asks you first, and a deleted item shows as **Deleted** on the task |
+| `issue_create` / `issue_update` / `issue_delete` | Create, edit, close, reopen, or delete an issue on GitHub, GitHub Enterprise, GitLab, Jira, or Azure DevOps, as one of your connected accounts, and a Linear issue, Trello card, or Asana task through an account connected in **Settings → Integrations**, with **Read issues and PRs in this profile** also on for Asana. Deleting one always asks you first, and a deleted item shows as **Deleted** on the task |
 | `issue_relationships` / `issue_relationship_update` | Read a GitHub issue's parent and sub-issues, and change them on GitHub.com. Replacing an issue's existing parent asks you first |
 | `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen (decline only, on Bitbucket Cloud), and merge a pull request on GitHub.com, GitHub Enterprise, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging and deleting ask you first |
 
@@ -659,7 +659,7 @@ These requests wait for your approval:
 
 A session that an agent starts cannot run in a higher mode than the session that started it unless you approve.
 
-The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. **Always approve** is not offered for adopting a task, changing an Action's prompt, deleting an item on a connected provider, such as an issue or a pull request, declining a Bitbucket Cloud pull request, replacing an issue's parent, changing a task's budget or priority, or adding or replacing a Run command. A pull request merge can be approved for the session or always, except on GitLab Self-Hosted and GitHub Enterprise, where each merge asks you. See [Answering Your Agent](/kepler/kepler-agent-requests#approval-requests).
+The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. Some requests never offer **Always approve**, including adopting a task, changing a Kepler setting or an Action's prompt, starting a session in a more permissive mode or on a task outside its own work, deleting an item on a connected provider, such as an issue or a pull request, declining a Bitbucket Cloud pull request, replacing an issue's parent, changing a task's budget or priority, or adding or replacing a Run command. A pull request merge can be approved for the session or always, except on GitLab Self-Hosted and GitHub Enterprise, where each merge asks you. See [Answering Your Agent](/kepler/kepler-agent-requests#approval-requests).
 
 A request to start a Run command offers **Always allow** instead, which selects **Agents can start this without asking** for that command. No other rule covers starting a Run command.
 

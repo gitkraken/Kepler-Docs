@@ -118,7 +118,8 @@ A branch's menu includes these actions:
 - Open the branch's task or session.
 - **Start a task from *branch*…**, **Ask about *branch***, and **Explain warning** when the branch has a warning mark (see [Branch warnings](#branch-warnings)).
 - **Switch to *branch*** in the Repos view for a branch that is not checked out, pull, push, or fetch, and **Create pull request…** when the branch can open one on its host.
-- **Compare with *target***, **Rebase onto *target*…** (**Ask agent to rebase onto *target*** when an agent is working in that checkout), and **Squash commits into one…** (see [Squash a branch](#squash-a-branch)), then the branch's pull request.
+- For a branch checked out in a worktree, **Compare with *target***, **Rebase onto *target*…** (**Ask agent to rebase onto *target*** when an agent is working in that checkout), and **Squash commits into one…** (see [Squash a branch](#squash-a-branch)).
+- **Open pull request #*n*** when the branch has one. When an agent is working in that checkout and the pushed branch has none, **Ask agent to create a pull request**.
 - **Show only *branch*** and **Hide from graph**.
 - **Copy branch name** and **Copy link**.
 - **Remove worktree and branch…**, for a branch checked out in a worktree other than the main checkout.
@@ -155,7 +156,7 @@ When the squash is unsafe, for example with staged changes or a rebase in progre
 
 Select a commit, and the details pane beside or below the graph shows its **Commit details**: the author and dates, the message, the agent that made it, and the **Files changed**. **Files changed** is the same file tree as in the Changes overlay, with its own filter. Click a file, or **Open changes**, to read the diff in the graph's place. **Back to graph** returns to the graph. For a commit a checked-out branch has added since its base, **Open in changes overlay** moves the files to the full [Changes overlay](/kepler/review-changes#the-changes-overlay). To open every file straight in the overlay, Alt/⌥ + click or Shift + click **Open changes**. On a phone, the files open in the full overlay.
 
-To compare commits, select 2 or more (Ctrl/⌘ + click, or Shift + click for a run of commits), or right-click and choose **Compare selected commits**. The pane shows the **Changes in *newer* since *older***: everything the selected commits changed. The pane offers **Swap direction** and **Close compare**. A compare between 2 commits also has **Ask about these changes**, which asks Ask Kepler about the compare, and **Copy link**.
+To compare commits, select 2 or more, or right-click and choose **Compare selected commits**. The pane shows the **Changes in *newer* since *older***: everything the selected commits changed. The pane offers **Swap direction** and **Close compare**. A compare between 2 commits also has **Ask about these changes**, which asks Ask Kepler about the compare, and **Copy link**.
 
 Select a working-changes row to stage and commit that checkout's changes, or to hand them to an agent, from the same pane.
 

@@ -88,7 +88,7 @@ Each card folds to a one-line bar, **Permission needed**, **Plan waiting for rev
 
 A Claude Code Terminal session's plan also comes to Kepler for review; see [Reviewing a plan](#reviewing-a-plan).
 
-Above the buttons, Kepler shows the rule **Allow always** would write, and each wider option shows its own. A rule with no command pattern is marked **(this tool)**, which means it covers every call to that tool, not one command.
+Beside the buttons, Kepler shows the rule **Allow always** would write, and each wider option in **More always-allow options** shows its own. A rule with no command pattern is marked **(this tool)**, which means it covers every call to that tool, not one command.
 
 Kepler never approves a hook request for you, with one exception: a Claude Code Terminal session can read a file attached or linked to its task without asking. If Kepler stops holding a request before you answer, because the turn ended or the conversation moved elsewhere, the CLI asks in its own dialog. Quitting or restarting Kepler does the same, except for Claude Code: a Claude Code request waits, and shows in Kepler again when Kepler is back. You can also answer a Claude Code request in its terminal, and the card in Kepler closes.
 

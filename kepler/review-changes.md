@@ -59,7 +59,7 @@ When you open a worktree from the context panel's **Changes** group, it opens in
 | Control | What it does |
 |---|---|
 | The **branch** | Shows the branch this checkout is on. **⋮** at the end of the header row, or a right-click on the branch, opens the worktree's menu, the same menu the worktree has in the context panel and on the Dashboard. On a task with several worktrees, the branch name also switches between them |
-| The **merge target** chip | Names the branch this one merges into. Its menu includes **Review conflicts**, **See what's new on {target}**, **Compare this branch with {target}**, **Update from {target}…**, and **Change merge target…**, as they apply ([Merge targets](#merge-targets)) |
+| The **merge target** chip | Names the branch this one merges into. Its menu includes **Review conflicts**, **See what's new on {target}**, **Update from {target}…**, and **Change merge target…**, as they apply ([Merge targets](#merge-targets)) |
 | The **sync control** | One button whose label follows the branch's state (**Publish**, **Push**, **Pull**, **Fetch**, or **Force push**), with the counts beside it. See [Publishing and syncing the branch](#publishing-and-syncing-the-branch) |
 | **Open in** | Opens the checkout in another app. The split button runs your default; the chevron lists the others, ending with **Open on {provider}** when the branch is on a supported host |
 | **Run a command** | Lists the repository's configured commands, and **Manage commands…**. See [Settings](/kepler/settings-repositories#per-repository-commands) |
@@ -160,7 +160,7 @@ With the tree hidden, the overlay's header also adds a Comments menu, with the c
   <figcaption style="text-align:center; color:#888">The Comments menu, with the file tree hidden.</figcaption>
 </figure>
 
-A file's header has **File** and **Changes**, **Find in this view**, the diff layout button (**Stacked** or **Split**), **Wrap lines**, **Copy contents**, **Open in**, and a menu. For a file on disk that is not yet on the task, the menu includes **Add to task**. When the header is narrow, its tools move into that menu. **Copy contents** copies the whole file. It shows only while the header shows one file whole, such as in **File** view, and only when Kepler can use the clipboard. It is unavailable while the file has an unsaved edit or is only partly loaded. Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. A file shown from a commit shows **As of {sha}**: the file as that commit left it, with **Edit** to switch to its working copy. See [Editing in place](#editing-in-place).
+A file's header has **File** and **Changes**, **Find in this view**, the diff layout button (**Stacked** or **Split**) in **Changes** view, **Wrap lines**, **Copy contents** in **File** view, **Open in**, and a menu. For a file on disk that is not yet on the task, the menu includes **Add to task**. When the header is narrow, its tools move into that menu. **Copy contents** copies the whole file. It shows only while the header shows one file whole, such as in **File** view, and only when Kepler can use the clipboard. It is unavailable while the file has an unsaved edit or is only partly loaded. Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. A file shown from a commit shows **As of {sha}**: the file as that commit left it, with **Edit** to switch to its working copy. See [Editing in place](#editing-in-place).
 
 An unsaved edit goes with you when you switch between **File** and **Changes**. If the switch is unavailable, save or discard your edit first.
 
@@ -207,12 +207,12 @@ Right-click a file row for its menu. It includes these items, in this order:
 
 - **Edit working copy**, on a file shown from a commit. See [Editing in place](#editing-in-place).
 - In commit mode, **Stage file** or **Unstage file**.
-- **Discard changes**.
+- **Discard changes**, in **Working changes**.
 - **Open in editor**.
 - An **Open in** submenu with your editors, **Open in default app**, **Show in Finder** (macOS), **Show in Explorer** (Windows) or **Show in file manager** (Linux), and **Open file on {provider}** when the file exists on a supported host.
-- **Save as…**, which saves a copy of the file. It is offered for a single file in your uncommitted changes that is on disk and is not a submodule. In a window connected to another machine, it reads **Download…**.
+- **Save as…**, which saves a copy of the file. It is offered for a single file shown as it is on disk, such as in **Working changes**, **All changes**, or **Files**, that is not a submodule. In a window connected to another machine, it reads **Download…**.
 - **Copy path** and **Copy relative path**.
-- **Delete**.
+- **Delete**, on a file still on disk, in **Working changes** or **Files**.
 
 If you select several rows, the menu items act on all of them.
 
@@ -612,7 +612,7 @@ A result waiting to be applied does not lock the branch. If the branch or its ba
 
 After an applied sync, when the branch or its base moves on, press **Sync** to prepare the next result. A run that fails says why, under **Sync failed**. Press **Sync** to try again.
 
-When syncing would conflict, **Review conflicts** takes the place of **Update from {target}…** and **Update**, and the Sync view lists the conflicting files. Pick a file to see its conflicting hunks.
+When syncing would conflict, **Review conflicts** takes the place of **Update from {target}…** on the merge target chip's menu and of **Update** on the ship line's Merge target step, and the Sync view lists the conflicting files. Pick a file to see its conflicting hunks.
 
 You can resolve the conflicts in 2 ways:
 
@@ -709,9 +709,9 @@ A branch's **merge target** is the branch it will merge into: what its commits, 
 | Change it | Choose **Change merge target…** from the merge target chip's menu, the worktree's **Branch** submenu, or the ship line's Merge target step on the Dashboard. The picker lists remote branches only, and choosing one saves it |
 | Go back to the detected one | **Reset to automatic ({ref})** in the picker |
 | Find a branch someone else just pushed | **Refresh branches**, beside the picker's search field, fetches from every remote. The pickers list only branches already fetched |
-| Update the branch from its merge target | **Update from {target}…**, while the branch is behind, from the merge target chip's menu, the worktree's **Branch** submenu, or the ship line's Merge target step. It opens the [Sync view](#updating-from-the-base), where you choose **Rebase** or **Merge** |
+| Update the branch from its merge target | **Update from {target}…**, while the branch is behind, from the merge target chip's menu or the worktree's **Branch** submenu, or **Update** on the ship line's Merge target step. It opens the [Sync view](#updating-from-the-base), where you choose **Rebase** or **Merge** |
 | See what landed on the merge target | **See what's new on {target}** from the merge target chip's menu, while the merge target is ahead. See [What's new on the merge target](#whats-new-on-the-merge-target) |
-| Compare the branch with its merge target | **Compare this branch with {target}** from the merge target chip's menu, when the branch has commits of its own |
+| Compare the branch with its merge target | **Compare this branch with {target}** from the merge target chip's menu on a Dashboard worktree row, or from the ship line's Merge target step, when the branch has commits of its own |
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/save-merge-target-oct-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">

@@ -150,7 +150,7 @@ To reorder the list, drag a row by its handle, or use **Move to top**, **Move up
 
 If `ANTHROPIC_API_KEY` or `ANTHROPIC_AUTH_TOKEN` is set in the environment Kepler started from, a Claude Code account shows a warning that it can override the account's sign-in, so sessions can fail, for example with a credit error. Remove the variable from your environment and restart Kepler.
 
-Removing an account stops its running sessions and deletes the sessions stored only in that account. To keep those sessions, stop the account's running sessions, then click **Move to CLI account** before you remove it. See [Several accounts for one agent](/kepler/kepler-agent-accounts#several-accounts-for-one-agent).
+Removing an account stops its running sessions and deletes the sessions stored only in that account. To keep those sessions on a Claude Code or Codex account, stop the account's running sessions, then click **Move to CLI account** before you remove it. See [Several accounts for one agent](/kepler/kepler-agent-accounts#several-accounts-for-one-agent).
 
 ### When an added account stops sharing your settings
 
