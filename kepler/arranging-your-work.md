@@ -267,7 +267,7 @@ A section that refuses the card fades, and says why when you hover over it. To r
 **Status** and **Activity** group the same tasks in 2 different ways:
 
 - **Status** shows how far the work has progressed: **Exploration**, **In Development**, **In Review**, **On hold**, **Later**, **Merged**, **Done**, **Archived**. Group by Status to see where each task is in your workflow. To rename how a status reads on your board, use **Status names** in [Settings → Tasks](/kepler/settings-tasks).
-- **Activity** shows what the task's agent sessions are doing now, from **Waiting** and **Error** down to **Idle** and **Ended**. **Waiting for reset** holds sessions that continue when a usage limit resets, and **On standby** holds sessions that Usage Saver put on standby. A task lists under its most urgent session's state, or under **No sessions**, **Done**, or **Archived**. Group by Activity to see what needs a person.
+- **Activity** shows what the task's agent sessions are doing now, from **Waiting** and **Error** down to **Idle** and **Ended**. A task lists under its most urgent session's state, or under **No sessions**, **Done**, or **Archived**. Group by Activity to see what needs a person.
 
 **Repository** is the only grouping that can list a task twice. A task with worktrees in several repositories appears under each repository.
 

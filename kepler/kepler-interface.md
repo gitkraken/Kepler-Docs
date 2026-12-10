@@ -794,12 +794,12 @@ On the focused panel, 2 shortcuts show or hide the pane:
   <figcaption style="text-align:center; color:#888">The Resources list, with Needs you on top and the Show chips.</figcaption>
 </figure>
 
-- **Needs you** comes first, with any pull request or issue that waits on you.
-- The **Show** chips narrow the list to one kind, such as pull requests or notes.
-- A long group shows its first 5 rows, with a button for the rest, such as **Show all 7 notes**.
+- **Needs you** comes first, with any open pull request that has changes requested or failing checks.
+- When a task has more than 6 resources of at least 2 kinds, the **Show** chips narrow the list to one kind, such as pull requests or notes.
+- Under **All**, a group with more than 7 rows shows its first 5, with a button for the rest, such as **Show all 9 notes**.
 - To add a resource, click **Add** (**+**) in the list's title row and pick a kind, such as **Note**, **Link**, or **Pull requests…**, or click the **+** on a group's heading.
 - Each row has a **⋮** menu. Its items depend on the kind, and include **Edit note** or **Edit link**, a rename item (**F2**) such as **Rename note**, **Add description…** on a file, and **Archive**, which you can undo.
-- A web link opens in your browser. To change a web link's address, click the address under its name.
+- A web link opens in your browser. To change its address, choose **Edit link** in its **⋮** menu.
 
 To act on several resources in one group:
 

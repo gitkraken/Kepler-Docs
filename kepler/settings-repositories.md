@@ -53,7 +53,7 @@ To add every repository already in the repositories folder, click **Scan for rep
 
 After a scan that added repositories, **Undo** removes them again, except any you have used or changed since the scan. To scan, the setting needs a full folder path before any variable in it.
 
-To trust every repository in this folder, including ones added there later, select **Trust everything in this folder** under the field.
+To trust every repository in this folder, including ones added there later, select **Trust everything in this folder** under the field. It does not show when the folder is a drive root, your home folder, or a folder that contains your home folder.
 
 ### Worktrees folder
 
@@ -166,7 +166,7 @@ To trust a repository or folder, use one of these:
 
 - Click the shield on its row in **Your repos and folders**, or select **Trusted** on its page. If a trusted folder covers the repository, **Trusted** is selected and dimmed, and its help names the folder to change it in.
 - At the top of **Your repos and folders**, under **Trusted folders**, click **Trust a folder…** to trust everything inside a folder, including what you add there later. You cannot trust a whole drive or filesystem root. A repository trusted this way shows **via** and the folder. To stop trusting it, remove the folder from **Trusted folders**.
-- Under **Show**, pick **Untrusted** to see untrusted repos and folders grouped by parent folder. Select rows and trust them together from the bar at the bottom, or trust a group's whole folder with the **Trust** button beside it.
+- Under **Repos and folders**, pick **Untrusted** to see untrusted repos and folders grouped by parent folder. Select rows and trust them together from the bar at the bottom, or trust a group's whole folder with **Trust *folder*** beside it, such as **Trust acme**.
 - Click **Trust**, **Trust and retry**, or **Trust and start** where Kepler asks, such as in a task's Changes view or when you start a task in the **New task** composer.
 
 While a repository is trusted, agent sessions in it also skip the agent's own trust question.
@@ -222,7 +222,7 @@ To run a command from the task view:
 2. Open the **Run** submenu, beside **Open in**. It lists that repository's commands.
 3. Click a command. It runs in that worktree, in a terminal.
 
-**Run** was called **Run command here** in earlier versions. For a repository with no commands yet, **Create command…** in the submenu opens the Edit repo page. To stop a running command, use the run button or its menu.
+**Run** was called **Run command here** in earlier versions. **Create command…** at the foot of the submenu opens the Edit repo page with a new command. A repository with no commands yet shows **No commands yet** above it. To stop a running command, use the run button or its menu.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/repo-commands-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">

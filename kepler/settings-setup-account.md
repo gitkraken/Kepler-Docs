@@ -63,9 +63,9 @@ The organization you are acting as decides what a feature costs.
 
 ## Profiles
 
-**Profiles**, right under **Account** in the desktop app, lists the profiles on this computer. Each profile has its own tasks, repositories, settings, and sign-ins, and runs side by side with the others. Click **Add profile** to add one, or use a profile's row menu to edit, open, or delete it. **When Kepler opens** chooses whether Kepler reopens the profiles that had windows when it last quit, or always opens one profile.
+**Profiles**, right under **Account** in the desktop app, lists the profiles on this computer. Each profile has its own tasks, repositories, settings, and sign-ins, and runs side by side with the others. Click **Add profile** to add one, or use a profile's row menu to edit, open, or delete it. The **Default** profile cannot be deleted. **When Kepler opens** chooses whether Kepler reopens the profiles that had windows when it last quit, or always opens one profile.
 
-Under a profile, **Servers** lists its servers on the SSH or WSL machines you have connected to. From there, you can switch the profile to another server, open a server as a new profile, or remove a server from its machine. A profile on a machine whose name matches none of yours is listed under **Only on *machine***. See [Use Profiles in Kepler](/kepler/kepler-profiles).
+Under a profile you added, **Servers** lists its servers on the SSH or WSL machines you have connected to, once it has any. From there, you can switch the profile to another server, open a server as a new profile, or remove a server from its machine. A profile on a machine whose name matches none of yours is listed under **Only on *machine***. See [Use Profiles in Kepler](/kepler/kepler-profiles).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/profiles-settings-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
