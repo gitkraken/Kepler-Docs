@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex, copilot, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [getting-started, install, setup, dashboard, actions, first-task]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     page_type: "main-index"
     rank_math_description: "Install Kepler on Windows, macOS, or Linux, connect an agent and your trackers, and put an agent on real work in a few minutes."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken is an agentic development environment. Use it to direct coding agents on your real work, in as many repositories as you need, at the same time.
 

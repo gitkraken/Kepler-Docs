@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [settings, remote-environments, ssh, wsl, remote-access, gitkraken-dev]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     page_type: "content"
     rank_math_description: "Save the machines your Kepler agents run on over SSH or WSL, and open Kepler from a browser or your phone with Remote Access."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use **Settings → Remote environments** in Kepler by GitKraken to save the machines your agents can run on over SSH or WSL. Use **Settings → Remote Access** to open this computer's Kepler from a browser or your phone. To learn how to work in a remote environment day to day, see [Remote Environments](/kepler/remote-environments).
 
