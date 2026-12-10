@@ -50,7 +50,7 @@ The top bar holds the following controls, from the leading edge:
 In the middle:
 
 - **Search Kepler**, which shows what needs you and opens the palette. See [Tasks that need you](#tasks-that-need-you). While you dictate, the field shows **Listening…** with your words. While Kepler reads a reply aloud, it shows **Reading aloud** with the sentence. Click the field to stop either one. See [Read aloud](/kepler/voice-input#read-aloud).
-- **Usage Saver is active**, a gauge button before **Ask**. It shows while Usage Saver has tasks on standby or a task is finishing its step before standby. [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) puts lower-priority tasks on standby when an account's usage is on pace to run out before its limit resets. With **Switch accounts**, the work moves to another account instead. The button's **Usage Saver** menu lists each account with its tasks on standby and when they come back. An account with tasks on standby has **Resume all**, which keeps Usage Saver off for that account until its limit resets. The menu ends with **Show tasks on standby** and **Usage Saver settings**. See [Usage limits](/kepler/settings-agents#usage-limits).
+- **Usage Saver is active**, a gauge button before **Ask**. It shows while Usage Saver has tasks on standby or a task is finishing its step before standby. [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) puts lower-priority tasks on standby when an account's usage is on pace to run out before its limit resets. With **Switch accounts**, the work moves to another account instead. The button's **Usage Saver** menu lists each account with its tasks on standby and when they come back. An account with tasks on standby has **Resume all**, which keeps Usage Saver off for that account until its limit resets. The menu ends with **Show tasks on standby** and **Usage Saver settings**.
 - **Ask Kepler** (**Ctrl/⌘ + K** or **Ctrl/⌘ + L**), the **Ask** button with Kep, Kepler's mascot. It opens a chat and quick terminals in a panel beside the page. See [Ask Kepler](/kepler/ask-kepler).
 
 At the trailing end:
@@ -687,7 +687,7 @@ The side panel's header holds:
 - On an issue or pull request, the people on it: a pull request's author, assignees, and reviewers, each reviewer marked with the state of their review, or an issue's assignee
 - The title, with a dot when a session needs you: blue for an unread turn, orange for one waiting on you
 - The status control, on a task
-- The task's standby status, such as **On standby until ~{time}** or **Standby after this step**, while [Usage Saver](/kepler/settings-agents#usage-limits) has one of the task's sessions on standby or finishing its step before standby
+- The task's standby status, such as **On standby until ~{time}** or **Standby after this step**, while [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) has one of the task's sessions on standby or finishing its step before standby
 - **Pull request actions** (**⋮**) on a pull request, or **Manage GitHub issue** (a pencil after the title) on a GitHub.com issue
 - **Unsolo panel** and **Maximize**, while the panel is soloed
 - **Unpin panel**, when the panel is pinned
@@ -743,7 +743,7 @@ To split, use one of these:
 - From a tab's menu, choose **Split right** (**Ctrl/⌘ + \\**) or **Split down** (**Ctrl/⌘ + Shift + \\**).
 - Drag a tab onto a session's right or bottom edge.
 
-A cell can split only while it holds more than 1 tab and the panel has room for another cell. The shortcuts work with focus in the panel's sessions. On Windows and Linux, a focused shell keeps **Ctrl + \\**.
+A panel holds up to 6 cells: 3 across and 2 down. A cell can split only while it holds more than 1 tab and the panel has room for another cell. The shortcuts work with focus in the panel's sessions. On Windows and Linux, a focused shell keeps **Ctrl + \\**.
 
 To move a tab to another cell, use one of these:
 

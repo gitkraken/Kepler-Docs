@@ -160,7 +160,11 @@ With the tree hidden, the overlay's header also adds a Comments menu, with the c
   <figcaption style="text-align:center; color:#888">The Comments menu, with the file tree hidden.</figcaption>
 </figure>
 
-A file's header has **File** and **Changes**, **Find in this view**, the diff layout button (**Stacked** or **Split**) in **Changes** view, **Wrap lines**, **Copy contents** in **File** view, **Open in**, and a menu. For a file on disk that is not yet on the task, the menu includes **Add to task**. When the header is narrow, its tools move into that menu. **Copy contents** copies the whole file. It shows only while the header shows one file whole, such as in **File** view, and only when Kepler can use the clipboard. It is unavailable while the file has an unsaved edit or is only partly loaded. Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. A file shown from a commit shows **As of {sha}**: the file as that commit left it, with **Edit** to switch to its working copy. See [Editing in place](#editing-in-place).
+A file's header has **File** and **Changes**, **Find in this view**, the diff layout button (**Stacked** or **Split**) in **Changes** view, **Wrap lines**, **Copy contents** in **File** view, **Open in**, and a menu. For a file on disk that is not yet on the task, the menu includes **Add to task**. When the header is narrow, its tools move into that menu.
+
+**Copy contents** copies the whole file. It shows only while the header shows one file whole, such as in **File** view, and only when Kepler can use the clipboard. It is unavailable while the file has an unsaved edit or is only partly loaded.
+
+Several files shown together, such as a folder or a selection, share the same header: it names the file on screen, counts it as **{index} of {total}**, and steps to the previous or next file. A file shown from a commit shows **As of {sha}**: the file as that commit left it, with **Edit** to switch to its working copy. See [Editing in place](#editing-in-place).
 
 An unsaved edit goes with you when you switch between **File** and **Changes**. If the switch is unavailable, save or discard your edit first.
 
@@ -329,7 +333,7 @@ To start a comment, do one of the following:
 | To comment on | Do this |
 |---|---|
 | One line | Hover it and click the **+** beside its line number |
-| A range | Click the **+** on the first line, then Shift + click the last, or extend with **Shift + ↑** / **Shift + ↓** |
+| A range | Drag across its line numbers, or click the **+** on the first line, then Shift + click the last. You can also extend a range with **Shift + ↑** / **Shift + ↓** |
 | The line highlight | Move it with **↑** / **↓** in read-only code, then press **C** |
 | What you selected in the editor | **Ctrl/⌘ + Shift + C**, which also works on the line the caret is on |
 

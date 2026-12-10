@@ -339,6 +339,10 @@ Closing keeps the discussion and lets you reopen the issue later, so close an is
   <figcaption style="text-align:center; color:#888">The Manage GitHub issue menu on an open issue.</figcaption>
 </figure>
 
-Agents can change issues too, as one of your connected accounts: they create, edit, and delete issues on GitHub, GitHub Enterprise, GitLab, Jira, Azure DevOps, and Linear, cards on Trello, and tasks on Asana. For Linear, Trello, and Asana, the account must be connected in **Settings → Integrations**. For Asana, **Read issues and PRs in this profile** must also be on. Deleting an issue, card, or task always asks you first. Its approval card has only **Approve** and **Deny**, so you cannot approve a delete in advance. Trello deletes a card permanently. Linear and Asana move the item to their trash, where it can be restored for 30 days. A deleted Linear, Trello, or Asana item reads **Deleted** on the task. See [What an agent can do with a task's resources](/kepler/tasks-and-resources#repositories-and-actions).
+Agents can change issues too, as one of your connected accounts: they create, edit, and delete issues on GitHub, GitHub Enterprise, GitLab, Jira, Azure DevOps, and Linear, cards on Trello, and tasks on Asana. For Linear, Trello, and Asana, the account must be connected in **Settings → Integrations**. For Asana, **Read issues and PRs in this profile** must also be on.
+
+Deleting an issue, card, or task always asks you first. Its approval card has only **Approve** and **Deny**, so you cannot approve a delete in advance.
+
+Trello deletes a card permanently. Linear and Asana move the item to their trash, where it can be restored for 30 days. A deleted Linear, Trello, or Asana item reads **Deleted** on the task. See [What an agent can do with a task's resources](/kepler/tasks-and-resources#repositories-and-actions).
 
 ---

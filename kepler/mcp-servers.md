@@ -90,7 +90,7 @@ Each row is a server. The switch on a row turns the server on or off, and clicki
 To switch servers for one session:
 
 1. In a session or in the **New task** composer, click the **Agent settings** pill.
-2. Open the **MCP servers** row, and tick or clear a server in its list.
+2. Open the **MCP servers** row, and select or clear a server in its list.
 
 To add servers, sign in to them, or turn off single tools, click **Manage…** at the foot of the list. The **MCP servers** dialog opens. When you open a server's page, **All servers** takes you back to the list.
 

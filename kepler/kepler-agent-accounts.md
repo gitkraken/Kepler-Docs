@@ -96,7 +96,7 @@ If 2 or more accounts are signed in, the **Agent** list shows one row per accoun
 
 With one account, the agent keeps a single row, with that account shown beside its name.
 
-Where the list offers to add an account, the row for it sits above **Install another agent** at the foot of the list. It covers the agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, the row reads **Add another *agent* account**, such as **Add another Claude Code account**. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first.
+Where the list offers to add an account, the row for it sits above **Install another agent** at the foot of the list. It covers the agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, the row reads **Add another *agent* account**, such as **Add another Claude Code account**, and opens that agent's add-account dialog in Settings. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first. Pick one to open its add-account dialog.
 
 A session starts on the account you picked, or, if you did not pick one, on the first account in your order with usage left. Later, you can move it to another signed-in account of the same agent and keep the conversation. When more than one account exists, session tabs name the account. If a tab's account has since been removed, the tab reads **(account missing)**.
 
@@ -226,7 +226,7 @@ To choose what Kepler does on its own when a limit is reached, open **Settings �
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/show-token-usage-aug-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/show-token-usage-aug-2026-v7@2x.png" class="help-center-img img-bordered" alt="The Usage limits section of Settings › Agents, with When a usage limit is reached set to Wait for the reset and Usage Saver ticked. Below them, the line Alerts for tasks that spend fast are in Tasks has a Change in Tasks link.">
+    <img src="/wp-content/uploads/show-token-usage-aug-2026-v7@2x.png" class="help-center-img img-bordered" alt="The Usage limits section of Settings › Agents, with When a usage limit is reached set to Wait for the reset and Usage Saver selected. Below them, the line Alerts for tasks that spend fast are in Tasks has a Change in Tasks link.">
   </a>
   <figcaption style="text-align:center; color:#888">The Usage limits section of Settings → Agents.</figcaption>
 </figure>

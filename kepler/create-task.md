@@ -264,7 +264,7 @@ To import workspaces from Conductor, take the following steps:
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/import-workspaces-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/import-workspaces-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Import from Conductor dialog with 9 of 14 selected, Select none, and a Filter workspaces box above ticked workspaces grouped by repository, each row showing its branch and how long ago it was active. The 5 older workspaces are folded under Older, and Import 9 workspaces sits at the bottom.">
+    <img src="/wp-content/uploads/import-workspaces-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Import from Conductor dialog with 9 of 14 selected, Select none, and a Filter workspaces box above selected workspaces grouped by repository, each row showing its branch and how long ago it was active. The 5 older workspaces are folded under Older, and Import 9 workspaces sits at the bottom.">
   </a>
   <figcaption style="text-align:center; color:#888">Step 3: choosing the Conductor workspaces to import.</figcaption>
 </figure>

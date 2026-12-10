@@ -556,7 +556,7 @@ GitHub Enterprise and GitLab Self-Hosted get sections of their own. **Milestone*
 - In Todo, it filters each pull request or issue by its task history: *Has an active task*, *Archived tasks only* (worked on before, but every task is archived), or *No tasks ever*.
 - In Tasks, it offers *Has a PR or issue*.
 
-**Activity** matches a task when *any* of its sessions is in that state, so a task with one running session and one unread session matches both **Running** and **Unread**. Its values include **On standby**, for sessions that [Usage Saver](/kepler/settings-agents#usage-limits) put on standby.
+**Activity** matches a task when *any* of its sessions is in that state, so a task with one running session and one unread session matches both **Running** and **Unread**. Its values include **On standby**, for sessions that [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) put on standby.
 
 **Starred** shows the tasks you starred with **Star**.
 

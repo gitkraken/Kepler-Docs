@@ -187,7 +187,7 @@ When the menu cannot offer the usual choices, it shows one of these messages:
 
 To set one up from **Set up a coding agent**, click **Install or locate {name}** for an agent. If you installed an agent yourself, click **Rescan**. If your agents are on another machine, click **Choose** to open **Settings → Remote environments**.
 
-If you have more than one account, the **Agent** list groups accounts under their agent. Where the list offers to add an account, it ends with an add-account row and **Install another agent**. The add-account row covers agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, it reads **Add another *agent* account**, such as **Add another Claude Code account**, and opens the agent's add-account dialog in Settings. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first.
+If you have more than one account, the **Agent** list groups accounts under their agent. Where the list offers it, an add-account row above **Install another agent** adds an account without leaving the list. See [Choosing an account for a session](/kepler/kepler-agent-accounts#choosing-an-account-for-a-session).
 
 By default, a new task, the Dashboard composer, and a new draft tab start with the agent, model, and mode you last picked. To always start with one agent instead, open **Settings → Agents → Defaults** and pick the agent and its settings in **New sessions start with**. Then clear **Start each session on the agent you used last**. To start one session with other settings, change them in the draft's **Agent settings**. See [Settings](/kepler/settings-agents).
 
@@ -272,12 +272,6 @@ A Terminal session's pane has these parts:
 | The worktree status row | Above the status bar: the branch, its changes, its pull request, and what to push or pull. See [Sending a prompt](#sending-a-prompt) |
 | The status bar | The session at a glance, then your plan usage. See below |
 
-<figure style="text-align:center">
-  <a href="/wp-content/uploads/terminal-session-status-bar-oct-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/terminal-session-status-bar-oct-2026.png" class="help-center-img img-bordered" alt="A Claude Code session running in Terminal mode, with the CLI's own prompt above Kepler's status bar. The bar shows a green status dot, the agent, Opus 5.5 at Medium effort in Auto mode, the context ring, the branch, the 5-hour usage meter, and Rich input.">
-  </a>
-  <figcaption style="text-align:center; color:#888">A Terminal session, with Kepler's status bar along the bottom.</figcaption>
-</figure>
 <!-- TODO(screenshot): Replace: ade-terminal-session-status-bar-01: a Claude Code Terminal session on v0.27.0 with the default layout: the worktree status row (branch, changes, pull request, push/pull) above the status bar, and the status bar showing the status dot, the agent, model, effort and mode, the context ring, the plan usage gauge, Read aloud, Reading mode, and the composer button. Since v0.27.0 the branch shows in the status bar only when the worktree status row is turned off (needs a real Claude Code CLI signed in). -->
 
 From left to right, the status bar shows the following:
@@ -295,9 +289,11 @@ From left to right, the status bar shows the following:
 | Context ring | The share of the context window in use, as in the composer. See [Sending a prompt](#sending-a-prompt) |
 | Plan usage | A gauge of your plan's usage, which reads **Out until {time}** once a window is spent. See [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators) |
 | Microphone (**Dictate**) | Shown while Kepler's message composer is hidden, to dictate straight into the CLI's own input. See [Dictation](#dictation) |
-| **Read aloud** | Shown for Claude Code, Codex, GitHub Copilot, and Pi sessions on a computer with a voice to read with. Reads the latest reply aloud, then each new one, until you click it again (**Stop reading**). See [Read aloud](/kepler/voice-input#read-aloud) |
-| **Reading mode** | Shown for Claude Code, Codex, GitHub Copilot, and Pi sessions. Swaps the terminal for a read-only, searchable view of the conversation, opened where you last read. **F9** switches either way, even from inside the terminal, and **Esc** returns to the terminal |
+| **Read aloud** | Reads the latest reply aloud, then each new one, until you click it again (**Stop reading**). See [Read aloud](/kepler/voice-input#read-aloud) |
+| **Reading mode** | Swaps the terminal for a read-only, searchable view of the conversation, opened where you last read. **F9** switches either way, even from inside the terminal, and **Esc** returns to the terminal |
 | Composer button | Shows or hides Kepler's message composer; its tip reads **Hide the message composer** or **Show the message composer**. Hide it to type straight into the CLI |
+
+**Read aloud** and **Reading mode** show only for Claude Code, Codex, GitHub Copilot, and Pi sessions. **Read aloud** also needs a voice on your computer to read with.
 
 For an agent that cannot tell Kepler it is waiting on you, check the terminal when it goes quiet; the status dot's tip says so.
 
@@ -324,7 +320,7 @@ Terminal sessions also differ in these ways:
 - **Kepler never types over a line you started.** A message you did not type, such as another agent's message or a queued send, waits until you send or clear what you typed in the terminal. To send it at once, click **Send anyway**, which clears the terminal's input line first.
 - **Lost keystrokes are never resent.** If Kepler cannot tell whether your last keystrokes reached the terminal, it warns *Your last keystrokes may not have arrived*. Check what the terminal shows before you go on.
 - **A terminal reattaches instead of restarting.** During a reconnect, the last screen stays readable. If the terminal cannot reconnect, click **Retry** under **Unable to restore this terminal**.
-- **Claude Code's background worker takes Kepler's tools offline.** If you move a Claude Code Terminal session's conversation to Claude's background worker, the session shows **Kepler tools offline** while it runs there. To bring the tools back, restart the session with **Restart agent**. See [When a session drops](#when-a-session-drops).
+- **Claude Code's background worker takes Kepler's tools offline.** Claude Code can move a conversation out of its terminal to its background worker, which keeps the conversation running there. If you move a Claude Code Terminal session's conversation there, the session shows **Kepler tools offline** while it runs there. To bring the tools back, restart the session with **Restart agent**. See [When a session drops](#when-a-session-drops).
 - **One view types at a time.** A terminal that another window or a Remote Access device is driving reads **Another view is controlling this terminal**. Click **Take control** to type here.
 
 > **Note:** A terminal session is not the same as a terminal. A terminal session runs an *agent*, lives in the **Sessions** column, and carries the task's context. A plain terminal runs your shell, lives in the drawer beneath the columns, and carries none. See [The Task View](/kepler/task-view#the-terminal-drawer).
@@ -357,7 +353,11 @@ The composer has these controls:
 
 Hover the context ring, the plan usage, or the **Agent settings** pill for a short tip, and click it to open its card or menu. For Claude Code, the context ring has a mark where Claude compacts the conversation on its own, and its card shows **Compacts at {tokens}**.
 
-**The worktree status row shows where the session's work stands.** Above a Chat session's message box, and above a Terminal session's status bar, the row names the session's branch and repository. Beside them sit a changes chip with uncommitted files and commits not yet on the merge target, the pull request chip, and what is left to push or pull. The row shows only for a session that works in a repository with a branch. In earlier versions, it was the branch status row. A stopped session's resume bar shows the same row. On the task page, Ctrl/⌘ + click or middle-click the pull request chip of a session in that task to open the pull request as a tab. To hide the row, clear **Show worktree status above the message box and the terminal** in **Settings → Chat and terminal → All sessions**. With the row hidden, a Terminal session shows its branch in its status bar.
+**The worktree status row shows where the session's work stands.** Above a Chat session's message box, and above a Terminal session's status bar, the row names the session's branch and repository. Beside them sit a changes chip with uncommitted files and commits not yet on the merge target, the pull request chip, and what is left to push or pull. The row shows only for a session that works in a repository with a branch. In earlier versions, it was the branch status row. A stopped session's resume bar shows the same row.
+
+On the task page, Ctrl/⌘ + click or middle-click the pull request chip of a session in that task to open the pull request as a tab.
+
+To hide the row, clear **Show worktree status above the message box and the terminal** in **Settings → Chat and terminal → All sessions**. With the row hidden, a Terminal session shows its branch in its status bar.
 
 <figure style="text-align:center">
   <img src="/wp-content/uploads/ade-composer-branch-status-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="A Chat session's composer with the worktree status row above the message box: the branch kepler/fix-cart-total in acme-web, then the changes chip (2 uncommitted files and 2 commits), the #51 pull request chip with its review and checks marks, and ↑1 for one commit to push. Below it sit the empty Type a message box and the footer with attach, the Docs Model Build agent pill, the usage meter, the microphone and Send.">

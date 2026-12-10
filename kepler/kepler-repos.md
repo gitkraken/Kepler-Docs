@@ -130,7 +130,7 @@ In the Repos view, when the task has 2 or more active sessions in that checkout,
 
 ### Links to commits, branches, and changes
 
-**Copy link** copies a Kepler link to what you right-clicked: a branch (not a tag), a checkout's working changes, or a commit (not a stash). With several commits selected, the menu offers **Copy link** when they form one unbroken line, and **Copy links** when they do not.
+**Copy link** copies a Kepler link to what you right-clicked: a branch (not a tag), a checkout's uncommitted changes, or a commit (not a stash). With several commits selected, the menu offers **Copy link** when they form one unbroken line, and **Copy links** when they do not.
 
 The Ask Kepler items, such as **Ask about this commit**, **Ask about *branch***, and **Ask about these changes**, put what you ask about into the prompt as a chip. The chip names a commit with its short SHA and its branch or subject, a branch, **Uncommitted changes** with the branch name, or a set of commits. When Kepler cannot make a link, the item goes in as plain text instead. These items add to the open Ask Kepler chat when that chat can take a message, and start a new chat otherwise. While the repository's panel is showing in the Repos view, they add to its **Chat** instead, even with **Details** in front.
 
@@ -138,7 +138,12 @@ Click a chip in the composer or the conversation, or open a link, to go to that 
 
 ### Branch warnings
 
-A branch checked out in one of the repository's worktrees, other than the main checkout, shows a warning mark at its tip when it changes the same files as another worktree's branch (**Overlaps with *branch***, or **Overlaps with *n* branches**), or when its merge target has moved ahead of it (***target* moved, rebase needed**). Hover the mark for details. To have Ask Kepler explain the warning, click the mark, or choose **Explain warning** from the branch's menu. Both are offered when the repository is in Kepler.
+A branch checked out in one of the repository's worktrees, other than the main checkout, shows a warning mark at its tip in either of these cases:
+
+- It changes the same files as another worktree's branch: **Overlaps with *branch***, or **Overlaps with *n* branches**
+- Its merge target has moved ahead of it: ***target* moved, rebase needed**
+
+Hover the mark for details. To have Ask Kepler explain the warning, click the mark, or choose **Explain warning** from the branch's menu. Both are offered when the repository is in Kepler.
 
 ### Squash a branch
 
@@ -168,7 +173,7 @@ To chat in a repository, you need to trust it first. See [Trust a repository](/k
 
 The chat runs in the main checkout by default. While the graph shows only one branch or task, it runs in that branch's or task's checkout instead. When an agent is working there, Kepler picks a checkout no agent is working in. To run a new chat in one of the repository's worktrees, click the line that names where it runs (**Change where this chat runs**) and pick the worktree. You can pick a checkout where an agent is working, and the composer then warns **An agent is working here. Both would edit the same files.** A chat keeps its place, so start a new chat to work somewhere else. The chat can read, change, and run things there, under your agent settings.
 
-While the repository's panel is showing, even with **Details** in front, the graph's Ask Kepler items, such as **Ask about this commit**, add to this chat (see [Links to commits, branches, and changes](#links-to-commits-branches-and-changes)). Review comments on a commit or compare opened from this panel, and on working changes that no task holds, go to this chat too. See [Write and send a comment](/kepler/review-changes#write-and-send-a-comment).
+While the repository's panel is showing, even with **Details** in front, the graph's Ask Kepler items, such as **Ask about this commit**, add to this chat (see [Links to commits, branches, and changes](#links-to-commits-branches-and-changes)). Review comments on a commit or compare opened from this panel, and on uncommitted changes that no task holds, go to this chat too. See [Write and send a comment](/kepler/review-changes#write-and-send-a-comment).
 
 While a repository is untrusted, or no longer in Kepler, its chats refuse the messages you send. For example, after you remove its trust in Settings, a notice above the message box reads **Trust this repository to keep chatting in it.**, with **Trust** to trust it again.
 

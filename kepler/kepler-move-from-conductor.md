@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex-cli]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [conductor, import, migrate, switch, parallel-agents, workspaces, tasks, worktrees, claude-code, codex, orca, t3-code, herdr, vibe-kanban]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Import your Conductor workspaces on macOS as tasks, with their chats ready to continue"
     rank_math_description: "In Kepler, import your Conductor workspaces on macOS as tasks, in the same folders and branches, with their Claude Code and Codex chats ready to continue."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken imports your Conductor workspaces on a Mac as tasks, in the same folders and branches, with their Claude Code or Codex chats ready to continue. You pick the workspaces to bring over in **Import from another app**, and Kepler leaves your files and branches where they are.
 
@@ -48,7 +48,7 @@ Kepler by GitKraken imports your Conductor workspaces on a Mac as tasks, in the 
 
 1. On an empty **Tasks** list, click the import card, such as **Import from Conductor**. You can also choose **File → Import from Another App…**.
 2. If Kepler found more than 1 app, click **Conductor**.
-3. Tick the workspaces you want, and click **Import *N* workspaces**. Workspaces active in the last 30 days arrive ticked.
+3. Select the workspaces you want, and click **Import *N* workspaces**. Workspaces active in the last 30 days arrive selected.
 4. The import runs in the background. When the title bar chip reads **Imported *N***, click it, then click **View tasks**.
 5. Open a new task in **Tasks** to pick its chat up where it left off.
 
@@ -76,11 +76,11 @@ After you install Kepler, the guided start also offers to import Conductor's wor
       <figcaption style="text-align:center; color:#888">Picking Conductor as the app to import from.</figcaption>
     </figure>
 
-3. In **Import from Conductor**, tick the workspaces you want, and click **Import *N* workspaces**. The workspaces are grouped by repository, and each row shows its branch and how long ago it was active. Workspaces active in the last 30 days arrive ticked, and older ones are folded under **Older**. To tick a whole repository, use its tick box. The count at the top, such as **9 of 14 selected**, shows how many you picked. To narrow a long list, type in **Filter workspaces**. To clear every tick, click **Select none**. A workspace you already imported is marked **Already a task:** and the task's name.
+3. In **Import from Conductor**, select the workspaces you want, and click **Import *N* workspaces**. The workspaces are grouped by repository, and each row shows its branch and how long ago it was active. Workspaces active in the last 30 days arrive selected, and older ones are folded under **Older**. To select a whole repository, use its checkbox. The count at the top, such as **9 of 14 selected**, shows how many you picked. To narrow a long list, type in **Filter workspaces**. To clear the selection, click **Select none**. A workspace you already imported is marked **Already a task:** and the task's name.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/import-workspaces-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/import-workspaces-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Import from Conductor dialog with 9 of 14 selected, Select none, and a Filter workspaces box above ticked workspaces grouped by repository, each row showing its branch and how long ago it was active. The 5 older workspaces are folded under Older, and Import 9 workspaces sits at the bottom.">
+    <img src="/wp-content/uploads/import-workspaces-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Import from Conductor dialog with 9 of 14 selected, Select none, and a Filter workspaces box above selected workspaces grouped by repository, each row showing its branch and how long ago it was active. The 5 older workspaces are folded under Older, and Import 9 workspaces sits at the bottom.">
   </a>
   <figcaption style="text-align:center; color:#888">Choosing the Conductor workspaces to import.</figcaption>
 </figure>
@@ -139,7 +139,7 @@ Short answers about moving from Conductor to Kepler.
 
 ### Can I move my Conductor workspaces to Kepler?
 
-On macOS, choose **File → Import from Another App…**, pick **Conductor**, tick the workspaces, and click **Import *N* workspaces**. Each workspace becomes a task in the same folder and on the same branch.
+On macOS, choose **File → Import from Another App…**, pick **Conductor**, select the workspaces, and click **Import *N* workspaces**. Each workspace becomes a task in the same folder and on the same branch.
 
 ### Do my Conductor chats come with me?
 

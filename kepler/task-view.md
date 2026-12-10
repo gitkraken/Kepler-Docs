@@ -59,7 +59,7 @@ The header holds these controls, from left to right:
 - **Back to dashboard**, a back chevron, which returns you to the Dashboard as you left it. With the views on the left side, it sits at the top of the views column instead.
 - **The task switcher**, the task's name as a chip, which jumps to another task without going back first. Type to search it. Right-click the name for the same actions as the **⋮** menu, or double-click it to rename the task.
 - **The Status control**, which shows the task's status, such as **In Development** or **Done**. Click it to set the status yourself, to put the task on hold, or to set it back to **Automatic**. See [Arranging your work](/kepler/arranging-your-work). In earlier versions this control was called Progress.
-- **A standby status**, such as **On standby until ~{time}** or **Standby after this step**, while [Usage Saver](/kepler/settings-agents#usage-limits) has put one of the task's sessions on standby or is about to.
+- **A standby status**, such as **On standby until ~{time}** or **Standby after this step**, while [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) has put one of the task's sessions on standby or is about to.
 - **The budget gauge**, when the task has a budget, which shows how much of it the task has spent. Click it to change the budget, stop the task, or read its report. See [Task Budgets](/kepler/kepler-task-budgets).
 - **Terminal**, at the right, which shows and hides the [terminal drawer](#the-terminal-drawer) and counts the terminals running in it.
 - **⋮ Task actions**, at the right edge, a menu of actions on the whole task. See [Task actions](#task-actions).
@@ -261,7 +261,7 @@ Each kind of row adds its own items to the menu:
 
 A session that Usage Saver put on standby leads its row and tab menu with **Resume from standby**.
 
-The worktree's **Branch** submenu holds the actions that change the branch itself: **Rename branch**, the upstream (**Set upstream**, **Change upstream**, **Unset upstream**, or **Publish as {remote}/{branch}…**), and **Change merge target…**. While the branch is behind its merge target, it also lists **Update from {target}…**. It opens the Sync view, where you pick how to update. See [Updating from the base](/kepler/review-changes#updating-from-the-base). When they apply, **Push**, **Pull**, and **Fetch** follow. During a stopped rebase or merge, the worktree's menu shows rows to continue or abort it, above **Branch**.
+The worktree's **Branch** submenu holds the actions that change the branch itself: **Rename branch**, the upstream (**Set upstream**, **Change upstream**, **Unset upstream**, or **Publish as {remote}/{branch}…**), and **Change merge target…**. While the branch is behind its merge target, it also lists **Update from {target}…**, which opens the Sync view, where you pick how to update. See [Updating from the base](/kepler/review-changes#updating-from-the-base). When they apply, **Push**, **Pull**, and **Fetch** follow. During a stopped rebase or merge, the worktree's menu shows rows to continue or abort it, above **Branch**.
 
 **Open commit graph** opens a **{branch} · graph** tab with the repository's commit graph, scoped to that branch. Select a commit to see its details beside the graph, and open its files in the graph's own changes viewer. See [Repos and the Commit Graph](/kepler/kepler-repos#the-commit-graph).
 
@@ -498,7 +498,11 @@ If no agent is set up, the agent control reads **Set up an agent**, and **Start*
 
 **When a session cannot start.** If the agent fails after launch, the task page shows **{agent} was unable to start** with the agent's message. Press **Retry** to launch it again, or **Open agent settings** to fix the problem.
 
-**Start from an existing session.** On a session's row or tab menu, choose **Continue in new session**. Kepler opens a draft in the same working directory, on the source session's agent, account, and mode. A **Continues from** card in the draft names the source conversation. Kepler also copies any text and attachments you had not yet sent in the source session's message box into the draft, unless a message from that box is still on its way. To use another agent, change it in the draft's composer before you send. Add your prompt and send the draft yourself. To leave the source conversation out, click **Don't send that conversation** on the card. **New session from here**, on a message in a conversation, does the same but cuts the source off at that message.
+**Start from an existing session.** On a session's row or tab menu, choose **Continue in new session**. Kepler opens a draft in the same working directory, on the source session's agent, account, and mode. A **Continues from** card in the draft names the source conversation.
+
+Kepler also copies any text and attachments you had not yet sent in the source session's message box into the draft, unless a message from that box is still on its way. To use another agent, change it in the draft's composer before you send. Add your prompt and send the draft yourself.
+
+To leave the source conversation out, click **Don't send that conversation** on the card. **New session from here**, on a message in a conversation, does the same but cuts the source off at that message.
 
 The new session shows a **Continues from** divider naming its source; **Open source session** in its menu takes you back. If the source session is archived, the divider marks it **(archived)**, and clicking it opens the archived session.
 

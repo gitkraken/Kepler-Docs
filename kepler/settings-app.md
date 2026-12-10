@@ -283,7 +283,7 @@ The other **Chat** settings set how wide a session's conversation grows and how 
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/settings-send-key-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-send-key-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Chat section of Settings › Chat and terminal at its defaults: Send messages with set to Enter, Conversation width set to Narrow and Widen the message box with the conversation unticked. Under Scrolling, While an agent replies is set to Follow new output and Return to where I left off when I reopen a session is ticked.">
+    <img src="/wp-content/uploads/settings-send-key-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Chat section of Settings › Chat and terminal at its defaults: Send messages with set to Enter, Conversation width set to Narrow and Widen the message box with the conversation cleared. Under Scrolling, While an agent replies is set to Follow new output and Return to where I left off when I reopen a session is selected.">
   </a>
   <figcaption style="text-align:center; color:#888">The Chat settings, at their defaults.</figcaption>
 </figure>
@@ -310,7 +310,7 @@ While the message box is hidden, a Terminal session's status bar has a microphon
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/settings-terminal-links-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-terminal-links-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Terminal section of Settings › Chat and terminal: Font family, Size 13 and Line height 1.2 above a sample terminal, then Show the message box under terminal sessions (unticked), Show questions, plans and permission requests expanded over terminal sessions (ticked), Open links with a click (unticked) and Show images in terminals (ticked), each with its help line.">
+    <img src="/wp-content/uploads/settings-terminal-links-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Terminal section of Settings › Chat and terminal: Font family, Size 13 and Line height 1.2 above a sample terminal, then Show the message box under terminal sessions (cleared), Show questions, plans and permission requests expanded over terminal sessions (selected), Open links with a click (cleared) and Show images in terminals (selected), each with its help line.">
   </a>
   <figcaption style="text-align:center; color:#888">The Terminal settings, at their defaults.</figcaption>
 </figure>
@@ -342,7 +342,7 @@ Use **Notifications** to choose which agent events Kepler tells you about, and w
 | **Permission requests** | *An agent wants permission to do something.* | On | On |
 | **Approval requests** | *An agent asks to do something in Kepler only you can approve, like deleting a worktree or rewriting a branch.* See [Settings → Approvals](/kepler/settings-approvals) | On | On |
 | **Budgets** | *A task has nearly spent its budget, or stopped to report.* See [Task Budgets](/kepler/kepler-task-budgets) | On | On |
-| **Usage Saver** | *Usage Saver put a lower-priority task on standby, or brought it back.* See [Usage limits](/kepler/settings-agents#usage-limits) | On | On |
+| **Usage Saver** | *Usage Saver put a lower-priority task on standby, or brought it back.* See [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) | On | On |
 | **Spending fast** | A task or chat spends faster than the alert line in [Budgets and spending](/kepler/settings-tasks#budgets-and-spending), or Kepler stopped it for that | On | On |
 | **Errors** | *A session stops because something went wrong.* | On | On |
 | **Usage limits** | *When an agent reaches an account's usage limit.* | On | On |
@@ -362,7 +362,7 @@ To silence desktop notifications from one remote machine only, use **Mute notifi
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/ade-settings-notifications-01-01-v7@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v7@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: Replies, Questions, Permission requests, Approval requests, Budgets, Usage Saver, Spending fast, Errors, Usage limits and Offers against Desktop and In Kepler, with every box ticked except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are ticked, and Notify even for the task you're looking at is not.">
+    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v7@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: Replies, Questions, Permission requests, Approval requests, Budgets, Usage Saver, Spending fast, Errors, Usage limits and Offers against Desktop and In Kepler, with every box selected except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are selected, and Notify even for the task you're looking at is not.">
   </a>
   <figcaption style="text-align:center; color:#888">What to notify you about, at the desktop app's defaults.</figcaption>
 </figure>

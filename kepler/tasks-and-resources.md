@@ -69,7 +69,13 @@ To see and change what a task holds, use one of these controls on the task page:
 
 In a Dashboard task panel, the **Resources** side tab lists the same resources. What needs you, such as a pull request with failing checks, sits on top under **Needs you**. The **Show** chips filter the list by kind. The **Add** menu lists **Note**, **Link**, **Pull requests…**, **Issues…**, **File…**, and **Repo or folder…**, and ends with **Manage resources…**. When the title row is narrow, **Add** shows as a **+**. A web link opens in your browser. See [the Kepler interface](/kepler/kepler-interface).
 
-You can change a resource in that list without leaving it. A row's **⋮** menu includes, as the resource's kind allows, **Edit note** or **Edit link**, a rename item (**F2**) such as **Rename note**, **Add description…** or **Edit description** on a file, **Archive**, and a delete or detach item, such as **Delete note…** or **Detach pull request…**. After **Archive**, **Undo** brings the resource back.
+You can change a resource in that list without leaving it. A row's **⋮** menu includes these items, as the resource's kind allows:
+
+- **Edit note** or **Edit link**
+- A rename item (**F2**), such as **Rename note**
+- **Add description…** or **Edit description**, on a file
+- **Archive**, which **Undo** reverses
+- A delete or detach item, such as **Delete note…** or **Detach pull request…**
 
 The **Resources** screen has a tab for each kind of resource: **Repos & folders**, **Issues**, **Pull requests**, **Notes**, **Links**, and **Files**. Each tab lists what the task already holds, along with the way to add more.
 
@@ -659,7 +665,18 @@ These requests wait for your approval:
 
 A session that an agent starts cannot run in a higher mode than the session that started it unless you approve.
 
-The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. Some requests never offer **Always approve**, including adopting a task, changing a Kepler setting or an Action's prompt, starting a session in a more permissive mode or on a task outside its own work, deleting an item on a connected provider, such as an issue or a pull request, declining a Bitbucket Cloud pull request, replacing an issue's parent, changing a task's budget or priority, or adding or replacing a Run command. A pull request merge can be approved for the session or always, except on GitLab Self-Hosted and GitHub Enterprise, where each merge asks you. See [Answering Your Agent](/kepler/kepler-agent-requests#approval-requests).
+The request appears as an approval card above the asking session's composer, with **Approve** and **Deny**. The **Approve** menu can approve every request of that kind from the session, or always. For an action that can lose work, **Always approve** asks you to confirm first. A rule you make with **Always approve** is listed under **Settings → Approvals**, where **Remove** deletes it. Some requests never offer **Always approve**, including:
+
+- Adopting a task
+- Changing a Kepler setting or an Action's prompt
+- Starting a session in a more permissive mode or on a task outside its own work
+- Deleting an item on a connected provider, such as an issue or a pull request
+- Declining a Bitbucket Cloud pull request
+- Replacing an issue's parent
+- Changing a task's budget or priority
+- Adding or replacing a Run command
+
+A pull request merge can be approved for the session or always, except on GitLab Self-Hosted and GitHub Enterprise, where each merge asks you. See [Answering Your Agent](/kepler/kepler-agent-requests#approval-requests).
 
 A request to start a Run command offers **Always allow** instead, which selects **Agents can start this without asking** for that command. No other rule covers starting a Run command.
 
