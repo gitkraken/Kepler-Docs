@@ -119,7 +119,7 @@ A branch's menu includes these actions:
 - **Start a task from *branch*…**, **Ask about *branch***, and **Explain warning** when the branch has a warning mark (see [Branch warnings](#branch-warnings)).
 - **Switch to *branch*** in the Repos view for a branch that is not checked out, pull, push, or fetch, and **Create pull request…** when the branch can open one on its host.
 - For a branch checked out in a worktree, **Compare with *target***, **Rebase onto *target*…** (**Ask agent to rebase onto *target*** when an agent is working in that checkout), and **Squash commits into one…** (see [Squash a branch](#squash-a-branch)).
-- **Open pull request #*n*** when the branch has one. When an agent is working in that checkout and the pushed branch has none, **Ask agent to create a pull request**.
+- **Open pull request #*n*** when the branch has one. When an agent is working in that checkout and a pushed branch other than the default branch has none, **Ask agent to create a pull request**.
 - **Show only *branch*** and **Hide from graph**.
 - **Copy branch name** and **Copy link**.
 - **Remove worktree and branch…**, for a branch checked out in a worktree other than the main checkout.
