@@ -41,9 +41,11 @@ The **Updates** page has these rows:
 | Download progress | While a release downloads, shows its progress and the time left |
 | **New version** | Appears once a release is ready, with **Restart to update** beside it, and how many running agents a restart would stop |
 
-When an update is ready, a chip also appears in the top bar on every screen. Its popover reads **Update ready to install** and says what a restart does to running work. If agents are in the middle of a tool call when you restart, Kepler waits up to 30 seconds for them to finish. To skip the wait, click **Restart now**, which may interrupt tool calls that are still running.
+On a Snap install, Kepler cannot update itself, and **Check for updates** does not appear. On a Snap or Flatpak install, **Current version** says to update Kepler with Snap or Flatpak. When Kepler knows the package's name, it also shows the command, with **Copy command**.
 
-**Check for updates** in the app menu shows its result where you are, without opening Settings. The top bar shows **Checking…**, then **Up to date** or the download. On the welcome screen, click the version in the corner to check. If that check fails, it reads **Unable to check for updates** with **Try again**.
+When an update is ready, a chip also appears in the top bar on every screen. Its popover reads **Update ready to install** and says what a restart does to running work. If agents are in the middle of a tool call when you restart, Kepler waits up to 30 seconds for them to finish. To skip the wait, click **Restart now**, which may interrupt tool calls that are still running. While an update is ready, **About Kepler** also shows **Update ready: v{version}** with **Restart to update**, or **Update and restart** where installing needs admin rights.
+
+Where Kepler can update itself, **Check for Updates…** in the app menu shows its result where you are, without opening Settings. The top bar shows **Checking…**, then **Up to date** or the download. On those installs, you can also check from the welcome screen by clicking the version in the corner. If that check fails, it reads **Unable to check for updates** with **Try again**.
 
 After an update, Kepler opens the release notes on its own. If the [guided start](/kepler/kepler-getting-started#set-up-your-agents-repos-and-preferences), the setup steps Kepler shows after you first sign in, is still open, the release notes wait until it ends. A release that has feature spotlights shows a short spotlight of its new features instead, with **See all release notes** to read on. To see the spotlight again, run **Open release spotlight** from the command palette.
 

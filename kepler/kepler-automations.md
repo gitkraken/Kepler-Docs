@@ -140,7 +140,7 @@ A run that another of your installs picked up reads, for example, **Done on anot
 Each automation's row has these controls:
 
 - The refresh button (**Check *name* now**), for a GitHub or Jira automation, looks for new activity right away. On a schedule, the play button (**Run *name* now**) runs it right away.
-- The **More actions** (**…**) menu holds **Edit**, **Duplicate**, **Pause** or **Resume**, and **Delete**.
+- The **More actions** (**⋮**) menu holds **Edit**, **Duplicate**, **Pause** or **Resume**, and **Delete**. You can also right-click the automation's row to open the same menu.
 
 **Duplicate** opens a copy in the form. If you save a copy that does exactly what the original does, Kepler asks you to confirm, since each run would then happen twice.
 

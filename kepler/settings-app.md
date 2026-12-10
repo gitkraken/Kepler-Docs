@@ -1,8 +1,8 @@
 ---
 title: App Settings in Kepler
-description: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, keyboard shortcuts, and Insights history."
+description: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, keyboard shortcuts, and advanced settings."
 post_date: "2026-10-30 22:32:33"
-post_excerpt: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, keyboard shortcuts, and Insights history."
+post_excerpt: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, keyboard shortcuts, and advanced settings."
 product: Kepler
 feature: Settings
 content_type: reference
@@ -15,7 +15,7 @@ hosted_variant: both
 status: preview
 last_verified: 2026-12
 llms_include: true
-tags: [settings, language, send-key, windows, default-editor, external-sessions, notifications, phone-notifications, appearance, themes, tabs, chat, terminal, voice, dictation, read-aloud, keyboard-shortcuts, insights]
+tags: [settings, language, send-key, windows, default-editor, external-sessions, notifications, phone-notifications, appearance, themes, tabs, chat, terminal, voice, dictation, read-aloud, keyboard-shortcuts, advanced]
 taxonomy:
   category: kepler
 custom_fields:
@@ -24,7 +24,9 @@ custom_fields:
     nav_order: 30
     nav_parent: "settings"
     page_type: "content"
-    rank_math_description: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, keyboard shortcuts, and Insights history."
+    anchor_map:
+        - "ask-kepler-panel|#ask-kepler"
+    rank_math_description: "Change how Kepler looks and behaves, including its language, default editor, themes, notifications, voice, keyboard shortcuts, and advanced settings."
 ---
 <kbd>Last updated: December 2026</kbd>
 
@@ -32,11 +34,11 @@ Use these Settings pages to change how Kepler by GitKraken itself looks and beha
 
 - [General](#general): language, the default editor, sessions started outside Kepler, and windows
 - [Appearance](#appearance): your theme for light and dark, the tab style, the Dashboard's views, the code font, the diff layout, and Kep's seasonal touches
-- [Chat and terminal](#chat-and-terminal): the chat's send key, width, branch status, and scrolling; the terminal's font, message box, links, and images; and whether the floating Ask Kepler panel hides on its own
+- [Chat and terminal](#chat-and-terminal): the worktree status row above sessions; the chat's send key, width, and scrolling; the terminal's font, message box, waiting requests, links, and images; and whether the floating Ask Kepler panel hides on its own
 - [Notifications](#notifications): which agent events notify you, on the desktop, in Kepler, and on your phone
 - [Voice](#voice): a check of your microphone and speaker, dictation with its models and vocabulary, and read aloud
 - [Keyboard shortcuts](#keyboard-shortcuts): look up and change Kepler's keyboard shortcuts
-- [Insights](#insights): how long Kepler keeps the history behind Insights, and clearing it
+- [Advanced](#advanced): settings that have no page of their own, such as the start pane beside the Tasks list
 
 ***
 
@@ -72,7 +74,7 @@ To follow agent sessions you start in your own terminal, use this setting:
 |---|---|---|
 | **Show them in Kepler** | Lists the agent sessions you run without Kepler, such as Claude Code or Codex in your own terminal, so you can read them or continue them in a task | On |
 
-The setting covers every agent Kepler can follow this way. See [Agent Sessions](/kepler/kepler-external-sessions).
+The setting covers every agent Kepler can follow this way. See [Sessions Started Outside Kepler](/kepler/kepler-external-sessions).
 
 If a running agent session stops reporting to Kepler, every window shows *Agent sessions aren't reporting to Kepler*, with a **Repair** button. **Repair** reinstalls the reporting configuration. Restart any session that still does not report. For another computer's sessions, repair from that computer.
 
@@ -246,11 +248,11 @@ These settings set how diffs and code look:
 
 | Setting | What it controls | Default |
 |---|---|---|
-| **Diff layout** | The layout diffs open in: **Stacked** or **Split** | Stacked |
+| **Diff layout** | The layout each window's diffs start in: **Stacked** or **Split** | Stacked |
 | **Font** › **Family** | The font for diffs, file views, and code in chat. Leave it empty to use the terminal's font | Empty |
 | **Font** › **Size** | Text size in diffs and file views, from 10 to 24 | 13 |
 
-To switch a single diff without changing the default, use the layout button on the file's header in the Changes overlay. See [Review What a Coding Agent Changed](/kepler/review-changes).
+To change the layout in one window only, use the layout button on a file's header in the Changes overlay. That window keeps your pick in place of **Diff layout**. A phone always opens diffs **Stacked**. See [Review What a Coding Agent Changed](/kepler/review-changes).
 
 ### Kep
 
@@ -262,23 +264,26 @@ To switch a single diff without changing the default, use the layout button on t
 
 Use **Chat and terminal** to set how a session's chat and terminal views look and behave. Kepler saves these settings on this machine, except **Show images in terminals**, which applies to the machine the terminals run on. In a window connected to a remote machine, it applies to that machine. The top of the page shows which mode new sessions start in. To change it, click **Change in Agents**.
 
+### All sessions
+
+**Show worktree status above the message box and the terminal**, on by default, shows the worktree status row above a Chat session's message box and above a Terminal session's status bar. The row holds *the branch, its changes, its pull request and what to push or pull*. It shows for a session that works in a repository with a branch. With the setting off, a Terminal session shows its branch in its status bar. See [the worktree status row in Agent Sessions](/kepler/agent-sessions#sending-a-prompt).
+
 ### Chat
 
 **Send messages with** chooses the key that sends a message from the chat box: **Enter**, the default, or **Ctrl/⌘ + Enter**. With **Enter**, **Shift + Enter** starts a new line. With **Ctrl/⌘ + Enter**, **Enter** starts a new line. In the browser on a phone or tablet, **Enter** always starts a new line.
 
-The other **Chat** settings set how wide a session's conversation grows, what shows above the message box, and how the conversation scrolls:
+The other **Chat** settings set how wide a session's conversation grows and how the conversation scrolls:
 
 | Setting | What it controls | Default |
 |---|---|---|
 | **Conversation width** | How wide the conversation grows in a wide pane: **Narrow**, **Wide**, or **Full width** | Narrow |
 | **Widen the message box with the conversation** | Lets the message box grow as wide as the conversation | Off |
-| **Show branch status above the message box** | *The branch, its changes, its pull request and what to push or pull.* | On |
 | **Scrolling** › **While an agent replies** | **Follow new output** keeps the newest output in view until you scroll up. **Stay on my message** keeps your message in view | Follow new output |
 | **Scrolling** › **Return to where I left off when I reopen a session** | Whether a session reopens where you left it | On |
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-send-key-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-send-key-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Chat section of Settings › Chat and terminal: Send messages with, set to Enter rather than Ctrl+Enter; Conversation width, with Narrow chosen over Wide and Full width; Widen the message box with the conversation, not ticked; Show branch status above the message box, ticked; and Scrolling, with While an agent replies set to Follow new output and Return to where I left off when I reopen a session ticked.">
+  <a href="/wp-content/uploads/settings-send-key-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-send-key-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Chat section of Settings › Chat and terminal at its defaults: Send messages with set to Enter, Conversation width set to Narrow and Widen the message box with the conversation cleared. Under Scrolling, While an agent replies is set to Follow new output and Return to where I left off when I reopen a session is selected.">
   </a>
   <figcaption style="text-align:center; color:#888">The Chat settings, at their defaults.</figcaption>
 </figure>
@@ -293,17 +298,19 @@ These settings control Kepler's embedded terminals:
 | **Font** › **Size** | Terminal font size in pixels, from 8 to 32 | 13 |
 | **Font** › **Line height** | Spacing between lines, from 1 to 2 | 1.2 |
 | **Show the message box under terminal sessions** | Adds Kepler's message box, for attachments and voice, under an agent's terminal | Off |
-| **Show changes next to the branch in the status bar** | Shows a Terminal session's uncommitted files and commits not yet on the merge target beside its branch | On |
+| **Show questions, plans and permission requests expanded over terminal sessions** | Shows a request an agent is waiting on as a card over the terminal. When it is off, each card arrives folded to a one-line bar you can expand | On |
 | **Open links with a click** | Opens file, folder, and web links in a terminal without holding **Ctrl/⌘** | Off |
 | **Show images in terminals** | Lets programs such as Claude Code draw images in terminals started after the change. Not available on Windows | On |
 
 The grayed text in **Family** is an example, not the value in effect. If Kepler cannot find a font you name, the field says so, and the terminal uses the next name in your list. **Family** and **Size** save when you press **Enter** or leave the field. Code views use this family too, unless you set one under [Code](#code).
 
+The request cards appear in a Terminal session while the agent waits on a request it sent to Kepler through its hooks. See [Requests that arrive through hooks](/kepler/kepler-agent-requests#requests-that-arrive-through-hooks).
+
 While the message box is hidden, a Terminal session's status bar has a microphone that dictates into the agent's own input. See [Dictation](#dictation).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-terminal-links-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-terminal-links-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Terminal section of Settings › Chat and terminal: Font family, Size 13 and Line height 1.2 above a sample terminal, then Show the message box under terminal sessions (unticked), Show changes next to the branch in the status bar (ticked), Open links with a click (unticked) and Show images in terminals (ticked), each with its help line.">
+  <a href="/wp-content/uploads/settings-terminal-links-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-terminal-links-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Terminal section of Settings › Chat and terminal: Font family, Size 13 and Line height 1.2 above a sample terminal, then Show the message box under terminal sessions (cleared), Show questions, plans and permission requests expanded over terminal sessions (selected), Open links with a click (cleared) and Show images in terminals (selected), each with its help line.">
   </a>
   <figcaption style="text-align:center; color:#888">The Terminal settings, at their defaults.</figcaption>
 </figure>
@@ -314,7 +321,7 @@ Each Kepler terminal belongs to a worktree. Opening a terminal starts a shell in
 
 Use terminals for work next to an agent session: running tests while the agent writes code, checking Git state, or reproducing something the session did not show. A terminal starts in one worktree and stays there, so for work that spans several repositories, use a standalone terminal.
 
-### Ask Kepler panel
+### Ask Kepler
 
 **Auto-hide the floating panel**, off by default, closes the floating [Ask Kepler](/kepler/ask-kepler) panel when you click or move focus elsewhere in Kepler. A docked panel stays open.
 
@@ -335,13 +342,13 @@ Use **Notifications** to choose which agent events Kepler tells you about, and w
 | **Permission requests** | *An agent wants permission to do something.* | On | On |
 | **Approval requests** | *An agent asks to do something in Kepler only you can approve, like deleting a worktree or rewriting a branch.* See [Settings → Approvals](/kepler/settings-approvals) | On | On |
 | **Budgets** | *A task has nearly spent its budget, or stopped to report.* See [Task Budgets](/kepler/kepler-task-budgets) | On | On |
-| **Paused tasks** | *Kepler paused a low-priority task until a usage limit resets, or picked it back up.* See [Usage limits](/kepler/settings-agents#usage-limits) | On | On |
-| **Spending fast** | A task spends faster than the alert line in [Budgets and spending](/kepler/settings-tasks#budgets-and-spending), or Kepler stopped it for that | On | On |
+| **Usage Saver** | *Usage Saver put a lower-priority task on standby, or brought it back.* See [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) | On | On |
+| **Spending fast** | A task or chat spends faster than the alert line in [Budgets and spending](/kepler/settings-tasks#budgets-and-spending), or Kepler stopped it for that | On | On |
 | **Errors** | *A session stops because something went wrong.* | On | On |
 | **Usage limits** | *When an agent reaches an account's usage limit.* | On | On |
 | **Offers** | *An agent offers to show you a task, session or note.* | Off | On |
 
-In a browser connected to Kepler, every **Desktop** box starts off. Until you set **Approval requests** yourself, it follows **Permission requests**. In the same way, **Budgets**, **Paused tasks**, and **Spending fast** follow **Approval requests**, and **Usage limits** follows **Errors**. When you turn on the first **Desktop** box, Kepler sends a sample notification so your OS asks for permission. Once a phone has notifications turned on, the grid adds a **Phone** column.
+In a browser connected to Kepler, every **Desktop** box starts off. Until you set **Approval requests** yourself, it follows **Permission requests**. In the same way, **Budgets**, **Usage Saver**, and **Spending fast** follow **Approval requests**, and **Usage limits** follows **Errors**. When you turn on the first **Desktop** box, Kepler sends a sample notification so your OS asks for permission. Once a phone has notifications turned on, the grid adds a **Phone** column.
 
 These settings appear under the grid:
 
@@ -354,8 +361,8 @@ These settings appear under the grid:
 To silence desktop notifications from one remote machine only, use **Mute notifications from *host*** on that machine in [Remote environments](/kepler/settings-environment#remote-environments).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ade-settings-notifications-01-01-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v6@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: Replies, Questions, Permission requests, Approval requests, Budgets, Paused tasks, Spending fast, Errors, Usage limits and Offers against Desktop and In Kepler, with every box ticked except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are ticked, and Notify even for the task you're looking at is not.">
+  <a href="/wp-content/uploads/ade-settings-notifications-01-01-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-settings-notifications-01-01-v7@2x.png" class="help-center-img img-bordered" alt="Settings › Notifications, What to notify you about, at the desktop app's defaults: Replies, Questions, Permission requests, Approval requests, Budgets, Usage Saver, Spending fast, Errors, Usage limits and Offers against Desktop and In Kepler, with every box selected except both Replies boxes and Offers' Desktop box. Below the grid, Play a sound with desktop notifications and Show a count on the app icon are selected, and Notify even for the task you're looking at is not.">
   </a>
   <figcaption style="text-align:center; color:#888">What to notify you about, at the desktop app's defaults.</figcaption>
 </figure>
@@ -456,6 +463,8 @@ The **General** group holds app-wide shortcuts:
 | Toggle terminal | Ctrl + ` |
 | New Ask Kepler chat | Ctrl/⌘ + Shift + K or Ctrl/⌘ + Shift + L |
 | New task… | Ctrl/⌘ + N |
+| Switch Ask Kepler chats, oldest first | Ctrl + Shift + Tab |
+| Switch Ask Kepler chats | Ctrl + Tab |
 | Open quick launcher | Shift + Alt/⌥ + N |
 | New window | Ctrl/⌘ + Shift + N |
 | Quit | Ctrl/⌘ + Q |
@@ -498,6 +507,8 @@ The **Navigation** group moves you between tasks, tabs, and regions:
 | Next tab | Ctrl/⌘ + Shift + ], or Ctrl + PageDown on Windows and Linux |
 | Move tab left | Ctrl/⌘ + Alt/⌥ + [, or Ctrl + Shift + PageUp on Windows and Linux |
 | Move tab right | Ctrl/⌘ + Alt/⌥ + ], or Ctrl + Shift + PageDown on Windows and Linux |
+| Split tab right | Ctrl/⌘ + \ |
+| Split tab down | Ctrl/⌘ + Shift + \ |
 | Focus next region | F6 |
 | Focus previous region | Shift + F6 |
 | Close tab or panel | Ctrl/⌘ + W, or Ctrl + F4 on Windows and Linux |
@@ -505,6 +516,8 @@ The **Navigation** group moves you between tasks, tabs, and regions:
 | Go forward | Alt + →, or ⌘ + ] on macOS |
 
 **Go to next in Needs attention** opens the next session waiting on you, and **Go to next unread** opens the next unread reply. **Go to what needs you next** (**F8**) does both, waiting sessions first, and skips what is already on screen. **Go back to what needed you** (**Shift + F8**) steps back through the same list. **F8** and **Shift + F8** work even from a focused terminal.
+
+**Split tab right** and **Split tab down** split a Dashboard task panel's sessions into a grid, while focus is in that panel's sessions, the focused cell holds 2 or more tabs, and the panel has room for another cell that way. See [Split sessions into a grid](/kepler/kepler-interface#split-sessions-into-a-grid).
 
 #### Dashboard shortcuts
 
@@ -577,10 +590,11 @@ The **Chat** group works in a session's conversation:
 | Interrupt and send | Ctrl/⌘ + Shift + Enter |
 | Send after this turn | Alt/⌥ + Enter |
 | Toggle reading mode | F9 |
+| Go to the waiting question, plan or permission request | Ctrl/⌘ + Shift + H |
 | Toggle dictation | Ctrl/⌘ + Shift + Space |
 | Toggle reading last reply aloud | None |
 
-**Toggle reading mode** switches a Terminal session between the terminal and its read-only, searchable reading mode, and works even from a focused terminal. **Toggle dictation** starts or stops dictation in the focused message box that has a microphone, including the **New task** composer and a Terminal session. **Toggle reading last reply aloud** works on the focused session.
+**Toggle reading mode** switches a Claude Code, Codex, GitHub Copilot, or Pi Terminal session between the terminal and its read-only, searchable reading mode, and works even from a focused terminal. **Go to the waiting question, plan or permission request** opens and focuses the request card waiting over a Terminal session, while focus is in that session. **Toggle dictation** starts or stops dictation in the focused message box that has a microphone, including the **New task** composer and a Terminal session. **Toggle reading last reply aloud** works on the focused Chat session, or a Claude Code, Codex, GitHub Copilot, or Pi Terminal session.
 
 #### Changes and code view shortcuts
 
@@ -615,7 +629,7 @@ The **Code views** list works in any code view, such as a diff or a file you hav
 Some keys do different things depending on where you are:
 
 - **Ctrl/⌘ + 1**, **Ctrl/⌘ + 2**, and **Ctrl/⌘ + 3** focus a panel on the Dashboard but a column on the task page.
-- **Ctrl + Tab** switches panels on the Dashboard and sessions on the task page.
+- **Ctrl + Tab** switches panels on the Dashboard and sessions on the task page. While focus is in the Ask Kepler panel's chat and the panel has 2 or more chats to switch between, it opens a switcher of the panel's recent chats there instead.
 - **Ctrl/⌘ + Shift + [** and **Ctrl/⌘ + Shift + ]** step through the Dashboard's views on the Dashboard, and through a panel's tabs when the panel or the task page has focus. **Ctrl/⌘ + Alt/⌥ + [** and **Ctrl/⌘ + Alt/⌥ + ]** move the current view or tab.
 - **Ctrl/⌘ + Shift + J** maximizes the panel's terminals on the Dashboard and the terminal drawer on the task page.
 - **Ctrl/⌘ + B** shows or hides the file tree in the Changes view. On the Dashboard it docks or hides the task list, and on the task page it docks or hides the context panel.
@@ -635,18 +649,23 @@ Many commands have no default key, such as **Send feedback…**, **Open release 
 
 ***
 
-## Insights
+## Advanced
 
-Use **Insights** to choose how long Kepler keeps the history behind the [Insights](/kepler/kepler-insights) view, or to clear it. The page is marked **Experimental**. Kepler keeps this record of your agent sessions on this computer and does not send it to GitKraken. There is no setting to stop collecting it.
+Use **Advanced** for settings that have no page of their own. Its **Tasks** section has 1 setting:
 
 | Setting | What it controls | Default |
 |---|---|---|
-| **Keep history for** | How long Kepler keeps the history: **30 days**, **90 days**, **6 months**, or **1 year**. A shorter time deletes older history right away, and some of it, such as AI calls, limits, and pull request activity, cannot be rebuilt later | 1 year |
-| **Clear all** | Deletes the history collected so far, after you confirm. Kepler keeps collecting from that moment, and does not collect anything from before it again | None |
+| **Show a start pane beside the Tasks list** | *When no task is open in the Tasks list, show a composer beside it to start a new one.* | On |
 
-<figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-settings-insights-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="Settings › Insights, marked Experimental: Insights history explains that Kepler keeps a record of your agent sessions on this computer and doesn't send it to GitKraken. Keep history for is set to 1 year, with a note that a shorter time deletes older history right away, and the space used is shown beside Clear all.">
-</figure>
+The **Start a task** pane shows in a Tasks view on the **List** layout while no panel is open and the window has room beside the list. It does not show on a phone or when the Tasks list is empty. While the setting is on, the pane's composer and the empty Tasks list's composer keep the same draft as the **New task** composer.
+
+To narrow the page, type in the filter at the top, or click **Changed only** to list the settings you changed. A changed setting has a **Reset to default** button, and **Reset all** puts every changed setting on the page back to its default.
+
+***
+
+## Insights
+
+The **Insights** settings have their own page, after **Actions** in the Settings sidebar. See [Insights Settings](/kepler/kepler-settings-insights).
 
 ***
 

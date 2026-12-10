@@ -53,7 +53,7 @@ To add every repository already in the repositories folder, click **Scan for rep
 
 After a scan that added repositories, **Undo** removes them again, except any you have used or changed since the scan. To scan, the setting needs a full folder path before any variable in it.
 
-To trust every repository in this folder, including ones added there later, tick **Trust everything in this folder** under the field.
+To trust every repository in this folder, including ones added there later, select **Trust everything in this folder** under the field. It does not show when the folder is a drive root, your home folder, or a folder that contains your home folder.
 
 ### Worktrees folder
 
@@ -164,9 +164,9 @@ Kepler runs no git in a repository or folder you have not trusted, because a rep
 
 To trust a repository or folder, use one of these:
 
-- Click the shield on its row in **Your repos and folders**, or tick **Trusted** on its page. If a trusted folder covers the repository, **Trusted** is ticked and dimmed, and its help names the folder to change it in.
+- Click the shield on its row in **Your repos and folders**, or select **Trusted** on its page. If a trusted folder covers the repository, **Trusted** is selected and dimmed, and its help names the folder to change it in.
 - At the top of **Your repos and folders**, under **Trusted folders**, click **Trust a folder…** to trust everything inside a folder, including what you add there later. You cannot trust a whole drive or filesystem root. A repository trusted this way shows **via** and the folder. To stop trusting it, remove the folder from **Trusted folders**.
-- Under **Show**, pick **Untrusted** to see untrusted repos and folders grouped by parent folder. Tick rows and trust them together from the bar at the bottom, or trust a group's whole folder with the **Trust** button beside it.
+- Under **Repos and folders**, pick **Untrusted** to see untrusted repos and folders grouped by parent folder. Select rows and trust them together from the bar at the bottom, or trust a group's whole folder with **Trust *folder*** beside it, such as **Trust acme**.
 - Click **Trust**, **Trust and retry**, or **Trust and start** where Kepler asks, such as in a task's Changes view or when you start a task in the **New task** composer.
 
 While a repository is trusted, agent sessions in it also skip the agent's own trust question.
@@ -214,9 +214,15 @@ A failed command does not undo the worktree. The worktree exists but may not be 
 2. Correct the command here.
 3. Run it again from the **Run** menu.
 
-An agent can start a stored command in a terminal on its own task, but never a command you have not stored. It asks you first if the repository is not trusted or **Agents can start this without asking** is cleared. **Always allow** on its request ticks that box. See [Tasks and Resources](/kepler/tasks-and-resources).
+An agent can start a stored command in a terminal on its own task, but never a command you have not stored. It asks you first if the repository is not trusted or **Agents can start this without asking** is cleared. **Always allow** on its request selects that checkbox. See [Tasks and Resources](/kepler/tasks-and-resources).
 
-To run a command from the task view, right-click a worktree row in the task's context panel and use **Run command here**. It lists that repository's commands and runs the one you pick in that worktree, in a terminal. For a repository with no commands yet, **Create command…** opens the Edit repo page. To stop a running command, use the run button or its menu.
+To run a command from the task view:
+
+1. Right-click a worktree row in the task's context panel.
+2. Open the **Run** submenu, beside **Open in**. It lists that repository's commands.
+3. Click a command. It runs in that worktree, in a terminal.
+
+**Run** was called **Run command here** in earlier versions. **Create command…** at the foot of the submenu opens the Edit repo page with a new command. A repository with no commands yet shows **No commands yet** above it. To stop a running command, use the run button or its menu.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/repo-commands-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
@@ -330,7 +336,7 @@ Use **Projects** to group repositories that belong together under one name, such
 | A row | Opens the project's page |
 | **New project** | Opens a page where you name a project, pick its repositories, and choose a **Color** or **None**. **Add from folder** adds a repository without leaving the page |
 
-A long list of repositories gets a **Filter repos** field. To create the project, give it a name and click **Create**. After that, its page has no **Save** button: its name and each repository you tick or untick save as you change them. A folder's page saves its name and description the same way.
+A long list of repositories gets a **Filter repos** field. To create the project, give it a name and click **Create**. After that, its page has no **Save** button: its name and each repository you select or clear save as you change them. A folder's page saves its name and description the same way.
 
 To delete a project, click **Delete project** on its page. Its repositories stay in your repository list.
 

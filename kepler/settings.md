@@ -15,7 +15,7 @@ hosted_variant: both
 status: preview
 last_verified: 2026-12
 llms_include: true
-tags: [settings, configuration, keyboard-shortcuts, appearance, agents, tasks, notifications, updates, mcp-servers, agent-tools, approvals, chat, actions, repositories, worktrees, terminal, voice, dictation, read-aloud, remote, remote-environments, remote-access, logs, gitkraken-dev, integrations, preferences]
+tags: [settings, configuration, keyboard-shortcuts, appearance, agents, tasks, notifications, updates, mcp-servers, agent-tools, approvals, chat, actions, repositories, worktrees, terminal, voice, dictation, read-aloud, remote, remote-environments, remote-access, logs, gitkraken-dev, integrations, insights, advanced, preferences]
 taxonomy:
   category: kepler
 custom_fields:
@@ -38,8 +38,8 @@ To open Settings, click the gear icon in the top bar, or press **Ctrl/⌘ + ,**.
 To make Settings taller or shorter, drag its top or bottom edge. In the desktop app, **Open in new window** in its header moves Settings into a window of its own.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/settings-general-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/settings-general-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="Settings open as an overlay over the dimmed Dashboard, with the sidebar listing Setup and Account; Agents, Agent tools, Approvals and Actions; Tasks, Repositories and Integrations; the app pages ending with Insights; Remote environments and Remote Access; and Updates and Help. The Agents page shows Defaults and the top of Your agents, with Claude Code marked Default.">
+  <a href="/wp-content/uploads/settings-general-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/settings-general-oct-2026-v7@2x.png" class="help-center-img img-bordered" alt="Settings open as an overlay over the dimmed Dashboard, with the sidebar listing Setup and Account; Agents, Agent tools, Approvals, Actions and Insights; Tasks, Repositories and Integrations; the app pages ending with Advanced; Remote environments and Remote Access; and Updates and Help. The Agents page shows Defaults and the top of Your agents, with Claude Code marked Default.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings, open over the Dashboard on Agents.</figcaption>
 </figure>
@@ -58,16 +58,17 @@ The Settings sidebar starts with a **Search settings** field and [**Setup**](/ke
 | [**Agent tools**](/kepler/settings-agent-tools) | MCP servers, and Kepler's built-in tools your agents can use |
 | [**Approvals**](/kepler/settings-approvals) | The rules that approve your agents' actions for you |
 | [**Actions**](/kepler/settings-actions) | Suggested Actions per item kind, and the Action list |
+| [**Insights**](/kepler/kepler-settings-insights) | How long Kepler keeps the history behind Insights, and clearing it. Marked **Experimental** |
 | [**Tasks**](/kepler/settings-tasks) | How new tasks start, where tasks open, how a task's page and Dashboard panels look, task statuses, task groups, and budgets and spending |
 | [**Repositories**](/kepler/settings-repositories) | Where repositories and worktrees go and how branches are named, your repos and folders, worktrees and branches, and Projects |
 | [**Integrations**](/kepler/settings-integrations) | Issue tracker and Git host connections |
 | [**General**](/kepler/settings-app#general) | Language, the default editor, sessions started outside Kepler, and windows |
 | [**Appearance**](/kepler/settings-app#appearance) | Light or dark appearance and themes, the tab style, the Dashboard's views, the code font, and diff layout |
-| [**Chat and terminal**](/kepler/settings-app#chat-and-terminal) | The chat's send key, width, and branch status, and the terminal's font, message box, links, and images |
+| [**Chat and terminal**](/kepler/settings-app#chat-and-terminal) | The worktree status row above sessions, the chat's send key and width, and the terminal's font, message box, waiting requests, links, and images |
 | [**Notifications**](/kepler/settings-app#notifications) | Which agent events notify you, on the desktop, in Kepler, and on a phone |
 | [**Voice**](/kepler/settings-app#voice) | A check of your microphone and speaker, dictation with its models and vocabulary, and read aloud, all on this device |
 | [**Keyboard shortcuts**](/kepler/settings-app#keyboard-shortcuts) | Kepler's keyboard shortcuts, and the keys you choose for them |
-| [**Insights**](/kepler/settings-app#insights) | How long Kepler keeps the history behind Insights, and clearing it. Marked **Experimental** |
+| [**Advanced**](/kepler/settings-app#advanced) | Settings that have no page of their own, such as the start pane beside the Tasks list |
 | [**Remote environments**](/kepler/settings-environment#remote-environments) | The machines your agents can run on, over SSH or WSL |
 | [**Remote Access**](/kepler/settings-environment#remote-access) | Opening this Kepler from another device |
 | [**Updates**](/kepler/settings-updates-help#updates) | The installed version, app updates, and agent updates |

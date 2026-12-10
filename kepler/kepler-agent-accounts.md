@@ -50,7 +50,7 @@ Each account keeps its own credentials but shares your skills, agents, commands,
 |---|---|
 | First row, badged **Default** | The agent's own login, in its normal config directory |
 | **Add account** | Adds an account with its own credentials. For Claude Code, Codex, and GitHub Copilot, you choose **Keep separate** or **Share with the CLI** for its history |
-| **Account name** | Rename a row in place. The name is what you pick from later |
+| **Account name** | Rename any row in place, the first row included. A named account shows its name without its login everywhere you pick it, and its own row here keeps the login under the name |
 | **Sign in** / **Sign out** | Authenticates or clears that account alone |
 | **Check usage** | Reads that account's plan usage. If usage checks are off, the row offers **Turn on usage checks** instead |
 | **Switch account…** | On a signed-in Claude Code account's row menu. Signs that account in with a different Claude login, after a confirmation that counts the running sessions using it |
@@ -81,20 +81,22 @@ Expand the warning to see which file the account copied, with the paths of **Thi
   <figcaption style="text-align:center; color:#888">An added account that stopped sharing your settings.</figcaption>
 </figure>
 
-**Removing an account tells you what it will remove.** The **Remove {name}?** dialog counts the running sessions it will stop and the sessions it will permanently delete, because their conversations are stored only in this account. To keep those sessions, first click **Move to CLI account** under **Keep these conversations**. The sessions stay in their tasks, and removing the account then deletes nothing. If you do not move them, **Continue to remove** asks you to confirm the deletion once more.
+**Removing an account tells you what it will remove.** The **Remove {name}?** dialog counts the running sessions it will stop and the sessions it will permanently delete, because their conversations are stored only in this account. For a Claude Code or Codex account, you can keep those sessions: stop the account's running sessions, then click **Move to CLI account** under **Keep these conversations**. The sessions stay in their tasks, and removing the account then deletes nothing. If you do not move them, **Continue to remove** asks you to confirm the deletion once more.
 
 ### Choosing an account for a session
 
 If 2 or more accounts are signed in, the **Agent** list shows one row per account, labeled with the account name. Open it from the **Agent** row of the composer's **Agent settings** menu. You pick the agent and the account in one click, in the **New task** composer or in a draft session tab.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/account-multiple-selector-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/account-multiple-selector-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Agent list, the Agent row's flyout in the New task composer's Agent settings, with Search agents… at the top. Under a Claude Code heading sit two account rows, CLI with the login alex.lee@example.com and an Acme badge (checked) and Personal, then Codex CLI, GitHub Copilot CLI, OpenCode, Pi and Auggie CLI, three of them Not signed in, with more agents further down, above Add another Claude Code account and Install another agent.">
+  <a href="/wp-content/uploads/account-multiple-selector-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/account-multiple-selector-oct-2026-v7@2x.png" class="help-center-img img-bordered" alt="The Agent list, the Agent row's flyout in the New task composer's Agent settings, with Search agents… at the top. Under a Claude Code heading sit two account rows, CLI with the login alex.lee@example.com and an Acme badge (checked) and Personal, then Codex CLI, GitHub Copilot CLI, OpenCode, Pi and Auggie CLI, three of them Not signed in, with more agents further down, above Add another account and Install another agent.">
   </a>
-  <figcaption style="text-align:center; color:#888">The Agent list, with one row per account and Add another Claude Code account.</figcaption>
+  <figcaption style="text-align:center; color:#888">The Agent list, with one row per account and Add another account.</figcaption>
 </figure>
 
 With one account, the agent keeps a single row, with that account shown beside its name.
+
+Where the list offers to add an account, the row for it sits above **Install another agent** at the foot of the list. It covers the agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, the row reads **Add another *agent* account**, such as **Add another Claude Code account**, and opens that agent's add-account dialog in Settings. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first. Pick one to open its add-account dialog.
 
 A session starts on the account you picked, or, if you did not pick one, on the first account in your order with usage left. Later, you can move it to another signed-in account of the same agent and keep the conversation. When more than one account exists, session tabs name the account. If a tab's account has since been removed, the tab reads **(account missing)**.
 
@@ -108,7 +110,7 @@ To move a session to another account, use any of these:
 - **Continue on {account}** on the usage-limit bar. See [When you hit a usage limit](#when-you-hit-a-usage-limit).
 - The menu beside **Resume** on a stopped session, when another account could take the conversation.
 
-Each list shows the agent's accounts with their login, color, and usage, and checks the current one. When you pick another account of the same agent, Kepler restarts the agent with this conversation as that account and confirms **Switched to {login}**. When you pick another agent in the **Agent** list, Kepler opens a new session in this task that reads this conversation first. Nothing starts until you send.
+Each list shows the agent's accounts with their name or login, color, and usage, and checks the current one. When you pick another account of the same agent, Kepler restarts the agent with this conversation as that account and confirms **Switched to {login}**. When you pick another agent in the **Agent** list, Kepler opens a new session in this task that reads this conversation first. Nothing starts until you send.
 
 Some accounts look different in the list:
 
@@ -118,7 +120,7 @@ Some accounts look different in the list:
 
 If the session is busy, with a turn running or work still going in the background, Kepler asks first: **Stop this session and switch to {login}?** **Stop and switch** stops the session and resumes the conversation on the new account.
 
-<!-- TODO(screenshot): New — a live session's Agent list open in Agent settings, showing Restart conversation as on the agent's other signed-in account (needs two signed-in accounts of one agent). -->
+<!-- TODO(screenshot): New: a live session's Agent list open in Agent settings, showing Restart conversation as on the agent's other signed-in account (needs two signed-in accounts of one agent). -->
 
 ***
 
@@ -163,7 +165,7 @@ Kepler shows 2 usage readouts, and they measure different things.
 | **Context window** | How much of *this session's* context window is used, as a ring. Click it to see tokens used, available, and total, the **Estimated cost at API rates**, and the **Prompt cache**: when the context the provider keeps ready between messages expires, and how much of the session's input came from it (*{percent}% cached*) | Whenever the agent reports it |
 | **Plan usage** | Your provider plan's windows (**5h** and **7d**), each with how much is used and when it resets, plus whatever else the provider reports about the plan | Claude Code and Codex sessions report their own 5-hour and 7-day limits. The full readout, Auggie, GitHub Copilot, Grok Build, and Google Antigravity need Kepler's usage checks, which are on by default |
 
-For Claude Code, a tick on the context ring marks where Claude compacts the conversation on its own, and its card shows **Compacts at {tokens}**. While a session is idle, the context ring warns about the prompt cache on its own. It shows an hourglass with the time the cache has left, or **Expiring** or **Expired**. The context card then warns that the next message re-reads most of the context. If there is no context reading, the ring is a dashed circle, and its card still shows the cost when the agent reports one.
+For Claude Code, a mark on the context ring shows where Claude compacts the conversation on its own, and its card shows **Compacts at {tokens}**. While a session is idle, the context ring warns about the prompt cache on its own. It shows an hourglass with the time the cache has left, or **Expiring** or **Expired**. The context card then warns that the next message re-reads most of the context. If there is no context reading, the ring is a dashed circle, and its card still shows the cost when the agent reports one.
 
 Kepler checks plan usage with each agent's provider, which adds per-model limits and extra usage to the readout. It asks with the agent's own sign-in, which goes nowhere else and is never changed. If usage checks are off, Kepler makes no request to any provider, and a Claude Code or Codex session shows only its own **5h** and **7d** readings, marked **Reported by the agent**. To see the full readout, click **Turn on usage checks** in that note, or on the account's row in **Settings → Agents**.
 
@@ -223,8 +225,8 @@ Kepler also notifies you when an agent reaches an account's usage limit, and say
 To choose what Kepler does on its own when a limit is reached, open **Settings → Agents → Usage limits → When a usage limit is reached**. The choice applies to every agent in both Chat and Terminal sessions.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/show-token-usage-aug-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/show-token-usage-aug-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Usage limits section of Settings › Agents: When a usage limit is reached, set to Wait for the reset (The session continues when the limit resets), which applies to every agent in chat and in the terminal; Pause low-priority tasks when a usage limit runs low, ticked, with its help text; and the line Alerts for tasks that spend fast are in Tasks with Change in Tasks.">
+  <a href="/wp-content/uploads/show-token-usage-aug-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/show-token-usage-aug-2026-v7@2x.png" class="help-center-img img-bordered" alt="The Usage limits section of Settings › Agents, with When a usage limit is reached set to Wait for the reset and Usage Saver selected. Below them, the line Alerts for tasks that spend fast are in Tasks has a Change in Tasks link.">
   </a>
   <figcaption style="text-align:center; color:#888">The Usage limits section of Settings → Agents.</figcaption>
 </figure>
@@ -243,6 +245,21 @@ If background work is still running, Kepler switches accounts once the work ends
 
 A Claude Code account can read 100% while the agent still answers, for example on extra usage. Until a turn is refused, the bar only warns, such as **{account} is at its weekly limit**.
 
-**Pause low-priority tasks when a usage limit runs low** is in the same section and on by default. When an account's limit is on pace to run out before it resets, Kepler asks lower-priority tasks to wrap up and pauses them until the reset. A paused session reads **Paused until the usage limit resets, to save it for higher-priority tasks**, with **Make it high priority** and **Resume now**. To set a task's **Priority** (**High**, **Automatic**, or **Low**), use the **Usage** submenu of its task actions. **Automatic** puts starred tasks and the tasks you are working in first.
+#### Usage Saver
+
+**Usage Saver** is in the same section and on by default. In earlier versions, it was called **Pause low-priority tasks when a usage limit runs low**. When an account's usage is on pace to run out before its limit resets, Usage Saver puts only as many lower-priority tasks on standby as the account needs to last until the reset. It brings them back as room returns. A running task finishes its step before it goes on standby. Usage Saver acts only on an account that reports plan usage, and only while that account's running tasks have different priorities. With **Switch accounts** chosen above, if another account of the agent has room, the work moves there instead.
+
+Usage Saver never puts these on standby:
+
+- A chat that belongs to no task
+- A task set to **High priority**
+- A task or session you resumed with **Resume now** or **Resume standby sessions**, until the next reset
+- A task you sent a message to in the last 15 minutes
+
+A session on standby reads **Usage Saver put this on standby until ~{time}.**, or **until {limit} resets.** when Kepler has no time for the reset, and **Sending a message resumes it.** A message resumes the session only when you send it from the session's own message box. The notice offers **Continue on {account}** when another signed-in account of the agent has usage left, **Resume now**, and **More standby options** with **Never put on standby**.
+
+While a task is on standby, a gauge button in the top bar, **Usage Saver is active**, shows each account with how many tasks are on standby and when they come back, with **Resume all**. **Show tasks on standby** lists the tasks. **Resume all** keeps Usage Saver off for that account until its limit resets.
+
+To set a task's **Priority** (**High priority**, **Automatic**, or **Low priority**), use the **Usage** submenu of its task actions. **Automatic** puts starred tasks and the tasks you are working in first.
 
 ---

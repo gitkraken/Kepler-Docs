@@ -129,7 +129,7 @@ The icon at the far left of the composer's footer picks whether the session runs
 
 **The composer remembers the repositories you last started a task with** and stages them again the next time you open it. The branch and worktree settings reset to their defaults.
 
-**The composer also remembers an unsent draft.** If you close the dialog with a prompt half written, the prompt is still there when you reopen it. Kepler asks before it discards a draft.
+**The composer also remembers an unsent draft.** If you close the dialog with a prompt half written, the prompt is still there when you reopen it. Kepler asks before it discards a draft. While **Show a start pane beside the Tasks list** is on in [Settings → Advanced](/kepler/settings-app#advanced), the composers in the [Start a task pane](/kepler/kepler-interface#open-a-panel) and on an empty Tasks list share this draft with the **New task** composer.
 
 **Kepler also remembers which repository you pick for a tracker project.** When you pick a Jira, Linear, or Azure issue, the repository you used for that project before appears under it, with the same branch and worktree chip as any repository. To drop it, click the X on the chip. To choose one when none is shown, click **Add its repository**.
 
@@ -232,7 +232,7 @@ When the conversation's folder already belongs to a task, Kepler asks under the 
 
 Starting a task from an external session anywhere else, such as from a Kepler link, asks the same question in the **Add to existing task?** dialog. **Add to task** adds the conversation to the task you pick, and **Create a new task** creates a new one anyway. When several tasks include the folder, the dialog marks the **closest**.
 
-For what happens to the conversation once it's on a task, including forking, continuing, and what Kepler will and will not answer on its behalf, see [Agent Sessions](/kepler/kepler-external-sessions).
+For what happens to the conversation once it's on a task, including forking, continuing, and what Kepler will and will not answer on its behalf, see [Sessions Started Outside Kepler](/kepler/kepler-external-sessions).
 
 ***
 
@@ -244,7 +244,7 @@ To import workspaces from Conductor, take the following steps:
 
 1. On an empty **Tasks** list, click the import card. It names the apps Kepler found, such as **Import from Conductor and Orca**. You can also choose **File → Import from Another App…**.
 2. If Kepler finds more than 1 app, click **Conductor**.
-3. Select the workspaces you want, and click **Import *N* workspaces**. The list is grouped by repository, and workspaces active in the last 30 days start selected. Older ones are folded under **Older**. To narrow a long list, type in **Filter workspaces**. To clear every selection, click **Select none**. A workspace you already imported is marked **Already a task**.
+3. Select the workspaces you want, and click **Import *N* workspaces**. The list is grouped by repository, and workspaces active in the last 30 days start selected. Older ones are folded under **Older**. To narrow a long list, type in **Filter workspaces**. To clear every selection, click **Select none**. A workspace you already imported can't be selected, and its row offers **Open *task*** to go to the task that holds it.
 4. The import runs in the background, and a chip in the title bar shows its progress. When it reads **Imported *N***, hover over or click the chip, and click **View tasks**. The chip's card also has **Stop**, to stop the import, and **Retry**, to try a failed workspace again.
 5. Find the new tasks in **Tasks**. Open one to pick its chat up where it left off.
 
@@ -264,7 +264,7 @@ To import workspaces from Conductor, take the following steps:
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/import-workspaces-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/import-workspaces-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Import from Conductor dialog with 9 of 14 selected, Select none, and a Filter workspaces box above ticked workspaces grouped by repository, each row showing its branch and how long ago it was active. The 5 older workspaces are folded under Older, and Import 9 workspaces sits at the bottom.">
+    <img src="/wp-content/uploads/import-workspaces-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Import from Conductor dialog with 9 of 14 selected, Select none, and a Filter workspaces box above selected workspaces grouped by repository, each row showing its branch and how long ago it was active. The 5 older workspaces are folded under Older, and Import 9 workspaces sits at the bottom.">
   </a>
   <figcaption style="text-align:center; color:#888">Step 3: choosing the Conductor workspaces to import.</figcaption>
 </figure>

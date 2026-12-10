@@ -221,16 +221,16 @@ Read aloud speaks an agent's replies to you. Kepler reads only the prose: code b
 To have a reply read aloud, use one of these controls:
 
 - **Read aloud**, the speaker button under each chat reply. While that reply plays, the button pauses and resumes it, and **Stop reading** appears beside it.
-- **Read aloud**, the headphones button in the composer and on a Terminal session's status bar. It reads the latest reply, then each new one as it arrives, until you click it again (**Stop reading**). Right-click it to change the **Speech model**, **Voice**, or **Speed**, or to open **Voice settings…**.
-- **Read aloud from here**, in the right-click menu of a message or a terminal session. Kepler reads from the sentence under the pointer through the replies after it.
+- **Read aloud**, the headphones button in the composer and, in Claude Code, Codex, GitHub Copilot, and Pi sessions, on a Terminal session's status bar. It reads the latest reply, then each new one as it arrives, until you click it again (**Stop reading**). Right-click it to change the **Speech model**, **Voice**, or **Speed**, or to open **Voice settings…**.
+- **Read aloud from here**, in the right-click menu of a message, or of a Terminal session for those agents. Kepler reads from the sentence under the pointer through the replies after it.
 - The speaker at the start of a reply's end-of-turn line, in a Claude Code Terminal session with Claude Code 2.1.332 or later. It reads that reply aloud. Click it again to pause or resume.
-- **Toggle reading last reply aloud**, a shortcut for the focused session, with no default key. Assign one in **Settings → Keyboard shortcuts**.
+- **Toggle reading last reply aloud**, a shortcut for the focused Chat session, or a Claude Code, Codex, GitHub Copilot, or Pi Terminal session, with no default key. Assign one in **Settings → Keyboard shortcuts**.
 
 While the headphones button reads, the **Read aloud** bar above the composer shows the sentence being read, with buttons to pause, skip to the next reply, or stop, and a **Continuous reading** toggle.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/read-aloud-bar-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/read-aloud-bar-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="Above a session's composer, the Read aloud bar shows Pause reading, Skip to the next reply and Stop reading, the status Reading aloud, the sentence being read and the Continuous reading toggle turned on; in the composer footer, under the branch status row, the Read aloud button (headphones) is pressed.">
+    <img src="/wp-content/uploads/read-aloud-bar-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="Above a session's composer, the Read aloud bar shows Pause reading, Skip to the next reply and Stop reading, the status Reading aloud, the sentence being read and the Continuous reading toggle turned on; in the composer footer, under the worktree status row, the Read aloud button (headphones) is pressed.">
   </a>
   <figcaption style="text-align:center; color:#888">The Read aloud bar while the headphones button reads.</figcaption>
 </figure>

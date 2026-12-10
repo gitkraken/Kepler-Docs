@@ -117,7 +117,7 @@ None of Kepler's built-in Actions opens a pull request. To have the agent open t
 1. Go to **Settings → Actions** and click **New Action**.
 2. For **Title**, type `Open a pull request`.
 3. For **Prompt**, paste the prompt from [Example: Open a pull request](/kepler/actions#example-open-a-pull-request). It tells the agent to push the branch, open a pull request against its base branch, write the title and description, and stop if the worktree has uncommitted changes.
-4. Under **Available on**, tick **Tasks**.
+4. Under **Available on**, select **Tasks**.
 5. Click **Save**.
 
 Then open the task and pick **Open a pull request** from the chevron on the composer's send button. The agent opens the pull request with the tools it has, such as your Git host's command-line tool.

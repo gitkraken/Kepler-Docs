@@ -62,7 +62,7 @@ Providers connect through your GitKraken account, so you sign in to GitKraken be
 
 A self-hosted provider, such as GitHub Enterprise, Azure DevOps Server, Bitbucket Data Center, or Jira Server / Data Center, connects with a personal access token. Click **Connect**, enter the **Server URL** and **Personal access token**, then click **Save connection**. Kepler checks the token against your server and adds the connection to your GitKraken account. Until it finishes, the row shows **Cloud sync pending**.
 
-To keep the token off your GitKraken account, tick **Keep PAT on this device only** before you save. The server URL and token then stay on this device, in its secure storage such as the system keychain, and the connection is not available on your other devices or in other GitKraken products.
+To keep the token off your GitKraken account, select **Keep PAT on this device only** before you save. The server URL and token then stay on this device, the token in its secure storage, such as the system keychain, and the connection is not available on your other devices or in other GitKraken products.
 
 A connected self-hosted provider lists each server on its own row. Each server keeps its own repositories and issues:
 

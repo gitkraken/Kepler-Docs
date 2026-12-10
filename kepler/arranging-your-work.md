@@ -129,7 +129,7 @@ Along the left side, the views start as icons. To show their names, click **Expa
 
 ### Status and counts on views
 
-A Tasks view shows its agents' most urgent state as a mark on its icon, using the same levels as the [tray icon](/kepler/kepler-interface#the-tray-icon), such as **Needs your answer**. Only the tasks that the view's filters keep count.
+A Tasks view shows its agents' most urgent state as a mark on its icon, using the same levels as the [tray icon](/kepler/kepler-interface#the-tray-icon), such as **Needs your answer**. Only the tasks that the view's filters keep count. A Repos view's icon shows the same kind of mark for your [repository chats](/kepler/kepler-repos#chat-about-a-repository) that are not archived: their most urgent state, across all your repositories. Ask Kepler chats with no repository do not count.
 
 A view with filters also shows how many tasks match them. To hide the counts, turn off **Show counts** in any view's menu.
 
@@ -228,9 +228,9 @@ On a Tasks view, the **Your groups** button beside **View**, or the **Your group
 | **Needs attention** | Something waits on you, such as a question, an approval request, a failed turn, failing CI, or a review that requests changes. A task you open stays here until you move on |
 | **Unread** | A session finished a turn you have not looked at, or a hold lifted |
 | **Running** | An agent is working on it |
+| **On hold** | You or an agent put it on hold. A task with no agent working in it also lists here while [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) has it on standby or it waits for a usage limit to reset |
 | **Important** | A task you starred with **Star** in its menu |
 | **Recent** | Moved in the last 24 hours |
-| **On hold** | You or an agent put it on hold. Starts folded |
 | **Earlier** | Moved more than 24 hours ago. Starts folded |
 | **Done** | Finished, waiting only on the decision to archive it |
 | **Not started** | No session has started in it yet. Starts folded |
@@ -267,7 +267,7 @@ A section that refuses the card fades, and says why when you hover over it. To r
 **Status** and **Activity** group the same tasks in 2 different ways:
 
 - **Status** shows how far the work has progressed: **Exploration**, **In Development**, **In Review**, **On hold**, **Later**, **Merged**, **Done**, **Archived**. Group by Status to see where each task is in your workflow. To rename how a status reads on your board, use **Status names** in [Settings → Tasks](/kepler/settings-tasks).
-- **Activity** shows what the task's agent sessions are doing now, from **Waiting** and **Error** down to **Idle** and **Ended**, with **Waiting for reset** for sessions that continue when a usage limit resets. A task lists under its most urgent session's state, or under **No sessions**, **Done**, or **Archived**. Group by Activity to see what needs a person.
+- **Activity** shows what the task's agent sessions are doing now, from **Waiting** and **Error** down to **Idle** and **Ended**. A task lists under its most urgent session's state, or under **No sessions**, **Done**, or **Archived**. Group by Activity to see what needs a person.
 
 **Repository** is the only grouping that can list a task twice. A task with worktrees in several repositories appears under each repository.
 
@@ -379,7 +379,7 @@ On the **Board** layout, a folded column shrinks to a narrow strip with its name
 Some sections start folded:
 
 - **Archived**, when you group by Activity or Inbox, because it holds work you have put away.
-- **On hold**, **Earlier**, **Not started**, and **Later**, in the Inbox grouping.
+- **Earlier**, **Not started**, and **Later**, in the Inbox grouping.
 
 Under **Your groups**, folding a group hides the sections inside it, and you can fold each of those sections separately too.
 
@@ -556,7 +556,7 @@ GitHub Enterprise and GitLab Self-Hosted get sections of their own. **Milestone*
 - In Todo, it filters each pull request or issue by its task history: *Has an active task*, *Archived tasks only* (worked on before, but every task is archived), or *No tasks ever*.
 - In Tasks, it offers *Has a PR or issue*.
 
-**Activity** matches a task when *any* of its sessions is in that state, so a task with one running session and one unread session matches both **Running** and **Unread**.
+**Activity** matches a task when *any* of its sessions is in that state, so a task with one running session and one unread session matches both **Running** and **Unread**. Its values include **On standby**, for sessions that [Usage Saver](/kepler/kepler-agent-accounts#usage-saver) put on standby.
 
 **Starred** shows the tasks you starred with **Star**.
 

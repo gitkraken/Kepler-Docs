@@ -118,7 +118,7 @@ The line under **Restart server to update** says what the update will stop. When
   <figcaption style="text-align:center; color:#888">The update confirmation when the server cannot report what is running.</figcaption>
 </figure>
 
-If this app is older than the server, the header offers an update for this app instead, and says that sessions on the host keep running.
+If this app is older than the server, the header offers an update for this app instead, and says that sessions on the host keep running. On a Snap or Flatpak install, the header says to update this app with Snap or Flatpak, and gives the command.
 
 To move this window to another host, click the host's row under **Switch to**. To open the host in a new window and leave this window where it is, hold **Ctrl/⌘** while you click, or click the window icon at the end of the row. A host already open in another window is marked **Connected**. Clicking its row brings that window to the front instead of opening a second connection.
 
@@ -153,8 +153,8 @@ Use **Settings → Remote environments** to add, connect, edit, and remove machi
 - To open the host's page, click the row.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/remote-environments-hosts-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/remote-environments-hosts-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="Settings › Remote environments: Your machines with Add machine and dev-server (SSH, Not connected, alex@dev.acme.example) with Connect, Found on this machine listing build-box and staging-db from the SSH config with Add and hide buttons and Show hidden (1), and Remote windows with Always use this app's interface ticked.">
+  <a href="/wp-content/uploads/remote-environments-hosts-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/remote-environments-hosts-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="Settings › Remote environments: Your machines with Add machine and dev-server (SSH, Not connected, alex@dev.acme.example) with Connect, then Found on this machine listing build-box and staging-db from the SSH config with Add and hide buttons and Show hidden (1).">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Remote environments, with a saved host.</figcaption>
 </figure>
@@ -388,14 +388,14 @@ Forwards belong to the window that made them. Disconnecting, closing, reconnecti
 | Git operations, worktrees, and repositories | The host |
 | Agent and terminal sessions | The host |
 | Provider and issue-tracker data | The host |
-| The interface itself | This computer, unless you turn off **Always use this app's interface** |
+| The interface itself | This computer |
 | Themes, and your choice of theme | Your local machine |
 
 **Agent sessions belong to the server, not to your window.** If you close the window, lose the network, or put the laptop to sleep, the sessions keep running. When you reconnect, from this machine or a different one, the sessions are listed and you can resume them. If the server itself goes away, you can still resume the conversation.
 
 Kepler runs agent sign-in on the host. Claude Code, Codex, and Auggie all sign in to a remote target: Kepler starts the flow on the host, the sign-in page opens in your *local* browser, and Kepler saves the credential on the host. For Claude Code and Auggie, you paste back what the sign-in page gives you. Codex signs in with **ChatGPT (device code)**, which *works on any machine*, with an API key, or with **Import local Codex login**. See [Agent Integrations](/kepler/agent-integrations).
 
-> **Note:** Remote windows use this app's interface. When the host runs a different version of Kepler, Kepler offers to update the server or this app. To show the host's own interface instead, turn off **Settings → Remote environments → Remote windows → Always use this app's interface**, which is on by default.
+> **Note:** Remote windows use this app's interface. When the host runs a different version of Kepler, Kepler offers to update the server or this app. See [When the server and the window disagree](#when-the-server-and-the-window-disagree).
 
 **Themes belong to this computer.** Every window lists and installs themes from this computer's themes folder and gallery, including a window on a remote machine. Every window opens in the theme you chose.
 
@@ -481,7 +481,7 @@ The action depends on what happened:
 
 A failed update or restart leaves the server stopped. **Try again** installs the update and starts the server. When the machine needs you to sign in again, the screen says so, and **Reconnect** asks for the password or passphrase in the window.
 
-<!-- TODO(screenshot): New — The full-screen remote recovery screen at 0.15.0, for example "Disconnected from dev-server" with the reason line, Reconnect, and Switch to local. -->
+<!-- TODO(screenshot): New: the full-screen remote recovery screen at 0.15.0, for example "Disconnected from dev-server" with the reason line, Reconnect, and Switch to local. -->
 
 ***
 
@@ -520,15 +520,21 @@ Other editors, and the file manager, need a path that Windows can reach. WSL pro
 
 The first connection to a machine downloads the Kepler server, so it takes minutes. Later updates download only what changed. Besides SSH or WSL, the host needs `tar`, `gzip`, at least glibc 2.28, and free disk space in a home folder you can write to. Kepler installs itself to `~/.kepler-server`. If the download fails, check your internet connection and try again. If the install or the server's start fails, the connection error names the cause. See [Connection failures](#connection-failures).
 
-**Kepler never installs over a running server.** On connect, it replaces an out-of-date server on its own only when no running agents, open terminals, or other connected windows would be affected. Otherwise the server keeps running and the chip offers **Restart server to update**. A server older than v0.22 is the exception: Kepler connects to it only after you update it. See [Connection failures](#connection-failures). Other connected windows and devices do not hold the update back while **Always use this app's interface** is on, as it is by default.
+**Kepler never installs over a running server.** On connect, it replaces an out-of-date server on its own only when no running agents or open terminals would be affected. Otherwise the server keeps running and the chip offers **Restart server to update**. A server older than v0.22 is the exception: Kepler connects to it only after you update it. See [Connection failures](#connection-failures).
 
 ### When the server and the window disagree
 
 When a remote window and its server run different versions, the window can show a full-screen message instead of the app:
 
 - *This remote server is out of date*: click **Update server**.
-- *This remote server is newer than this window*: update this app. If no newer version of the app is available, click **Replace server** to put this app's version on the server. Kepler asks first. If the server's data is newer than this app can read, Kepler refuses; update this app instead.
+- *This remote server is newer than this window*: update this app. If no newer version of the app is available, click **Replace server** to put this app's version on the server. Kepler asks first. **Replace server** is hidden when the server cannot be replaced, for example when its data is newer than this app can read. The message then says why.
 - Otherwise, **Try again** loads the matching version. If the message keeps coming back, restart the server.
+
+When the server is newer and this app cannot update itself, the message says how to update it instead:
+
+- On a Snap or Flatpak install, it gives the Snap or Flatpak command to copy.
+- On a .deb or .rpm install where Kepler was unable to install a downloaded update, it gives a terminal command that installs the update, with **Copy install command**.
+- On macOS, when Kepler runs outside Applications, it asks you to move Kepler to Applications, reopen it, and update it.
 
 **Switch to local** moves the window back to this computer.
 

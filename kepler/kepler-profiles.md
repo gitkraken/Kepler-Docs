@@ -43,7 +43,7 @@ A profile in Kepler by GitKraken is a separate Kepler setup on the same computer
 
 ## Manage your profiles
 
-To see and manage your profiles, open **Settings → Profiles**, right under **Account**. You can also choose **Manage profiles…** from the account menu. **This computer's profiles** shows each profile with its color, and marks the one this window belongs to as **This profile**. Each row has a menu with **Edit**, **Open**, **Copy launch command**, and **Delete…**. **Copy launch command** copies a command that starts Kepler in that profile.
+To see and manage your profiles, open **Settings → Profiles**, right under **Account**. You can also choose **Manage profiles…** from the account menu. **This computer's profiles** shows each profile with its color, and marks the one this window belongs to as **Current profile**. Each row has a menu with **Edit**, **Open**, **Copy launch command**, **Move profile up**, **Move profile down**, and **Delete…**. The current profile's menu has no **Open**, the **Default** profile's has no **Delete…**, a move item shows only where the profile can move that way, and a window connected to another machine has no **Copy launch command**. **Copy launch command** copies a command that starts Kepler in that profile.
 
 **When Kepler opens** chooses which profiles Kepler opens at launch:
 
@@ -53,26 +53,29 @@ To see and manage your profiles, open **Settings → Profiles**, right under **A
 Each profile can also stop reading a provider's issues and pull requests: turn off **Read issues and PRs in this profile** on the provider's row in [Settings → Integrations](/kepler/settings-integrations#issues-and-pull-requests).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/profiles-settings-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/profiles-settings-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Profiles settings page under its description: This computer's profiles, with Add profile beside the title, lists Default, marked This profile, and Client work, each with a row menu; below them, When Kepler opens is set to Continue where you left off, which reopens the profiles that had windows when Kepler last quit.">
+  <a href="/wp-content/uploads/profiles-settings-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/profiles-settings-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Profiles settings page: This computer's profiles, with Add profile beside the title, lists Default, marked Current profile, and Client work, each with a row menu. Below them, When Kepler opens is set to Continue where you left off.">
   </a>
   <figcaption style="text-align:center; color:#888">Settings → Profiles, with a second profile added.</figcaption>
 </figure>
 
 ### Profiles on your other machines
 
-Each profile that connects to a [remote machine](/kepler/remote-environments) gets its own server there, and other computers can share it. When a machine you connect to already has profiles from another computer, **Settings → Profiles** lists them under **On *machine***. Each row's menu has these items:
+Each profile that connects to a [remote machine](/kepler/remote-environments) gets its own server there, and other computers can share it. In **Settings → Profiles**, **Servers** under a profile other than **Default** lists its servers on the SSH or WSL machines you have connected to, and any profile with the same name on those machines. Each server row names its machine and the GitKraken account it is signed in to, or reads **Not signed in**. The row also shows the server's number of tasks and when it was last used. The server the profile uses reads **In use**. Every other row has these controls:
 
-- **Open on this computer** opens that profile here as a profile of its own, with the tasks your other computer made on that machine.
-- **Remove from *machine*…** deletes the profile's server on that machine, with its tasks, conversations, and settings there, for every computer that uses it. Task folders on the machine stay.
+- **Switch** moves the profile to that server, after you confirm. On a machine that server is not on, the profile keeps its current server. Nothing is merged. A running profile closes and reopens. If the profile was using another server, click **Switch back** in the notification that follows to undo the switch.
+- **Open as a new profile**, in the row's menu, opens that server here as a profile of its own, when your plan allows another profile.
+- **Remove from *machine*…**, in the row's menu, deletes the server on that machine, with its tasks, conversations, and settings there, for every computer that uses it. Task folders on the machine stay.
 
-To have one of your profiles use a profile on another machine instead, choose **Use a profile from another machine…** from its row menu. The profile reopens with that profile's tasks and sessions. Its local tasks and settings stay.
+A profile on a machine whose name matches none of your profiles is listed under **Only on *machine***, with the same menu.
+
+In a window connected to another machine, these actions ask for your confirmation on this computer. Where that is not possible, they are unavailable and read **Available in a window on this machine**.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/profiles-host-profiles-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/profiles-host-profiles-nov-2026-v2@2x.png" class="help-center-img img-bordered" alt="Settings › Profiles: Default, marked This profile, then On dev-server listing Work, Last used 2d ago, with its menu open on Open on this computer and Remove from dev-server….">
+  <a href="/wp-content/uploads/profiles-host-profiles-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/profiles-host-profiles-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="Settings › Profiles: Default, marked Current profile, then Work with its Servers on dev-server, one In use as alex.lee@example.com and one with Switch as alex.lee@acme.example, whose menu is open on Open as a new profile and Remove from dev-server…. Below, Only on dev-server lists Experiments.">
   </a>
-  <figcaption style="text-align:center; color:#888">A profile from another computer, listed under the machine that serves it.</figcaption>
+  <figcaption style="text-align:center; color:#888">A profile's servers on another machine, one in use and one to switch to, and below them a profile that is only on that machine.</figcaption>
 </figure>
 
 If a machine's server is signed in to a different GitKraken account than this computer, Kepler asks which account to keep when you connect. See [When the server uses another GitKraken account](/kepler/remote-environments#when-the-server-uses-another-gitkraken-account).
@@ -117,7 +120,7 @@ Once you have more than 1 profile, each window's title names its profile.
 
 ## Rename, recolor, or reorder a profile
 
-To rename a profile or change its color, choose **Edit** from its row menu. To color the top of every window in that profile, turn on **Tint this profile's windows**. A window connected to a remote machine shows that machine's color instead.
+To rename a profile or change its color, choose **Edit** from its row menu. To color the top of every window in that profile, turn on **Tint this profile's windows**. A window connected to a remote machine shows that machine's color instead, when the machine has a **Color**.
 
 To reorder your profiles, drag a row by its handle, use **Move profile up** and **Move profile down** in its menu, or press **Alt/⌥ + ↑** or **Alt/⌥ + ↓**.
 
@@ -129,7 +132,7 @@ To reorder your profiles, drag a row by its handle, use **Move profile up** and 
 
 1. Quit the profile if it is running.
 2. In **Settings → Profiles**, choose **Delete…** from its row menu.
-3. To also delete the profile's folder in your home folder, select **Also delete its folder**. That folder holds the repositories the profile cloned, its worktrees, and its task folders. Work there may exist nowhere else and cannot be recovered.
+3. To also delete the profile's folder, select **Also delete its folder, *path***, which names the folder. That folder holds the repositories the profile cloned, its worktrees, and its task folders. Work there may exist nowhere else and cannot be recovered. While the folder exists, you can look in it first with **Open in Finder**, **Open in Explorer**, or **Open in file manager**, depending on your system. A profile whose folder was never created has no checkbox.
 4. Click **Delete *profile*** to confirm.
 
 Deleting a profile removes its tasks, conversations, settings, and repository list from this computer, and signs it out of GitKraken and its agents. Its servers on remote machines stay, with their tasks, so other computers using the profile keep working. To remove one, use **Remove from *machine*…** in [Profiles on your other machines](#profiles-on-your-other-machines). Your accounts, your other profiles, and repositories added from elsewhere are not affected.

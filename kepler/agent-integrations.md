@@ -78,14 +78,19 @@ With Pi 1.x, a session gets the task's context and Kepler's workspace tools, and
 
 **Auggie 1.2.1 and the older 0.36 and 0.37 builds both run in Kepler.** A conversation continues only on the Auggie generation that started it. To continue a conversation from 0.36 or 0.37, which Kepler marks **Auggie legacy**, select an Auggie 0.37.0 program under **Which Auggie Kepler runs** on Auggie's page.
 
-**Kepler's tools in Terminal mode.** If a **Terminal** session shows **No Kepler tools** on its status bar, choose **Continue in Chat** from the session menu to give the agent Kepler's workspace tools. These agents get them in Terminal mode too, without any change to your own config:
+**Kepler's tools in Terminal mode.** If a **Terminal** session's status bar shows a crossed-out wrench (**No Kepler tools**) and its tip points to **Continue in Chat**, choose **Continue in Chat** from the session menu to give the agent Kepler's workspace tools. These agents get them in Terminal mode too, without any change to your own config:
 
 - Claude Code
-- Pi
+- Codex
+- GitHub Copilot
+- Auggie
+- Pi 1.x
 - OpenCode 2.1.1 or newer
 - Google Antigravity 1.5.3 or newer
 
-**Waking an idle Terminal session.** When a new report reaches an idle Claude Code, Codex, GitHub Copilot, OpenCode, Pi, or Auggie session in Terminal mode, Kepler wakes it to read the report. Kepler does not wake a session whose status bar shows **No Kepler tools**. To wake a session, Kepler can type a one-line note into the agent's input, but only when the input is empty. To turn this off, clear **Type a note to wake idle terminal agents for new reports** in **Settings → Agents → Idle agents**. Claude Code, Pi, and OpenCode wake on their own either way.
+**Claude Code's background worker.** Claude Code can move a conversation out of its terminal to its background worker, which keeps the conversation running there. If you move a Claude Code **Terminal** session's conversation there, the session shows **Kepler tools offline**. The agent has no Kepler tools while the conversation runs there. To bring them back, restart the session with **Restart agent**. See [When a session drops](/kepler/agent-sessions#when-a-session-drops).
+
+**Waking an idle Terminal session.** When a new report reaches an idle Claude Code, Codex, GitHub Copilot, OpenCode, Pi, or Auggie session in Terminal mode, Kepler wakes it to read the report. Kepler does not wake a session whose status bar shows the crossed-out wrench (**No Kepler tools**). To wake a session, Kepler can type a one-line note into the agent's input, but only when the input is empty. To turn this off, clear **Type a note to wake idle terminal agents for new reports** in **Settings → Agents → Idle agents**. Claude Code, Pi, and OpenCode wake on their own either way.
 
 **Folder trust.** In a repository, worktree, or folder you marked **Trusted** in Kepler, these sessions skip the CLI's own trust question:
 

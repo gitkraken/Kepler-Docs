@@ -85,13 +85,13 @@ See [Several accounts for one agent](/kepler/kepler-agent-accounts#several-accou
 
 When an agent has 2 or more accounts, the **Agent** list shows 1 row per account, labeled with the account name. Pick the row in the **New task** window or in a new session tab, and the session runs under that account. On a session that already started, picking another account in its **Agent** list moves the conversation instead. See [How to move a conversation to another account](#how-to-move-a-conversation-to-another-account).
 
-To add an account without leaving the list, click **Add another *agent* account** at the foot of the list, such as **Add another Claude Code account**. It opens that agent's add-account dialog in Settings. The list offers it only for agents that take several accounts.
+To add another account from the list, use the add-account row above **Install another agent** at the foot of the list, where the list offers it. It opens Settings to add the account. When it reads **Add another account**, pick the agent first. See [Choosing an account for a session](/kepler/kepler-agent-accounts#choosing-an-account-for-a-session).
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/account-multiple-selector-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/account-multiple-selector-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Agent list, the Agent row's flyout in the New task composer's Agent settings, with Search agents… at the top. Under a Claude Code heading sit two account rows, CLI with the login alex.lee@example.com and an Acme badge (checked) and Personal, then Codex CLI, GitHub Copilot CLI, OpenCode, Pi and Auggie CLI, three of them Not signed in, with more agents further down, above Add another Claude Code account and Install another agent.">
+  <a href="/wp-content/uploads/account-multiple-selector-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/account-multiple-selector-oct-2026-v7@2x.png" class="help-center-img img-bordered" alt="The Agent list, the Agent row's flyout in the New task composer's Agent settings, with Search agents… at the top. Under a Claude Code heading sit two account rows, CLI with the login alex.lee@example.com and an Acme badge (checked) and Personal, then Codex CLI, GitHub Copilot CLI, OpenCode, Pi and Auggie CLI, three of them Not signed in, with more agents further down, above Add another account and Install another agent.">
   </a>
-  <figcaption style="text-align:center; color:#888">The Agent list, with 1 row per account and Add another Claude Code account.</figcaption>
+  <figcaption style="text-align:center; color:#888">The Agent list, with 1 row per account and Add another account.</figcaption>
 </figure>
 
 Each session runs under 1 account. Session tabs name the account, so you can see which account each session uses.

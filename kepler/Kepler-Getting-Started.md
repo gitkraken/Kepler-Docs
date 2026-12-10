@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: [claude-code, codex, copilot, cursor, auggie, opencode, grok, pi, antigravity]
 hosted_variant: both
 status: preview
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [getting-started, install, setup, dashboard, actions, first-task]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     page_type: "main-index"
     rank_math_description: "Install Kepler on Windows, macOS, or Linux, connect an agent and your trackers, and put an agent on real work in a few minutes."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Kepler by GitKraken is an agentic development environment. Use it to direct coding agents on your real work, in as many repositories as you need, at the same time.
 
@@ -74,7 +74,7 @@ Kepler opens the sign-in page in your browser. Once you sign in there, Kepler co
 
 **Behind a proxy.** Kepler uses your system's proxy settings, or the `HTTPS_PROXY` environment variable when you set it, and passes the same proxy to the agents and terminals it starts.
 
-To check for updates before you sign in, click the version in the screen's top corner. When an update has downloaded, click **Update and restart**.
+Where Kepler updates itself, you can check for updates before you sign in. Click the version in the screen's top corner. When an update has downloaded, click **Update and restart**. A Snap or Flatpak install updates with Snap or Flatpak instead. See [Updates](/kepler/settings-updates-help#updates).
 
 In a window connected to another machine, you sign in from the Kepler window on this computer, and the remote window continues once you finish there.
 

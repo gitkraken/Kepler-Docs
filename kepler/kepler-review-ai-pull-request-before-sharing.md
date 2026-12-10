@@ -63,7 +63,7 @@ To create it:
 1. Go to **Settings → Actions** and click **New Action**.
 2. For **Title**, type `Prepare for review`.
 3. For **Prompt**, paste the example prompt from [Example: Prepare for review](/kepler/actions#example-prepare-for-review). It asks the agent what the change does, which files it changed and why, which tests it ran, and what it did not test, and tells it to change no files.
-4. Under **Available on**, tick **Tasks**.
+4. Under **Available on**, select **Tasks**.
 5. Click **Save**.
 
 To run it, open the task and pick **Prepare for review** from the chevron on the composer's send button. The summary is the agent's own account. Check each point against the diff before you trust it.
@@ -93,7 +93,7 @@ See [Review What a Coding Agent Changed](/kepler/review-changes#the-changes-over
 
 When a line needs work, comment on it instead of fixing it yourself or retyping the location in the chat.
 
-1. In the **Changes** overlay, hover over a line and click the **+** beside its line number. To comment on a range, **Shift**-click the last line.
+1. In the **Changes** overlay, hover over a line and click the **+** beside its line number. To comment on a range, drag across its line numbers, then click the **+** at the end of the range.
 2. Type your note.
 3. Click **Add comment** to queue it, or **Send now** to send it to the agent at once.
 4. When you finish the file, click **Send comments (*n*)** in the overlay's header to send every queued comment.
@@ -141,7 +141,7 @@ Then open the pull request in one of these ways:
 - **Start it from Kepler.** Push the branch, then click **Create** on the **Pull request** step of a Dashboard task panel's [ship line](/kepler/review-changes#the-ship-line). Kepler opens your host's new pull request page. On GitLab, Bitbucket, and Azure DevOps, you can also create the pull request from the **Pull requests** tab of the task's **Resources** screen. See [Create and manage pull requests](/kepler/pull-request-integrations#create-and-manage-pull-requests).
 - **Have the agent open it.** Kepler does not ship an Action for this. Create one from the [Open a pull request](/kepler/actions#example-open-a-pull-request) example in **Settings → Actions**, then run it on the task. The example tells the agent to stop if the worktree has uncommitted changes, and to end the description with a line that says an AI coding agent helped write the change and a person reviewed it.
 
-When the agent publishes the pull request, Kepler attaches it to the task. A pull request you open yourself can be attached from **Manage resources**. See [Opening a pull request](/kepler/review-changes#opening-a-pull-request).
+When the agent publishes the pull request, Kepler attaches it to the task. To attach a pull request you open yourself, use **Manage resources…** at the bottom of the task's context panel. See [Opening a pull request](/kepler/review-changes#opening-a-pull-request).
 
 ***
 
