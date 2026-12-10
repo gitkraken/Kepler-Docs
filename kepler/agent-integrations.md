@@ -81,6 +81,9 @@ With Pi 1.x, a session gets the task's context and Kepler's workspace tools, and
 **Kepler's tools in Terminal mode.** If a **Terminal** session's status bar shows a crossed-out wrench (**No Kepler tools**) and its tip points to **Continue in Chat**, choose **Continue in Chat** from the session menu to give the agent Kepler's workspace tools. These agents get them in Terminal mode too, without any change to your own config:
 
 - Claude Code
+- Codex
+- GitHub Copilot
+- Auggie
 - Pi 1.x
 - OpenCode 2.1.1 or newer
 - Google Antigravity 1.5.3 or newer

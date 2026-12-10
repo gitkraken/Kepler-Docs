@@ -278,7 +278,7 @@ A Terminal session's pane has these parts:
   </a>
   <figcaption style="text-align:center; color:#888">A Terminal session, with Kepler's status bar along the bottom.</figcaption>
 </figure>
-<!-- TODO(screenshot): Replace: ade-terminal-session-status-bar-01: a Claude Code Terminal session on v0.27.0 with the default layout: the worktree status row (branch, changes, pull request, push/pull) above the status bar, and the status bar showing the status dot, the agent, model, effort and mode, the context ring, the plan usage gauge, Read aloud, Reading mode, and Rich input. Since v0.27.0 the branch shows in the status bar only when the worktree status row is turned off (needs a real Claude Code CLI signed in). -->
+<!-- TODO(screenshot): Replace: ade-terminal-session-status-bar-01: a Claude Code Terminal session on v0.27.0 with the default layout: the worktree status row (branch, changes, pull request, push/pull) above the status bar, and the status bar showing the status dot, the agent, model, effort and mode, the context ring, the plan usage gauge, Read aloud, Reading mode, and the composer button. Since v0.27.0 the branch shows in the status bar only when the worktree status row is turned off (needs a real Claude Code CLI signed in). -->
 
 From left to right, the status bar shows the following:
 
@@ -297,7 +297,7 @@ From left to right, the status bar shows the following:
 | Microphone (**Dictate**) | Shown while Kepler's message composer is hidden, to dictate straight into the CLI's own input. See [Dictation](#dictation) |
 | **Read aloud** | Shown for Claude Code, Codex, GitHub Copilot, and Pi sessions on a computer with a voice to read with. Reads the latest reply aloud, then each new one, until you click it again (**Stop reading**). See [Read aloud](/kepler/voice-input#read-aloud) |
 | **Reading mode** | Shown for Claude Code, Codex, GitHub Copilot, and Pi sessions. Swaps the terminal for a read-only, searchable view of the conversation, opened where you last read. **F9** switches either way, even from inside the terminal, and **Esc** returns to the terminal |
-| **Rich input** | Shows or hides Kepler's message composer. Hide it to type straight into the CLI |
+| Composer button | Shows or hides Kepler's message composer; its tip reads **Hide the message composer** or **Show the message composer**. Hide it to type straight into the CLI |
 
 For an agent that cannot tell Kepler it is waiting on you, check the terminal when it goes quiet; the status dot's tip says so.
 
