@@ -655,7 +655,7 @@ You can change all of these defaults. See [Actions](/kepler/actions).
 The side panel, opened from a row.
 
 - **Click a row** to select it and open the side panel. A plain click replaces whatever was open, except for panels you've pinned. When only that row's panel is open, click the row again to close it.
-- Shift + click a second row to open both side by side. The panel holds one column per open item, each with its own chat, so you can work several tasks at once without leaving the list. To show one task's sessions side by side, see [Split sessions into a grid](#split-sessions-into-a-grid).
+- Shift + click another row to open it, the row you have open, and every row between them side by side, up to the panel limit. The panel holds one column per open item, each with its own chat, so you can work several tasks at once without leaving the list. To show one task's sessions side by side, see [Split sessions into a grid](#split-sessions-into-a-grid).
 - Ctrl/⌘ + click to add one row to the open set, or to close it again.
 - **Double-click a row** to open the item's full task page. From a Todo row that's the page of the task behind it. A Todo row with no task yet has no page, so a double-click only opens its panel.
 - Ctrl/⌘ + click a task or session link, such as one in a chat, to open the task as a panel beside the open ones, whatever **Where tasks open** says in [Settings → Tasks](/kepler/settings-tasks#task-page-and-panels). **Ctrl/⌘ + Enter** on a focused link does the same.
@@ -711,7 +711,7 @@ A new task appears in the list as soon as you press **Start** in the **New task*
 
 A new task while Kepler prepares it, with Kep narrating in its panel.
 
-Shift + click selects a range from your last plain click, as it does in Finder or VS Code. You can open up to 16 panels at once. Once they're all open, opening another closes the unpinned panel you opened longest ago. To arrange the panels in rows, see [Lay panels out in a grid](#lay-panels-out-in-a-grid).
+Shift + click selects a range from the active panel to the row you click, as it does in Finder or VS Code. You can open up to 16 panels at once. Once they're all open, opening another closes the unpinned panel you opened longest ago. To arrange the panels in rows, see [Lay panels out in a grid](#lay-panels-out-in-a-grid).
 
 Several panels open side by side, each with its own chat.
 
@@ -723,7 +723,7 @@ Several panels open side by side, each with its own chat.
 
 **Solo.** Once 2 or more panels are open, **Solo panel** in the **⋮** menu (or **Ctrl/⌘ + Shift + M**) widens one panel across the strip. Drag the soloed panel's edges to resize it, or click **Maximize** in its header to fill the space. Click outside it, or click **Unsolo panel** in its header, to put the layout back.
 
-**Move between panels.** **Ctrl + Tab** opens **Recent panels**, a switcher of your open panels and the ones you replaced recently, so you can switch back to an item you moved away from. While focus is in the chat of the [Ask Kepler](/kepler/ask-kepler#past-chats-and-new-chats) panel, and the panel has more than one chat, **Ctrl + Tab** switches between its chats instead. **Delete** or **Backspace** closes the highlighted panel, or removes it from the list. **Ctrl/⌘ + 1** through **Ctrl/⌘ + 8** jump to a panel by its position from the left, and **Ctrl/⌘ + 9** to the last.
+**Move between panels.** **Ctrl + Tab** opens **Recent panels**, a switcher of your open panels and the ones you replaced recently, so you can switch back to an item you moved away from. While focus is in the chat of the [Ask Kepler](/kepler/ask-kepler#past-chats-and-new-chats) panel, and the panel has 2 or more chats, **Ctrl + Tab** switches between its chats instead. **Delete** or **Backspace** closes the highlighted panel, or removes it from the list. **Ctrl/⌘ + 1** through **Ctrl/⌘ + 8** jump to a panel by its position from the left, and **Ctrl/⌘ + 9** to the last.
 
 If you start a task from **New task** while you're on the list, the new task opens as a panel and the list stays where it was, instead of switching to the task's page. The panel opens beside the one you're reading, or at the end in a grid. To always open it at the end, change **Where a new task opens on the Dashboard** in [Settings → Tasks](/kepler/settings-tasks#task-page-and-panels).
 
@@ -2764,7 +2764,7 @@ The task page has these keyboard shortcuts:
 
 | Keys | What they do |
 |---|---|
-| **Ctrl + Tab** / **Ctrl + Shift + Tab** | Switch between the task's sessions, most recently used first. While focus is in Ask Kepler and it has more than 1 chat, these keys switch [its chats](/kepler/ask-kepler#past-chats-and-new-chats) instead |
+| **Ctrl + Tab** / **Ctrl + Shift + Tab** | Switch between the task's sessions, most recently used first. While focus is in Ask Kepler and it has 2 or more chats, these keys switch [its chats](/kepler/ask-kepler#past-chats-and-new-chats) instead |
 | **F6** / **Shift + F6** | Move focus to the next or previous region of the page |
 | **Ctrl/⌘ + 1**, **2**, **3** | Focus the Sessions, Changes, or Resources column (tabs off) |
 | **Ctrl/⌘ + Shift + [** and **Ctrl/⌘ + Shift + ]** | Previous and next tab. Also **Ctrl + PageUp** and **Ctrl + PageDown** on Windows and Linux |
@@ -3663,7 +3663,7 @@ When the menu cannot offer the usual choices, it shows one of these messages:
 
 To set one up from **Set up a coding agent**, click **Install or locate {name}** for an agent. If you installed an agent yourself, click **Rescan**. If your agents are on another machine, click **Choose** to open **Settings → Remote environments**.
 
-If you have more than one account, the **Agent** list groups accounts under their agent. Where the list offers to add an account, it ends with an add-account row and **Install another agent**. The add-account row covers agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, it reads **Add another {name} account**, such as **Add another Claude Code account**, and opens the agent's add-account dialog in Settings. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first.
+If you have more than one account, the **Agent** list groups accounts under their agent. Where the list offers to add an account, it ends with an add-account row and **Install another agent**. The add-account row covers agents that take several accounts and are installed, turned on, and not managed by your organization. With one such agent, it reads **Add another *agent* account**, such as **Add another Claude Code account**, and opens the agent's add-account dialog in Settings. With 2 or more, it reads **Add another account** and opens a list of those agents, the selected agent first.
 
 By default, a new task, the Dashboard composer, and a new draft tab start with the agent, model, and mode you last picked. To always start with one agent instead, open **Settings → Agents → Defaults** and pick the agent and its settings in **New sessions start with**. Then clear **Start each session on the agent you used last**. To start one session with other settings, change them in the draft's **Agent settings**. See [Settings](/kepler/settings-agents).
 
@@ -3744,19 +3744,19 @@ From left to right, the status bar shows the following:
 | Part | What it shows |
 |---|---|
 | Status dot | The session's state and, once it is idle, how long since the model last replied |
+| **Idle detection** | Shown for an agent that does not report its status to Kepler. Kepler judges activity from the terminal going quiet, so a long pause mid-turn can read as idle |
+| Crossed-out wrench (**No Kepler tools**) | Shown when the agent cannot use Kepler's workspace tools or inbox in a terminal. Hover it for what applies to that agent, such as choosing **Continue in Chat** from the session menu |
+| **{count} in background** | Shown while background tasks are running. Hover it to list them |
+| Program status | Shown in place of **Idle detection** when the program in the terminal reports its own status. See below |
+| Branch | Shown here only when the worktree status row is not: the session's branch, with a folder mark when the CLI works in a subfolder or outside the worktree |
 | Agent | Tinted with the account's color when it has one. Click for the agent's card |
 | Model, effort, and mode | What the *running* CLI reports, not what you picked at launch, so a change made inside the CLI shows here |
 | Context ring | The share of the context window in use, as in the composer. See [Sending a prompt](#sending-a-prompt) |
-| Branch | Shown here only when the worktree status row is not: the session's branch, with a folder mark when the CLI works in a subfolder or outside the worktree |
 | Plan usage | A gauge of your plan's usage, which reads **Out until {time}** once a window is spent. See [Usage indicators](/kepler/kepler-agent-accounts#usage-indicators) |
 | Microphone (**Dictate**) | Shown while Kepler's message composer is hidden, to dictate straight into the CLI's own input. See [Dictation](#dictation) |
-| **Reading mode** | Swaps the terminal for a read-only, searchable view of the conversation, opened where you last read. **F9** switches either way, even from inside the terminal, and **Esc** returns to the terminal |
-| **Rich input** | Shows or hides Kepler's message composer. Hide it to type straight into the CLI |
-| **Read aloud** | Reads the latest reply aloud, then each new one, until you click it again (**Stop reading**). See [Read aloud](/kepler/voice-input#read-aloud) |
-| **{count} in background** | Shown while background tasks are running. Hover it to list them |
-| **No Kepler tools** | Shown when the agent cannot use Kepler's workspace tools or inbox in a terminal. Its tip points to **Continue in Chat** on the session menu |
-| **Idle detection** | Shown for an agent that does not report its status to Kepler. Kepler judges activity from the terminal going quiet, so a long pause mid-turn can read as idle |
-| Program status | Shown in place of **Idle detection** when the program in the terminal reports its own status. See below |
+| **Read aloud** | Shown for Claude Code, Codex, GitHub Copilot, and Pi sessions on a computer with a voice to read with. Reads the latest reply aloud, then each new one, until you click it again (**Stop reading**). See [Read aloud](/kepler/voice-input#read-aloud) |
+| **Reading mode** | Shown for Claude Code, Codex, GitHub Copilot, and Pi sessions. Swaps the terminal for a read-only, searchable view of the conversation, opened where you last read. **F9** switches either way, even from inside the terminal, and **Esc** returns to the terminal |
+| Composer button | Shows or hides Kepler's message composer; its tip reads **Hide the message composer** or **Show the message composer**. Hide it to type straight into the CLI |
 
 For an agent that cannot tell Kepler it is waiting on you, check the terminal when it goes quiet; the status dot's tip says so.
 
@@ -3783,7 +3783,7 @@ Terminal sessions also differ in these ways:
 - **Kepler never types over a line you started.** A message you did not type, such as another agent's message or a queued send, waits until you send or clear what you typed in the terminal. To send it at once, click **Send anyway**, which clears the terminal's input line first.
 - **Lost keystrokes are never resent.** If Kepler cannot tell whether your last keystrokes reached the terminal, it warns *Your last keystrokes may not have arrived*. Check what the terminal shows before you go on.
 - **A terminal reattaches instead of restarting.** During a reconnect, the last screen stays readable. If the terminal cannot reconnect, click **Retry** under **Unable to restore this terminal**.
-- **Claude Code's background worker takes Kepler's tools offline.** If you move a Claude Code Terminal session's conversation to Claude's background worker with `/background`, the session shows **Kepler tools offline** while it runs there. To bring the tools back, restart the session with **Restart agent**. See [When a session drops](#when-a-session-drops).
+- **Claude Code's background worker takes Kepler's tools offline.** If you move a Claude Code Terminal session's conversation to Claude's background worker, the session shows **Kepler tools offline** while it runs there. To bring the tools back, restart the session with **Restart agent**. See [When a session drops](#when-a-session-drops).
 - **One view types at a time.** A terminal that another window or a Remote Access device is driving reads **Another view is controlling this terminal**. Click **Take control** to type here.
 
 > **Note:** A terminal session is not the same as a terminal. A terminal session runs an *agent*, lives in the **Sessions** column, and carries the task's context. A plain terminal runs your shell, lives in the drawer beneath the columns, and carries none. See [The Task View](/kepler/task-view#the-terminal-drawer).
@@ -4378,7 +4378,7 @@ These requests offer neither answer, and each one asks on its own:
 - A setting change, including an Action's prompt.
 - Adopting a task.
 - Deleting a pull request, an issue, a Linear issue, a Trello card, or an Asana task, declining a Bitbucket Cloud pull request, or replacing a GitHub issue's parent.
-- Merging a GitHub Enterprise Server pull request or adding it to the merge queue, or merging a GitLab Self-Managed merge request or adding it to the merge train.
+- Merging a GitHub Enterprise Server pull request or adding it to the merge queue, or merging a GitLab Self-Hosted merge request or adding it to the merge train.
 - Changing a task's budget, raising its priority, or replacing a priority someone else set.
 - Adding, replacing, or starting a Run command.
 - Starting a session in a more permissive mode.
@@ -5772,7 +5772,7 @@ The chat picker, with the archived chats shown.
 
 The **New chat** button beside the title starts a new chat. The **Archive** button before it archives the chat that's open.
 
-**Switch chats from the keyboard.** While the panel's chat is open with more than one chat to switch between and focus is in the panel, press **Ctrl + Tab** (**Switch Ask Kepler chats**), on every platform, macOS included. The **Recent chats** switcher lists the panel's chats, the most recently shown first, each with its status. **Ctrl + Shift + Tab** (**Switch Ask Kepler chats, oldest first**) steps through them the other way. Chats about one repository are left out while the Repos view is available. With focus elsewhere, **Ctrl + Tab** keeps its usual job on the Dashboard and on a task's page.
+**Switch chats from the keyboard.** While the panel's chat is open with 2 or more chats to switch between and focus is in the panel, press **Ctrl + Tab** (**Switch Ask Kepler chats**), on every platform, macOS included. The **Recent chats** switcher lists the panel's chats, the most recently shown first, each with its status. **Ctrl + Shift + Tab** (**Switch Ask Kepler chats, oldest first**) steps through them the other way. Chats about one repository are left out while the Repos view is available. With focus elsewhere, **Ctrl + Tab** keeps its usual job on the Dashboard and on a task's page.
 
 When a chat reaches a usage limit, **New session as *account*** or **Continue in *agent*** on the limit bar opens a new chat rather than sending anything. The new chat holds your draft and a **Continues from** card naming the chat it picks up from. Choose **Include** or **Don't send that conversation**, then send the message yourself.
 
@@ -6177,10 +6177,10 @@ Read aloud speaks an agent's replies to you. Kepler reads only the prose: code b
 To have a reply read aloud, use one of these controls:
 
 - **Read aloud**, the speaker button under each chat reply. While that reply plays, the button pauses and resumes it, and **Stop reading** appears beside it.
-- **Read aloud**, the headphones button in the composer and on a Terminal session's status bar. It reads the latest reply, then each new one as it arrives, until you click it again (**Stop reading**). Right-click it to change the **Speech model**, **Voice**, or **Speed**, or to open **Voice settings…**.
-- **Read aloud from here**, in the right-click menu of a message or a terminal session. Kepler reads from the sentence under the pointer through the replies after it.
+- **Read aloud**, the headphones button in the composer and, in Claude Code, Codex, GitHub Copilot, and Pi sessions, on a Terminal session's status bar. It reads the latest reply, then each new one as it arrives, until you click it again (**Stop reading**). Right-click it to change the **Speech model**, **Voice**, or **Speed**, or to open **Voice settings…**.
+- **Read aloud from here**, in the right-click menu of a message, or of a Terminal session for those agents. Kepler reads from the sentence under the pointer through the replies after it.
 - The speaker at the start of a reply's end-of-turn line, in a Claude Code Terminal session with Claude Code 2.1.332 or later. It reads that reply aloud. Click it again to pause or resume.
-- **Toggle reading last reply aloud**, a shortcut for the focused session, with no default key. Assign one in **Settings → Keyboard shortcuts**.
+- **Toggle reading last reply aloud**, a shortcut for the focused Chat session, or a Claude Code, Codex, GitHub Copilot, or Pi Terminal session, with no default key. Assign one in **Settings → Keyboard shortcuts**.
 
 While the headphones button reads, the **Read aloud** bar above the composer shows the sentence being read, with buttons to pause, skip to the next reply, or stop, and a **Continuous reading** toggle.
 
@@ -7551,16 +7551,19 @@ With Pi 1.x, a session gets the task's context and Kepler's workspace tools, and
 
 **Auggie 1.2.1 and the older 0.36 and 0.37 builds both run in Kepler.** A conversation continues only on the Auggie generation that started it. To continue a conversation from 0.36 or 0.37, which Kepler marks **Auggie legacy**, select an Auggie 0.37.0 program under **Which Auggie Kepler runs** on Auggie's page.
 
-**Kepler's tools in Terminal mode.** If a **Terminal** session shows **No Kepler tools** on its status bar, choose **Continue in Chat** from the session menu to give the agent Kepler's workspace tools. These agents get them in Terminal mode too, without any change to your own config:
+**Kepler's tools in Terminal mode.** If a **Terminal** session's status bar shows a crossed-out wrench (**No Kepler tools**) and its tip points to **Continue in Chat**, choose **Continue in Chat** from the session menu to give the agent Kepler's workspace tools. These agents get them in Terminal mode too, without any change to your own config:
 
 - Claude Code
-- Pi
+- Codex
+- GitHub Copilot
+- Auggie
+- Pi 1.x
 - OpenCode 2.1.1 or newer
 - Google Antigravity 1.5.3 or newer
 
-**Claude Code's background worker.** If you move a Claude Code **Terminal** session's conversation to Claude's background worker with `/background`, the session shows **Kepler tools offline**. The agent has no Kepler tools while the conversation runs there. To bring them back, restart the session with **Restart agent**. See [When a session drops](/kepler/agent-sessions#when-a-session-drops).
+**Claude Code's background worker.** If you move a Claude Code **Terminal** session's conversation to Claude's background worker, the session shows **Kepler tools offline**. The agent has no Kepler tools while the conversation runs there. To bring them back, restart the session with **Restart agent**. See [When a session drops](/kepler/agent-sessions#when-a-session-drops).
 
-**Waking an idle Terminal session.** When a new report reaches an idle Claude Code, Codex, GitHub Copilot, OpenCode, Pi, or Auggie session in Terminal mode, Kepler wakes it to read the report. Kepler does not wake a session whose status bar shows **No Kepler tools**. To wake a session, Kepler can type a one-line note into the agent's input, but only when the input is empty. To turn this off, clear **Type a note to wake idle terminal agents for new reports** in **Settings → Agents → Idle agents**. Claude Code, Pi, and OpenCode wake on their own either way.
+**Waking an idle Terminal session.** When a new report reaches an idle Claude Code, Codex, GitHub Copilot, OpenCode, Pi, or Auggie session in Terminal mode, Kepler wakes it to read the report. Kepler does not wake a session whose status bar shows the crossed-out wrench (**No Kepler tools**). To wake a session, Kepler can type a one-line note into the agent's input, but only when the input is empty. To turn this off, clear **Type a note to wake idle terminal agents for new reports** in **Settings → Agents → Idle agents**. Claude Code, Pi, and OpenCode wake on their own either way.
 
 **Folder trust.** In a repository, worktree, or folder you marked **Trusted** in Kepler, these sessions skip the CLI's own trust question:
 
@@ -10257,7 +10260,7 @@ The **Chat** group works in a session's conversation:
 | Toggle dictation | Ctrl/⌘ + Shift + Space |
 | Toggle reading last reply aloud | None |
 
-**Toggle reading mode** switches a Terminal session between the terminal and its read-only, searchable reading mode, and works even from a focused terminal. **Go to the waiting question, plan or permission request** opens and focuses the request card waiting over a Terminal session, while focus is in that session. **Toggle dictation** starts or stops dictation in the focused message box that has a microphone, including the **New task** composer and a Terminal session. **Toggle reading last reply aloud** works on the focused session.
+**Toggle reading mode** switches a Claude Code, Codex, GitHub Copilot, or Pi Terminal session between the terminal and its read-only, searchable reading mode, and works even from a focused terminal. **Go to the waiting question, plan or permission request** opens and focuses the request card waiting over a Terminal session, while focus is in that session. **Toggle dictation** starts or stops dictation in the focused message box that has a microphone, including the **New task** composer and a Terminal session. **Toggle reading last reply aloud** works on the focused Chat session, or a Claude Code, Codex, GitHub Copilot, or Pi Terminal session.
 
 #### Changes and code view shortcuts
 
