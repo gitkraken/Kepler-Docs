@@ -119,8 +119,8 @@ Each run works on its own new branch in a new worktree, never in your own checko
 The Automations page lists your automations, each with its runs. **Needs you**, at the top, holds the runs that failed, could not start, or are waiting on you. Use **Unread** to show only runs you have not looked at.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/automations-view-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/automations-view-nov-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Automations page, opened from the Automations tab at the right end of the Dashboard's tab row, listing each automation with its runs. On the right, the selected run acme/acme-web#61 reads Done, with its times and the Open item and Edit automation buttons.">
+  <a href="/wp-content/uploads/automations-view-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/automations-view-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Automations page, opened from the Automations tab on the Dashboard, listing Needs you and each automation with its runs, with the New automation (+) button beside All and Unread. On the right, the selected run acme/acme-web#61 reads Done, with its times and the Open item and Edit automation buttons.">
   </a>
   <figcaption style="text-align:center; color:#888">The Automations page, with a finished run selected and a failed run in Needs you.</figcaption>
 </figure>

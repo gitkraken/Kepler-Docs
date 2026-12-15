@@ -390,8 +390,8 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 The menu shows only the items that apply, and grouping and **Status** leave archived tasks out. **Archive**, **Restore**, and **Delete** ask first, with the same confirmation as a section's **Select** bar. If you right-click a task outside the selection, or use a row's **⋮** menu, the action applies to that task alone.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/task-selection-menu-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/task-selection-menu-oct-2026-v4@2x.png" class="help-center-img img-bordered" alt="The Tasks list grouped by your groups, with Add product search and Write the 2.4 release notes selected under Ungrouped and the selection's right-click menu open below them: Mark 1 task as unread, Star 2 tasks and Status of 2 tasks, then New group with 2 tasks… and Add 2 tasks to group, then Shut down agents in 1 task, Archive 2 tasks and Delete 2 tasks.">
+  <a href="/wp-content/uploads/task-selection-menu-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/task-selection-menu-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Tasks list grouped by your groups, with Add product search and Write the 2.4 release notes selected under Ungrouped and the selection's right-click menu open below them: Mark 1 task as unread, Star 2 tasks and Status of 2 tasks, then New group with 2 tasks… and Groups for 2 tasks, then Shut down agents in 1 task, Archive 2 tasks and Delete 2 tasks.">
   </a>
   <figcaption style="text-align:center; color:#888">The menu for two selected tasks.</figcaption>
 </figure>

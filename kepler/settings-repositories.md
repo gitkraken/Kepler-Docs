@@ -110,8 +110,8 @@ Removing a repository deletes its sessions, terminals, and configured commands, 
 **Add Repositories** is where you add repositories to Kepler: pick from the repositories Kepler found, scan a folder, paste a URL to clone, or create a new repository. **Add repositories** in **Your repos and folders** opens it as a page. **Scan for repositories**, beside the **Repositories folder** field, opens it as a dialog.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ade-add-repositories-dialog-dec-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-add-repositories-dialog-dec-2026.png" class="help-center-img img-bordered" alt="The Add Repositories dialog with an empty Folder or URL field and Found repositories listing acme-api, acme-docs, acme-mobile and design-tokens, with acme-api and acme-docs selected. Below are the cleared Trust the repos you’re adding box, Create a new repository, Cancel and Add 2 to Kepler.">
+  <a href="/wp-content/uploads/ade-add-repositories-dialog-dec-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-add-repositories-dialog-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Add Repositories dialog with an empty Folder or URL field and Found repositories listing acme-api, acme-docs, acme-mobile and design-tokens, with acme-api and acme-docs selected. Below are the cleared Trust the repos you’re adding box, Create a new repository, Cancel and Add 2 to Kepler.">
   </a>
   <figcaption style="text-align:center; color:#888">The Add Repositories dialog, with 2 found repositories selected.</figcaption>
 </figure>
@@ -158,8 +158,8 @@ Click a repository's row to open its **Edit repo** page. The page shows the repo
 In a WSL window, a repository stored on a Windows drive shows a warning on its Edit repo page, because git and agents are slow from WSL there. For faster access, clone it into the Linux file system, such as your home folder.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/edit-repo-dialog-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/edit-repo-dialog-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Edit repo page for acme-web in Settings › Repositories: its path and main · 2 branches; Name, Aliases (empty, placeholder api, backend) and Description, each with its help line; Trusted ticked; Branch prefix on Default (kepler/) with the example kepler/fix-login-form; and Branch synchronization, with How to update set to Rebase and Push after update unticked. Below come Commands, with Add command, Install deps (Runs on creation) and Dev server, and MCP servers, with Add server, Agent set to Claude Code CLI and acme-issues, docs-search and acme-analytics switched on.">
+  <a href="/wp-content/uploads/edit-repo-dialog-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/edit-repo-dialog-oct-2026-v7@2x.png" class="help-center-img img-bordered" alt="The Edit repo page for acme-web in Settings › Repositories, with Name, Aliases, Description, Trusted ticked, Branch prefix on Default (kepler/), Default base branch set to main (remote default), and Branch synchronization with How to update on Rebase. Below are Commands, with Install deps (Runs on creation) and Dev server, and MCP servers, with acme-issues, docs-search and acme-analytics switched on for Claude Code CLI.">
   </a>
   <figcaption style="text-align:center; color:#888">The Edit repo page.</figcaption>
 </figure>

@@ -48,7 +48,7 @@ To open the Insights view, click the **Insights** tab, the last one in the Dashb
 - **Added mid-run**: the messages you sent while an agent was working.
 
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-insights-page-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Insights view on the Dashboard, with Last 7 days, Filter and Refresh on the left of its toolbar and Experimental and Give feedback on the right. It opens with Hi Alex, here's your last 7 days, a Discuss it with Kepler link and Stored locally, then a row of key numbers (Cost, Merged PRs, Agent hours split by agent, Redirected and Added mid-run) and the Tasks card, listing five acme-web tasks with their cost this period and all time, agent hours and merged pull requests.">
+  <img src="/wp-content/uploads/ade-insights-page-dec-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Insights view on the Dashboard, with Last 7 days, Filter and Refresh on the left of its toolbar and Stored locally, Experimental and Give feedback on the right. It opens with Hi Alex, here's your last 7 days, a Discuss it with Kepler link and the period's agents (Claude Code, Codex and OpenCode), then a row of key numbers (Cost, Merged PRs, Agent hours split by agent, Redirected and Added mid-run) and the Tasks card, listing five acme-web tasks with their cost this period and all time, agent hours and merged pull requests.">
 </figure>
 
 ***

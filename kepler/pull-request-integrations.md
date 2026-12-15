@@ -335,8 +335,8 @@ To change a pull request, open its **Pull request actions** (**⋮**) menu: in t
 A merge that is not possible yet shows as a locked row that says why, such as **Draft** or **Blocked**. On a GitHub draft that you can mark ready, the locked row points you to **Mark ready for review**. To change a GitHub pull request's title or description, use GitHub.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/github-pr-manage-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/github-pr-manage-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The panel of pull request #51, Apply discounts before tax in the cart total, with the Pull request actions (⋮) button beside its title open on a menu of the actions GitHub allows now: Merge pull request and Close pull request.">
+  <a href="/wp-content/uploads/github-pr-manage-nov-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/github-pr-manage-nov-2026-v5@2x.png" class="help-center-img img-bordered" alt="The panel of pull request #51, Apply discounts before tax in the cart total, with its Pull request actions (⋮) menu open on Merge pull request, Convert to draft, Close pull request, Reviews and threads and Manage review requests.">
   </a>
   <figcaption style="text-align:center; color:#888">The actions GitHub allows on an open pull request.</figcaption>
 </figure>
@@ -347,8 +347,8 @@ A merge that is not possible yet shows as a locked row that says why, such as **
 - **Manage review requests**, on an open pull request, lists the pending requests with **Remove request** and **Re-request review**. To ask someone new, search under **Find reviewers** and click **Request review**. Teams are available only on organization repositories.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/ade-github-pr-reviews-dialog-dec-2026.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/ade-github-pr-reviews-dialog-dec-2026.png" class="help-center-img img-bordered" alt="The Reviews and threads dialog for acme/acme-web #53, with Comment, Approve and Request changes above Review summary and Submit review. Submitted reviews lists jo-park Approved with Dismiss review, and Review threads shows an open thread on src/products/WishlistButton.tsx:18 with Reply and Resolve.">
+  <a href="/wp-content/uploads/ade-github-pr-reviews-dialog-dec-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-github-pr-reviews-dialog-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Reviews and threads dialog for acme/acme-web #53, with Comment, Approve and Request changes above Review summary and Submit review. Submitted reviews lists jo-park Approved with Dismiss review, and Review threads shows an open thread on src/products/WishlistButton.tsx:18 with Reply and Resolve.">
   </a>
   <figcaption style="text-align:center; color:#888">Reviews and threads on a GitHub pull request.</figcaption>
 </figure>
