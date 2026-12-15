@@ -309,7 +309,9 @@ Kepler opens your Git host's page for a new pull request, and on GitLab, Bitbuck
 1. Open the task's **Resources** screen on its **Pull requests** tab.
 2. Pick the provider in the provider filter, then click **Create pull request** beside it (**Create merge request** on GitLab).
 3. Pick the repository (the **Project** on GitLab), and click **Next**. Each entry names the account Kepler creates the pull request with.
-4. Choose the source and target branches, add a title and a description, and create the pull request. On GitLab and Bitbucket Data Center, select **Create as a draft** to open it as a draft.
+4. Choose the source and target branches, and add a title and a description. On GitLab, Bitbucket Data Center, and Azure DevOps, select **Create as a draft** to open it as a draft. On Azure DevOps, the option shows only when your organization or server supports drafts.
+5. In **Link to task**, pick the task Kepler attaches the new pull request to. It starts on the task whose **Resources** screen you opened. To leave the pull request out of a task, choose **None**.
+6. Create the pull request.
 
 On Azure DevOps, creating and changing pull requests needs an account connected with **Connect**, not a personal access token.
 
@@ -324,19 +326,31 @@ To change a pull request, open its **Pull request actions** (**⋮**) menu: in t
 
 | Host | Actions |
 |---|---|
-| **GitHub**, **GitHub Enterprise** | **Merge pull request** (or **Add to merge queue**), **Close pull request**, **Reopen pull request** |
+| **GitHub**, **GitHub Enterprise** | **Mark ready for review** (on a draft), **Merge pull request** (or **Add to merge queue**), **Convert to draft**, **Close pull request**, **Reopen pull request**, **Reviews and threads**, **Manage review requests** |
 | **GitLab**, **GitLab Self-Hosted** | **Merge** (or **Add to merge train**), **Close merge request**, **Reopen merge request**, **Delete merge request**. GitLab Self-Hosted also offers **Edit merge request** |
 | **Bitbucket** | **Merge pull request**, **Decline pull request**. A declined pull request cannot be reopened |
 | **Bitbucket Data Center** | **Merge pull request**, **Decline pull request**, **Reopen pull request**, **Delete pull request** |
-| **Azure DevOps**, **Azure DevOps Server** | **Complete pull request**, **Abandon pull request**, **Reactivate pull request** |
+| **Azure DevOps**, **Azure DevOps Server** | **Complete pull request**, **Publish for review** (on a draft) or **Convert to draft**, **Abandon pull request**, **Reactivate pull request**. Converting to draft clears the reviewer votes |
 
-A merge that is not possible yet shows as a locked row that says why, such as **Draft** or **Blocked**. To change a GitHub pull request's title or description, use GitHub.
+A merge that is not possible yet shows as a locked row that says why, such as **Draft** or **Blocked**. On a GitHub draft that you can mark ready, the locked row points you to **Mark ready for review**. To change a GitHub pull request's title or description, use GitHub.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/github-pr-manage-nov-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
     <img src="/wp-content/uploads/github-pr-manage-nov-2026-v4@2x.png" class="help-center-img img-bordered" alt="The panel of pull request #51, Apply discounts before tax in the cart total, with the Pull request actions (⋮) button beside its title open on a menu of the actions GitHub allows now: Merge pull request and Close pull request.">
   </a>
   <figcaption style="text-align:center; color:#888">The actions GitHub allows on an open pull request.</figcaption>
+</figure>
+
+**Review a GitHub pull request in Kepler.** On GitHub and GitHub Enterprise, two items in the **Pull request actions** menu open dialogs. Kepler asks you to confirm each change in them before it sends it:
+
+- **Reviews and threads** submits a **Comment**, **Approve**, or **Request changes** review. In the same dialog, **Dismiss review** dismisses an approving or changes-requested review, and **Reply**, **Resolve**, and **Reopen** act on review threads. If you authored the pull request, you can only comment. On a closed pull request, you can still answer threads, but not submit or dismiss a review. If you have a pending review on GitHub, submit or discard it there first.
+- **Manage review requests**, on an open pull request, lists the pending requests with **Remove request** and **Re-request review**. To ask someone new, search under **Find reviewers** and click **Request review**. Teams are available only on organization repositories.
+
+<figure style="text-align:center">
+  <a href="/wp-content/uploads/ade-github-pr-reviews-dialog-dec-2026.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-github-pr-reviews-dialog-dec-2026.png" class="help-center-img img-bordered" alt="The Reviews and threads dialog for acme/acme-web #53, with Comment, Approve and Request changes above Review summary and Submit review. Submitted reviews lists jo-park Approved with Dismiss review, and Review threads shows an open thread on src/products/WishlistButton.tsx:18 with Reply and Resolve.">
+  </a>
+  <figcaption style="text-align:center; color:#888">Reviews and threads on a GitHub pull request.</figcaption>
 </figure>
 
 ---

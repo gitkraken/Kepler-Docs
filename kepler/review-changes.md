@@ -211,7 +211,7 @@ Right-click a file row for its menu. It includes these items, in this order:
 
 - **Edit working copy**, on a file shown from a commit. See [Editing in place](#editing-in-place).
 - In commit mode, **Stage file** or **Unstage file**.
-- **Discard changes**, in **Working changes**.
+- **Discard changes**, in **Working changes**. In **Files**, it is offered on a file with uncommitted changes and on an untracked file.
 - **Open in editor**.
 - An **Open in** submenu with your editors, **Open in default app**, **Show in Finder** (macOS), **Show in Explorer** (Windows) or **Show in file manager** (Linux), and **Open file on {provider}** when the file exists on a supported host.
 - **Save as…**, which saves a copy of the file. It is offered for a single file shown as it is on disk, such as in **Working changes**, **All changes**, or **Files**, that is not a submodule. In a window connected to another machine, it reads **Download…**.
@@ -469,7 +469,7 @@ To discard changes:
 
 - **Discard changes** on a row, or **Delete** on a focused row (**Backspace** on a Mac), asks first. Your current version goes to the Trash (the Recycle Bin on Windows), so you can get it back. If Kepler cannot use the Trash, the confirmation says the change is permanent.
 - On a file with staged and unstaged changes, discarding removes only the unstaged changes. Discard again to remove the staged ones too.
-- **Discard folder**, in a folder's menu, discards the files under it.
+- **Discard folder**, in a folder's menu, discards the files under it. In **Files**, a folder offers it only when nothing in it is tracked.
 - **Discard** in the tree's toolbar discards the selected files, or every listed file when nothing is selected. Its label says which, and it asks first. To discard every listed file instead of the selection, Alt/⌥ + click it.
 - **Discard** is unavailable on a conflicted file until you resolve the conflicts.
 - **Delete** in the row menu moves the file to the Trash, and Git reports the deletion like any other.

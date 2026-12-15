@@ -122,7 +122,7 @@ To add an item, select its row. To take an item off the task, click **X** on its
 
 The lists show the work of every account you read from, and leave out a provider whose reads you paused in this profile. To bring its items back, turn its reads back on in **Settings → Integrations**. See [More than one account of the same provider](/kepler/issue-tracker-integrations#more-than-one-account-of-the-same-provider).
 
-On the **Pull requests** tab, with GitLab, Bitbucket, or Azure DevOps picked in the provider filter, **Create pull request** (**Create merge request** on GitLab) creates a new pull request on that host. See [Create and manage pull requests](/kepler/pull-request-integrations#create-and-manage-pull-requests).
+On the **Pull requests** tab, with GitLab, Bitbucket, or Azure DevOps picked in the provider filter, **Create pull request** (**Create merge request** on GitLab) creates a new pull request on that host. Its optional **Link to task** field starts set to this task, so Kepler adds the new pull request to it. See [Create and manage pull requests](/kepler/pull-request-integrations#create-and-manage-pull-requests).
 
 A selected issue or pull request brings its repository too, with the same branch and worktree chip a repository gets. Kepler picks the repository you used for that project before. To leave the repository out, click **X** on the chip. When no repository is chosen, click **Add its repository** to pick one.
 
@@ -171,6 +171,7 @@ Other ways files reach a task:
 
 - When you attach a file to a prompt, Kepler copies it into the task when you send the prompt. That copy is an uploaded copy too.
 - In a window connected to another machine, the **Files** tab also offers **Upload from this machine**, which copies files from the machine you are using.
+- Agents working on the task attach files they make for you, such as a report or a download, to its **Files** group. Code changes stay in the worktree. An agent does not add back a file you removed or archived. To bring one back, add it again from **Resources**.
 
 To save either kind of file somewhere else, choose **Save as…** from its menu. In a window connected to another machine, the menu offers **Download…** instead, which saves the file on the machine you are using.
 
@@ -248,7 +249,7 @@ When you attach the repository, you can also pick the branch:
 
 Each option says where the work will happen. Kepler names a new branch for you unless you set a name. To fetch the latest branches from your remotes, click **Refresh branches**, beside **Find a branch…**.
 
-**A new branch starts from the repository's remote default branch**, not from the branch you have checked out. To start from another branch, name a base yourself:
+**A new branch starts from the repository's default base branch**, not from the branch you have checked out. That is the remote's default branch, unless you set a **Default base branch** for the repository in [Settings → Repositories](/kepler/settings-repositories#edit-a-repository). To start from another branch, name a base yourself:
 
 - A local base starts from its upstream.
 - If the local base has commits you have not pushed, the new branch starts from your local tip instead, so it includes those commits.
@@ -275,7 +276,7 @@ An attached folder that was removed stays on the task the same way. If you start
 
 A new worktree is a clean checkout. It has no `node_modules`, no build output, and none of the files your setup script would normally create. An agent that starts there has to install dependencies first, or its first build fails.
 
-To prepare new worktrees automatically, use **Commands**. Save a repository's setup steps once, such as `pnpm install` or a code generation step, and select **Run on worktree creation**. Each time Kepler creates a worktree for that repository, it runs those commands in order in the new worktree's folder, in the background. The agent can start before they finish. To run a command that is not set to run on creation, right-click a worktree in the context panel, point to **Run**, and choose the command.
+To prepare new worktrees automatically, use **Commands**. Save a repository's setup steps once, such as `pnpm install` or a code generation step, and select **Run on worktree creation**. Each time Kepler creates a worktree for that repository, it runs those commands in order in the new worktree's folder, in the background. An agent session that starts in that worktree, from a task launch or from another agent, waits until those commands finish. If a command fails, the session still starts. Commands you run later from **Run** do not hold a session back. To run a command that is not set to run on creation, right-click a worktree in the context panel, point to **Run**, and choose the command.
 
 **Copy ignored files such as `.env` into new worktrees.** A new worktree has none of the Git-ignored files in your checkout. List the ones a worktree needs in a `.worktreeinclude` file at the repository's root, in `.gitignore` syntax. Kepler copies the matching files from your checkout into each new worktree, before any **Run on worktree creation** command runs, and never overwrites a file that is already there. Lines that start with `!` are skipped.
 
@@ -365,7 +366,7 @@ To add a note, click **New note** on the **Notes** tab of the **Resources** scre
 
 To rename a note, click its name while you are in the note, press **F2** on the open note, or choose **Rename note** from its right-click menu. The name becomes a field. Press **Enter** to keep the new name, or **Escape** to restore the old one. A note with no name reads **Untitled note**. The task's **Prompt** cannot be renamed.
 
-To edit an open note, click **Edit**, or press **Enter** on the focused note. The note opens in Kepler's code editor, with highlighted Markdown, line numbers, and find. To save, press **Ctrl/⌘ + S**. If the note changed while you were editing it, such as when an agent wrote to it, Kepler stops the save and asks first: **Save anyway** keeps your version, and the note's history keeps the version it replaces.
+To edit an open note, click **Edit**, or press **Enter** on the focused note. The note opens in Kepler's code editor, with highlighted Markdown, line numbers, and find. To save, press **Ctrl/⌘ + S**. If the note changes somewhere else while you are editing it, such as when an agent writes to it, Kepler shows a notice that the note changed. Click **Show changes** to see what changed, or **Load latest and discard my edit** to start again from the newest version. To keep your version, click **Save anyway**. The note's history keeps the version it replaces.
 
 Beside **Edit**, **Copy** copies the note and **Save as…** saves it as a Markdown file. If you leave an edit unsaved, Kepler keeps it as a draft: the note reads **Unsaved draft**, and **Edit** becomes **Resume draft**.
 
@@ -482,12 +483,12 @@ To rename, archive, or delete a task, open the **Task actions** (**⋮**) menu o
 |---|---|
 | **Mark as read** / **Mark as unread** | **Mark as read** appears while any of the task's sessions is unread, and marks them all read. Otherwise the menu offers **Mark as unread** |
 | **Rename task** | Turns the name into a field. **Auto-name** suggests a name from the task's prompt and resources |
-| **Add to group** | Puts the task in one of [your groups](/kepler/arranging-your-work#your-groups) or a **New group…**, or takes it out with **Remove from group** |
+| **Add to group** | Opens a checklist of [your groups](/kepler/arranging-your-work#your-groups) to put the task in one or more of them, or in a **New group…**. Once the task has a group, the item reads **Groups**, and **No group** takes the task out of every group |
 | **Manage resources…** | Opens the task's **Resources** screen. See [What a task holds](#what-a-task-holds) |
 | **Copy task link** | Copies a Kepler link to the task. **Ctrl/⌘ + C** on a focused task row does the same |
 | **Refresh** | Reads the task's worktrees and its pull requests and issues again |
 | **Archive task** | Moves the task out of the active list and stops its running agents. Its sessions and resources are kept, and prompting it puts it back |
-| **Restore task** | Replaces **Archive task** on an archived task, and returns it to the active list and its group |
+| **Restore task** | Replaces **Archive task** on an archived task, and returns it to the active list and its groups |
 | **Delete task** | Removes the task along with its sessions and resources, and deletes the task's folder and the files in it. On the task page, **Ctrl/⌘ + Shift + Backspace** does the same |
 
 **Kepler suggests archiving a finished task.** When a task meets all of these conditions, its header asks *Ready to archive?* with an **Archive** button:
@@ -541,7 +542,7 @@ If you paste a Kepler link to a task or a session into the chat, the agent can u
 
 | Tool | What it does |
 |---|---|
-| `task_get` | Read a task: its status, group, places to work, notes, files, links, related tasks, and sessions |
+| `task_get` | Read a task: its status, groups, places to work, notes, files, links, related tasks, and sessions |
 | `task_list` | Find tasks by name, prompt, notes, or files, filtered by status, hold, repository, or [group](/kepler/arranging-your-work#your-groups) |
 | `task_note_read` | Read one note's full text |
 | `task_note_history` | List a note's saved versions, or the task's notes that have history |
@@ -599,7 +600,7 @@ An agent cannot type into a terminal, or run a command that is not one of the re
 | Tool | What it does |
 |---|---|
 | `task_create` | Create a *separate* task, linked back to this one as a sub-task, follow-up, or related task, optionally with a [budget](/kepler/kepler-task-budgets) and priority. Nothing starts on it |
-| `task_update` | Set the task's status or hold, set it aside for **Later**, rename it, move it to a group, change its budget or priority, restore it from the archive, or adopt another task into the agent's own work. A hold can lift by itself, such as when CI finishes on the task's pull request |
+| `task_update` | Set the task's status or hold, set it aside for **Later**, rename it, add it to a group or take it out of one or all of its groups, change its budget or priority, restore it from the archive, or adopt another task into the agent's own work. A hold can lift by itself, such as when CI finishes on the task's pull request |
 | `task_archive` | Archive a task and keep its sessions. It can also delete the task's worktrees and merged branches |
 | `watch_pr` | Watch the task's open pull request. Kepler wakes the agent when checks finish, a review or comment arrives, or the pull request gets conflicts, merges, or closes |
 
@@ -607,7 +608,7 @@ An agent cannot type into a terminal, or run a command that is not one of the re
 
 | Tool | What it does |
 |---|---|
-| `session_start` | Start an agent session on a task, such as a delegate or a reviewer, with a first message. It can start without the task's context |
+| `session_start` | Start an agent session on a task, such as a delegate or a reviewer, with a first message, with or without the task's context. In a worktree whose **Run on worktree creation** commands are still running, the session starts once they finish |
 | `session_send` | Send another session a prompt or a message, or stop its running turn |
 | `session_update` | Rename a session, or restore an archived session without starting it |
 | `session_archive` | Archive a session. A session cannot archive itself |
@@ -626,7 +627,10 @@ An agent cannot type into a terminal, or run a command that is not one of the re
 | `issue_list` / `issue_search` / `issue_get` / `pull_request_list` / `pull_request_get` | Find and read issues and pull requests on your connected providers |
 | `issue_create` / `issue_update` / `issue_delete` | Create, edit, close, reopen, or delete an issue on GitHub, GitHub Enterprise, GitLab, Jira, or Azure DevOps, as one of your connected accounts, and a Linear issue, Trello card, or Asana task through an account connected in **Settings → Integrations**, with **Read issues and PRs in this profile** also on for Asana. Deleting one always asks you first, and a deleted item shows as **Deleted** on the task |
 | `issue_relationships` / `issue_relationship_update` | Read a GitHub issue's parent and sub-issues, and change them on GitHub.com. Replacing an issue's existing parent asks you first |
-| `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen (decline only, on Bitbucket Cloud), and merge a pull request on GitHub.com, GitHub Enterprise, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging and deleting ask you first |
+| `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen (decline only, on Bitbucket Cloud), and merge a pull request on GitHub.com, GitHub Enterprise, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging, deleting, and converting an Azure DevOps pull request to a draft ask you first |
+| `pr_review_list` / `pr_review_submit` / `pr_review_thread_update` / `pr_review_dismiss` / `pr_review_request_options` / `pr_review_request_update` | On GitHub.com and GitHub Enterprise: read a pull request's reviews and review threads, submit a review, reply to a thread or resolve or reopen it, dismiss a review, and request, remove, or re-request reviews. Every change asks you first |
+
+An agent can open a pull request as a draft, except on Bitbucket Cloud and on a host or plan without drafts. It can link the new pull request to its own task, or to another task in [its own work](#what-runs-at-once-and-what-asks-you). On GitHub and Azure DevOps, an agent can also mark a draft ready for review or convert a pull request back to a draft.
 
 ### What runs at once, and what asks you
 
@@ -651,6 +655,8 @@ These requests wait for your approval:
 - Stopping a terminal you opened
 - Changing an Action's prompt
 - Merging a pull request or adding it to a merge queue
+- Submitting, replying to, resolving, reopening, or dismissing a GitHub pull request review, or changing its review requests
+- Converting an Azure DevOps pull request to a draft, which clears its reviewer votes
 - Deleting an issue, a Trello card, an Asana task, or a pull request
 - Declining a Bitbucket Cloud pull request
 - Replacing a GitHub issue's parent
@@ -672,6 +678,8 @@ The request appears as an approval card above the asking session's composer, wit
 - Starting a session in a more permissive mode or on a task outside its own work
 - Deleting an item on a connected provider, such as an issue or a pull request
 - Declining a Bitbucket Cloud pull request
+- Changing a GitHub pull request's reviews or review requests
+- Converting an Azure DevOps pull request to a draft
 - Replacing an issue's parent
 - Changing a task's budget or priority
 - Adding or replacing a Run command

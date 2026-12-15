@@ -54,7 +54,7 @@ To go back, click a view's tab or the **Automations** tab again, or press <kbd>E
 
 ## Create an automation
 
-Click **New automation** at the bottom of the Automations list. Before you have any automations, the page shows the templates straight away.
+Click **New automation** (**+**) in the header of the Automations list, next to the **All** and **Unread** filter. With no run selected, the summary has a **New automation** button too. Before you have any automations, the page shows the templates straight away.
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/automations-new-dialog-nov-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -125,7 +125,13 @@ The Automations page lists your automations, each with its runs. **Needs you**, 
   <figcaption style="text-align:center; color:#888">The Automations page, with a finished run selected and a failed run in Needs you.</figcaption>
 </figure>
 
-Click a run to open it beside the list. A run that started a task shows the agent's session, where you answer its questions and approvals as you would in the task. Otherwise you see the run's details, with **Open item** and **Edit automation**. With no run selected, the page shows a summary of today's runs.
+Click a run to open it beside the list. A run that started a task shows the agent's session, where you answer its questions and approvals as you would in the task. Otherwise you see the run's details, with **Open item** and **Edit automation**.
+
+With no run selected, the page shows a summary of your runs:
+
+- How many runs need you, are running or queued, finished today, and failed today
+- The runs that need you, and the recent runs
+- Each automation with its last run, and its last 10 runs as colored squares. Hover a square for that run's status. Click it to open the run while it is still in the list.
 
 Each run's task also appears in your task list, with an **Automation** badge on its row. When a run finishes, Kepler marks its task **Done**, until you send the task a message. Right-click a run to **Pin** it, **Mark as unread**, **Open in Tasks**, or **Clear from Needs you**.
 
@@ -144,7 +150,7 @@ Each automation's row has these controls:
 
 **Duplicate** opens a copy in the form. If you save a copy that does exactly what the original does, Kepler asks you to confirm, since each run would then happen twice.
 
-A paused automation is dimmed and marked **Paused** in the list, and starts no runs. To start it again, choose **Resume** from its **More actions** menu.
+A paused automation is dimmed and marked **Paused** in the list, and starts no runs on its own. You can still run it once with **Run *name* now** or **Check *name* now**, and it stays paused. To start it again, choose **Resume** from its **More actions** menu.
 
 You cannot delete an Action while an automation runs it. Delete the automation first.
 

@@ -269,7 +269,7 @@ A section that refuses the card fades, and says why when you hover over it. To r
 - **Status** shows how far the work has progressed: **Exploration**, **In Development**, **In Review**, **On hold**, **Later**, **Merged**, **Done**, **Archived**. Group by Status to see where each task is in your workflow. To rename how a status reads on your board, use **Status names** in [Settings → Tasks](/kepler/settings-tasks).
 - **Activity** shows what the task's agent sessions are doing now, from **Waiting** and **Error** down to **Idle** and **Ended**. A task lists under its most urgent session's state, or under **No sessions**, **Done**, or **Archived**. Group by Activity to see what needs a person.
 
-**Repository** is the only grouping that can list a task twice. A task with worktrees in several repositories appears under each repository.
+**Repository** can list a task more than once: a task with worktrees in several repositories appears under each repository. [Your groups](#your-groups) do the same for a task in several groups.
 
 On Todo, **Needs my attention** groups each item by what it needs from you now, most urgent first, from **Ready to merge** and **Changes requested** down to **No action needed**. Each section header has a **?** button that explains what the section holds.
 
@@ -285,7 +285,7 @@ Items with no repository or provider go under **No repository** and **No provide
 
 ### Your groups
 
-The other groupings arrange tasks by what Kepler can see. A group is one you make yourself: a name and a color you give to tasks that belong together, such as the tasks for one feature or one release. A task can be in 1 group at a time, and groups are available only on Tasks views.
+The other groupings arrange tasks by what Kepler can see. A group is one you make yourself: a name and a color you give to tasks that belong together, such as the tasks for one feature or one release. A task can be in several groups at once, and groups are available only on Tasks views.
 
 **Create a group.** The **New group** form asks for a **Group name** and a **Color**. Choose **Create group** to save the group. Each active group needs its own name.
 
@@ -298,11 +298,11 @@ The other groupings arrange tasks by what Kepler can see. A group is one you mak
 
 **Put tasks in a group.** You can add tasks to a group in these ways:
 
-- **When you start the task.** In the **New task** composer, click **Add to group** in the top row and pick a group, or choose **New task in this group** from a group header's menu. See [Create a task](/kepler/create-task#from-the-new-task-composer). When you start a task without picking a group, Kepler can file it under one of your groups that matches. To stop that, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks).
-- **From a task's menu.** A task's **⋮** and right-click menus, on the Dashboard and on the task page, have **Add to group**, or **Change group** for a task already in a group. Its submenu lists your groups with their colors, with the task's current group checked, and **Remove from group** for a task in a group. **New group…** opens the form with this task already in it, and **Manage groups…** opens your groups in Settings. A task with sub-tasks also offers **Group with its {count} sub-tasks**, which opens the form with the task's name and with the task and its sub-tasks in it.
+- **When you start the task.** In the **New task** composer, click **Add to group** in the top row and select one or more groups, or choose **New task in this group** from a group header's menu. See [Create a task](/kepler/create-task#from-the-new-task-composer). When you start a task without picking a group, Kepler can file it under the groups it fits, usually just one. To stop that, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks).
+- **From a task's menu.** A task's **⋮** and right-click menus, on the Dashboard and on the task page, have **Add to group**, which reads **Groups** once the task has a group. Its submenu is a checklist: **No group**, then your groups with their colors, with the task's groups selected. Select or clear a group to add the task to it or take it out. Select **No group** to take the task out of every group. The checklist stays open while you choose. **New group…** opens the form with this task already in it, and **Manage groups…** opens your groups in Settings. A task with sub-tasks also offers **Group with its {count} sub-tasks**, which opens the form with the task's name and with the task and its sub-tasks in it.
 - **By dragging one task onto another.** Hold a dragged task over another task until a pill appears: **Create group**, or **Add to {group}** when that task has a group. Drop the task on the pill. **Create group** opens the form with both tasks in it. From the keyboard, use the menu.
-- **From a selection.** Right-click inside a selection of 2 or more tasks and choose **New group with {count} tasks…**, **Add {count} tasks to group**, or **Remove {count} tasks from group**. See [Act on several tasks at once](#act-on-several-tasks-at-once).
-- **By dropping into a group's section.** With the list grouped by your groups, drag a task into another group's section to move it there, or onto **Ungrouped** to remove it from its group.
+- **From a selection.** Right-click inside a selection of 2 or more tasks and choose **New group with {count} tasks…**, or **Groups for {count} tasks** to add them to a group or take them out of one. See [Act on several tasks at once](#act-on-several-tasks-at-once).
+- **By dropping into a group's section.** With the list grouped by your groups, drag a task from one group's section into another's to move it there. The task leaves only the group you dragged it from and keeps its other groups. Drop it on **Ungrouped** to take it out of every group.
 
 To add an archived task to a group, restore the task first.
 
@@ -310,22 +310,22 @@ To add an archived task to a group, restore the task first.
   <a href="/wp-content/uploads/add-to-group-oct-2026-v5@2x.png" target="_blank" rel="noopener noreferrer">
     <img src="/wp-content/uploads/add-to-group-oct-2026-v5@2x.png" class="help-center-img img-bordered" alt="The Task actions menu of Fix the cart total with Change group (Checkout) open on its submenu: Remove from group, Checkout with a blue swatch and a check, Payments with a green swatch, New group… and Manage groups…. The rest of the menu runs from Open task page, Mark as read, Star, Rename task, Status (In Development) and Usage to Copy task link, Archive task and Delete task.">
   </a>
-  <figcaption style="text-align:center; color:#888">Change group, in a task's menu.</figcaption>
+  <figcaption style="text-align:center; color:#888">The Groups checklist, in a task's menu.</figcaption>
 </figure>
 
-**See a task's group.** Under any grouping, a task in a group shows its group's color: a bar on the left edge of a **List** row, or a chip with the group's name after a **Board** card's title. Hover over the bar or chip to see the group's name and a summary of its tasks. Click it to open the group's menu without opening the task:
+**See a task's groups.** While **Your groups** is off, a task in a group shows its group's color: a bar on the left edge of a **List** row, or a chip with the group's name after a **Board** card's title. A task in several groups shows up to 3 group colors, then **+N** for the rest. Hover over the bar or chip to see each group's name and a summary of its tasks. Click it to open the group's menu without opening the task. For a task in several groups, the menu has a submenu for each group:
 
 | Item | What it does |
 |---|---|
+| **Groups** | Adds this task to other groups or a new one, or takes it out of a group, as in the task's menu |
 | **Open group** | Opens every active task in the group in panels. Offered when the group has more than 1 |
-| **Show only this group** | Sets the **Group** filter to this group |
+| **Show only {group}** | Sets the **Group** filter to this group |
 | **Group by your groups** | Turns on the **Your groups** switch, keeping the current grouping inside each group |
-| **Change group** | Moves this task to another group or a new one, or takes it out of the group |
-| **Edit group…**, **Archive group**, **Delete group…** | Act on the group itself, as from its header |
+| **Edit group…**, **Archive group**, **Delete group…** | Act on the group itself, as from its header. Offered when the task is in 1 group |
 
 **Group the list by your groups.** Click the **Your groups** button beside **View**, press **Shift + G** from the list, or turn on the **Your groups** switch in the **View** menu. Before you have any groups, the button explains how to make one instead. With your groups on:
 
-- **With None chosen**, each group is a section, in your own order whatever the sort, followed by **Ungrouped** for tasks without a group. Each group's archived tasks are in a folded **Archived** section just after the group. A group with no tasks still has its section, so you can drop tasks into it.
+- **With None chosen**, each group is a section, in your own order whatever the sort, followed by **Ungrouped** for tasks without a group. A task in several groups is listed under each of them. Each group's archived tasks are in a folded **Archived** section just after the group. A group with no tasks still has its section, so you can drop tasks into it.
 - **With another grouping chosen**, such as **Inbox**, each group has its own sections of that grouping. On the **Board**, each group becomes a lane, and the grouping's sections become columns across every lane.
 
 <figure style="text-align:center">
@@ -346,7 +346,7 @@ To open the group's menu, right-click the header or click its **⋮**. Apart fro
 | **Move group to top**, **Move group up**, **Move group down**, **Move group to bottom** | Moves the group in your order |
 | **Manage groups…** | Opens **Settings → Tasks → Task groups** (below) |
 | **Archive group** | Archives the group. Offered only when every task in it is archived |
-| **Delete group…** | Removes the group after a confirmation. Its tasks stay, ungrouped, unless you select **Also delete its {count} tasks** |
+| **Delete group…** | Removes the group after a confirmation, and keeps its tasks unless you select **Also delete all {count} of its tasks**. A task in no other group becomes ungrouped |
 
 You can also drag a group's header to move the group before or after another group.
 
@@ -357,7 +357,7 @@ You can also drag a group's header to move the group before or after another gro
   <figcaption style="text-align:center; color:#888">A group header's menu.</figcaption>
 </figure>
 
-**Archive or delete a group.** When a group's work is done and every task in it is archived, archive the group. The group leaves the Dashboard, and you can reuse its name. If you restore one of its tasks, the group comes back too, and the task stays in it. Deleting a group keeps its tasks, without a group. To delete them too, select **Also delete its {count} tasks** in the confirmation. Kepler then also deletes each task's folder and the files in it. The confirmation then offers the same worktree and branch options as deleting tasks.
+**Archive or delete a group.** When a group's work is done and every task in it is archived, archive the group. The group leaves the Dashboard, and you can reuse its name. If you restore one of its tasks, the group comes back too, and the task stays in it. Deleting a group keeps its tasks: a task in other groups stays in them, and the rest become ungrouped. To delete them too, even those in other groups, select **Also delete all {count} of its tasks** in the confirmation. Kepler then also deletes each task's folder and the files in it. The confirmation then offers the same worktree and branch options as deleting tasks.
 
 **Manage every group in Settings.** **Settings → Tasks → Task groups** lists every group, including archived groups. There you can create, edit, reorder, restore, and delete groups. See [Task groups](/kepler/settings-tasks#task-groups).
 
@@ -568,6 +568,8 @@ GitHub Enterprise and GitLab Self-Hosted get sections of their own. **Milestone*
 
 **Values you include in one facet are combined.** If you select GitHub *and* GitLab under **Provider**, the list shows items from either provider. Excluded values remove items: Kepler hides an item that matches any of them. A facet with nothing chosen reads **Any** and does not narrow the list.
 
+On a Tasks view, a task you have open in a panel stays in the list while it is open, even when the filters would hide it. For example, a task you opened from a link or a notification stays listed. Search text still hides it.
+
 To find a value in a long facet, type in its **Search filters…** box. The filters you choose also show in the search box, and you can type them there instead. See [Filter from the search box](#filter-from-the-search-box). When a narrow window folds the search box into an icon, the **View** button counts the filters instead. Hover over the button to see them.
 
 ***
@@ -654,7 +656,7 @@ The confirmation offers the same options as deleting a task: **Also delete workt
 
 With **Also delete the branch on the remote** selected, Kepler also deletes each branch's remote copy, unless that would lose work, such as a branch with an open pull request or commits that are not on the remote. A message says which branches it kept, and why.
 
-**Restore task** replaces **Archive task** in an archived task's **⋮** menu. An archived task's header, on its task page and in its panel, shows **Restore** and **Delete** in place of the terminal and new-session buttons. Restoring takes effect at once, without asking. A restored task stays in its group, and if that group was archived, Kepler restores the group too.
+**Restore task** replaces **Archive task** in an archived task's **⋮** menu. An archived task's header, on its task page and in its panel, shows **Restore** and **Delete** in place of the terminal and new-session buttons. Restoring takes effect at once, without asking. A restored task stays in its groups. Kepler also restores any of those groups that were archived.
 
 To archive, restore, or delete several tasks at once, click **Select** on a section header in a Tasks view. A list grouped by **None** keeps 1 header with **Select**, except on a phone. The header becomes a bar with a select-all box and the actions, and the section's rows show checkboxes. You can select in 1 section at a time, and while you select, clicking a row selects it instead of opening its panel.
 
@@ -677,7 +679,7 @@ The bar has these buttons:
 
 The tasks you open with Shift + click or Ctrl/⌘ + click (see [Open a panel](/kepler/kepler-interface#open-a-panel)) are also a selection you can act on. While 2 or more tasks are selected, right-clicking or dragging any one of them acts on all of them. Right-clicking or dragging a task outside the selection acts on that task only. A row's **⋮** always acts on its own row.
 
-Right-clicking inside the selection opens a selection menu instead of the task menu, and each item counts the tasks it acts on. With it you can set the status of every selected task, mark them read or unread, star or unstar them, group or ungroup them, shut down their agents, and archive, restore, or delete them. **Shut down agents** asks first while an agent is still working. The group and **Status** items skip archived tasks. **Archive**, **Restore**, and **Delete** open the same batch confirmation as a section's **Select** bar. For the full menu, see [Task rows](/kepler/kepler-interface#task-rows).
+Right-clicking inside the selection opens a selection menu instead of the task menu, and each item counts the tasks it acts on. With it you can set the status of every selected task, mark them read or unread, star or unstar them, change their groups, shut down their agents, and archive, restore, or delete them. **Shut down agents** asks first while an agent is still working. The group and **Status** items skip archived tasks. **Archive**, **Restore**, and **Delete** open the same batch confirmation as a section's **Select** bar. For the full menu, see [Task rows](/kepler/kepler-interface#task-rows).
 
 Dragging a selected task drags the whole selection. Each drop target says how many of the tasks it accepts. After the drop, Kepler reports how many tasks moved and how many stayed where they were. Under the **Manual** sort, the tasks land together as one block.
 

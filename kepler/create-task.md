@@ -99,10 +99,10 @@ The **New task** composer is a prompt box with buttons above and below it:
 | **Add issue** → **Issues** | Attaches issues from your connected trackers. For Linear, pick a team or **Project** to list everyone's open issues, not just yours |
 | **Add PR** → **PRs** | Attaches pull requests from your connected hosts |
 | **Add context** | Attaches files and links the agent can read. A folder to work in goes through **Add repo or folder** |
-| **Add to group** | Starts the task in one of your groups, or a **New group…** |
+| **Add to group** | Starts the task in one or more of your groups, or a **New group…** |
 | **Budget** (the piggy bank) | Limits how much the task can spend: **Small**, **Medium**, **Large**, or **Custom…**. See [Task Budgets](/kepler/kepler-task-budgets) |
 
-When you pick no group, Kepler files the new task under one of your groups if it matches one. It never creates a group. To stop this, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks). A group header's menu also starts a task in that group, with **New task in this group**. See [Arranging your work](/kepler/arranging-your-work#your-groups).
+When you pick no group, Kepler files the new task under the groups it fits, usually just one. It never creates a group. To stop this for every task, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks). To skip it for one task, choose **No group** under **Add to group**. A group header's menu also starts a task in that group, with **New task in this group**. See [Arranging your work](/kepler/arranging-your-work#your-groups).
 
 You can paste or drop a folder into the prompt to refer the agent to it. If an attached file is gone from disk when you start, Kepler names it and keeps your draft.
 
@@ -176,7 +176,7 @@ Each attached repository gets a chip with 3 segments:
   <figcaption style="text-align:center; color:#888">A repository chip, with its base branch and Isolated worktree controls.</figcaption>
 </figure>
 
-- **Base branch**: by default, the task gets a new branch from **the repository's remote default branch**. Open the segment to branch off a different branch, to work directly on an existing one, or to take the repository's **current** branch in place.
+- **Base branch**: by default, the task gets a new branch from the repository's **Default base branch**. That is the remote's default branch, unless you set another on the repository's page in [Settings → Repositories](/kepler/settings-repositories#edit-a-repository). Open the segment to branch off a different branch, to work directly on an existing one, or to take the repository's **current** branch in place. For a repository you added to Kepler, hover over a branch in that list and click **Set as default base branch** to make it the default for new tasks.
 - **Branch name**: the new branch's name, suggested from your prompt as you type. Click it to edit it. See [Naming the branch](#naming-the-branch).
 - **Isolated worktree**: an on/off toggle, on by default, that gives the task its own working copy. Turn it off to have the task share your repository folder, so a branch switch there moves your checkout. See [Tasks and Resources](/kepler/tasks-and-resources#worktrees-and-working-in-place).
 

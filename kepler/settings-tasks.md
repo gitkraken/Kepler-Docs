@@ -74,7 +74,7 @@ The following settings name and group new tasks for you:
 | Setting | What it controls | Default |
 |---|---|---|
 | **Automatically name new tasks** | *Names a new task with AI from its prompt and attached resources. A task created from a single issue or PR keeps that item's name.* | On |
-| **Automatically group new tasks** | When you start a task from the launcher without picking a group, AI puts it in one of your existing groups. It never creates a group | On |
+| **Automatically group new tasks** | When you start a task from the launcher without picking a group, AI puts it in the existing groups it fits, usually just one. It never creates a group | On |
 
 A change takes effect on the next task you create. To pick a group yourself, use **Add to group** in the **New task** composer. See [Your groups](/kepler/arranging-your-work#your-groups).
 
@@ -148,7 +148,7 @@ See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
 - To reorder groups, drag a row by its grip.
 - To archive or delete a group, use its **⋮** menu. You can archive a group once all its tasks are archived.
 
-Archived groups are listed under **Archived**, where their menu has **Restore group**. When you delete a group, its tasks stay, ungrouped, unless you select **Also delete its {count} tasks** in the confirmation. See [Your groups](/kepler/arranging-your-work#your-groups).
+Archived groups are listed under **Archived**, where their menu has **Restore group**. When you delete a group, its tasks stay, and a task in no other group becomes ungrouped. To delete the tasks too, even those in other groups, select **Also delete all {count} of its tasks** in the confirmation. See [Your groups](/kepler/arranging-your-work#your-groups).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/task-groups-settings-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">

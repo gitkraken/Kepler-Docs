@@ -85,7 +85,7 @@ Once the budget is spent, the task stops before the agent's next turn, and the t
 
 ## When a task spends fast
 
-Kepler compares how fast each task spends with your alert line: the rate set under **Alert when a task or chat spends faster than** in **Settings → Tasks → Budgets and spending**. When a task spends faster than that, a **Spending fast** alert appears on the task, and Kepler notifies you. Choose **Keep going**, **Wrap up** to have the agent finish and report, or **Stop**. **Change** in the alert takes you to the alert line in Settings.
+Kepler compares how fast each task spends with your alert line: the rate set under **Alert when a task or chat spends faster than** in **Settings → Tasks → Budgets and spending**. When a task spends faster than that, a **Spending fast** alert appears on the task, and Kepler notifies you. Choose **Keep going**, **Wrap up** to have the agent finish and report, or **Stop**. **Wrap up** appears while one of the task's sessions is running a turn on the account that is spending fast. It asks only the sessions on that account to finish, and the task's other sessions keep working. **Change** in the alert takes you to the alert line in Settings.
 
 The same alert line covers chats that belong to no task, such as Ask Kepler and repository chats, in Chat mode while they are not archived. A **Spending fast** notice appears in the chat with **Wrap up** (while a turn that can wrap up is running), **Stop**, and **Keep going**. Once the chat's turn has ended, the notice says so. Kepler keeps watching the chat's next turn.
 

@@ -49,9 +49,11 @@ Type a path, or click **Choose a folder** beside a folder field to browse. An ed
 
 ### Scan the repositories folder
 
-To add every repository already in the repositories folder, click **Scan for repositories** beside the field. Kepler scans only when you change the setting or click the button. A scan skips any repository you removed; to bring one back, add it yourself with **Add repo**. Repositories a scan adds start untrusted, and the message after the scan offers to trust them, or to trust the folder they are in. See [Trust a repository](#trust-a-repository).
+When you change the **Repositories folder**, Kepler scans the new folder and adds the repositories already in it. This scan skips any repository you removed; to bring one back, add it yourself with **Add repositories**. Repositories the scan adds start untrusted, and the message after the scan offers to trust them, or to trust the folder they are in. See [Trust a repository](#trust-a-repository).
 
 After a scan that added repositories, **Undo** removes them again, except any you have used or changed since the scan. To scan, the setting needs a full folder path before any variable in it.
+
+To choose which repositories to add instead, click **Scan for repositories** beside the field. It opens the **Add Repositories** dialog. See [Add a repository](#add-a-repository).
 
 To trust every repository in this folder, including ones added there later, select **Trust everything in this folder** under the field. It does not show when the folder is a drive root, your home folder, or a folder that contains your home folder.
 
@@ -95,7 +97,7 @@ Per-repository commands have a **Variables** menu of their own, with 2 more vari
 | **Show** | Lists **All**, **Trusted**, or **Untrusted** repos and folders, each with a count |
 | Shield | Trusts the row, or stops trusting it, in one click |
 | A row | Click it to open the repository's **Edit repo** page, or the folder's page |
-| **Add repo** | Opens the **Add repo** page. See below |
+| **Add repositories** | Opens the **Add Repositories** page. See below |
 | **Add folder…** | Adds a plain folder |
 | Trash icon | Stops tracking the repository or folder, and leaves the folder on disk |
 
@@ -105,14 +107,31 @@ Removing a repository deletes its sessions, terminals, and configured commands, 
 
 ### Add a repository
 
-To add a repository, follow these steps:
+**Add Repositories** is where you add repositories to Kepler: pick from the repositories Kepler found, scan a folder, paste a URL to clone, or create a new repository. **Add repositories** in **Your repos and folders** opens it as a page. **Scan for repositories**, beside the **Repositories folder** field, opens it as a dialog.
 
-1. Click **Add repo**.
-2. In **Folder or URL**, paste a URL to clone, or pick a folder that already holds a repository. You can also drop a folder onto the page, or click **Create a new repo instead**.
-3. Kepler shows what it found as a card, and says what it will do, such as clone into a new folder or add an existing clone as it is. It also tells you when the repository is already in Kepler, or the folder is not a Git repository. Edit the name, description, and branch prefix on the card if you need to.
-4. Click **Add repo**, or **Clone** for a URL.
+<figure style="text-align:center">
+  <a href="/wp-content/uploads/ade-add-repositories-dialog-dec-2026.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/ade-add-repositories-dialog-dec-2026.png" class="help-center-img img-bordered" alt="The Add Repositories dialog with an empty Folder or URL field and Found repositories listing acme-api, acme-docs, acme-mobile and design-tokens, with acme-api and acme-docs selected. Below are the cleared Trust the repos you’re adding box, Create a new repository, Cancel and Add 2 to Kepler.">
+  </a>
+  <figcaption style="text-align:center; color:#888">The Add Repositories dialog, with 2 found repositories selected.</figcaption>
+</figure>
 
-You can leave the page while a clone runs; the clone continues, and a notification tells you when it finishes or why it failed.
+To add repositories that are already on disk, follow these steps:
+
+1. Click **Add repositories**.
+2. Under **Found repositories**, select the repositories you want. To look in another folder, type its path in **Folder or URL**, or click **Choose a folder to scan**. In a local window of the desktop app, you can also drop a folder onto the field.
+3. To trust the repositories as you add them, select **Trust the repos you’re adding**. The box starts cleared, and repositories you add without it stay untrusted.
+4. Click **Add {count} to Kepler**.
+
+To clone a repository, follow these steps:
+
+1. Paste the repository's URL in **Folder or URL**, and click **Continue**.
+2. In **Clone into**, check where Kepler will clone it. Kepler also says if the repository is already in Kepler. Edit the name, description, and branch prefix if you need to.
+3. Click **Clone**.
+
+You can leave the page while a clone runs. The clone continues, and a notification tells you when it finishes or why it failed.
+
+To start a repository from scratch, click **Create a new repository**.
 
 ### Edit a repository
 
@@ -125,6 +144,7 @@ Click a repository's row to open its **Edit repo** page. The page shows the repo
 | **Description** | What this repo is for. Agents working in it read this |
 | **Trusted** | A checkbox that lets Kepler run git in this repo. See [Trust a repository](#trust-a-repository) |
 | **Branch prefix** | Overrides the prefix from [Default locations](#default-locations) for this repository only. See below |
+| **Default base branch** | The branch new tasks in this repo create their branch from, unless you pick another. Left on **Remote's default branch**, it follows the remote |
 | **Branch synchronization** | How this repo's branches update by default (**Rebase** or **Merge**), and whether to push after an update. See [Update worktrees](#update-worktrees) |
 | **Commands** | Shell commands for this repository. See [Per-repository commands](#per-repository-commands) |
 | **MCP servers** | Extra tools your agents get in this repo, on top of their own lists. See [MCP Servers](/kepler/mcp-servers) |

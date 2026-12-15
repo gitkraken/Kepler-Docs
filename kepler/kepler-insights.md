@@ -39,7 +39,7 @@ Insights in Kepler by GitKraken is a Dashboard view of cards about your agent wo
 
 ## Open Insights
 
-To open the Insights view, click the **Insights** tab, the last one in the Dashboard's tab row. The view opens with a greeting for the period, then a row of key numbers, then the cards. The key numbers are:
+To open the Insights view, click the **Insights** tab, the last one in the Dashboard's tab row. The view opens with a greeting for the period, then a row of key numbers, then the cards. Beside the greeting are the agents that worked most in the period: up to 3, then a count of the rest. The key numbers are:
 
 - **Cost**: what agents cost in the period.
 - **Merged PRs**: pull requests from Kepler tasks merged in the period.
@@ -71,27 +71,27 @@ Hover a card's (i) for what it counts.
 | **Cost by day** | What agents cost each day (each week on longer periods), by agent and model |
 | **Plan limits** | Whether your agent accounts ran into their plan limits, and how long agents were blocked |
 | **Agents and models** | Time, turns, tokens, and cost for each agent and model |
-| **Pull requests** | Pull requests from Kepler tasks: time to merge, and the open ones waiting longest |
-| **Tasks in progress** | Open tasks, how long they have been open, and their cost so far |
-| **What a task costs** | The typical cost, agent time, and tokens of a closed task |
+| **Pull requests** | Pull requests from Kepler tasks: time to merge, the stages the time went to, and the open ones waiting longest with their stage |
+| **Tasks in progress** | Open tasks, when agents first and last worked on them, their pull requests, and their cost so far |
+| **Closed tasks** | Tasks closed in the period, grouped by how they ended, with their open time, agent hours, tokens, and cost |
 | **Waiting on you** | How long agents waited for your answer, and on what |
 | **Approvals** | How often agents asked before running a command, and what you answered |
 | **Tool calls** | Which tools and commands failed or ran slowly |
 | **Skills** | Which skills and slash commands ran, typed by you or chosen by an agent |
 | **Who started the work** | Agent time and cost by who started it: you, other agents, or automations |
 | **Actions** | How many tasks started with an Action, and which ones |
-| **Rhythm** | When agents worked and when you sent prompts, by weekday and hour |
-| **Context** | How often sessions were compacted, and how full their context was |
+| **Rhythm** | When agents, you, and automations were active, by weekday and hour, and how much of the work you started agents did without you |
+| **Context** | How often sessions were compacted and why, and how big a new Claude Code or Codex session is before your first message |
 
 ### How cost is estimated
 
-Cost is approximate. Not every agent reports what a turn cost, so for those agents Kepler estimates the cost from the tokens used. **What a task costs** counts only the cost agents reported.
+Cost is approximate. Not every agent reports what a turn cost, so for those agents Kepler estimates the cost from the tokens used. **Closed tasks** counts only the cost agents reported.
 
 ***
 
 ## Show all and filter by a task
 
-A card that lists more rows than it shows ends with ***+n* more · Show all**. Click it to see the full list, with a **Search** box. Click **Insights** at the top to go back.
+A card that lists more rows than it shows ends with ***+n* more · Show all**. Click it to see the full list, which you can search. Click **Back** to return to the cards.
 
 To see every card for one task, click the task in the **Tasks** card. A banner says which task the cards show; click **Show all tasks** to clear it.
 
@@ -99,10 +99,12 @@ To see every card for one task, click the task in the **Tasks** card. A banner s
 
 ## Discuss a card with Kepler
 
-To talk a card through with an agent, open the card's (i) popover or right-click the card, then click **Discuss with Kepler**. To discuss the whole view, click **Discuss it with Kepler** in the greeting. A new [Ask Kepler](/kepler/ask-kepler) chat opens with the card or the view attached as a chip that names the period and filters. Click the chip to open the Insights view at that card, or remove it from the message before you send it.
+To talk a card through with an agent, open the card's (i) popover or right-click the card, then click **Discuss with Kepler**. A **Show all** list has the same button beside its search box. Kepler attaches the card as a chip that names the period and filters. If the [Ask Kepler](/kepler/ask-kepler) panel is open on a chat, the chip joins that chat's message box. Otherwise, a new chat opens with the chip.
+
+To discuss the whole view, click **Discuss it with Kepler** in the greeting. That always opens a new chat with the view attached. Click a chip to open the Insights view at that card, or remove it from the message before you send it.
 
 ***
 
 ## Your data stays on this computer
 
-Kepler keeps the data behind Insights on this computer and does not send it to GitKraken. The view shows **Stored locally** at the top as a reminder. To change how long Kepler keeps it, or to clear it, open **Settings → Insights**. See [Insights settings](/kepler/kepler-settings-insights).
+Kepler keeps the data behind Insights on this computer and does not send it to GitKraken. The view shows **Stored locally** at the top as a reminder. The data reaches an agent only when you discuss it in Ask Kepler. To change how long Kepler keeps it, or to clear it, open **Settings → Insights**. See [Insights settings](/kepler/kepler-settings-insights).

@@ -66,6 +66,11 @@ While an update downloads, a chip near the trailing end of the top bar shows its
 
 When the update is ready, an **Update available** chip replaces the progress chip. It opens a popover that says what a restart does to running work, such as how many agents it stops, and offers **Restart to update**.
 
+On a Flatpak install, Kepler does not update itself. Instead, the chip reports the update Flatpak has:
+
+- **Update available**: Flatpak has a new version. When Kepler knows the package's name, the chip's popover shows the `flatpak` command that installs it.
+- **Update installed**: Flatpak has already installed the new version. To use it, quit and reopen Kepler, for example with **Quit Kepler** in the chip's popover.
+
 When an agent you installed has a newer version, an agent updates button appears there instead. Click it to choose **Update all** or **Skip these versions**. To hide the button, see [Settings → Updates](/kepler/settings-updates-help#updates).
 
 On Windows and Linux, the menu button at the leading edge of the top bar holds the full application menu (**File**, **Edit**, **View**, **Window**, **Help**), including **Settings**, **Check for Updates…**, and **About**. macOS keeps its native menu bar. To switch windows, see [Kepler windows](#kepler-windows).
@@ -311,7 +316,7 @@ Each task row shows:
 - The title
 - The repository, or every repository when the task spans several
 - The task's pull request and issue as chips, each with its state
-- Its group, when it's in one: a colored bar on the **List** layout, or a chip on a **Board** card
+- Its groups, when it's in one or more: a colored bar on the **List** layout, or a chip on a **Board** card, each showing up to 3 group colors
 - A status control
 - What the task needs from you
 - Session activity, and a pill for its running terminals
@@ -346,9 +351,9 @@ When a session or a terminal in a task waits on you, the task's title shows in b
 
 Hover a pull request or issue chip to see its card, or click the chip to keep the card open. When the task has more than one link of that kind, the card lists them all. Right-click the chip for the link's menu.
 
-On a **Board** card, hover the group chip to see a summary of the group's tasks. Click the chip for **Open group**, **Show only this group**, **Change group**, and the grouping options. See [Arranging Your Work](/kepler/arranging-your-work).
+On a **Board** card, hover the group chip to see a summary of the group's tasks. Click the chip for the **Groups** submenu, **Open group**, **Show only {group}**, and the grouping options. See [Arranging Your Work](/kepler/arranging-your-work).
 
-When the list is grouped by repository, a task that spans several repositories appears under each of them.
+When the list is grouped by repository, a task that spans several repositories appears under each of them. When it's grouped by your groups, a task in several groups appears under each of them.
 
 To manage a task, hover its row and open its **⋮** menu, or right-click the row. The menu holds:
 
@@ -359,7 +364,7 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Rename task** (**F2** on a focused panel)
 - A **Status** submenu. See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
 - A **Usage** submenu, with the task's budget and priority. See [Task Budgets](/kepler/kepler-task-budgets).
-- **Add to group**, or **Change group** for a task already in a group. See [Your groups](/kepler/arranging-your-work#your-groups).
+- **Add to group**, or **Groups** for a task already in a group: a checklist with **No group**, a box for each of your groups, **New group…**, and **Manage groups…**. A task can be in several groups. See [Your groups](/kepler/arranging-your-work#your-groups).
 - **Move up**, **Move down**, and **Move to top of {section}**, while the list is sorted by **Manual**. See [Arranging Your Work](/kepler/arranging-your-work#sort).
 - **Manage resources…**, which opens the task's **Resources** screen, on a task that is not archived
 - **Refresh**, which re-reads the task's worktrees and its linked pull requests and issues
@@ -376,8 +381,7 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Star {count} tasks** or **Unstar {count} tasks**
 - **Status of {count} tasks**, which sets the status of every selected task
 - **New group with {count} tasks…**
-- **Add {count} tasks to group**
-- **Remove {count} tasks from group**
+- **Groups for {count} tasks**, a checklist of your groups, once you have at least 1 group
 - **Shut down agents in {count} tasks**, which asks first while an agent is still working
 - **Archive {count} tasks**
 - **Restore {count} tasks**
@@ -513,7 +517,7 @@ On a focused task row, these keys act on that task, or on every selected task:
 | **E** | Archive or restore the task |
 | **H** | Put the task on hold, or back to automatic |
 | **S** | Set the task's status |
-| **G** | Add the task to a group, or change its group |
+| **G** | **Move task to group**: open the task's **Add to group** or **Groups** checklist, where a task can be in several groups |
 | **R** | Rename the task |
 | **O** | Open the task page |
 | **X** / **Shift + X** | Add the task to the selection, or select every task up to this one |
@@ -771,6 +775,8 @@ A task panel opens its changes, resources, and linked items in a **side pane**, 
 - A link to one of the task's own notes
 
 In a wide panel, the pane opens beside the sessions. Drag its edge (**Resize side pane**) to resize it, and Kepler remembers the width for each task. In a narrower panel, the pane opens over the sessions. Click the open tab again to close the pane. An item you opened from the **Resources** list shows **Back to Resources** in its title row, and one opened from **Changes** shows **Back to Changes**.
+
+When the task has more than one file, a file open in the side pane has **Previous file** and **Next file** buttons in its title row, to step through the task's files. An image you open full screen from the pane steps to the task's previous or next image.
 
 To keep a pull request, issue, note, file, or artifact open beside your sessions, choose **Open in tab**, or Ctrl/⌘ + click it in the list. It opens as a tab beside the session tabs.
 

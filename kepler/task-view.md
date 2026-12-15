@@ -79,7 +79,7 @@ The **⋮ Task actions** menu holds these items:
 - The task's **Status** submenu.
 - **Resume standby sessions**, while Usage Saver has put, or is putting, one of the task's sessions on standby and the task is not archived.
 - The **Usage** submenu, on a task that is not archived, which sets, changes, or removes the task's budget and sets its **Priority**: **High priority**, **Automatic**, or **Low priority**. A **Low priority** task goes on standby first when a usage limit runs low. See [Task Budgets](/kepler/kepler-task-budgets).
-- **Add to group**.
+- **Add to group**, which reads **Groups** once the task has a group. Its checklist adds the task to one or more of your groups, or takes it out of them. See [Your groups](/kepler/arranging-your-work#your-groups).
 - **Manage resources…**, on a task that is not archived, which opens the task's **Resources** screen. See [What a task holds](/kepler/tasks-and-resources#what-a-task-holds).
 - **Refresh**, which reads the task's worktrees and its pull requests and issues again.
 - **Copy task link**, which copies a Kepler link that opens this task, and **Copy task prompt**.
@@ -550,6 +550,7 @@ The file viewer shows each kind of file in its own way:
 - **Code and text**, with syntax highlighting, scrolled to the line you opened it at, with that line marked. **Wrap lines** turns soft wrapping on and off.
 - **Markdown**, rendered, with a **Preview** / **Source** toggle. A Markdown file opened at a line, such as from a path an agent wrote, opens in **Source** so you see the line.
 - **Images and SVG**, fitted to the pane, with **Fit** and **100%**.
+- **PDFs**, in a PDF viewer. On a phone, the viewer offers **Open PDF** instead, which opens the file in a new tab.
 - Anything else gets a **No preview for this file** card with the options available in this window: **Open in default app**, **Show in Finder** (macOS), **Show in Explorer** (Windows), or **Show in file manager** (Linux), and **Copy path**.
 
 **Copy contents**, on the viewer's toolbar beside **Wrap lines**, copies the file's whole text once it has loaded. It shows only when the window can write to the clipboard, and it's unavailable while the file has an unsaved edit or only part of a very large file is loaded.

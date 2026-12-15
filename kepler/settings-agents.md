@@ -248,13 +248,14 @@ When you change a preset, running sessions that use it keep the earlier version 
 
 ## Keep agents running
 
-**Keep agents running** keeps your agents working when the machine would sleep or Kepler quits, and when a model is overloaded. **Keep agents running**, [Usage limits](#usage-limits), and [Idle agents](#idle-agents) apply to the machine the agents run on, so in a window connected to a remote machine, they apply to that machine.
+**Keep agents running** keeps your agents working when the machine would sleep or Kepler quits, and when a model is overloaded or an agent stops partway through a turn. **Keep agents running**, [Usage limits](#usage-limits), and [Idle agents](#idle-agents) apply to the machine the agents run on, so in a window connected to a remote machine, they apply to that machine.
 
 | Setting | What it controls | Default |
 |---|---|---|
 | **Keep this machine awake while agents work** | Blocks sleep while an agent session is starting, running, or waiting for your input, and while Remote Access is on | On |
 | **Keep agents and terminals running after Kepler quits or restarts** | Agents and terminals keep running while Kepler is closed or updating, and reconnect afterwards. When it is off, quitting or restarting Kepler ends them | On |
 | **Retry automatically when the model is overloaded** | When the model is overloaded or the provider has a temporary server error, Kepler waits and asks the agent to continue, for up to 12 hours. It never resends your prompt | On |
+| **Continue turns cut off when an agent stops unexpectedly** | When an agent's process stops partway through a turn, Kepler starts it again and asks it to continue, at most 3 times in 5 minutes | On |
 
 **Keep this machine awake while agents work** also counts Claude Code sessions running outside Kepler. The screen can still turn off. If Kepler cannot keep the machine awake, the setting says why under it.
 

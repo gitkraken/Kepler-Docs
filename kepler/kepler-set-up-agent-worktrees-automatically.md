@@ -90,7 +90,7 @@ A new worktree has no `node_modules`, virtual environment, or build output. Save
 
 Add one command for each step, and drag the rows into the order they need to run. Each time Kepler creates a worktree for the repository, it runs these commands one at a time, in list order, in the new worktree's folder.
 
-The commands run in the background, so the agent can start while an install is still running. If a command fails, Kepler shows **Worktree setup failed** with the command's name and its error, and skips the commands after it. The worktree stays. To fix it:
+The task's agent starts once these commands finish, so its first build has its dependencies. While it waits, the task reads **Once your worktree’s setup commands finish.** Commands you run later from **Run** do not hold the agent back. If a command fails, the agent starts anyway. Kepler shows **Worktree setup failed** with the command's name and its error, and skips the commands after it. The worktree stays. To fix it:
 
 1. Correct the command.
 2. In the task's context panel, right-click the worktree.
@@ -180,7 +180,7 @@ Yes. Add the install as a repository command in **Settings → Repositories**, a
 
 ### Does the agent wait for the install to finish?
 
-No. Setup commands run in the background, and the agent can start before they finish. The files from `.worktreeinclude` are in place before the agent receives your prompt.
+Yes. When a task starts its agent in a new worktree, the agent waits until the **Run on worktree creation** commands finish, in Chat and in Terminal sessions. A session another agent starts in that worktree waits the same way. If a command fails, the agent still starts. The files from `.worktreeinclude` are in place before the agent receives your prompt.
 
 ### What happens when a setup command fails?
 
