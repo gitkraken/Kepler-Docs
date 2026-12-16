@@ -307,8 +307,8 @@ The other groupings arrange tasks by what Kepler can see. A group is one you mak
 To add an archived task to a group, restore the task first.
 
 <figure style="text-align:center">
-  <a href="/wp-content/uploads/add-to-group-oct-2026-v6@2x.png" target="_blank" rel="noopener noreferrer">
-    <img src="/wp-content/uploads/add-to-group-oct-2026-v6@2x.png" class="help-center-img img-bordered" alt="The Task actions menu of Fix the cart total with Groups (Checkout) open on its checklist: No group, Checkout with a blue swatch and a check, Payments with a green swatch, New group… and Manage groups…. The rest of the menu runs from Open task page, Mark as read, Star, Rename task, Status (In Development) and Usage to Manage resources…, Refresh, Copy task link, Copy task prompt, Shut down all agents, Archive task and Delete task.">
+  <a href="/wp-content/uploads/add-to-group-oct-2026-v7@2x.png" target="_blank" rel="noopener noreferrer">
+    <img src="/wp-content/uploads/add-to-group-oct-2026-v7@2x.png" class="help-center-img img-bordered" alt="The Task actions menu of Fix the cart total with Groups (Checkout) open on its checklist: No group, Checkout with a blue swatch and a check, Payments with a green swatch, New group… and Manage groups…. The rest of the menu runs from Open task page, Mark as read, Star, Rename task, Status (In Development) and Usage to Manage resources…, Refresh, Copy task link, Copy task prompt, Shut down all agents, Archive task and Delete task.">
   </a>
   <figcaption style="text-align:center; color:#888">The Groups checklist, in a task's menu.</figcaption>
 </figure>
