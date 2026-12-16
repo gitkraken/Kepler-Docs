@@ -112,6 +112,7 @@ Agents can ask you structured questions instead of guessing. The form renders in
 
 Both kinds work the same way otherwise:
 
+- When the agent writes its own introduction to the question, Kepler shows it above the form.
 - Options show a label and, when the agent supplied one, a description.
 - A new question takes focus, so you can press **1** to **9** to pick an option by the number shown on it. Double-click an option to pick it and move on.
 - **Other...** opens a free-text field (*Type your answer...*). For a single-choice question, your text is the whole answer. On a multi-select, it joins the selected options. For Codex, this field replaces Codex's own **None of the above** option.
@@ -119,6 +120,8 @@ Both kinds work the same way otherwise:
 - **Chat about this** declines the form so you can answer in your own words in the chat.
 - **Cancel** declines the form and ends the agent's turn. **Escape** does the same.
 - If the agent set a deadline, the form counts down (**{count} seconds remaining**). A form that was never answered is recorded as **Left unanswered** instead of staying on screen as if you had submitted it.
+
+In a Chat session, an unanswered question that has scrolled out of view shows a **Needs answer** chip above the message box, with the question's text. Click the chip to jump back to the question.
 
 A restored session shows the question and the answers you gave as a read-only record.
 
@@ -158,6 +161,8 @@ Some actions that an agent asks Kepler itself to do, through Kepler's workspace 
 - Adopting another task into a session's work, or dropping it.
 - Deleting a worktree.
 - Merging a pull request, deleting a pull request or an issue, or declining a Bitbucket Cloud pull request.
+- Submitting, replying to, resolving, reopening, or dismissing a GitHub pull request review, or changing its review requests.
+- Converting an Azure DevOps pull request to draft, which clears its reviewer votes.
 - Changing a task's budget, raising its priority, or replacing a priority someone else set.
 - Changing a repository's sync settings, or adding, replacing, or deleting one of its Run commands.
 - Starting a Run command in a new terminal, when the repository is not trusted or the command is set to ask first, or stopping a terminal you opened.
@@ -167,7 +172,7 @@ Some actions that an agent asks Kepler itself to do, through Kepler's workspace 
 - Overwriting a theme file.
 - Changing a Kepler setting that affects your accounts, your privacy, other tools, what runs, or where files go. Only **Ask Kepler** can change settings. See [Ask Kepler](/kepler/ask-kepler#finding-and-changing-settings).
 
-Agents can create, edit, close, and reopen pull requests and issues on your connected hosts and trackers as one of your accounts without asking. That includes Linear issues, Trello cards, Asana tasks, and pull requests on GitHub Enterprise Server. Deleting a Linear issue, a Trello card, or an Asana task always asks. So does merging a GitHub Enterprise Server pull request or adding it to the merge queue. A deleted Trello card is gone for good. A deleted Linear issue or Asana task goes to its trash, where it can be restored for 30 days.
+Agents can create, edit, close, and reopen pull requests and issues on your connected hosts and trackers as one of your accounts without asking, except declining a Bitbucket Cloud pull request. That includes Linear issues, Trello cards, Asana tasks, and pull requests on GitHub Enterprise. Marking a GitHub draft ready for review, converting a GitHub pull request to draft, and publishing an Azure DevOps draft for review also run without asking. Deleting a Linear issue, a Trello card, or an Asana task always asks. So does merging a GitHub Enterprise pull request or adding it to the merge queue. A deleted Trello card is gone for good. A deleted Linear issue or Asana task goes to its trash, where it can be restored for 30 days.
 
 Kepler tells the agent that the request is waiting, and the agent can keep working; your answer reaches the agent's inbox later. Meanwhile, the session reads **Approval needed** or **Approval needed, destructive**.
 
@@ -190,7 +195,9 @@ These requests offer neither answer, and each one asks on its own:
 - A setting change, including an Action's prompt.
 - Adopting a task.
 - Deleting a pull request, an issue, a Linear issue, a Trello card, or an Asana task, declining a Bitbucket Cloud pull request, or replacing a GitHub issue's parent.
-- Merging a GitHub Enterprise Server pull request or adding it to the merge queue, or merging a GitLab Self-Hosted merge request or adding it to the merge train.
+- Merging a GitHub Enterprise pull request or adding it to the merge queue, or merging a GitLab Self-Hosted merge request or adding it to the merge train.
+- Submitting, replying to, resolving, reopening, or dismissing a GitHub pull request review, or changing its review requests.
+- Converting an Azure DevOps pull request to draft.
 - Changing a task's budget, raising its priority, or replacing a priority someone else set.
 - Adding, replacing, or starting a Run command.
 - Starting a session in a more permissive mode.

@@ -348,7 +348,9 @@ Use **Notifications** to choose which agent events Kepler tells you about, and w
 | **Usage limits** | *When an agent reaches an account's usage limit.* | On | On |
 | **Offers** | *An agent offers to show you a task, session or note.* | Off | On |
 
-In a browser connected to Kepler, every **Desktop** box starts off. Until you set **Approval requests** yourself, it follows **Permission requests**. In the same way, **Budgets**, **Usage Saver**, and **Spending fast** follow **Approval requests**, and **Usage limits** follows **Errors**. When you turn on the first **Desktop** box, Kepler sends a sample notification so your OS asks for permission. Once a phone has notifications turned on, the grid adds a **Phone** column.
+In a browser connected to Kepler, every **Desktop** box starts off. Until you set **Approval requests** yourself, it follows **Permission requests**. In the same way, **Budgets**, **Usage Saver**, and **Spending fast** follow **Approval requests**, and **Usage limits** follows **Errors**. When you turn on the first **Desktop** box, Kepler sends a sample notification so your OS asks for permission.
+
+Once a phone has notifications turned on, the grid adds a **Phone** column, with a box for **Replies**, **Questions**, **Permission requests**, **Approval requests**, and **Errors**. Every **Phone** box starts on except **Replies**.
 
 These settings appear under the grid:
 
@@ -370,6 +372,8 @@ To silence desktop notifications from one remote machine only, use **Mute notifi
 ### Notifications on this phone
 
 When you open Kepler on your phone through [Remote Access](/kepler/settings-environment#remote-access), its **Settings → Notifications** page adds **Notifications on this phone**. Turn on **Notify this phone**, and Kepler notifies the phone when a session needs you and you're away from your computer. To check that notifications arrive, tap **Send a test**.
+
+With the desktop app, Kepler holds a phone notification while you are using your computer, and sends it once you stop using the computer. While your computer's screen is locked, Kepler sends it at once. If you answer in the meantime, the phone gets nothing. In a browser connected to Kepler, and on Linux when the system does not report idle time, Kepler holds it for up to a minute while a Kepler window is focused, and otherwise sends it at once.
 
 Phone notifications need the Remote Access link. On an iPhone, add Kepler to your Home Screen from Safari's **Share** menu first, then turn notifications on from the Home Screen app. See [Approve Coding Agent Requests from Your Phone](/kepler/kepler-approve-agent-requests-from-your-phone).
 
@@ -468,7 +472,7 @@ The **General** group holds app-wide shortcuts:
 | Open quick launcher | Shift + Alt/⌥ + N |
 | New window | Ctrl/⌘ + Shift + N |
 | Quit | Ctrl/⌘ + Q |
-| Zoom in | Ctrl/⌘ + = |
+| Zoom in | Ctrl/⌘ + = or Ctrl/⌘ + + |
 | Zoom out | Ctrl/⌘ + - |
 | Reset zoom | Ctrl/⌘ + 0 |
 | Toggle full screen | F11, or ⌘ + ⌃ + F on macOS |

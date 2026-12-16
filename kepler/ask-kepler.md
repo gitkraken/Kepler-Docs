@@ -121,7 +121,7 @@ The agent can read your tasks and sessions and act on them through Kepler's own 
 
 The chat can answer questions about your own usage, from the usage insights Kepler keeps on your computer. For example, you can ask how many tokens or how much cost your agents used this week, how long agents worked or waited on you, how often you hit a usage limit, or how quickly your pull requests merged.
 
-To discuss a card on the [Insights](/kepler/kepler-insights) page, click **Discuss with Kepler** in the card's (i) popover or right-click menu. A new chat opens with the card attached as a chip that names the period and filters. Click the chip to open Insights at that card.
+To discuss a card in the [Insights](/kepler/kepler-insights) view, click **Discuss with Kepler** in the card's (i) popover or right-click menu. Kepler attaches the card as a chip that names the period and filters. If the panel is open on a chat, the chip joins that chat's message box. Otherwise, a new chat opens with the chip. Click the chip to open Insights at that card.
 
 ### Finding and changing settings
 

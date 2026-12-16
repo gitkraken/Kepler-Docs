@@ -48,6 +48,145 @@ New to Kepler? [Getting Started with Kepler](/kepler/kepler-getting-started) tak
 
 ***
 
+<a id="v0-28-0"></a>
+## Version 0.28.0
+
+<kbd>Tuesday, December 15th, 2026</kbd>
+
+### Highlights
+
+- **Review GitHub pull requests and request reviewers.** A review no longer means a trip to GitHub. Reading the threads, answering them and asking for reviewers all happen from the pull request's menu, and an agent can do the same once you approve it.
+- **A turn cut short by a crash carries on by itself.** Work you leave running survives a crash. An agent whose process died partway through a turn used to stay stopped until you came back and noticed.
+- **Add several repositories from one dialog.** Setting up several repositories took one trip per repository, and scanning a folder added everything it found.
+
+### Features
+
+#### Pull requests
+
+A review no longer means a trip to GitHub. Reading the threads, answering them and asking for reviewers all happen from the pull request's menu, and an agent can do the same once you approve it.
+
+- Reviews and threads, in a GitHub pull request's menu, lists its reviews and their threads. Approve, request changes or comment, reply to a thread, resolve or reopen it, and dismiss a review.
+- Manage review requests, in the same menu, finds the users and teams you can ask, removes a request and re-requests a review.
+- Both work on GitHub Enterprise Server, which names an action your server doesn't offer instead of failing on it.
+- Agents can read a pull request's reviews, submit one, answer its threads and manage its review requests. Each change asks for your approval.
+- Hold a pull request back until it is ready: the GitHub pull request menu marks a draft ready for review or converts it back, Azure DevOps pull requests can be created as drafts, and a conversion that would clear reviewers' votes shows them first. Agents can open drafts and change draft status on both.
+- Creating a pull request on GitLab, Azure DevOps or Bitbucket has a task field, filled in when you start from a task, so the new pull request shows on that task without attaching it by hand. Agents can name the task too.
+
+#### Agents & terminals
+
+Work you leave running survives a crash. An agent whose process died partway through a turn used to stay stopped until you came back and noticed.
+
+- When an agent stops unexpectedly mid-turn, Kepler starts it again and asks it to continue, checking first whether its last action already took effect. It tries at most 3 times in 5 minutes, and a setting under Keep agents running turns it off.
+- A session that stopped mid-turn and wasn't continued for you leads with Continue.
+- A session that can no longer resume, but whose history Kepler saved, offers Continue in new session with that history filled in, instead of a blank conversation.
+- An agent's question that has scrolled out of view gets a Needs answer chip above the message box, which jumps to it.
+- Change an MCP server's connection settings from its page without removing it or re-entering its secrets. It keeps its name, scope and switches, and says when running sessions need a restart.
+- Agents working in a task add the files you asked them to produce to its Resources, so a report or an export is one click away instead of a path in the transcript.
+
+#### Repos
+
+Setting up several repositories took one trip per repository, and scanning a folder added everything it found.
+
+- Add Repositories lists the repositories Kepler found for you to pick from. Type a folder to narrow the list, paste a URL to clone, or create a new repository, all in one dialog that opens from the Repos list, Settings and a task's resource picker.
+- Start new tasks from the branch your team actually works on: a repository can name its Default base branch, from the branch picker or its settings, instead of always using the remote's default.
+- A repository's menu in the Repos list offers Remove repository.
+
+#### Task groups
+
+- A task can belong to several groups, so work that serves two projects shows under both. Its row carries one color per group.
+- Task, selection and group menus pick groups from one Groups checklist, and the new-task composer can file a task into several.
+- Dragging a task from one group to another moves it out of the first only, and dropping it on Ungrouped takes it out of all of them.
+
+#### Everything else
+
+- PDF files open in the file viewer instead of a "No preview" card.
+- A file opened from the Resources panel has Previous file and Next file, and a full-screen image steps to its neighbors with the arrows or the Left and Right keys.
+- Editing a note while someone else saves it no longer ends in a surprise: the editor names who changed it, shows what changed and offers to load the latest version.
+- The Files tab offers Discard on changed files and untracked folders, as the Changes tab does.
+- A task you open from a link, search or a notification shows in the Dashboard list while its panel is open, even when the active filters hide it.
+- Run now works on a paused automation, so you can try one without resuming its schedule.
+
+### Improvements
+
+#### Performance
+
+- Kepler uses less CPU in the background: Kep's idle animations pause while the window is hidden or unfocused.
+
+#### Agents & terminals
+
+- A limit on one Claude model holds only the sessions on that model, so a session on another model keeps working.
+- Your phone stays quiet while you are at your computer, even with another app in front. Held notifications arrive once the computer is idle or locked, if they still apply.
+- A pull request that a Claude terminal session opens shows on its task right away instead of minutes later.
+- Wrap up on a Spending fast alert reaches only the sessions on the account that is spending.
+- A session that fails to start shows the agent's own reason instead of "Internal error".
+- A question's introduction shows above its fields, in chat and on the phone.
+- A signed-out agent shows one sign-in row in the picker instead of a warning for every saved choice.
+
+#### Insights
+
+- The Rhythm card draws agents, you and automations as three stripes per hour, with the share of agent time that needed nothing from you.
+- Open pull requests are listed by title with their stage, the stage bar starts with the work done before the pull request opened, and Pull requests gains a Merge stage.
+- The Context card shows what a new session starts with for each agent, and opens a breakdown by part with compactions by week.
+- Cost by day is colored by agent, Agents and models has a row per model version, and Tasks in progress shows each task's first work, last activity and pull requests.
+- Discuss with Kepler adds the card to the Ask Kepler chat you have open instead of starting a new one.
+
+#### Everything else
+
+- A failed sign-in names the network problem behind it, through a proxy too, and offers Show Logs.
+- View on a toast closes the Changes or file overlay for you, asking first about unsaved edits, instead of telling you to close it.
+- Linear issues can be filtered by whether they have labels.
+
+### Fixes
+
+#### Agents & terminals
+
+- After `/compact` or `/clear` in a terminal session, the agent gets Kepler's workspace guidance again with your next message.
+- Codex chats in the installed app start with the GitKraken tools, and keep them after the app updates.
+- A message sent while an account waits out a usage limit reaches the agent once the limit lifts, instead of staying held.
+- A Codex account with most of its allowance left no longer holds messages until its weekly reset.
+- Chat about this and Cancel on an agent's question work for every agent, not only Claude.
+- Antigravity's questions show their options by name, and Codex's show the question's own text.
+- Antigravity chat sessions no longer ask for approval on every Kepler tool call, and another agent can start one in a named mode.
+- A saved model is kept when Kepler's list of models is older than the agent's.
+- A terminal session whose conversation the agent no longer has says so instead of offering a Restart that can't work.
+- Codex device sign-in on a Windows machine shows its link and code instead of timing out.
+- An MCP switch applies to a server with a dot in its name, and Codex starts when a switch names a server the folder doesn't define.
+- A prompt that Kepler, another session or an automation sent into a terminal is labeled with its sender instead of reading as your message.
+- An approval waiting inside a collapsed group of messages shows.
+- An agent in a new worktree starts once the commands set to Run on worktree creation finish, so it sees the skills and dependencies they install.
+- A new task whose agent needs you to sign in asks right away, instead of showing checkout progress until the other worktrees are ready.
+
+#### Pull requests
+
+- The Changes view no longer says "No changes on this branch yet" for a branch with commits when the repository is busy.
+- Azure DevOps pull requests show their real number, and their actions menu is back on the rows that lacked it.
+- A Bitbucket repository cloned from ssh.bitbucket.org is linked to your Bitbucket account, so its pull requests show.
+- One Bitbucket pull request whose target branch was deleted no longer empties the whole list.
+- A GitHub draft pull request no longer reads as ready to merge.
+- The pull request menu no longer shifts under the pointer as Merge and Close load.
+- An issue or pull request that a starting task already holds is marked as taken in the link picker.
+- A change to an issue is sent once, and is not repeated after a connection failure.
+
+#### Remote and platforms
+
+- A Windows machine where Defender blocked Kepler's setup script can be opened as a remote.
+- Remote Access no longer drops and reconnects every few seconds when the relay keeps refusing the connection.
+- Quit in a profile's window quits that profile only, and Quit All quits every profile.
+
+#### Everything else
+
+- Zoom In works with the + key on keyboard layouts where it sits on a different key than on a US keyboard.
+- Up and Down keep walking the message history past a recalled prompt that starts with `/`, `$` or `@`.
+- In Insights, a pull request merged or closed after its task was archived no longer stays open.
+
+### Breaking changes
+
+- Phone notifications for a finished reply are off by default, as on the desktop. Questions, permissions, approvals and errors still notify, and a choice you made yourself is kept.
+- The Remove from group rows in task menus are replaced by the Groups checklist, where No group leaves every group.
+- Scan no longer adds every repository it finds. It opens Add Repositories, where you pick which to add.
+
+***
+
 <a id="v0-27-0"></a>
 ## Version 0.27.0
 

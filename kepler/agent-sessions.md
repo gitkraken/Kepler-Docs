@@ -182,8 +182,9 @@ When the menu cannot offer the usual choices, it shows one of these messages:
 |---|---|
 | **Loading your last agent choice…** | Kepler is restoring the agent you used last |
 | **Set up a coding agent** | No agent is set up. See below |
-| **Sign in to {agent} to start a session** | The chosen agent is installed but signed out |
-| **{agent} didn't share its options** | Kepler could not read the agent's models and modes. You can still start a session on the agent's own model and mode, or click **Retry** |
+| **Sign in to {agent} to start a session** | The chosen agent is installed but signed out. Click it to sign in |
+| **{agent} didn't share its options** | Kepler could not read the agent's models and modes, but you can still start a session with your saved choices, if any, or the agent's own model and mode. Click **Retry**, or click **Use defaults instead** to drop your saved choices |
+| **Not available for this account** | Some of your saved models, modes, or options are ones this account does not offer, and the menu lists them. Click **Use defaults instead**, or **Retry** |
 
 To set one up from **Set up a coding agent**, click **Install or locate {name}** for an agent. If you installed an agent yourself, click **Rescan**. If your agents are on another machine, click **Choose** to open **Settings → Remote environments**.
 
@@ -802,7 +803,7 @@ An agent that cannot use Kepler's workspace tools gets a copy instead. Kepler at
 | **Updating Kepler** | Warns only about agents the update would interrupt. Shell tabs keep running and come back after the restart | Warns how many agent sessions the restart will stop |
 | **Quit & End Sessions** | In the app and tray menus, including when only shell tabs are open. Ends the sessions as Kepler quits, asking first only if one is mid-turn or still has live work (**End Sessions and Quit**); you can continue each session again from its task | Not applicable |
 
-With more than one [profile](/kepler/kepler-profiles) running, the tray's **Quit** reads **Quit All**. **Quit** in any profile's window asks once, **Quit all profiles?**, then quits every profile, and **Quit & End Sessions** ends the sessions in all of them. An update closes and reopens every running profile.
+With more than one [profile](/kepler/kepler-profiles) running, the tray's **Quit** reads **Quit All**. **Quit** in the default profile's window, or **Quit All** in another profile's window, asks once, **Quit all profiles?**, and then quits every profile. **Quit & End Sessions** ends the sessions in all of them. In another profile's window, **Quit *profile*** (Ctrl/⌘ + Q) quits only that profile. See [Quit with several profiles open](/kepler/kepler-profiles#quit-with-several-profiles-open). An update closes and reopens every running profile.
 
 While Kepler reattaches, an overlay covers the session, and the session offers no actions until it is back. If the reattach fails, click **Resume** to pick up from the saved conversation. If a session's background process stops, the session also keeps its conversation instead of starting a new one.
 
@@ -826,8 +827,10 @@ If a session cannot continue, its resume bar says what happened and offers the s
 | The agent is not installed or cannot run this session | Fix the install or its path in agent settings, then resume |
 | The worktree or folder was removed, or cleaned up to save disk space | Click **Resume**. Kepler recreates it before the session continues |
 | Another copy of the agent may still be running this conversation | Close the other copy, then resume. If Kepler cannot confirm it stopped, **Resume anyway** asks you to confirm first, because 2 agents would work on the same conversation and files |
-| The agent no longer has this conversation | You can still read it. Archive the session, or start a new conversation |
+| The agent no longer has this conversation | You can still read it, or archive the session. If Kepler has nothing saved for it either, the bar offers only **Delete session**. To go on, see the note below this table |
 | A Claude Code Terminal session's restart found Claude's background worker still running the conversation (*To resume this conversation, restart the session again.*) | Restart the session again |
+
+When the agent no longer has a conversation that Kepler saved, click **Continue in new session** to draft a new session that reads it first (see [Branching and renaming a session](#branching-and-renaming-a-session)). This shows where the session is a tab: on the task page, or in a group's session tabs on the Dashboard. Elsewhere, click **Start new conversation**.
 
 If the bar has more detail, it shows **Details**, which opens the **Diagnostics** behind it, with **Copy** for a bug report.
 
@@ -849,6 +852,8 @@ A Chat turn that fails on the provider's side says which kind of failure it hit 
 - *{name} hit a temporary server error. Try again shortly.*
 
 **Kepler retries a turn that an overloaded model or a temporary server error cut off.** It keeps trying for up to 12 hours, and each try asks the agent to continue, in a prompt from Kepler marked **Retrying after a model or server error**; Kepler never resends your prompt. The session shows **Kepler will retry at {time}** with the try count, **Retry now**, and **Stop retrying**, and Kepler notifies you if the turn is still failing. To turn this off, clear **Settings → Agents → Keep agents running → Retry automatically when the model is overloaded**. With the setting off, or once the tries run out, the session offers **Retry** and **Keep retrying**.
+
+**Kepler continues a turn cut off when the agent stops unexpectedly.** If the agent's process stops partway through a turn, Kepler starts it again and asks it to continue, in a prompt marked **Continuing after the agent stopped mid-turn**. It does this at most 3 times in 5 minutes. When Kepler does not continue the turn itself, the session reads *{name} stopped partway through a turn.* and offers **Continue** beside **Resume** or **Restart**. If the turn cannot be continued, resume the session, then ask the agent to carry on. To turn this off, clear **Settings → Agents → Keep agents running → Continue turns cut off when an agent stops unexpectedly**.
 
 While the agent itself retries a failed turn, the session shows **{name} is retrying** with the try number and *Next try at {time}.*
 

@@ -199,7 +199,12 @@ An account on a third-party Claude provider shows no usage. If Kepler cannot fet
 
 When a usage limit is spent, Kepler holds the prompts you queue until the limit resets. It starts holding them as soon as the account's usage reading or the agent's own report shows the limit is spent. The queue banner reads **Held until the usage limit resets at {time}.**, and a session that Kepler continues at the reset reads **Waits until {time}**.
 
-The prompts go out on their own shortly after the reset, even with no Kepler window open and across a restart. To release one session's queue early, click **Send now**. A spent limit on one model does not hold prompts for the account's other models. For an agent that reports no reset time, such as Grok Build, Cursor, OpenCode, or Pi, Kepler holds the queue and tries one message again later, and the banner says when.
+The prompts go out on their own shortly after the reset, even with no Kepler window open and across a restart. To release one session's queue early, click **Send now**. For an agent that reports no reset time, such as Grok Build, Cursor, OpenCode, or Pi, Kepler holds the queue and tries one message again later, and the banner says when.
+
+While an account-wide limit is spent, Kepler holds prompts for the whole account. In Chat sessions, these limits hold only some of the account's sessions:
+
+- A spent Claude Code limit for one model, such as the weekly Opus limit, holds only the sessions on that model. Sessions on the account's other models keep sending.
+- A spent limit on one of OpenCode's providers holds only the Chat sessions on that provider.
 
 <!-- TODO(screenshot): New: The queue banner holding a prompt until the usage limit resets (*Held until the usage limit resets at {time}.*) with **Send now**. -->
 

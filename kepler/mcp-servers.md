@@ -35,7 +35,7 @@ Your coding agents load **Model Context Protocol** (**MCP**) servers from their 
 
 - See the servers each agent loads.
 - Turn a server, or one of its tools, off where you do not want it.
-- Add or remove a server.
+- Add, edit, or remove a server.
 - Sign in to a server that needs it.
 
 You manage MCP servers for one session, per repository, or as global defaults. See [Where you manage them](#where-you-manage-them).
@@ -102,6 +102,8 @@ To add servers, sign in to them, or turn off single tools, click **Manage…** a
 </figure>
 
 For Claude Code, Codex, OpenCode, and GitHub Copilot, turning a server on or off here applies to that session only, or to the session the **New task** composer starts. Your repository and global defaults stay as they are. To reuse the choice, click **Save as preset…**: the [agent preset](/kepler/settings-agents#agent-presets) keeps it.
+
+A Codex session can start with switches, from the composer or a preset, for servers that are not defined for its folder. Kepler skips those switches and still starts the session. An **MCP settings skipped** warning names the servers, with **Open session**.
 
 A session cannot turn on a server that is off in the agent's own settings. To use it, turn it on in Settings first.
 
@@ -177,15 +179,17 @@ To add a server, click **Add server**: beside the section's heading in Settings,
   <figcaption style="text-align:center; color:#888">Adding a command server from a repository's settings.</figcaption>
 </figure>
 
-Kepler writes the new server into the agent's own config file, in the format that agent uses, so the agent's CLI sees it too.
+Kepler writes the new server into the agent's own config file, in the format that agent uses, so the agent's CLI sees it too. A server saved to **This repo · Shared with your team** goes to a file in this checkout. Other worktrees get it only after you commit the file and it reaches their branch.
 
-To remove a server, open the server's page and click **Remove server**. Kepler deletes the server from the agent's config. You cannot undo this.
+To change how a server runs, open the server's page and click **Edit**. The **Edit *server* (*agent*)** page has the same fields as the add page, except that **Name** and **Applies to** stay as they are. Saved secret values stay hidden: leave a field empty to keep its saved value. When the agent does not apply changes to running sessions, the page says that running sessions use the new settings after they restart. Kepler does not edit a Codex server that is defined in more than one Codex config file.
 
-You cannot remove these servers from Kepler:
+To remove a server, open the server's page and click **Remove server**. Kepler deletes the server from the agent's config, and drops its switch from that agent's presets. You cannot undo this.
+
+You cannot edit or remove these servers from Kepler:
 
 - Plugin servers.
 - Managed servers.
-- GitHub Copilot servers defined in a repository. You can remove only the Copilot servers in your own config.
+- GitHub Copilot servers defined in a repository. You can edit or remove only the Copilot servers in your own config.
 
 ***
 

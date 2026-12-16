@@ -43,8 +43,10 @@ Every desktop profile has a **Repos** view in the Dashboard's tab row. To add an
 
 The view lists your repositories on the left, with how many active tasks and worktrees each one has. Select a repository to open its commit graph as a panel beside the list.
 
+To add repositories, click **Add Repositories** at the foot of the list, or **Or add repositories** on the **Select a repository** panel. Both open the **Add Repositories** dialog. See [Add a repository](/kepler/settings-repositories#add-a-repository).
+
 <figure style="text-align:center">
-  <img src="/wp-content/uploads/ade-repos-view-dec-2026-v2@2x.png" class="help-center-img img-bordered" alt="The Repos view on the Dashboard, marked Experimental, with acme-api, acme-docs and acme-web listed on the left and acme-web open: its header shows the main branch switcher, 2 tasks and 2 worktrees, Run commands, Fetch and the panel toggles. The commit graph on Active work lists main and the task branches kepler/product-search and kepler/fix-cart-total with their commits above main's history, with Add product search and Fix the cart total as task chips in the scope bar, and the Details tab shows the selected commit, Format prices with two decimals.">
+  <img src="/wp-content/uploads/ade-repos-view-dec-2026-v3@2x.png" class="help-center-img img-bordered" alt="The Repos view on the Dashboard, marked Experimental, with acme-api, acme-docs and acme-web listed on the left above the Add Repositories button, and acme-web open, its row showing the star and its actions button. The acme-web panel shows the main branch switcher, Fetch and a commit graph on Active work with main and the task branches kepler/product-search and kepler/fix-cart-total, and the Details tab shows the selected commit, Format prices with two decimals.">
 </figure>
 
 The view's toolbar works like the other Dashboard views' toolbars (see [Arranging Your Work](/kepler/arranging-your-work#group)):
@@ -53,12 +55,13 @@ The view's toolbar works like the other Dashboard views' toolbars (see [Arrangin
 - **Group by**, in the **View** menu, groups the list by **Inbox**, **Project**, or **None**.
 - **Refresh** fetches every listed repository.
 
-Right-click a repository in the list for these items:
+Right-click a repository in the list, or point to it and click its **⋮** button, for these items:
 
 - **Open beside** and **Open in new Repos view**.
 - **Star**, or **Unstar** for a starred repository.
 - **Start a task…** and **Ask about this repository**, for a trusted repository.
 - **Open in terminal** and **Repository settings**.
+- **Remove repository…**, which asks you to confirm, then removes the repository from Kepler and deletes its sessions, terminals, and configured commands. Its running agent and terminal sessions end. This cannot be undone, but Kepler leaves the folder on disk untouched.
 
 ### The repository panel's header
 

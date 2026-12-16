@@ -61,7 +61,7 @@ Remote Access opens this Kepler from another device, such as your phone, through
 2. Click **Turn on Remote Access**.
 3. In **Name this machine**, keep the name Kepler fills in, or enter a name you recognize, then click **Turn on Remote Access** in the dialog.
 
-Remote Access stays on until you turn it off, including after Kepler restarts. By default, Kepler keeps your computer awake while Remote Access is on, so your agents keep working while you are away. To change this, use **Keep this machine awake while agents work** in **Settings → Agents → Keep agents running**. See [Remote Environments](/kepler/kepler-remote-access#turning-on-remote-access).
+Remote Access stays on until you turn it off, including after Kepler restarts. By default, Kepler keeps your computer awake while Remote Access is on, so your agents keep working while you are away. To change this, use **Keep this machine awake while agents work** in **Settings → Agents → Keep agents running**. See [Turning on Remote Access](/kepler/kepler-remote-access#turning-on-remote-access).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/remote-access-oct-2026-v4@2x.png" target="_blank" rel="noopener noreferrer">
@@ -106,7 +106,9 @@ Your phone can notify you when a session needs you and you are away from your co
 3. Under **Notifications on this phone**, turn on **Notify this phone**, and allow notifications when the browser asks.
 4. To check that they arrive, tap **Send a test**.
 
-To choose which events reach the phone, use the **Phone** column in **What to notify you about**, in **Settings → Notifications** on your computer. The column appears once a phone gets notifications. When you answer a request on another device, its notification leaves the phone. Turning off Remote Access, or removing the phone from it, stops its notifications.
+With the desktop app, Kepler holds a phone notification while you are using your computer, and sends it once you stop using the computer. While your computer's screen is locked, Kepler sends it at once. In a browser connected to Kepler, and on Linux when the system does not report idle time, Kepler holds it for up to a minute while a Kepler window is focused, and otherwise sends it at once.
+
+To choose which events reach the phone, use the **Phone** column in **What to notify you about**, in **Settings → Notifications** on your computer. The column appears once a phone gets notifications, with a box for **Replies**, **Questions**, **Permission requests**, **Approval requests**, and **Errors**. Every box starts on except **Replies**. When you answer a request on another device, its notification leaves the phone. Turning off Remote Access, or removing the phone from it, stops its notifications.
 
 ***
 
@@ -151,7 +153,7 @@ A permission request pins to the top of its session. It names the tool the agent
 | **Reject** | Refuses this call |
 | **Reject always** | Refuses it permanently |
 
-You see only the choices the agent offers. A session in Terminal mode shows the same card, with **Reject**, **Allow**, and an **Allow always** button for each scope. The agent continues as soon as you answer. If you already answered on another device, Kepler says **Already answered**. See [Agent Sessions](/kepler/kepler-agent-requests#permission-requests).
+You see only the choices the agent offers. A session in Terminal mode shows the same card, with **Reject**, **Allow**, and an **Allow always** button for each scope. The agent continues as soon as you answer. If you already answered on another device, Kepler says **Already answered**. See [Permission requests](/kepler/kepler-agent-requests#permission-requests).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/agent-permission-request-oct-2026-v2@2x.png" target="_blank" rel="noopener noreferrer">
@@ -224,8 +226,8 @@ No. Only your GitKraken account can connect. You can disconnect any single devic
 
 ## Related pages
 
-- [Remote Environments: Remote access](/kepler/kepler-remote-access)
-- [Remote Environments: Using Kepler on a phone](/kepler/kepler-remote-access#using-kepler-on-a-phone)
-- [Agent Sessions: When the agent asks you something](/kepler/kepler-agent-requests)
-- [Agent Sessions: Notifications](/kepler/kepler-agent-requests#notifications)
+- [Remote Access](/kepler/kepler-remote-access)
+- [Remote Access: Using Kepler on a phone](/kepler/kepler-remote-access#using-kepler-on-a-phone)
+- [Answering Your Agent](/kepler/kepler-agent-requests)
+- [Answering Your Agent: Notifications](/kepler/kepler-agent-requests#notifications)
 - [Kepler Quick Answers: Running Coding Agents](/kepler/quick-answers)

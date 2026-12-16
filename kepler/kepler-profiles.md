@@ -126,7 +126,13 @@ To reorder your profiles, drag a row by its handle, use **Move profile up** and 
 
 ## Quit with several profiles open
 
-**Quit**, from any profile's window, quits every profile. While **Keep agents and terminals running after Kepler quits or restarts** is on, **Quit & End Sessions** also ends the sessions in all of them. While another profile is running, the tray's **Quit** reads **Quit All**. To quit only one profile other than the default, choose **Quit *profile*** from the tray or from that profile's app menu. Kepler asks once, and any profile with agent sessions still working asks before it quits. When Kepler installs an update, it closes and reopens every profile that was running.
+Which profiles quit depends on where you choose **Quit**:
+
+- **Quit** in the default profile's window quits every profile.
+- In the window of another profile, the app menu offers **Quit *profile*** (Ctrl/⌘ + Q), which quits only that profile. **Quit All**, below it, quits every profile.
+- While another profile is running, the tray's **Quit** reads **Quit All**. The tray's **Quit *profile*** quits one profile other than the default.
+
+While **Keep agents and terminals running after Kepler quits or restarts** is on, **Quit & End Sessions** also ends the sessions in every profile. When you quit every profile, Kepler asks once, and any profile with agent sessions still working asks before it quits. While an update is waiting to install, the other profiles quit without asking, so the update can install. When Kepler installs an update, it closes and reopens every profile that was running.
 
 ## Delete a profile
 
