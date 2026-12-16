@@ -2,7 +2,7 @@
 
 > Kepler is GitKraken's Agentic Development Environment (ADE). It pulls every issue and pull request assigned to you into one place, then hands any of it to the coding agent you already use (Claude Code, Codex, Copilot, Cursor, Auggie, OpenCode, Grok Build, Pi, or Google Antigravity) with the context already attached.
 
-Generated: 2026-12-10
+Generated: 2026-12-16
 
 ---
 
@@ -38,7 +38,7 @@ Kepler has installers for these platforms:
 2. Run the installer.
 3. Launch Kepler.
 
-If Kepler stops at **Kepler is out of date**, you opened an older copy than the one that last used your data. Click **Open Newer Version** when a newer copy is installed, or **Update and Restart** to update this copy (not offered for a Snap install).
+If Kepler stops at **Kepler is out of date**, you opened an older copy than the one that last used your data. Click **Open Newer Version** when a newer copy is installed, or **Update and Restart** to update this copy. Kepler does not offer **Update and Restart** for a Snap or Flatpak install, or on macOS when this copy runs from a disk image or another read-only location.
 
 ***
 
@@ -326,6 +326,11 @@ While an update downloads, a chip near the trailing end of the top bar shows its
 
 When the update is ready, an **Update available** chip replaces the progress chip. It opens a popover that says what a restart does to running work, such as how many agents it stops, and offers **Restart to update**.
 
+On a Flatpak install, Kepler does not update itself. Instead, the chip reports the update Flatpak has:
+
+- **Update available**: Flatpak has a new version. When Kepler knows the package's name, the chip's popover shows the `flatpak` command that installs it.
+- **Update installed**: Flatpak has already installed the new version. To use it, quit and reopen Kepler, for example with **Quit Kepler** in the chip's popover.
+
 When an agent you installed has a newer version, an agent updates button appears there instead. Click it to choose **Update all** or **Skip these versions**. To hide the button, see [Settings → Updates](/kepler/settings-updates-help#updates).
 
 On Windows and Linux, the menu button at the leading edge of the top bar holds the full application menu (**File**, **Edit**, **View**, **Window**, **Help**), including **Settings**, **Check for Updates…**, and **About**. macOS keeps its native menu bar. To switch windows, see [Kepler windows](#kepler-windows).
@@ -530,7 +535,7 @@ Each task row shows:
 - The title
 - The repository, or every repository when the task spans several
 - The task's pull request and issue as chips, each with its state
-- Its group, when it's in one: a colored bar on the **List** layout, or a chip on a **Board** card
+- Its groups, when it's in one or more and the list isn't grouped by your groups: a colored bar on the **List** layout, or a chip on a **Board** card, each showing up to 3 group colors
 - A status control
 - What the task needs from you
 - Session activity, and a pill for its running terminals
@@ -555,9 +560,9 @@ When a session or a terminal in a task waits on you, the task's title shows in b
 
 Hover a pull request or issue chip to see its card, or click the chip to keep the card open. When the task has more than one link of that kind, the card lists them all. Right-click the chip for the link's menu.
 
-On a **Board** card, hover the group chip to see a summary of the group's tasks. Click the chip for **Open group**, **Show only this group**, **Change group**, and the grouping options. See [Arranging Your Work](/kepler/arranging-your-work).
+On a **Board** card, hover the group chip to see a summary of the group's tasks, or of each group's when the task is in several groups. Click the chip for the **Groups** submenu, **Open group** (when the group has more than 1 task), **Show only {group}**, **Group by your groups** (when the list is grouped another way, such as by status or repository), **Edit group…**, **Archive group** (when every task in the group is archived), and **Delete group…**. For a task in several groups, the menu opens with the **Groups** submenu, then lists each group with its own **Open group** (when that group has more than 1 task) and **Show only {group}**, then **Group by your groups** under the same condition. See [Arranging Your Work](/kepler/arranging-your-work).
 
-When the list is grouped by repository, a task that spans several repositories appears under each of them.
+When the list is grouped by repository, a task that spans several repositories appears under each of them. When it's grouped by your groups, a task in several groups appears under each of them.
 
 To manage a task, hover its row and open its **⋮** menu, or right-click the row. The menu holds:
 
@@ -568,14 +573,14 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Rename task** (**F2** on a focused panel)
 - A **Status** submenu. See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
 - A **Usage** submenu, with the task's budget and priority. See [Task Budgets](/kepler/kepler-task-budgets).
-- **Add to group**, or **Change group** for a task already in a group. See [Your groups](/kepler/arranging-your-work#your-groups).
+- **Add to group**, or **Groups** for a task already in a group, on a task that is not archived: a checklist with **No group** and a box for each of your groups, then **New group…** and **Manage groups…**. Until you have a group, it holds only **New group…** and **Manage groups…**. A task can be in several groups. See [Your groups](/kepler/arranging-your-work#your-groups).
 - **Move up**, **Move down**, and **Move to top of {section}**, while the list is sorted by **Manual**. See [Arranging Your Work](/kepler/arranging-your-work#sort).
 - **Manage resources…**, which opens the task's **Resources** screen, on a task that is not archived
 - **Refresh**, which re-reads the task's worktrees and its linked pull requests and issues
 - **Copy task link** (**Ctrl/⌘ + C** on a focused row), a `kepler://` link to the task
 - **Copy task prompt**
 - **Panel**, a submenu with the panel's own items, on a task open in a panel. See [The side panel](#the-side-panel).
-- **Shut down all agents**, which asks first while an agent is still working
+- **Shut down all agents**, while the task has an agent it can stop, which asks first while an agent is still working or waiting on you
 - **Archive task**, or **Restore task** when the task is already archived
 - **Delete task**
 
@@ -585,9 +590,8 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Star {count} tasks** or **Unstar {count} tasks**
 - **Status of {count} tasks**, which sets the status of every selected task
 - **New group with {count} tasks…**
-- **Add {count} tasks to group**
-- **Remove {count} tasks from group**
-- **Shut down agents in {count} tasks**, which asks first while an agent is still working
+- **Groups for {count} tasks**, a checklist of your groups, once you have at least 1 group
+- **Shut down agents in {count} tasks**, which asks first while an agent is still working or waiting on you
 - **Archive {count} tasks**
 - **Restore {count} tasks**
 - **Delete {count} tasks**
@@ -696,7 +700,7 @@ On a focused task row, these keys act on that task, or on every selected task:
 | **E** | Archive or restore the task |
 | **H** | Put the task on hold, or back to automatic |
 | **S** | Set the task's status |
-| **G** | Add the task to a group, or change its group |
+| **G** | **Move task to group**: open the task's **Add to group** or **Groups** checklist, where a task can be in several groups |
 | **R** | Rename the task |
 | **O** | Open the task page |
 | **X** / **Shift + X** | Add the task to the selection, or select every task up to this one |
@@ -727,7 +731,7 @@ Several panels open side by side, each with its own chat.
 
 If you start a task from **New task** while you're on the list, the new task opens as a panel and the list stays where it was, instead of switching to the task's page. The panel opens beside the one you're reading, or at the end in a grid. To always open it at the end, change **Where a new task opens on the Dashboard** in [Settings → Tasks](/kepler/settings-tasks#task-page-and-panels).
 
-**Open several at once.** Hover a section's header, except **Archived**, for a button that opens that section's rows in panels, up to the panel limit. A group's chip offers **Open group** for its tasks.
+**Open several at once.** Hover a section's header, except **Archived**, for a button that opens that section's rows in panels, up to the panel limit. A group's chip offers **Open group** for its tasks, when the group has more than 1.
 
 **Quick look.** Hover a task row and click **Quick look** (the eye button at the row's end) to read the task in a card over the panels, without replacing them. To keep it, click **Open as panel**. Press **Escape** or click outside the card to close it.
 
@@ -894,6 +898,8 @@ A task panel opens its changes, resources, and linked items in a **side pane**, 
 - A link to one of the task's own notes
 
 In a wide panel, the pane opens beside the sessions. Drag its edge (**Resize side pane**) to resize it, and Kepler remembers the width for each task. In a narrower panel, the pane opens over the sessions. Click the open tab again to close the pane. An item you opened from the **Resources** list shows **Back to Resources** in its title row, and one opened from **Changes** shows **Back to Changes**.
+
+When the task has more than one file, a file open in the side pane has **Previous file** and **Next file** buttons in its title row, to step through the task's files. An image you open full screen from the pane steps to the task's previous or next image.
 
 To keep a pull request, issue, note, file, or artifact open beside your sessions, choose **Open in tab**, or Ctrl/⌘ + click it in the list. It opens as a tab beside the session tabs.
 
@@ -1099,7 +1105,7 @@ What you choose in the **View** menu is saved to the view at once. To learn what
 
 The views, and the View, Your groups, search, panel, and refresh controls under them.
 
-To open several tasks at once, use the open button on a section header, or **Open group** on one of [your groups](#your-groups).
+To open several tasks at once, use the open button on a section header, or **Open group** on one of [your groups](#your-groups) with more than 1 task.
 
 In a narrow window, the search box becomes a search icon. Click it, or press **Ctrl/⌘ + F**, to open the search box.
 
@@ -1285,7 +1291,7 @@ A section that refuses the card fades, and says why when you hover over it. To r
 - **Status** shows how far the work has progressed: **Exploration**, **In Development**, **In Review**, **On hold**, **Later**, **Merged**, **Done**, **Archived**. Group by Status to see where each task is in your workflow. To rename how a status reads on your board, use **Status names** in [Settings → Tasks](/kepler/settings-tasks).
 - **Activity** shows what the task's agent sessions are doing now, from **Waiting** and **Error** down to **Idle** and **Ended**. A task lists under its most urgent session's state, or under **No sessions**, **Done**, or **Archived**. Group by Activity to see what needs a person.
 
-**Repository** is the only grouping that can list a task twice. A task with worktrees in several repositories appears under each repository.
+**Repository** can list a task more than once: a task with worktrees in several repositories appears under each repository. [Your groups](#your-groups) do the same for a task in several groups.
 
 On Todo, **Needs my attention** groups each item by what it needs from you now, most urgent first, from **Ready to merge** and **Changes requested** down to **No action needed**. Each section header has a **?** button that explains what the section holds.
 
@@ -1301,7 +1307,7 @@ Items with no repository or provider go under **No repository** and **No provide
 
 ### Your groups
 
-The other groupings arrange tasks by what Kepler can see. A group is one you make yourself: a name and a color you give to tasks that belong together, such as the tasks for one feature or one release. A task can be in 1 group at a time, and groups are available only on Tasks views.
+The other groupings arrange tasks by what Kepler can see. A group is one you make yourself: a name and a color you give to tasks that belong together, such as the tasks for one feature or one release. A task can be in several groups at once, and groups are available only on Tasks views.
 
 **Create a group.** The **New group** form asks for a **Group name** and a **Color**. Choose **Create group** to save the group. Each active group needs its own name.
 
@@ -1309,29 +1315,29 @@ The New group form.
 
 **Put tasks in a group.** You can add tasks to a group in these ways:
 
-- **When you start the task.** In the **New task** composer, click **Add to group** in the top row and pick a group, or choose **New task in this group** from a group header's menu. See [Create a task](/kepler/create-task#from-the-new-task-composer). When you start a task without picking a group, Kepler can file it under one of your groups that matches. To stop that, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks).
-- **From a task's menu.** A task's **⋮** and right-click menus, on the Dashboard and on the task page, have **Add to group**, or **Change group** for a task already in a group. Its submenu lists your groups with their colors, with the task's current group checked, and **Remove from group** for a task in a group. **New group…** opens the form with this task already in it, and **Manage groups…** opens your groups in Settings. A task with sub-tasks also offers **Group with its {count} sub-tasks**, which opens the form with the task's name and with the task and its sub-tasks in it.
+- **When you start the task.** In the **New task** composer, click **Add to group** in the top row and select one or more groups, or choose **New task in this group** from a group header's menu. See [Create a task](/kepler/create-task#from-the-new-task-composer). When you start a task without picking a group, Kepler can file it under the groups it fits, usually just one. To stop that, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks).
+- **From a task's menu.** A task's **⋮** and right-click menus, on the Dashboard and on the task page, have **Add to group**, which reads **Groups** once the task has a group. Once you have a group, its submenu is a checklist: **No group**, then your groups with their colors, with the task's groups selected. Select or clear a group to add the task to it or take it out. Select **No group** to take the task out of every group. The checklist stays open while you choose. **New group…** opens the form with this task already in it, and **Manage groups…** opens your groups in Settings. Until you have a group, these two items are all the submenu holds. A task with sub-tasks also offers **Group with its {count} sub-tasks**, which opens the form with the task's name and with the task and its sub-tasks in it.
 - **By dragging one task onto another.** Hold a dragged task over another task until a pill appears: **Create group**, or **Add to {group}** when that task has a group. Drop the task on the pill. **Create group** opens the form with both tasks in it. From the keyboard, use the menu.
-- **From a selection.** Right-click inside a selection of 2 or more tasks and choose **New group with {count} tasks…**, **Add {count} tasks to group**, or **Remove {count} tasks from group**. See [Act on several tasks at once](#act-on-several-tasks-at-once).
-- **By dropping into a group's section.** With the list grouped by your groups, drag a task into another group's section to move it there, or onto **Ungrouped** to remove it from its group.
+- **From a selection.** Right-click inside a selection of 2 or more tasks and choose **New group with {count} tasks…**, or, once you have a group, **Groups for {count} tasks** to add them to a group or take them out of one. See [Act on several tasks at once](#act-on-several-tasks-at-once).
+- **By dropping into a group's section.** With the list grouped by your groups, drag a task from one group's section into another's to move it there. The task leaves only the group you dragged it from and keeps its other groups. Drop it on **Ungrouped** to take it out of every group.
 
 To add an archived task to a group, restore the task first.
 
-Change group, in a task's menu.
+The Groups checklist, in a task's menu.
 
-**See a task's group.** Under any grouping, a task in a group shows its group's color: a bar on the left edge of a **List** row, or a chip with the group's name after a **Board** card's title. Hover over the bar or chip to see the group's name and a summary of its tasks. Click it to open the group's menu without opening the task:
+**See a task's groups.** While **Your groups** is off, a task in a group shows its group's color: a bar on the left edge of a **List** row, or a chip with the group's name after a **Board** card's title. A task in several groups shows up to 3 group colors. A **Board** chip adds **+N** for the rest, and a **List** bar adds one gray segment for them. Hover over the bar or chip to see each group's name and a summary of its tasks. Click it to open the group's menu without opening the task. For a task in several groups, the menu has a submenu for each group:
 
 | Item | What it does |
 |---|---|
-| **Open group** | Opens every active task in the group in panels. Offered when the group has more than 1 |
-| **Show only this group** | Sets the **Group** filter to this group |
-| **Group by your groups** | Turns on the **Your groups** switch, keeping the current grouping inside each group |
-| **Change group** | Moves this task to another group or a new one, or takes it out of the group |
-| **Edit group…**, **Archive group**, **Delete group…** | Act on the group itself, as from its header |
+| **Groups** | Adds this task to other groups or a new one, or takes it out of a group, as in the task's menu |
+| **Open group** | Opens the group's active tasks that the list shows, in panels, up to the panel limit. Offered when the list shows more than 1 of them |
+| **Show only {group}** | Sets the **Group** filter to this group |
+| **Group by your groups** | Turns on the **Your groups** switch, keeping the current grouping inside each group. Offered when the list is grouped another way, such as by status or repository |
+| **Edit group…**, **Archive group**, **Delete group…** | Act on the group itself, as from its header. Offered when the task is in 1 group, with **Archive group** only once every task in the group is archived |
 
 **Group the list by your groups.** Click the **Your groups** button beside **View**, press **Shift + G** from the list, or turn on the **Your groups** switch in the **View** menu. Before you have any groups, the button explains how to make one instead. With your groups on:
 
-- **With None chosen**, each group is a section, in your own order whatever the sort, followed by **Ungrouped** for tasks without a group. Each group's archived tasks are in a folded **Archived** section just after the group. A group with no tasks still has its section, so you can drop tasks into it.
+- **With None chosen**, each group is a section, in your own order whatever the sort, followed by **Ungrouped** for tasks without a group. A task in several groups is listed under each of them. Each group's archived tasks are in a folded **Archived** section just after the group. A group with no tasks still has its section, so you can drop tasks into it.
 - **With another grouping chosen**, such as **Inbox**, each group has its own sections of that grouping. On the **Board**, each group becomes a lane, and the grouping's sections become columns across every lane.
 
 A Tasks view, grouped by your groups.
@@ -1347,13 +1353,13 @@ To open the group's menu, right-click the header or click its **⋮**. Apart fro
 | **Move group to top**, **Move group up**, **Move group down**, **Move group to bottom** | Moves the group in your order |
 | **Manage groups…** | Opens **Settings → Tasks → Task groups** (below) |
 | **Archive group** | Archives the group. Offered only when every task in it is archived |
-| **Delete group…** | Removes the group after a confirmation. Its tasks stay, ungrouped, unless you select **Also delete its {count} tasks** |
+| **Delete group…** | Removes the group after a confirmation, and keeps its tasks unless you select the box to also delete them, which shows when the group has tasks. A task in no other group becomes ungrouped |
 
 You can also drag a group's header to move the group before or after another group.
 
 A group header's menu.
 
-**Archive or delete a group.** When a group's work is done and every task in it is archived, archive the group. The group leaves the Dashboard, and you can reuse its name. If you restore one of its tasks, the group comes back too, and the task stays in it. Deleting a group keeps its tasks, without a group. To delete them too, select **Also delete its {count} tasks** in the confirmation. Kepler then also deletes each task's folder and the files in it. The confirmation then offers the same worktree and branch options as deleting tasks.
+**Archive or delete a group.** When a group's work is done and every task in it is archived, archive the group. The group leaves the Dashboard, and you can reuse its name. If you restore one of its tasks, the group comes back too, and the task stays in it. Deleting a group keeps its tasks: a task in other groups stays in them, and the rest become ungrouped. When the group has tasks, you can delete them too, even those in other groups: in the confirmation, select the box to also delete its tasks. Kepler then also deletes each task's folder and the files in it. The confirmation then offers the same worktree and branch options as deleting tasks.
 
 **Manage every group in Settings.** **Settings → Tasks → Task groups** lists every group, including archived groups. There you can create, edit, reorder, restore, and delete groups. See [Task groups](/kepler/settings-tasks#task-groups).
 
@@ -1515,6 +1521,8 @@ GitHub Enterprise and GitLab Self-Hosted get sections of their own. **Milestone*
 
 **Values you include in one facet are combined.** If you select GitHub *and* GitLab under **Provider**, the list shows items from either provider. Excluded values remove items: Kepler hides an item that matches any of them. A facet with nothing chosen reads **Any** and does not narrow the list.
 
+On a Tasks view, a task you have open in a panel stays in the list while it is open, even when the filters would hide it. For example, a task you opened from a link or a notification stays listed. Search text still hides it.
+
 To find a value in a long facet, type in its **Search filters…** box. The filters you choose also show in the search box, and you can type them there instead. See [Filter from the search box](#filter-from-the-search-box). When a narrow window folds the search box into an icon, the **View** button counts the filters instead. Hover over the button to see them.
 
 ***
@@ -1586,7 +1594,7 @@ The confirmation offers the same options as deleting a task: **Also delete workt
 
 With **Also delete the branch on the remote** selected, Kepler also deletes each branch's remote copy, unless that would lose work, such as a branch with an open pull request or commits that are not on the remote. A message says which branches it kept, and why.
 
-**Restore task** replaces **Archive task** in an archived task's **⋮** menu. An archived task's header, on its task page and in its panel, shows **Restore** and **Delete** in place of the terminal and new-session buttons. Restoring takes effect at once, without asking. A restored task stays in its group, and if that group was archived, Kepler restores the group too.
+**Restore task** replaces **Archive task** in an archived task's **⋮** menu. An archived task's header, on its task page and in its panel, shows **Restore** and **Delete** in place of the terminal and new-session buttons. Restoring takes effect at once, without asking. A restored task stays in its groups. Kepler also restores any of those groups that were archived.
 
 To archive, restore, or delete several tasks at once, click **Select** on a section header in a Tasks view. A list grouped by **None** keeps 1 header with **Select**, except on a phone. The header becomes a bar with a select-all box and the actions, and the section's rows show checkboxes. You can select in 1 section at a time, and while you select, clicking a row selects it instead of opening its panel.
 
@@ -1609,7 +1617,7 @@ The bar has these buttons:
 
 The tasks you open with Shift + click or Ctrl/⌘ + click (see [Open a panel](/kepler/kepler-interface#open-a-panel)) are also a selection you can act on. While 2 or more tasks are selected, right-clicking or dragging any one of them acts on all of them. Right-clicking or dragging a task outside the selection acts on that task only. A row's **⋮** always acts on its own row.
 
-Right-clicking inside the selection opens a selection menu instead of the task menu, and each item counts the tasks it acts on. With it you can set the status of every selected task, mark them read or unread, star or unstar them, group or ungroup them, shut down their agents, and archive, restore, or delete them. **Shut down agents** asks first while an agent is still working. The group and **Status** items skip archived tasks. **Archive**, **Restore**, and **Delete** open the same batch confirmation as a section's **Select** bar. For the full menu, see [Task rows](/kepler/kepler-interface#task-rows).
+Right-clicking inside the selection opens a selection menu instead of the task menu, and each item counts the tasks it acts on. With it you can mark the selected tasks read or unread, star or unstar them, set their status, change their groups, shut down their agents, and archive, restore, or delete them. **Shut down agents** asks first while an agent is still working or waiting on you. The group and **Status** items skip archived tasks. **Archive**, **Restore**, and **Delete** open the same batch confirmation as a section's **Select** bar. For the full menu, see [Task rows](/kepler/kepler-interface#task-rows).
 
 Dragging a selected task drags the whole selection. Each drop target says how many of the tasks it accepts. After the drop, Kepler reports how many tasks moved and how many stayed where they were. Under the **Manual** sort, the tasks land together as one block.
 
@@ -1963,7 +1971,7 @@ To add an item, select its row. To take an item off the task, click **X** on its
 
 The lists show the work of every account you read from, and leave out a provider whose reads you paused in this profile. To bring its items back, turn its reads back on in **Settings → Integrations**. See [More than one account of the same provider](/kepler/issue-tracker-integrations#more-than-one-account-of-the-same-provider).
 
-On the **Pull requests** tab, with GitLab, Bitbucket, or Azure DevOps picked in the provider filter, **Create pull request** (**Create merge request** on GitLab) creates a new pull request on that host. See [Create and manage pull requests](/kepler/pull-request-integrations#create-and-manage-pull-requests).
+On the **Pull requests** tab, with GitLab, Bitbucket, or Azure DevOps picked in the provider filter, **Create pull request** (**Create merge request** on GitLab) creates a new pull request on that host. Its optional **Link to task** field starts set to this task, so Kepler adds the new pull request to it. See [Create and manage pull requests](/kepler/pull-request-integrations#create-and-manage-pull-requests).
 
 A selected issue or pull request brings its repository too, with the same branch and worktree chip a repository gets. Kepler picks the repository you used for that project before. To leave the repository out, click **X** on the chip. When no repository is chosen, click **Add its repository** to pick one.
 
@@ -2002,6 +2010,7 @@ Other ways files reach a task:
 
 - When you attach a file to a prompt, Kepler copies it into the task when you send the prompt. That copy is an uploaded copy too.
 - In a window connected to another machine, the **Files** tab also offers **Upload from this machine**, which copies files from the machine you are using.
+- Agents working on the task attach files they make for you, such as a report or a download, to its **Files** group. Code changes stay in the worktree. An agent does not add back a file you archived. It adds back a file you removed only if the file's contents have changed. To bring one back, add it again from **Resources**.
 
 To save either kind of file somewhere else, choose **Save as…** from its menu. In a window connected to another machine, the menu offers **Download…** instead, which saves the file on the machine you are using.
 
@@ -2064,7 +2073,7 @@ When you attach the repository, you can also pick the branch:
 
 Each option says where the work will happen. Kepler names a new branch for you unless you set a name. To fetch the latest branches from your remotes, click **Refresh branches**, beside **Find a branch…**.
 
-**A new branch starts from the repository's remote default branch**, not from the branch you have checked out. To start from another branch, name a base yourself:
+**A new branch starts from the repository's default base branch**, not from the branch you have checked out. That is the remote's default branch, unless you set a **Default base branch** for the repository in [Settings → Repositories](/kepler/settings-repositories#edit-a-repository). To start from another branch, name a base yourself:
 
 - A local base starts from its upstream.
 - If the local base has commits you have not pushed, the new branch starts from your local tip instead, so it includes those commits.
@@ -2091,7 +2100,7 @@ An attached folder that was removed stays on the task the same way. If you start
 
 A new worktree is a clean checkout. It has no `node_modules`, no build output, and none of the files your setup script would normally create. An agent that starts there has to install dependencies first, or its first build fails.
 
-To prepare new worktrees automatically, use **Commands**. Save a repository's setup steps once, such as `pnpm install` or a code generation step, and select **Run on worktree creation**. Each time Kepler creates a worktree for that repository, it runs those commands in order in the new worktree's folder, in the background. The agent can start before they finish. To run a command that is not set to run on creation, right-click a worktree in the context panel, point to **Run**, and choose the command.
+To prepare new worktrees automatically, use **Commands**. Save a repository's setup steps once, such as `pnpm install` or a code generation step, and select **Run on worktree creation**. Each time Kepler creates a worktree for that repository, it runs those commands in order in the new worktree's folder, in the background. An agent session that starts in that worktree, from a task launch or from another agent, waits until those commands finish. If a command fails, the session still starts. Commands you run later from **Run** do not hold a session back. To run a command that is not set to run on creation, right-click a worktree in the context panel, point to **Run**, and choose the command.
 
 **Copy ignored files such as `.env` into new worktrees.** A new worktree has none of the Git-ignored files in your checkout. List the ones a worktree needs in a `.worktreeinclude` file at the repository's root, in `.gitignore` syntax. Kepler copies the matching files from your checkout into each new worktree, before any **Run on worktree creation** command runs, and never overwrites a file that is already there. Lines that start with `!` are skipped.
 
@@ -2161,7 +2170,7 @@ Writing a note with a title and Markdown content.
 
 To rename a note, click its name while you are in the note, press **F2** on the open note, or choose **Rename note** from its right-click menu. The name becomes a field. Press **Enter** to keep the new name, or **Escape** to restore the old one. A note with no name reads **Untitled note**. The task's **Prompt** cannot be renamed.
 
-To edit an open note, click **Edit**, or press **Enter** on the focused note. The note opens in Kepler's code editor, with highlighted Markdown, line numbers, and find. To save, press **Ctrl/⌘ + S**. If the note changed while you were editing it, such as when an agent wrote to it, Kepler stops the save and asks first: **Save anyway** keeps your version, and the note's history keeps the version it replaces.
+To edit an open note, click **Edit**, or press **Enter** on the focused note. The note opens in Kepler's code editor, with highlighted Markdown, line numbers, and find. To save, press **Ctrl/⌘ + S**. If the note's text changes somewhere else while you are editing it, such as when an agent writes to it, Kepler shows a notice that the note changed. Click **Show changes** to see what changed, or **Load latest and discard my edit** to start again from the newest version. To keep your version, click **Save anyway**. The note's history keeps the version it replaces.
 
 Beside **Edit**, **Copy** copies the note and **Save as…** saves it as a Markdown file. If you leave an edit unsaved, Kepler keeps it as a draft: the note reads **Unsaved draft**, and **Edit** becomes **Resume draft**.
 
@@ -2253,12 +2262,12 @@ To rename, archive, or delete a task, open the **Task actions** (**⋮**) menu o
 |---|---|
 | **Mark as read** / **Mark as unread** | **Mark as read** appears while any of the task's sessions is unread, and marks them all read. Otherwise the menu offers **Mark as unread** |
 | **Rename task** | Turns the name into a field. **Auto-name** suggests a name from the task's prompt and resources |
-| **Add to group** | Puts the task in one of [your groups](/kepler/arranging-your-work#your-groups) or a **New group…**, or takes it out with **Remove from group** |
+| **Add to group** | On a task that is not archived, opens a checklist of [your groups](/kepler/arranging-your-work#your-groups) to put the task in one or more of them, or in a **New group…**. Once the task has a group, the item reads **Groups**, and **No group** takes the task out of every group. **Manage groups…** opens your groups in Settings |
 | **Manage resources…** | Opens the task's **Resources** screen. See [What a task holds](#what-a-task-holds) |
 | **Copy task link** | Copies a Kepler link to the task. **Ctrl/⌘ + C** on a focused task row does the same |
 | **Refresh** | Reads the task's worktrees and its pull requests and issues again |
 | **Archive task** | Moves the task out of the active list and stops its running agents. Its sessions and resources are kept, and prompting it puts it back |
-| **Restore task** | Replaces **Archive task** on an archived task, and returns it to the active list and its group |
+| **Restore task** | Replaces **Archive task** on an archived task, and returns it to the active list and its groups |
 | **Delete task** | Removes the task along with its sessions and resources, and deletes the task's folder and the files in it. On the task page, **Ctrl/⌘ + Shift + Backspace** does the same |
 
 **Kepler suggests archiving a finished task.** When a task meets all of these conditions, its header asks *Ready to archive?* with an **Archive** button:
@@ -2303,7 +2312,7 @@ If you paste a Kepler link to a task or a session into the chat, the agent can u
 
 | Tool | What it does |
 |---|---|
-| `task_get` | Read a task: its status, group, places to work, notes, files, links, related tasks, and sessions |
+| `task_get` | Read a task: its status, groups, places to work, notes, files, links, related tasks, and sessions |
 | `task_list` | Find tasks by name, prompt, notes, or files, filtered by status, hold, repository, or [group](/kepler/arranging-your-work#your-groups) |
 | `task_note_read` | Read one note's full text |
 | `task_note_history` | List a note's saved versions, or the task's notes that have history |
@@ -2361,7 +2370,7 @@ An agent cannot type into a terminal, or run a command that is not one of the re
 | Tool | What it does |
 |---|---|
 | `task_create` | Create a *separate* task, linked back to this one as a sub-task, follow-up, or related task, optionally with a [budget](/kepler/kepler-task-budgets) and priority. Nothing starts on it |
-| `task_update` | Set the task's status or hold, set it aside for **Later**, rename it, move it to a group, change its budget or priority, restore it from the archive, or adopt another task into the agent's own work. A hold can lift by itself, such as when CI finishes on the task's pull request |
+| `task_update` | Set the task's status or hold, set it aside for **Later**, rename it, add it to a group or take it out of one or all of its groups, change its budget or priority, restore it from the archive, or adopt another task into the agent's own work. A hold can lift by itself, such as when CI finishes on the task's pull request |
 | `task_archive` | Archive a task and keep its sessions. It can also delete the task's worktrees and merged branches |
 | `watch_pr` | Watch the task's open pull request. Kepler wakes the agent when checks finish, a review or comment arrives, or the pull request gets conflicts, merges, or closes |
 
@@ -2369,7 +2378,7 @@ An agent cannot type into a terminal, or run a command that is not one of the re
 
 | Tool | What it does |
 |---|---|
-| `session_start` | Start an agent session on a task, such as a delegate or a reviewer, with a first message. It can start without the task's context |
+| `session_start` | Start an agent session on a task, such as a delegate or a reviewer, with a first message, with or without the task's context. In a worktree whose **Run on worktree creation** commands are still running, the session starts once they finish |
 | `session_send` | Send another session a prompt or a message, or stop its running turn |
 | `session_update` | Rename a session, or restore an archived session without starting it |
 | `session_archive` | Archive a session. A session cannot archive itself |
@@ -2388,7 +2397,10 @@ An agent cannot type into a terminal, or run a command that is not one of the re
 | `issue_list` / `issue_search` / `issue_get` / `pull_request_list` / `pull_request_get` | Find and read issues and pull requests on your connected providers |
 | `issue_create` / `issue_update` / `issue_delete` | Create, edit, close, reopen, or delete an issue on GitHub, GitHub Enterprise, GitLab, Jira, or Azure DevOps, as one of your connected accounts, and a Linear issue, Trello card, or Asana task through an account connected in **Settings → Integrations**, with **Read issues and PRs in this profile** also on for Asana. Deleting one always asks you first, and a deleted item shows as **Deleted** on the task |
 | `issue_relationships` / `issue_relationship_update` | Read a GitHub issue's parent and sub-issues, and change them on GitHub.com. Replacing an issue's existing parent asks you first |
-| `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen (decline only, on Bitbucket Cloud), and merge a pull request on GitHub.com, GitHub Enterprise, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging and deleting ask you first |
+| `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen (decline only, on Bitbucket Cloud), and merge a pull request on GitHub.com, GitHub Enterprise, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging, deleting, declining a Bitbucket Cloud pull request, and converting an Azure DevOps pull request to a draft ask you first |
+| `pr_review_list` / `pr_review_submit` / `pr_review_thread_update` / `pr_review_dismiss` / `pr_review_request_options` / `pr_review_request_update` | On GitHub.com and GitHub Enterprise: read a pull request's reviews and review threads, submit a review, reply to a thread or resolve or reopen it, dismiss a review, and request, remove, or re-request reviews. Every change asks you first |
+
+An agent can open a pull request as a draft, except on Bitbucket Cloud and on a host or plan without drafts. It can link the new pull request to its own task, or to another task in [its own work](#what-runs-at-once-and-what-asks-you). On GitHub and Azure DevOps, an agent can also mark a draft ready for review or convert a pull request back to a draft.
 
 ### What runs at once, and what asks you
 
@@ -2413,6 +2425,8 @@ These requests wait for your approval:
 - Stopping a terminal you opened
 - Changing an Action's prompt
 - Merging a pull request or adding it to a merge queue
+- Submitting, replying to, resolving, reopening, or dismissing a GitHub pull request review, or changing its review requests
+- Converting an Azure DevOps pull request to a draft, which clears its reviewer votes
 - Deleting an issue, a Trello card, an Asana task, or a pull request
 - Declining a Bitbucket Cloud pull request
 - Replacing a GitHub issue's parent
@@ -2434,6 +2448,8 @@ The request appears as an approval card above the asking session's composer, wit
 - Starting a session in a more permissive mode or on a task outside its own work
 - Deleting an item on a connected provider, such as an issue or a pull request
 - Declining a Bitbucket Cloud pull request
+- Changing a GitHub pull request's reviews or review requests
+- Converting an Azure DevOps pull request to a draft
 - Replacing an issue's parent
 - Changing a task's budget or priority
 - Adding or replacing a Run command
@@ -2511,11 +2527,11 @@ The **⋮ Task actions** menu holds these items:
 - The task's **Status** submenu.
 - **Resume standby sessions**, while Usage Saver has put, or is putting, one of the task's sessions on standby and the task is not archived.
 - The **Usage** submenu, on a task that is not archived, which sets, changes, or removes the task's budget and sets its **Priority**: **High priority**, **Automatic**, or **Low priority**. A **Low priority** task goes on standby first when a usage limit runs low. See [Task Budgets](/kepler/kepler-task-budgets).
-- **Add to group**.
+- **Add to group**, on a task that is not archived, which reads **Groups** once the task has a group. Its checklist adds the task to one or more of your groups, or takes it out of them. A task with sub-tasks also offers **Group with its {count} sub-tasks**. See [Your groups](/kepler/arranging-your-work#your-groups).
 - **Manage resources…**, on a task that is not archived, which opens the task's **Resources** screen. See [What a task holds](/kepler/tasks-and-resources#what-a-task-holds).
 - **Refresh**, which reads the task's worktrees and its pull requests and issues again.
 - **Copy task link**, which copies a Kepler link that opens this task, and **Copy task prompt**.
-- **Shut down all agents**, while any are running. When an agent is still working, Kepler asks you to confirm first.
+- **Shut down all agents**, while any are running. When an agent is still working or waiting on you, Kepler asks you to confirm first.
 - **Archive task** and **Delete task**. On an already-archived task, **Restore task** replaces **Archive task**.
 
 ### Rename a task
@@ -2891,6 +2907,7 @@ The file viewer shows each kind of file in its own way:
 - **Code and text**, with syntax highlighting, scrolled to the line you opened it at, with that line marked. **Wrap lines** turns soft wrapping on and off.
 - **Markdown**, rendered, with a **Preview** / **Source** toggle. A Markdown file opened at a line, such as from a path an agent wrote, opens in **Source** so you see the line.
 - **Images and SVG**, fitted to the pane, with **Fit** and **100%**.
+- **PDFs**, in a PDF viewer. On a phone, the viewer offers **Open PDF** instead, which opens the file in a new tab.
 - Anything else gets a **No preview for this file** card with the options available in this window: **Open in default app**, **Show in Finder** (macOS), **Show in Explorer** (Windows), or **Show in file manager** (Linux), and **Copy path**.
 
 **Copy contents**, on the viewer's toolbar beside **Wrap lines**, copies the file's whole text once it has loaded. It shows only when the window can write to the clipboard, and it's unavailable while the file has an unsaved edit or only part of a very large file is loaded.
@@ -3356,10 +3373,10 @@ The New task composer's buttons, above and below the prompt.
 | **Add issue** → **Issues** | Attaches issues from your connected trackers. For Linear, pick a team or **Project** to list everyone's open issues, not just yours |
 | **Add PR** → **PRs** | Attaches pull requests from your connected hosts |
 | **Add context** | Attaches files and links the agent can read. A folder to work in goes through **Add repo or folder** |
-| **Add to group** | Starts the task in one of your groups, or a **New group…** |
+| **Add to group** | Starts the task in one or more of your groups, or a **New group…** |
 | **Budget** (the piggy bank) | Limits how much the task can spend: **Small**, **Medium**, **Large**, or **Custom…**. See [Task Budgets](/kepler/kepler-task-budgets) |
 
-When you pick no group, Kepler files the new task under one of your groups if it matches one. It never creates a group. To stop this, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks). A group header's menu also starts a task in that group, with **New task in this group**. See [Arranging your work](/kepler/arranging-your-work#your-groups).
+When you pick no group, Kepler files the new task under the groups it fits, usually just one. It never creates a group. To stop this for every task, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks). To skip it for one task, choose **No group** under **Add to group**. A group header's menu also starts a task in that group, with **New task in this group**. See [Arranging your work](/kepler/arranging-your-work#your-groups).
 
 You can paste or drop a folder into the prompt to refer the agent to it. If an attached file is gone from disk when you start, Kepler names it and keeps your draft.
 
@@ -3418,7 +3435,7 @@ Each attached repository gets a chip with 3 segments:
 
 A repository chip, with its base branch and Isolated worktree controls.
 
-- **Base branch**: by default, the task gets a new branch from **the repository's remote default branch**. Open the segment to branch off a different branch, to work directly on an existing one, or to take the repository's **current** branch in place.
+- **Base branch**: by default, the task gets a new branch from the repository's **Default base branch**. That is the remote's default branch, unless you set another on the repository's page in [Settings → Repositories](/kepler/settings-repositories#edit-a-repository). Open the segment to branch off a different branch, to work directly on an existing one, or to take the repository's **current** branch in place. For a repository you added to Kepler, hover over a branch in that list and click **Set as default base branch** to make it the default for new tasks.
 - **Branch name**: the new branch's name, suggested from your prompt as you type. Click it to edit it. See [Naming the branch](#naming-the-branch).
 - **Isolated worktree**: an on/off toggle, on by default, that gives the task its own working copy. Turn it off to have the task share your repository folder, so a branch switch there moves your checkout. See [Tasks and Resources](/kepler/tasks-and-resources#worktrees-and-working-in-place).
 
@@ -3679,8 +3696,9 @@ When the menu cannot offer the usual choices, it shows one of these messages:
 |---|---|
 | **Loading your last agent choice…** | Kepler is restoring the agent you used last |
 | **Set up a coding agent** | No agent is set up. See below |
-| **Sign in to {agent} to start a session** | The chosen agent is installed but signed out |
-| **{agent} didn't share its options** | Kepler could not read the agent's models and modes. You can still start a session on the agent's own model and mode, or click **Retry** |
+| **Sign in to {agent} to start a session** | The chosen agent is installed but signed out. Click it to sign in |
+| **{agent} didn't share its options** | Kepler could not read the agent's models and modes, but you can still start a session with your saved choices, if any, or the agent's own model and mode. Click **Retry**, or click **Use defaults instead** to drop your saved choices |
+| **Not available for this account** | Some of your saved models, modes, or options are ones this account does not offer, and the menu lists them. Click **Use defaults instead**, or **Retry** |
 
 To set one up from **Set up a coding agent**, click **Install or locate {name}** for an agent. If you installed an agent yourself, click **Rescan**. If your agents are on another machine, click **Choose** to open **Settings → Remote environments**.
 
@@ -4189,7 +4207,7 @@ An agent that cannot use Kepler's workspace tools gets a copy instead. Kepler at
 | **Updating Kepler** | Warns only about agents the update would interrupt. Shell tabs keep running and come back after the restart | Warns how many agent sessions the restart will stop |
 | **Quit & End Sessions** | In the app and tray menus, including when only shell tabs are open. Ends the sessions as Kepler quits, asking first only if one is mid-turn or still has live work (**End Sessions and Quit**); you can continue each session again from its task | Not applicable |
 
-With more than one [profile](/kepler/kepler-profiles) running, the tray's **Quit** reads **Quit All**. **Quit** in any profile's window asks once, **Quit all profiles?**, then quits every profile, and **Quit & End Sessions** ends the sessions in all of them. An update closes and reopens every running profile.
+With more than one [profile](/kepler/kepler-profiles) running, the tray's **Quit** reads **Quit All**. **Quit** in the default profile's window, or **Quit All** in another profile's window, asks once, **Quit all profiles?**, and then quits every profile. **Quit & End Sessions** ends the sessions in all of them. In another profile's window, **Quit *profile*** (Ctrl/⌘ + Q) quits only that profile. See [Quit with several profiles open](/kepler/kepler-profiles#quit-with-several-profiles-open). An update closes and reopens every running profile.
 
 While Kepler reattaches, an overlay covers the session, and the session offers no actions until it is back. If the reattach fails, click **Resume** to pick up from the saved conversation. If a session's background process stops, the session also keeps its conversation instead of starting a new one.
 
@@ -4213,7 +4231,7 @@ If a session cannot continue, its resume bar says what happened and offers the s
 | The agent is not installed or cannot run this session | Fix the install or its path in agent settings, then resume |
 | The worktree or folder was removed, or cleaned up to save disk space | Click **Resume**. Kepler recreates it before the session continues |
 | Another copy of the agent may still be running this conversation | Close the other copy, then resume. If Kepler cannot confirm it stopped, **Resume anyway** asks you to confirm first, because 2 agents would work on the same conversation and files |
-| The agent no longer has this conversation | You can still read it. Archive the session, or start a new conversation |
+| The agent no longer has this conversation | You can still read it, or archive the session, unless Kepler has nothing saved for it either: then the bar offers only **Delete session**. To go on, click **Continue in new session** on the task page or in a Dashboard group tab, which drafts a new session that reads this conversation first (see [Branching and renaming a session](#branching-and-renaming-a-session)), or click **Start new conversation** elsewhere |
 | A Claude Code Terminal session's restart found Claude's background worker still running the conversation (*To resume this conversation, restart the session again.*) | Restart the session again |
 
 If the bar has more detail, it shows **Details**, which opens the **Diagnostics** behind it, with **Copy** for a bug report.
@@ -4236,6 +4254,8 @@ A Chat turn that fails on the provider's side says which kind of failure it hit 
 - *{name} hit a temporary server error. Try again shortly.*
 
 **Kepler retries a turn that an overloaded model or a temporary server error cut off.** It keeps trying for up to 12 hours, and each try asks the agent to continue, in a prompt from Kepler marked **Retrying after a model or server error**; Kepler never resends your prompt. The session shows **Kepler will retry at {time}** with the try count, **Retry now**, and **Stop retrying**, and Kepler notifies you if the turn is still failing. To turn this off, clear **Settings → Agents → Keep agents running → Retry automatically when the model is overloaded**. With the setting off, or once the tries run out, the session offers **Retry** and **Keep retrying**.
+
+**Kepler continues a turn cut off when the agent stops unexpectedly.** If the agent's process stops partway through a turn, Kepler starts it again and asks it to continue, in a prompt marked **Continuing after the agent stopped mid-turn**. It does this at most 3 times in 5 minutes. When Kepler does not continue the turn itself, the session reads *{name} stopped partway through a turn.* and offers **Continue** beside **Resume** or **Restart**. If the turn cannot be continued, resume the session, then ask the agent to carry on. To turn this off, clear **Settings → Agents → Keep agents running → Continue turns cut off when an agent stops unexpectedly**.
 
 While the agent itself retries a failed turn, the session shows **{name} is retrying** with the try number and *Next try at {time}.*
 
@@ -4335,6 +4355,7 @@ A structured question, rendered in the conversation.
 
 Both kinds work the same way otherwise:
 
+- When the agent writes its own introduction to the question, Kepler shows it above the form.
 - Options show a label and, when the agent supplied one, a description.
 - A new question takes focus, so you can press **1** to **9** to pick an option by the number shown on it. Double-click an option to pick it and move on.
 - **Other...** opens a free-text field (*Type your answer...*). For a single-choice question, your text is the whole answer. On a multi-select, it joins the selected options. For Codex, this field replaces Codex's own **None of the above** option.
@@ -4342,6 +4363,8 @@ Both kinds work the same way otherwise:
 - **Chat about this** declines the form so you can answer in your own words in the chat.
 - **Cancel** declines the form and ends the agent's turn. **Escape** does the same.
 - If the agent set a deadline, the form counts down (**{count} seconds remaining**). A form that was never answered is recorded as **Left unanswered** instead of staying on screen as if you had submitted it.
+
+In a Chat session, an unanswered question that has scrolled out of view shows a **Needs answer** chip above the message box, with the question's text. Click the chip to jump back to the question.
 
 A restored session shows the question and the answers you gave as a read-only record.
 
@@ -4376,6 +4399,8 @@ Some actions that an agent asks Kepler itself to do, through Kepler's workspace 
 - Adopting another task into a session's work, or dropping it.
 - Deleting a worktree.
 - Merging a pull request, deleting a pull request or an issue, or declining a Bitbucket Cloud pull request.
+- Submitting, replying to, resolving, reopening, or dismissing a GitHub pull request review, or changing its review requests.
+- Converting an Azure DevOps pull request to draft, which clears its reviewer votes.
 - Changing a task's budget, raising its priority, or replacing a priority someone else set.
 - Changing a repository's sync settings, or adding, replacing, or deleting one of its Run commands.
 - Starting a Run command in a new terminal, when the repository is not trusted or the command is set to ask first, or stopping a terminal you opened.
@@ -4385,7 +4410,7 @@ Some actions that an agent asks Kepler itself to do, through Kepler's workspace 
 - Overwriting a theme file.
 - Changing a Kepler setting that affects your accounts, your privacy, other tools, what runs, or where files go. Only **Ask Kepler** can change settings. See [Ask Kepler](/kepler/ask-kepler#finding-and-changing-settings).
 
-Agents can create, edit, close, and reopen pull requests and issues on your connected hosts and trackers as one of your accounts without asking. That includes Linear issues, Trello cards, Asana tasks, and pull requests on GitHub Enterprise Server. Deleting a Linear issue, a Trello card, or an Asana task always asks. So does merging a GitHub Enterprise Server pull request or adding it to the merge queue. A deleted Trello card is gone for good. A deleted Linear issue or Asana task goes to its trash, where it can be restored for 30 days.
+Agents can create, edit, close, and reopen pull requests and issues on your connected hosts and trackers as one of your accounts without asking, except declining a Bitbucket Cloud pull request. That includes Linear issues, Trello cards, Asana tasks, and pull requests on GitHub Enterprise. Marking a GitHub draft ready for review, converting a GitHub pull request to draft, and publishing an Azure DevOps draft for review also run without asking. Deleting a Linear issue, a Trello card, or an Asana task always asks. So does merging a GitHub Enterprise pull request or adding it to the merge queue. A deleted Trello card is gone for good. A deleted Linear issue or Asana task goes to its trash, where it can be restored for 30 days.
 
 Kepler tells the agent that the request is waiting, and the agent can keep working; your answer reaches the agent's inbox later. Meanwhile, the session reads **Approval needed** or **Approval needed, destructive**.
 
@@ -4403,7 +4428,9 @@ These requests offer neither answer, and each one asks on its own:
 - A setting change, including an Action's prompt.
 - Adopting a task.
 - Deleting a pull request, an issue, a Linear issue, a Trello card, or an Asana task, declining a Bitbucket Cloud pull request, or replacing a GitHub issue's parent.
-- Merging a GitHub Enterprise Server pull request or adding it to the merge queue, or merging a GitLab Self-Hosted merge request or adding it to the merge train.
+- Merging a GitHub Enterprise pull request or adding it to the merge queue, or merging a GitLab Self-Hosted merge request or adding it to the merge train.
+- Submitting, replying to, resolving, reopening, or dismissing a GitHub pull request review, or changing its review requests.
+- Converting an Azure DevOps pull request to draft.
 - Changing a task's budget, raising its priority, or replacing a priority someone else set.
 - Adding, replacing, or starting a Run command.
 - Starting a session in a more permissive mode.
@@ -4640,7 +4667,12 @@ An account on a third-party Claude provider shows no usage. If Kepler cannot fet
 
 When a usage limit is spent, Kepler holds the prompts you queue until the limit resets. It starts holding them as soon as the account's usage reading or the agent's own report shows the limit is spent. The queue banner reads **Held until the usage limit resets at {time}.**, and a session that Kepler continues at the reset reads **Waits until {time}**.
 
-The prompts go out on their own shortly after the reset, even with no Kepler window open and across a restart. To release one session's queue early, click **Send now**. A spent limit on one model does not hold prompts for the account's other models. For an agent that reports no reset time, such as Grok Build, Cursor, OpenCode, or Pi, Kepler holds the queue and tries one message again later, and the banner says when.
+The prompts go out on their own shortly after the reset, even with no Kepler window open and across a restart. To release one session's queue early, click **Send now**. For an agent that reports no reset time, such as Grok Build, Cursor, OpenCode, or Pi, Kepler holds the queue and tries one message again later, and the banner says when.
+
+While an account-wide limit is spent, Kepler holds prompts for the whole account. In Chat sessions, these limits hold only some of the account's sessions:
+
+- A spent Claude Code limit for one model, such as the weekly Opus limit, holds only the sessions on that model. Sessions on the account's other models keep sending.
+- A spent limit on one of OpenCode's providers holds only the Chat sessions on that provider.
 
 If a turn hits the limit before the agent produced anything, the turn is not lost: Kepler sends the same prompt again after the reset.
 
@@ -4752,7 +4784,7 @@ A task page whose header shows Spent beside the budget gauge, above the Stopped 
 
 ## When a task spends fast
 
-Kepler compares how fast each task spends with your alert line: the rate set under **Alert when a task or chat spends faster than** in **Settings → Tasks → Budgets and spending**. When a task spends faster than that, a **Spending fast** alert appears on the task, and Kepler notifies you. Choose **Keep going**, **Wrap up** to have the agent finish and report, or **Stop**. **Change** in the alert takes you to the alert line in Settings.
+Kepler compares how fast each task spends with your alert line: the rate set under **Alert when a task or chat spends faster than** in **Settings → Tasks → Budgets and spending**. When a task spends faster than that, a **Spending fast** alert appears on the task, and Kepler notifies you. Choose **Keep going**, **Wrap up** to have the agent finish and report, or **Stop**. **Wrap up** appears while one of the task's sessions is running a turn on the account that is spending fast. It asks only the sessions on that account to finish, and the task's other sessions keep working. **Change** in the alert takes you to the alert line in Settings.
 
 The same alert line covers chats that belong to no task, such as Ask Kepler and repository chats, in Chat mode while they are not archived. A **Spending fast** notice appears in the chat with **Wrap up** (while a turn that can wrap up is running), **Stop**, and **Keep going**. Once the chat's turn has ended, the notice says so. Kepler keeps watching the chat's next turn.
 
@@ -5002,7 +5034,7 @@ Right-click a file row for its menu. It includes these items, in this order:
 
 - **Edit working copy**, on a file shown from a commit. See [Editing in place](#editing-in-place).
 - In commit mode, **Stage file** or **Unstage file**.
-- **Discard changes**, in **Working changes**.
+- **Discard changes**, in **Working changes**. In **Files**, it is offered on a file with uncommitted changes and on an untracked file.
 - **Open in editor**.
 - An **Open in** submenu with your editors, **Open in default app**, **Show in Finder** (macOS), **Show in Explorer** (Windows) or **Show in file manager** (Linux), and **Open file on {provider}** when the file exists on a supported host.
 - **Save as…**, which saves a copy of the file. It is offered for a single file shown as it is on disk, such as in **Working changes**, **All changes**, or **Files**, that is not a submodule. In a window connected to another machine, it reads **Download…**.
@@ -5215,7 +5247,7 @@ To discard changes:
 
 - **Discard changes** on a row, or **Delete** on a focused row (**Backspace** on a Mac), asks first. Your current version goes to the Trash (the Recycle Bin on Windows), so you can get it back. If Kepler cannot use the Trash, the confirmation says the change is permanent.
 - On a file with staged and unstaged changes, discarding removes only the unstaged changes. Discard again to remove the staged ones too.
-- **Discard folder**, in a folder's menu, discards the files under it.
+- **Discard folder**, in a folder's menu, discards the files under it. In **Files**, a folder offers it when it holds untracked files and none of its tracked files has uncommitted changes. It then discards only the untracked files.
 - **Discard** in the tree's toolbar discards the selected files, or every listed file when nothing is selected. Its label says which, and it asks first. To discard every listed file instead of the selection, Alt/⌥ + click it.
 - **Discard** is unavailable on a conflicted file until you resolve the conflicts.
 - **Delete** in the row menu moves the file to the Trash, and Git reports the deletion like any other.
@@ -5538,7 +5570,9 @@ Every desktop profile has a **Repos** view in the Dashboard's tab row. To add an
 
 The view lists your repositories on the left, with how many active tasks and worktrees each one has. Select a repository to open its commit graph as a panel beside the list.
 
-The Repos view on the Dashboard, marked Experimental, with acme-api, acme-docs and acme-web listed on the left and acme-web open: its header shows the main branch switcher, 2 tasks and 2 worktrees, Run commands, Fetch and the panel toggles. The commit graph on Active work lists main and the task branches kepler/product-search and kepler/fix-cart-total with their commits above main's history, with Add product search and Fix the cart total as task chips in the scope bar, and the Details tab shows the selected commit, Format prices with two decimals.
+To add repositories, click **Add Repositories** at the foot of the list, or **Or add repositories** on the **Select a repository** panel. Both open the **Add Repositories** dialog. See [Add a repository](/kepler/settings-repositories#add-a-repository).
+
+The Repos view on the Dashboard, marked Experimental, with acme-api, acme-docs and acme-web listed on the left above the Add Repositories button, and acme-web open, its row showing the star and its actions button. The acme-web panel shows the main branch switcher, Fetch and a commit graph on Active work with main and the task branches kepler/product-search and kepler/fix-cart-total, and the Details tab shows the selected commit, Format prices with two decimals.
 
 The view's toolbar works like the other Dashboard views' toolbars (see [Arranging Your Work](/kepler/arranging-your-work#group)):
 
@@ -5546,12 +5580,13 @@ The view's toolbar works like the other Dashboard views' toolbars (see [Arrangin
 - **Group by**, in the **View** menu, groups the list by **Inbox**, **Project**, or **None**.
 - **Refresh** fetches every listed repository.
 
-Right-click a repository in the list for these items:
+Right-click a repository in the list, or point to it and click its **⋮** button, for these items:
 
 - **Open beside** and **Open in new Repos view**.
 - **Star**, or **Unstar** for a starred repository.
 - **Start a task…** and **Ask about this repository**, for a trusted repository.
 - **Open in terminal** and **Repository settings**.
+- **Remove repository…**, which asks you to confirm, then removes the repository from Kepler and deletes its sessions, terminals, and configured commands. Its running agent and terminal sessions end. This cannot be undone, but Kepler leaves the folder on disk untouched.
 
 ### The repository panel's header
 
@@ -5761,7 +5796,7 @@ The agent can read your tasks and sessions and act on them through Kepler's own 
 
 The chat can answer questions about your own usage, from the usage insights Kepler keeps on your computer. For example, you can ask how many tokens or how much cost your agents used this week, how long agents worked or waited on you, how often you hit a usage limit, or how quickly your pull requests merged.
 
-To discuss a card on the [Insights](/kepler/kepler-insights) page, click **Discuss with Kepler** in the card's (i) popover or right-click menu. A new chat opens with the card attached as a chip that names the period and filters. Click the chip to open Insights at that card.
+To discuss a card in the [Insights](/kepler/kepler-insights) view, click **Discuss with Kepler** in the card's (i) popover or right-click menu. Kepler attaches the card as a chip that names the period and filters. If the panel is open on a chat, the chip joins that chat's message box. Otherwise, a new chat opens with the chip. Click the chip to open Insights at that card.
 
 ### Finding and changing settings
 
@@ -5857,7 +5892,7 @@ To go back, click a view's tab or the **Automations** tab again, or press <kbd>E
 
 ## Create an automation
 
-Click **New automation** at the bottom of the Automations list. Before you have any automations, the page shows the templates straight away.
+Click **New automation** (**+**) in the header of the Automations list, next to the **All** and **Unread** filter. With no run selected, the summary has a **New automation** button too. Before you have any automations, the page shows the templates straight away.
 
 The New automation dialog: describe it, pick a template, or start blank.
 
@@ -5913,7 +5948,13 @@ The Automations page lists your automations, each with its runs. **Needs you**, 
 
 The Automations page, with a finished run selected and a failed run in Needs you.
 
-Click a run to open it beside the list. A run that started a task shows the agent's session, where you answer its questions and approvals as you would in the task. Otherwise you see the run's details, with **Open item** and **Edit automation**. With no run selected, the page shows a summary of today's runs.
+Click a run to open it beside the list. A run that started a task shows the agent's session, where you answer its questions and approvals as you would in the task. Otherwise you see the run's details, with **Edit automation**, and **Open item** for a run on an issue or pull request.
+
+With no run selected, the page shows a summary of your runs:
+
+- How many runs need you, are running or queued, finished today, and failed today
+- The runs that need you, and the recent runs
+- Each automation with its last run, and its last 10 runs as colored squares. Hover a square for that run's status. Click it to open the run while it is still in the list.
 
 Each run's task also appears in your task list, with an **Automation** badge on its row. When a run finishes, Kepler marks its task **Done**, until you send the task a message. Right-click a run to **Pin** it, **Mark as unread**, **Open in Tasks**, or **Clear from Needs you**.
 
@@ -5932,7 +5973,7 @@ Each automation's row has these controls:
 
 **Duplicate** opens a copy in the form. If you save a copy that does exactly what the original does, Kepler asks you to confirm, since each run would then happen twice.
 
-A paused automation is dimmed and marked **Paused** in the list, and starts no runs. To start it again, choose **Resume** from its **More actions** menu.
+A paused automation is dimmed and marked **Paused** in the list, and starts no runs on its own. You can still run it once with **Run *name* now** or **Check *name* now**, and it stays paused. To start it again, choose **Resume** from its **More actions** menu.
 
 You cannot delete an Action while an automation runs it. Delete the automation first.
 
@@ -5971,7 +6012,7 @@ Insights in Kepler by GitKraken is a Dashboard view of cards about your agent wo
 
 ## Open Insights
 
-To open the Insights view, click the **Insights** tab, the last one in the Dashboard's tab row. The view opens with a greeting for the period, then a row of key numbers, then the cards. The key numbers are:
+To open the Insights view, click the **Insights** tab, the last one in the Dashboard's tab row. The view opens with a greeting for the period, then a row of key numbers, then the cards. Beside the greeting are the agents that worked most in the period: up to 3, then a count of the rest. The key numbers are:
 
 - **Cost**: what agents cost in the period.
 - **Merged PRs**: pull requests from Kepler tasks merged in the period.
@@ -5979,7 +6020,7 @@ To open the Insights view, click the **Insights** tab, the last one in the Dashb
 - **Redirected**: the times you stopped an agent or denied a request, then told it what to do instead. Click the number to see those sessions.
 - **Added mid-run**: the messages you sent while an agent was working.
 
-The Insights view on the Dashboard, with Last 7 days, Filter and Refresh on the left of its toolbar and Experimental and Give feedback on the right. It opens with Hi Alex, here's your last 7 days, a Discuss it with Kepler link and Stored locally, then a row of key numbers (Cost, Merged PRs, Agent hours split by agent, Redirected and Added mid-run) and the Tasks card, listing five acme-web tasks with their cost this period and all time, agent hours and merged pull requests.
+The Insights view on the Dashboard, with Last 7 days, Filter and Refresh on the left of its toolbar and Stored locally, Experimental and Give feedback on the right. It opens with Hi Alex, here's your last 7 days, a Discuss it with Kepler link and the period's agents (Claude Code, Codex and OpenCode), then a row of key numbers (Cost, Merged PRs, Agent hours split by agent, Redirected and Added mid-run) and the Tasks card, listing five acme-web tasks with their cost this period and all time, agent hours and merged pull requests.
 
 ***
 
@@ -6001,27 +6042,27 @@ Hover a card's (i) for what it counts.
 | **Cost by day** | What agents cost each day (each week on longer periods), by agent and model |
 | **Plan limits** | Whether your agent accounts ran into their plan limits, and how long agents were blocked |
 | **Agents and models** | Time, turns, tokens, and cost for each agent and model |
-| **Pull requests** | Pull requests from Kepler tasks: time to merge, and the open ones waiting longest |
-| **Tasks in progress** | Open tasks, how long they have been open, and their cost so far |
-| **What a task costs** | The typical cost, agent time, and tokens of a closed task |
+| **Pull requests** | Pull requests from Kepler tasks: time to merge, the stages the time went to, and the open ones waiting longest with their stage |
+| **Tasks in progress** | Open tasks, when agents first and last worked on them, their pull requests, and their cost so far |
+| **Closed tasks** | For tasks closed in the period, the typical agent time and cost per task until 5 have closed. From then on, the tasks grouped by how they ended, with each group's typical open time, agent hours, tokens, and cost, and its total cost |
 | **Waiting on you** | How long agents waited for your answer, and on what |
 | **Approvals** | How often agents asked before running a command, and what you answered |
 | **Tool calls** | Which tools and commands failed or ran slowly |
 | **Skills** | Which skills and slash commands ran, typed by you or chosen by an agent |
 | **Who started the work** | Agent time and cost by who started it: you, other agents, or automations |
 | **Actions** | How many tasks started with an Action, and which ones |
-| **Rhythm** | When agents worked and when you sent prompts, by weekday and hour |
-| **Context** | How often sessions were compacted, and how full their context was |
+| **Rhythm** | When agents, you, and automations were active, by weekday and hour, and how much of the work you started agents did without you |
+| **Context** | How often sessions were compacted and why, and how big a new Codex session or Claude Code Terminal session is before your first message |
 
 ### How cost is estimated
 
-Cost is approximate. Not every agent reports what a turn cost, so for those agents Kepler estimates the cost from the tokens used. **What a task costs** counts only the cost agents reported.
+Cost is approximate. Not every agent reports what a turn cost, so for those agents Kepler estimates the cost from the tokens used. **Closed tasks** counts only the cost agents reported.
 
 ***
 
 ## Show all and filter by a task
 
-A card that lists more rows than it shows ends with ***+n* more · Show all**. Click it to see the full list, with a **Search** box. Click **Insights** at the top to go back.
+A card that lists more rows than it shows ends with ***+n* more · Show all**. Click it to see the full list, which you can search. Click **Back** to return to the cards.
 
 To see every card for one task, click the task in the **Tasks** card. A banner says which task the cards show; click **Show all tasks** to clear it.
 
@@ -6029,13 +6070,15 @@ To see every card for one task, click the task in the **Tasks** card. A banner s
 
 ## Discuss a card with Kepler
 
-To talk a card through with an agent, open the card's (i) popover or right-click the card, then click **Discuss with Kepler**. To discuss the whole view, click **Discuss it with Kepler** in the greeting. A new [Ask Kepler](/kepler/ask-kepler) chat opens with the card or the view attached as a chip that names the period and filters. Click the chip to open the Insights view at that card, or remove it from the message before you send it.
+To talk a card through with an agent, open the card's (i) popover or right-click the card, then click **Discuss with Kepler**. A **Show all** list has the same button beside its search box. Kepler attaches the card as a chip that names the period and filters. If the [Ask Kepler](/kepler/ask-kepler) panel is open on a chat, the chip joins that chat's message box. Otherwise, a new chat opens with the chip.
+
+To discuss the whole view, click **Discuss it with Kepler** in the greeting. That always opens a new chat with the view attached. Click a card's chip to open Insights at that card, or the view's chip to open Insights. You can also remove a chip from the message before you send it.
 
 ***
 
 ## Your data stays on this computer
 
-Kepler keeps the data behind Insights on this computer and does not send it to GitKraken. The view shows **Stored locally** at the top as a reminder. To change how long Kepler keeps it, or to clear it, open **Settings → Insights**. See [Insights settings](/kepler/kepler-settings-insights).
+Kepler keeps the data behind Insights on this computer and does not send it to GitKraken. The view shows **Stored locally** at the top as a reminder. The data reaches an agent only when you discuss it in Ask Kepler. To change how long Kepler keeps it, or to clear it, open **Settings → Insights**. See [Insights settings](/kepler/kepler-settings-insights).
 
 ---
 
@@ -6619,7 +6662,7 @@ A new worktree has no `node_modules`, virtual environment, or build output. Save
 
 Add one command for each step, and drag the rows into the order they need to run. Each time Kepler creates a worktree for the repository, it runs these commands one at a time, in list order, in the new worktree's folder.
 
-The commands run in the background, so the agent can start while an install is still running. If a command fails, Kepler shows **Worktree setup failed** with the command's name and its error, and skips the commands after it. The worktree stays. To fix it:
+The task's agent starts once these commands finish, so its first build has its dependencies. While it waits, the task reads **Once your worktree’s setup commands finish.** Commands you run later from **Run** do not hold the agent back. If a command fails, the agent starts anyway. Kepler shows **Worktree setup failed** with the command's name and its error, and skips the commands after it. The worktree stays. To fix it:
 
 1. Correct the command.
 2. In the task's context panel, right-click the worktree.
@@ -6704,7 +6747,7 @@ Yes. Add the install as a repository command in **Settings → Repositories**, a
 
 ### Does the agent wait for the install to finish?
 
-No. Setup commands run in the background, and the agent can start before they finish. The files from `.worktreeinclude` are in place before the agent receives your prompt.
+Yes. When a task starts its agent in a new worktree, the agent waits until the **Run on worktree creation** commands finish, in Chat and in Terminal sessions. A session another agent starts in that worktree waits the same way. If a command fails, the agent still starts. The files from `.worktreeinclude` are in place before the agent receives your prompt.
 
 ### What happens when a setup command fails?
 
@@ -7098,7 +7141,7 @@ Remote Access opens this Kepler from another device, such as your phone, through
 2. Click **Turn on Remote Access**.
 3. In **Name this machine**, keep the name Kepler fills in, or enter a name you recognize, then click **Turn on Remote Access** in the dialog.
 
-Remote Access stays on until you turn it off, including after Kepler restarts. By default, Kepler keeps your computer awake while Remote Access is on, so your agents keep working while you are away. To change this, use **Keep this machine awake while agents work** in **Settings → Agents → Keep agents running**. See [Remote Environments](/kepler/kepler-remote-access#turning-on-remote-access).
+Remote Access stays on until you turn it off, including after Kepler restarts. By default, Kepler keeps your computer awake while Remote Access is on, so your agents keep working while you are away. To change this, use **Keep this machine awake while agents work** in **Settings → Agents → Keep agents running**. See [Turning on Remote Access](/kepler/kepler-remote-access#turning-on-remote-access).
 
 Settings → Remote Access, before you turn it on.
 
@@ -7133,7 +7176,9 @@ Your phone can notify you when a session needs you and you are away from your co
 3. Under **Notifications on this phone**, turn on **Notify this phone**, and allow notifications when the browser asks.
 4. To check that they arrive, tap **Send a test**.
 
-To choose which events reach the phone, use the **Phone** column in **What to notify you about**, in **Settings → Notifications** on your computer. The column appears once a phone gets notifications. When you answer a request on another device, its notification leaves the phone. Turning off Remote Access, or removing the phone from it, stops its notifications.
+With the desktop app, Kepler holds a phone notification while you are using your computer, and sends it once you stop using the computer. While your computer's screen is locked, Kepler sends it at once. In a browser connected to Kepler, and on Linux when the system does not report idle time, Kepler holds it for up to a minute while a Kepler window is focused, and otherwise sends it at once.
+
+To choose which events reach the phone, use the **Phone** column in **What to notify you about**, in **Settings → Notifications** on your computer. The column appears once a phone gets notifications, with a box for **Replies**, **Questions**, **Permission requests**, **Approval requests**, and **Errors**. Every box starts on except **Replies**. When you answer a request on another device, its notification leaves the phone. Turning off Remote Access, or removing the phone from it, stops its notifications.
 
 ***
 
@@ -7168,7 +7213,7 @@ A permission request pins to the top of its session. It names the tool the agent
 | **Reject** | Refuses this call |
 | **Reject always** | Refuses it permanently |
 
-You see only the choices the agent offers. A session in Terminal mode shows the same card, with **Reject**, **Allow**, and an **Allow always** button for each scope. The agent continues as soon as you answer. If you already answered on another device, Kepler says **Already answered**. See [Agent Sessions](/kepler/kepler-agent-requests#permission-requests).
+You see only the choices the agent offers. A session in Terminal mode shows the same card, with **Reject**, **Allow**, and an **Allow always** button for each scope. The agent continues as soon as you answer. If you already answered on another device, Kepler says **Already answered**. See [Permission requests](/kepler/kepler-agent-requests#permission-requests).
 
 A permission request, shown here on the desktop. The phone shows the same buttons.
 
@@ -7226,10 +7271,10 @@ No. Only your GitKraken account can connect. You can disconnect any single devic
 
 ## Related pages
 
-- [Remote Environments: Remote access](/kepler/kepler-remote-access)
-- [Remote Environments: Using Kepler on a phone](/kepler/kepler-remote-access#using-kepler-on-a-phone)
-- [Agent Sessions: When the agent asks you something](/kepler/kepler-agent-requests)
-- [Agent Sessions: Notifications](/kepler/kepler-agent-requests#notifications)
+- [Remote Access](/kepler/kepler-remote-access)
+- [Remote Access: Using Kepler on a phone](/kepler/kepler-remote-access#using-kepler-on-a-phone)
+- [Answering Your Agent](/kepler/kepler-agent-requests)
+- [Answering Your Agent: Notifications](/kepler/kepler-agent-requests#notifications)
 - [Kepler Quick Answers: Running Coding Agents](/kepler/quick-answers)
 
 ---
@@ -7866,7 +7911,7 @@ Your coding agents load **Model Context Protocol** (**MCP**) servers from their 
 
 - See the servers each agent loads.
 - Turn a server, or one of its tools, off where you do not want it.
-- Add or remove a server.
+- Add, edit, or remove a server.
 - Sign in to a server that needs it.
 
 You manage MCP servers for one session, per repository, or as global defaults. See [Where you manage them](#where-you-manage-them).
@@ -7921,6 +7966,8 @@ To add servers, sign in to them, or turn off single tools, click **Manage…** a
 The MCP servers row in the Agent settings menu.
 
 For Claude Code, Codex, OpenCode, and GitHub Copilot, turning a server on or off here applies to that session only, or to the session the **New task** composer starts. Your repository and global defaults stay as they are. To reuse the choice, click **Save as preset…**: the [agent preset](/kepler/settings-agents#agent-presets) keeps it.
+
+A Codex session can start with switches, from the composer or a preset, for servers that are not defined for its folder. Kepler skips those switches and still starts the session. An **MCP settings skipped** warning names the servers, with **Open session**.
 
 A session cannot turn on a server that is off in the agent's own settings. To use it, turn it on in Settings first.
 
@@ -7981,15 +8028,17 @@ To add a server, click **Add server**: beside the section's heading in Settings,
 
 Adding a command server from a repository's settings.
 
-Kepler writes the new server into the agent's own config file, in the format that agent uses, so the agent's CLI sees it too.
+Kepler writes the new server into the agent's own config file, in the format that agent uses, so the agent's CLI sees it too. A server saved to **This repo · Shared with your team** goes to a file in this checkout. Other worktrees get it only after you commit the file and it reaches their branch.
 
-To remove a server, open the server's page and click **Remove server**. Kepler deletes the server from the agent's config. You cannot undo this.
+To change how a server runs, open the server's page and click **Edit**. The **Edit *server* (*agent*)** page has the same fields as the add page, except that **Name** and **Applies to** stay as they are. Saved secret values stay hidden: leave a field empty to keep its saved value. When the agent does not apply changes to running sessions, the page says that running sessions use the new settings after they restart. Kepler does not edit a Codex server that is defined in more than one Codex config file.
 
-You cannot remove these servers from Kepler:
+To remove a server, open the server's page and click **Remove server**. Kepler deletes the server from the agent's config, and drops its switch from that agent's presets. You cannot undo this.
+
+You cannot edit or remove these servers from Kepler:
 
 - Plugin servers.
 - Managed servers.
-- GitHub Copilot servers defined in a repository. You can remove only the Copilot servers in your own config.
+- GitHub Copilot servers defined in a repository. You can edit or remove only the Copilot servers in your own config.
 
 ***
 
@@ -8602,7 +8651,10 @@ Kepler opens your Git host's page for a new pull request, and on GitLab, Bitbuck
 1. Open the task's **Resources** screen on its **Pull requests** tab.
 2. Pick the provider in the provider filter, then click **Create pull request** beside it (**Create merge request** on GitLab).
 3. Pick the repository (the **Project** on GitLab), and click **Next**. Each entry names the account Kepler creates the pull request with.
-4. Choose the source and target branches, add a title and a description, and create the pull request. On GitLab and Bitbucket Data Center, select **Create as a draft** to open it as a draft.
+4. Choose the source and target branches, and add a title and a description.
+5. In **Link to task**, pick the task Kepler attaches the new pull request to. It starts on the task whose **Resources** screen you opened. To leave the pull request out of a task, choose **None**. On Bitbucket Data Center, this field is at the top of the dialog.
+6. On GitLab, Bitbucket Data Center, and Azure DevOps, select **Create as a draft** to open it as a draft. The option shows only when the host lets the selected account open a draft. On Azure DevOps, the dialog says why when it doesn't.
+7. Create the pull request.
 
 On Azure DevOps, creating and changing pull requests needs an account connected with **Connect**, not a personal access token.
 
@@ -8612,15 +8664,22 @@ To change a pull request, open its **Pull request actions** (**⋮**) menu: in t
 
 | Host | Actions |
 |---|---|
-| **GitHub**, **GitHub Enterprise** | **Merge pull request** (or **Add to merge queue**), **Close pull request**, **Reopen pull request** |
+| **GitHub**, **GitHub Enterprise** | **Mark ready for review** (on a draft), **Merge pull request** (or **Add to merge queue**), **Convert to draft**, **Close pull request**, **Reopen pull request**, **Reviews and threads**, **Manage review requests** |
 | **GitLab**, **GitLab Self-Hosted** | **Merge** (or **Add to merge train**), **Close merge request**, **Reopen merge request**, **Delete merge request**. GitLab Self-Hosted also offers **Edit merge request** |
 | **Bitbucket** | **Merge pull request**, **Decline pull request**. A declined pull request cannot be reopened |
 | **Bitbucket Data Center** | **Merge pull request**, **Decline pull request**, **Reopen pull request**, **Delete pull request** |
-| **Azure DevOps**, **Azure DevOps Server** | **Complete pull request**, **Abandon pull request**, **Reactivate pull request** |
+| **Azure DevOps**, **Azure DevOps Server** | **Complete pull request**, **Publish for review** (on a draft) or **Convert to draft**, **Abandon pull request**, **Reactivate pull request**. Converting to draft clears the reviewer votes |
 
-A merge that is not possible yet shows as a locked row that says why, such as **Draft** or **Blocked**. To change a GitHub pull request's title or description, use GitHub.
+A merge that is not possible yet shows as a locked row that says why, such as **Draft** or **Blocked**. On a GitHub draft that you can mark ready, the locked row points you to **Mark ready for review**. To change a GitHub pull request's title or description, use GitHub.
 
 The actions GitHub allows on an open pull request.
+
+**Review a GitHub pull request in Kepler.** On GitHub and GitHub Enterprise, two items in the **Pull request actions** menu open dialogs. Kepler asks you to confirm each change in them before it sends it:
+
+- **Reviews and threads** submits a **Comment**, **Approve**, or **Request changes** review. In the same dialog, **Dismiss review** dismisses an approving or changes-requested review, and **Reply**, **Resolve**, and **Reopen** act on review threads. If you authored the pull request, you can only comment. On a closed pull request, you can still answer threads, but not submit or dismiss a review. If you have a pending review on GitHub, submit or discard it there first.
+- **Manage review requests**, on an open pull request, lists the pending requests with **Remove request** and **Re-request review**. To ask someone new, search under **Find reviewers** and click **Request review**. Teams are available only on organization repositories.
+
+Reviews and threads on a GitHub pull request.
 
 ---
 
@@ -8850,7 +8909,13 @@ To reorder your profiles, drag a row by its handle, use **Move profile up** and 
 
 ## Quit with several profiles open
 
-**Quit**, from any profile's window, quits every profile. While **Keep agents and terminals running after Kepler quits or restarts** is on, **Quit & End Sessions** also ends the sessions in all of them. While another profile is running, the tray's **Quit** reads **Quit All**. To quit only one profile other than the default, choose **Quit *profile*** from the tray or from that profile's app menu. Kepler asks once, and any profile with agent sessions still working asks before it quits. When Kepler installs an update, it closes and reopens every profile that was running.
+Which profiles quit depends on where you choose **Quit**:
+
+- **Quit** in the default profile's window quits every profile.
+- In the window of another profile, the app menu offers **Quit *profile*** (Ctrl/⌘ + Q), which quits only that profile. **Quit All**, below it, quits every profile.
+- While another profile is running, the tray's **Quit** reads **Quit All**. The tray's **Quit *profile*** quits one profile other than the default.
+
+While **Keep agents and terminals running after Kepler quits or restarts** is on, **Quit & End Sessions** also ends the sessions in every profile. When you quit every profile, Kepler asks once, and any profile with agent sessions still working asks before it quits. While an update is waiting to install, the other profiles quit without asking, so the update can install. When Kepler installs an update, it closes and reopens every profile that was running.
 
 ## Delete a profile
 
@@ -9083,13 +9148,14 @@ When you change a preset, running sessions that use it keep the earlier version 
 
 ## Keep agents running
 
-**Keep agents running** keeps your agents working when the machine would sleep or Kepler quits, and when a model is overloaded. **Keep agents running**, [Usage limits](#usage-limits), and [Idle agents](#idle-agents) apply to the machine the agents run on, so in a window connected to a remote machine, they apply to that machine.
+**Keep agents running** keeps your agents working when the machine would sleep or Kepler quits, and when a model is overloaded or an agent stops partway through a turn. **Keep agents running**, [Usage limits](#usage-limits), and [Idle agents](#idle-agents) apply to the machine the agents run on, so in a window connected to a remote machine, they apply to that machine.
 
 | Setting | What it controls | Default |
 |---|---|---|
 | **Keep this machine awake while agents work** | Blocks sleep while an agent session is starting, running, or waiting for your input, and while Remote Access is on | On |
 | **Keep agents and terminals running after Kepler quits or restarts** | Agents and terminals keep running while Kepler is closed or updating, and reconnect afterwards. When it is off, quitting or restarting Kepler ends them | On |
 | **Retry automatically when the model is overloaded** | When the model is overloaded or the provider has a temporary server error, Kepler waits and asks the agent to continue, for up to 12 hours. It never resends your prompt | On |
+| **Continue turns cut off when an agent stops unexpectedly** | When an agent's process stops partway through a turn, Kepler starts it again and asks it to continue, at most 3 times in 5 minutes | On |
 
 **Keep this machine awake while agents work** also counts Claude Code sessions running outside Kepler. The screen can still turn off. If Kepler cannot keep the machine awake, the setting says why under it.
 
@@ -9198,7 +9264,7 @@ The following settings name and group new tasks for you:
 | Setting | What it controls | Default |
 |---|---|---|
 | **Automatically name new tasks** | *Names a new task with AI from its prompt and attached resources. A task created from a single issue or PR keeps that item's name.* | On |
-| **Automatically group new tasks** | When you start a task from the launcher without picking a group, AI puts it in one of your existing groups. It never creates a group | On |
+| **Automatically group new tasks** | When you start a task from the launcher without picking a group, AI puts it in the existing groups it fits, usually just one. It never creates a group | On |
 
 A change takes effect on the next task you create. To pick a group yourself, use **Add to group** in the **New task** composer. See [Your groups](/kepler/arranging-your-work#your-groups).
 
@@ -9263,7 +9329,7 @@ See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
 - To reorder groups, drag a row by its grip.
 - To archive or delete a group, use its **⋮** menu. You can archive a group once all its tasks are archived.
 
-Archived groups are listed under **Archived**, where their menu has **Restore group**. When you delete a group, its tasks stay, ungrouped, unless you select **Also delete its {count} tasks** in the confirmation. See [Your groups](/kepler/arranging-your-work#your-groups).
+Archived groups are listed under **Archived**, where their menu has **Restore group**. When you delete a group, its tasks stay, and a task in no other group becomes ungrouped. When the group has tasks, you can delete them too, even those in other groups: in the confirmation, select the box to also delete its tasks. See [Your groups](/kepler/arranging-your-work#your-groups).
 
 Settings → Tasks, with 3 groups and 1 archived group.
 
@@ -9310,9 +9376,11 @@ Type a path, or click **Choose a folder** beside a folder field to browse. An ed
 
 ### Scan the repositories folder
 
-To add every repository already in the repositories folder, click **Scan for repositories** beside the field. Kepler scans only when you change the setting or click the button. A scan skips any repository you removed; to bring one back, add it yourself with **Add repo**. Repositories a scan adds start untrusted, and the message after the scan offers to trust them, or to trust the folder they are in. See [Trust a repository](#trust-a-repository).
+When you change the **Repositories folder**, Kepler scans the new folder and adds the repositories already in it. This scan skips any repository you removed; to bring one back, add it yourself with **Add repositories**. Repositories the scan adds start untrusted, and the message after the scan offers to trust them, or to trust the folder they are in. See [Trust a repository](#trust-a-repository).
 
 After a scan that added repositories, **Undo** removes them again, except any you have used or changed since the scan. To scan, the setting needs a full folder path before any variable in it.
+
+To choose which repositories to add instead, click **Scan for repositories** beside the field. It opens the **Add Repositories** dialog. See [Add a repository](#add-a-repository).
 
 To trust every repository in this folder, including ones added there later, select **Trust everything in this folder** under the field. It does not show when the folder is a drive root, your home folder, or a folder that contains your home folder.
 
@@ -9351,9 +9419,9 @@ The Worktrees folder field in Settings → Repositories, with the Variables menu
 | **Show** | Lists **All**, **Trusted**, or **Untrusted** repos and folders, each with a count |
 | Shield | Trusts the row, or stops trusting it, in one click |
 | A row | Click it to open the repository's **Edit repo** page, or the folder's page |
-| **Add repo** | Opens the **Add repo** page. See below |
+| **Add repositories** | Opens the **Add Repositories** page. See below |
 | **Add folder…** | Adds a plain folder |
-| Trash icon | Stops tracking the repository or folder, and leaves the folder on disk |
+| Trash icon | Removes the repository or folder from Kepler after you confirm. A repository also loses its sessions, terminals, and configured commands; the folder on disk stays |
 
 If a folder you added later becomes a Git repository, for example after `git init`, Kepler treats it as a repository from then on.
 
@@ -9361,14 +9429,26 @@ Removing a repository deletes its sessions, terminals, and configured commands, 
 
 ### Add a repository
 
-To add a repository, follow these steps:
+**Add Repositories** is where you add repositories to Kepler: pick from the repositories Kepler found, scan a folder, paste a URL to clone, or create a new repository. **Add repositories** in **Your repos and folders** opens it as a page. **Scan for repositories**, beside the **Repositories folder** field, opens it as a dialog.
 
-1. Click **Add repo**.
-2. In **Folder or URL**, paste a URL to clone, or pick a folder that already holds a repository. You can also drop a folder onto the page, or click **Create a new repo instead**.
-3. Kepler shows what it found as a card, and says what it will do, such as clone into a new folder or add an existing clone as it is. It also tells you when the repository is already in Kepler, or the folder is not a Git repository. Edit the name, description, and branch prefix on the card if you need to.
-4. Click **Add repo**, or **Clone** for a URL.
+The Add Repositories dialog, with 2 found repositories selected.
 
-You can leave the page while a clone runs; the clone continues, and a notification tells you when it finishes or why it failed.
+To add repositories that are already on disk, follow these steps:
+
+1. Click **Add repositories**.
+2. Under **Found repositories**, select the repositories you want. To look in another folder, type its path in **Folder or URL**, or click the folder icon in the field (**Browse for a folder**). In a local window of the desktop app, you can also drop a folder onto the field.
+3. To trust the repositories as you add them, select **Trust the repos you’re adding**. The box starts cleared, and repositories you add without it stay untrusted.
+4. Click **Add {count} to Kepler**.
+
+To clone a repository, follow these steps:
+
+1. Paste the repository's URL in **Folder or URL**, and click **Continue**.
+2. In **Clone into**, check where Kepler will clone it. Kepler also says if the repository is already in Kepler. Edit the name, description, and branch prefix if you need to.
+3. Click **Clone**.
+
+You can leave the page while a clone runs. The clone continues, and a notification tells you when it finishes or why it failed.
+
+To start a repository from scratch, click **Create a new repository**.
 
 ### Edit a repository
 
@@ -9381,6 +9461,7 @@ Click a repository's row to open its **Edit repo** page. The page shows the repo
 | **Description** | What this repo is for. Agents working in it read this |
 | **Trusted** | A checkbox that lets Kepler run git in this repo. See [Trust a repository](#trust-a-repository) |
 | **Branch prefix** | Overrides the prefix from [Default locations](#default-locations) for this repository only. See below |
+| **Default base branch** | The branch new tasks in this repo create their branch from, unless you pick another. Left on **Remote's default branch**, it follows the remote |
 | **Branch synchronization** | How this repo's branches update by default (**Rebase** or **Merge**), and whether to push after an update. See [Update worktrees](#update-worktrees) |
 | **Commands** | Shell commands for this repository. See [Per-repository commands](#per-repository-commands) |
 | **MCP servers** | Extra tools your agents get in this repo, on top of their own lists. See [MCP Servers](/kepler/mcp-servers) |
@@ -10067,7 +10148,9 @@ Use **Notifications** to choose which agent events Kepler tells you about, and w
 | **Usage limits** | *When an agent reaches an account's usage limit.* | On | On |
 | **Offers** | *An agent offers to show you a task, session or note.* | Off | On |
 
-In a browser connected to Kepler, every **Desktop** box starts off. Until you set **Approval requests** yourself, it follows **Permission requests**. In the same way, **Budgets**, **Usage Saver**, and **Spending fast** follow **Approval requests**, and **Usage limits** follows **Errors**. When you turn on the first **Desktop** box, Kepler sends a sample notification so your OS asks for permission. Once a phone has notifications turned on, the grid adds a **Phone** column.
+In a browser connected to Kepler, every **Desktop** box starts off. Until you set **Approval requests** yourself, it follows **Permission requests**. In the same way, **Budgets**, **Usage Saver**, and **Spending fast** follow **Approval requests**, and **Usage limits** follows **Errors**. When you turn on the first **Desktop** box, Kepler sends a sample notification so your OS asks for permission.
+
+Once a phone has notifications turned on, the grid adds a **Phone** column, with a box for **Replies**, **Questions**, **Permission requests**, **Approval requests**, and **Errors**. Every **Phone** box starts on except **Replies**.
 
 These settings appear under the grid:
 
@@ -10084,6 +10167,8 @@ What to notify you about, at the desktop app's defaults.
 ### Notifications on this phone
 
 When you open Kepler on your phone through [Remote Access](/kepler/settings-environment#remote-access), its **Settings → Notifications** page adds **Notifications on this phone**. Turn on **Notify this phone**, and Kepler notifies the phone when a session needs you and you're away from your computer. To check that notifications arrive, tap **Send a test**.
+
+With the desktop app, Kepler holds a phone notification while you are using your computer, and sends it once you stop using the computer. While your computer's screen is locked, Kepler sends it at once. If you answer in the meantime, the phone gets nothing. In a browser connected to Kepler, and on Linux when the system does not report idle time, Kepler holds it for up to a minute while a Kepler window is focused, and otherwise sends it at once.
 
 Phone notifications need the Remote Access link. On an iPhone, add Kepler to your Home Screen from Safari's **Share** menu first, then turn notifications on from the Home Screen app. See [Approve Coding Agent Requests from Your Phone](/kepler/kepler-approve-agent-requests-from-your-phone).
 
@@ -10172,7 +10257,7 @@ The **General** group holds app-wide shortcuts:
 | Open quick launcher | Shift + Alt/⌥ + N |
 | New window | Ctrl/⌘ + Shift + N |
 | Quit | Ctrl/⌘ + Q |
-| Zoom in | Ctrl/⌘ + = |
+| Zoom in | Ctrl/⌘ + = or Ctrl/⌘ + + |
 | Zoom out | Ctrl/⌘ + - |
 | Reset zoom | Ctrl/⌘ + 0 |
 | Toggle full screen | F11, or ⌘ + ⌃ + F on macOS |
@@ -10513,7 +10598,9 @@ The **Updates** page has these rows:
 | Download progress | While a release downloads, shows its progress and the time left |
 | **New version** | Appears once a release is ready, with **Restart to update** beside it, and how many running agents a restart would stop |
 
-On a Snap install, Kepler cannot update itself, and **Check for updates** does not appear. On a Snap or Flatpak install, **Current version** says to update Kepler with Snap or Flatpak. When Kepler knows the package's name, it also shows the command, with **Copy command**.
+On a Snap or Flatpak install, Kepler cannot update itself, and **Check for updates** does not appear. **Current version** says to update Kepler with Snap or Flatpak. When Kepler knows the package's name, it also shows the command, with **Copy command**, unless Flatpak has already installed an update.
+
+On a Flatpak install, **Current version** instead says when Flatpak has an update available, and when Flatpak has already installed one. After Flatpak installs an update, quit and reopen Kepler to use it. To quit, you can click **Quit Kepler** in the row. The top bar shows the same as an **Update available** or **Update installed** chip.
 
 When an update is ready, a chip also appears in the top bar on every screen. Its popover reads **Update ready to install** and says what a restart does to running work. If agents are in the middle of a tool call when you restart, Kepler waits up to 30 seconds for them to finish. To skip the wait, click **Restart now**, which may interrupt tool calls that are still running. While an update is ready, **About Kepler** also shows **Update ready: v{version}** with **Restart to update**, or **Update and restart** where installing needs admin rights.
 
@@ -11195,6 +11282,144 @@ This release notes page tracks what's new and changing in the current version of
 [Download Current Version Now](https://www.gitkraken.com/kepler/download?source=help_center)
 
 New to Kepler? [Getting Started with Kepler](/kepler/kepler-getting-started) takes you from install to your first agent-run task.
+
+***
+
+## Version 0.28.0
+
+<kbd>Tuesday, December 15th, 2026</kbd>
+
+### Highlights
+
+- **Review GitHub pull requests and request reviewers.** A review no longer means a trip to GitHub. Reading the threads, answering them and asking for reviewers all happen from the pull request's menu, and an agent can do the same once you approve it.
+- **A turn cut short by a crash carries on by itself.** Work you leave running survives a crash. An agent whose process died partway through a turn used to stay stopped until you came back and noticed.
+- **Add several repositories from one dialog.** Setting up several repositories took one trip per repository, and scanning a folder added everything it found.
+
+### Features
+
+#### Pull requests
+
+A review no longer means a trip to GitHub. Reading the threads, answering them and asking for reviewers all happen from the pull request's menu, and an agent can do the same once you approve it.
+
+- Reviews and threads, in a GitHub pull request's menu, lists its reviews and their threads. Approve, request changes or comment, reply to a thread, resolve or reopen it, and dismiss a review.
+- Manage review requests, in the same menu, finds the users and teams you can ask, removes a request and re-requests a review.
+- Both work on GitHub Enterprise Server, which names an action your server doesn't offer instead of failing on it.
+- Agents can read a pull request's reviews, submit one, answer its threads and manage its review requests. Each change asks for your approval.
+- Hold a pull request back until it is ready: the GitHub pull request menu marks a draft ready for review or converts it back, Azure DevOps pull requests can be created as drafts, and a conversion that would clear reviewers' votes shows them first. Agents can open drafts and change draft status on both.
+- Creating a pull request on GitLab, Azure DevOps or Bitbucket has a task field, filled in when you start from a task, so the new pull request shows on that task without attaching it by hand. Agents can name the task too.
+
+#### Agents & terminals
+
+Work you leave running survives a crash. An agent whose process died partway through a turn used to stay stopped until you came back and noticed.
+
+- When an agent stops unexpectedly mid-turn, Kepler starts it again and asks it to continue, checking first whether its last action already took effect. It tries at most 3 times in 5 minutes, and a setting under Keep agents running turns it off.
+- A session that stopped mid-turn and wasn't continued for you leads with Continue.
+- A session that can no longer resume, but whose history Kepler saved, offers Continue in new session with that history filled in, instead of a blank conversation.
+- An agent's question that has scrolled out of view gets a Needs answer chip above the message box, which jumps to it.
+- Change an MCP server's connection settings from its page without removing it or re-entering its secrets. It keeps its name, scope and switches, and says when running sessions need a restart.
+- Agents working in a task add the files you asked them to produce to its Resources, so a report or an export is one click away instead of a path in the transcript.
+
+#### Repos
+
+Setting up several repositories took one trip per repository, and scanning a folder added everything it found.
+
+- Add Repositories lists the repositories Kepler found for you to pick from. Type a folder to narrow the list, paste a URL to clone, or create a new repository, all in one dialog that opens from the Repos list, Settings and a task's resource picker.
+- Start new tasks from the branch your team actually works on: a repository can name its Default base branch, from the branch picker or its settings, instead of always using the remote's default.
+- A repository's menu in the Repos list offers Remove repository.
+
+#### Task groups
+
+- A task can belong to several groups, so work that serves two projects shows under both. Its row carries one color per group.
+- Task, selection and group menus pick groups from one Groups checklist, and the new-task composer can file a task into several.
+- Dragging a task from one group to another moves it out of the first only, and dropping it on Ungrouped takes it out of all of them.
+
+#### Everything else
+
+- PDF files open in the file viewer instead of a "No preview" card.
+- A file opened from the Resources panel has Previous file and Next file, and a full-screen image steps to its neighbors with the arrows or the Left and Right keys.
+- Editing a note while someone else saves it no longer ends in a surprise: the editor names who changed it, shows what changed and offers to load the latest version.
+- The Files tab offers Discard on changed files and untracked folders, as the Changes tab does.
+- A task you open from a link, search or a notification shows in the Dashboard list while its panel is open, even when the active filters hide it.
+- Run now works on a paused automation, so you can try one without resuming its schedule.
+
+### Improvements
+
+#### Performance
+
+- Kepler uses less CPU in the background: Kep's idle animations pause while the window is hidden or unfocused.
+
+#### Agents & terminals
+
+- A limit on one Claude model holds only the sessions on that model, so a session on another model keeps working.
+- Your phone stays quiet while you are at your computer, even with another app in front. Held notifications arrive once the computer is idle or locked, if they still apply.
+- A pull request that a Claude terminal session opens shows on its task right away instead of minutes later.
+- Wrap up on a Spending fast alert reaches only the sessions on the account that is spending.
+- A session that fails to start shows the agent's own reason instead of "Internal error".
+- A question's introduction shows above its fields, in chat and on the phone.
+- A signed-out agent shows one sign-in row in the picker instead of a warning for every saved choice.
+
+#### Insights
+
+- The Rhythm card draws agents, you and automations as three stripes per hour, with the share of agent time that needed nothing from you.
+- Open pull requests are listed by title with their stage, the stage bar starts with the work done before the pull request opened, and Pull requests gains a Merge stage.
+- The Context card shows what a new session starts with for each agent, and opens a breakdown by part with compactions by week.
+- Cost by day is colored by agent, Agents and models has a row per model version, and Tasks in progress shows each task's first work, last activity and pull requests.
+- Discuss with Kepler adds the card to the Ask Kepler chat you have open instead of starting a new one.
+
+#### Everything else
+
+- A failed sign-in names the network problem behind it, through a proxy too, and offers Show Logs.
+- View on a toast closes the Changes or file overlay for you, asking first about unsaved edits, instead of telling you to close it.
+- Linear issues can be filtered by whether they have labels.
+
+### Fixes
+
+#### Agents & terminals
+
+- After `/compact` or `/clear` in a terminal session, the agent gets Kepler's workspace guidance again with your next message.
+- Codex chats in the installed app start with the GitKraken tools, and keep them after the app updates.
+- A message sent while an account waits out a usage limit reaches the agent once the limit lifts, instead of staying held.
+- A Codex account with most of its allowance left no longer holds messages until its weekly reset.
+- Chat about this and Cancel on an agent's question work for every agent, not only Claude.
+- Antigravity's questions show their options by name, and Codex's show the question's own text.
+- Antigravity chat sessions no longer ask for approval on every Kepler tool call, and another agent can start one in a named mode.
+- A saved model is kept when Kepler's list of models is older than the agent's.
+- A terminal session whose conversation the agent no longer has says so instead of offering a Restart that can't work.
+- Codex device sign-in on a Windows machine shows its link and code instead of timing out.
+- An MCP switch applies to a server with a dot in its name, and Codex starts when a switch names a server the folder doesn't define.
+- A prompt that Kepler, another session or an automation sent into a terminal is labeled with its sender instead of reading as your message.
+- An approval waiting inside a collapsed group of messages shows.
+- An agent in a new worktree starts once the commands set to Run on worktree creation finish, so it sees the skills and dependencies they install.
+- A new task whose agent needs you to sign in asks right away, instead of showing checkout progress until the other worktrees are ready.
+
+#### Pull requests
+
+- The Changes view no longer says "No changes on this branch yet" for a branch with commits when the repository is busy.
+- Azure DevOps pull requests show their real number, and their actions menu is back on the rows that lacked it.
+- A Bitbucket repository cloned from ssh.bitbucket.org is linked to your Bitbucket account, so its pull requests show.
+- One Bitbucket pull request whose target branch was deleted no longer empties the whole list.
+- A GitHub draft pull request no longer reads as ready to merge.
+- The pull request menu no longer shifts under the pointer as Merge and Close load.
+- An issue or pull request that a starting task already holds is marked as taken in the link picker.
+- A change to an issue is sent once, and is not repeated after a connection failure.
+
+#### Remote and platforms
+
+- A Windows machine where Defender blocked Kepler's setup script can be opened as a remote.
+- Remote Access no longer drops and reconnects every few seconds when the relay keeps refusing the connection.
+- Quit in a profile's window quits that profile only, and Quit All quits every profile.
+
+#### Everything else
+
+- Zoom In works with the + key on keyboard layouts where it sits on a different key than on a US keyboard.
+- Up and Down keep walking the message history past a recalled prompt that starts with `/`, `$` or `@`.
+- In Insights, a pull request merged or closed after its task was archived no longer stays open.
+
+### Breaking changes
+
+- Phone notifications for a finished reply are off by default, as on the desktop. Questions, permissions, approvals and errors still notify, and a choice you made yourself is kept.
+- The Remove from group rows in task menus are replaced by the Groups checklist, where No group leaves every group.
+- Scan no longer adds every repository it finds. It opens Add Repositories, where you pick which to add.
 
 ***
 
