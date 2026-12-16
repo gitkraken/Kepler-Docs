@@ -48,7 +48,7 @@ What you choose in the **View** menu is saved to the view at once. To learn what
   <figcaption style="text-align:center; color:#888">The views, and the View, Your groups, search, panel, and refresh controls under them.</figcaption>
 </figure>
 
-To open several tasks at once, use the open button on a section header, or **Open group** on one of [your groups](#your-groups) with more than 1 task.
+To open several tasks at once, use the open button on a section header, or **Open group** on one of [your groups](#your-groups) when the list shows more than 1 of its active tasks.
 
 In a narrow window, the search box becomes a search icon. Click it, or press **Ctrl/⌘ + F**, to open the search box.
 
@@ -299,9 +299,9 @@ The other groupings arrange tasks by what Kepler can see. A group is one you mak
 **Put tasks in a group.** You can add tasks to a group in these ways:
 
 - **When you start the task.** In the **New task** composer, click **Add to group** in the top row and select one or more groups, or choose **New task in this group** from a group header's menu. See [Create a task](/kepler/create-task#from-the-new-task-composer). When you start a task without picking a group, Kepler can file it under the groups it fits, usually just one. To stop that, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks).
-- **From a task's menu.** A task's **⋮** and right-click menus, on the Dashboard and on the task page, have **Add to group**, which reads **Groups** once the task has a group. Once you have a group, its submenu is a checklist: **No group**, then your groups with their colors, with the task's groups selected. Select or clear a group to add the task to it or take it out. Select **No group** to take the task out of every group. The checklist stays open while you choose. **New group…** opens the form with this task already in it, and **Manage groups…** opens your groups in Settings. Until you have a group, these two items are all the submenu holds. A task with sub-tasks also offers **Group with its {count} sub-tasks**, which opens the form with the task's name and with the task and its sub-tasks in it.
+- **From a task's menu.** A task's **⋮** and right-click menus, on the Dashboard and on the task page, have **Add to group**, which reads **Groups** once the task has a group. Once you have a group that is not archived, its submenu is a checklist: **No group**, then those groups with their colors, with the task's groups selected. Select or clear a group to add the task to it or take it out. Select **No group** to take the task out of every group. The checklist stays open while you choose. **New group…** opens the form with this task already in it, and **Manage groups…** opens your groups in Settings. Until you have such a group, the submenu holds only these 2 items. A task with sub-tasks also offers **Group with its {count} sub-tasks**, which opens the form with the task's name and with the task and its sub-tasks in it.
 - **By dragging one task onto another.** Hold a dragged task over another task until a pill appears: **Create group**, or **Add to {group}** when that task has a group. Drop the task on the pill. **Create group** opens the form with both tasks in it. From the keyboard, use the menu.
-- **From a selection.** Right-click inside a selection of 2 or more tasks and choose **New group with {count} tasks…**, or, once you have a group, **Groups for {count} tasks** to add them to a group or take them out of one. See [Act on several tasks at once](#act-on-several-tasks-at-once).
+- **From a selection.** Right-click inside a selection of 2 or more tasks and choose **New group with {count} tasks…**, or, once you have a group that is not archived, **Groups for {count} tasks** to add them to a group or take them out of one. See [Act on several tasks at once](#act-on-several-tasks-at-once).
 - **By dropping into a group's section.** With the list grouped by your groups, drag a task from one group's section into another's to move it there. The task leaves only the group you dragged it from and keeps its other groups. Drop it on **Ungrouped** to take it out of every group.
 
 To add an archived task to a group, restore the task first.
@@ -313,7 +313,7 @@ To add an archived task to a group, restore the task first.
   <figcaption style="text-align:center; color:#888">The Groups checklist, in a task's menu.</figcaption>
 </figure>
 
-**See a task's groups.** While **Your groups** is off, a task in a group shows its group's color: a bar on the left edge of a **List** row, or a chip with the group's name after a **Board** card's title. A task in several groups shows up to 3 group colors. A **Board** chip adds **+N** for the rest, and a **List** bar adds one gray segment for them. Hover over the bar or chip to see each group's name and a summary of its tasks. Click it to open the group's menu without opening the task. For a task in several groups, the menu has a submenu for each group:
+**See a task's groups.** While **Your groups** is off, a task in a group shows its group's color: a bar on the left edge of a **List** row, or a chip with the group's name after a **Board** card's title. A task in several groups shows up to 3 group colors. A **Board** chip adds **+N** for the rest, and a **List** bar adds one gray segment for them. Hover over the bar or chip to see each group's name and a summary of its tasks. Click it to open the group's menu without opening the task. For a task in several groups, the menu instead has a submenu for each group, with that group's **Open group** and **Show only {group}**. The menu's items:
 
 | Item | What it does |
 |---|---|

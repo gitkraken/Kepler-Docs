@@ -827,8 +827,10 @@ If a session cannot continue, its resume bar says what happened and offers the s
 | The agent is not installed or cannot run this session | Fix the install or its path in agent settings, then resume |
 | The worktree or folder was removed, or cleaned up to save disk space | Click **Resume**. Kepler recreates it before the session continues |
 | Another copy of the agent may still be running this conversation | Close the other copy, then resume. If Kepler cannot confirm it stopped, **Resume anyway** asks you to confirm first, because 2 agents would work on the same conversation and files |
-| The agent no longer has this conversation | You can still read it, or archive the session, unless Kepler has nothing saved for it either: then the bar offers only **Delete session**. To go on, click **Continue in new session** on the task page or in a Dashboard group tab, which drafts a new session that reads this conversation first (see [Branching and renaming a session](#branching-and-renaming-a-session)), or click **Start new conversation** elsewhere |
+| The agent no longer has this conversation | You can still read it, or archive the session. If Kepler has nothing saved for it either, the bar offers only **Delete session**. To go on, see the note below this table |
 | A Claude Code Terminal session's restart found Claude's background worker still running the conversation (*To resume this conversation, restart the session again.*) | Restart the session again |
+
+When the agent no longer has a conversation that Kepler saved, click **Continue in new session** to draft a new session that reads it first (see [Branching and renaming a session](#branching-and-renaming-a-session)). This shows where the session is a tab: on the task page, or in a group's session tabs on the Dashboard. Elsewhere, click **Start new conversation**.
 
 If the bar has more detail, it shows **Details**, which opens the **Diagnostics** behind it, with **Copy** for a bug report.
 

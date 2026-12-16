@@ -311,7 +311,7 @@ Kepler opens your Git host's page for a new pull request, and on GitLab, Bitbuck
 3. Pick the repository (the **Project** on GitLab), and click **Next**. Each entry names the account Kepler creates the pull request with.
 4. Choose the source and target branches, and add a title and a description.
 5. In **Link to task**, pick the task Kepler attaches the new pull request to. It starts on the task whose **Resources** screen you opened. To leave the pull request out of a task, choose **None**. On Bitbucket Data Center, this field is at the top of the dialog.
-6. On GitLab, Bitbucket Data Center, and Azure DevOps, select **Create as a draft** to open it as a draft. The option shows only when the host lets the selected account open a draft. On Azure DevOps, the dialog says why when it doesn't.
+6. On GitLab, Bitbucket Data Center, and Azure DevOps, select **Create as a draft** to open it as a draft. The option shows only when the host lets the selected account open a draft. On Azure DevOps, the dialog says why when it does not.
 7. Create the pull request.
 
 On Azure DevOps, creating and changing pull requests needs an account connected with **Connect**, not a personal access token.
@@ -342,7 +342,7 @@ A merge that is not possible yet shows as a locked row that says why, such as **
   <figcaption style="text-align:center; color:#888">The actions GitHub allows on an open pull request.</figcaption>
 </figure>
 
-**Review a GitHub pull request in Kepler.** On GitHub and GitHub Enterprise, two items in the **Pull request actions** menu open dialogs. Kepler asks you to confirm each change in them before it sends it:
+**Review a GitHub pull request in Kepler.** On GitHub and GitHub Enterprise, 2 items in the **Pull request actions** menu open dialogs. Kepler asks you to confirm each change in them before it sends it:
 
 - **Reviews and threads** submits a **Comment**, **Approve**, or **Request changes** review. In the same dialog, **Dismiss review** dismisses an approving or changes-requested review, and **Reply**, **Resolve**, and **Reopen** act on review threads. If you authored the pull request, you can only comment. On a closed pull request, you can still answer threads, but not submit or dismiss a review. If you have a pending review on GitHub, submit or discard it there first.
 - **Manage review requests**, on an open pull request, lists the pending requests with **Remove request** and **Re-request review**. To ask someone new, search under **Find reviewers** and click **Request review**. Teams are available only on organization repositories.
