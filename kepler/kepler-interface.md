@@ -316,7 +316,7 @@ Each task row shows:
 - The title
 - The repository, or every repository when the task spans several
 - The task's pull request and issue as chips, each with its state
-- Its groups, when it's in one or more: a colored bar on the **List** layout, or a chip on a **Board** card, each showing up to 3 group colors
+- Its groups, when it's in one or more and the list isn't grouped by your groups: a colored bar on the **List** layout, or a chip on a **Board** card, each showing up to 3 group colors
 - A status control
 - What the task needs from you
 - Session activity, and a pill for its running terminals
@@ -351,7 +351,7 @@ When a session or a terminal in a task waits on you, the task's title shows in b
 
 Hover a pull request or issue chip to see its card, or click the chip to keep the card open. When the task has more than one link of that kind, the card lists them all. Right-click the chip for the link's menu.
 
-On a **Board** card, hover the group chip to see a summary of the group's tasks, or of each group's when the task is in several groups. Click the chip for the **Groups** submenu, **Open group** (when the group has more than 1 task), **Show only {group}**, **Group by your groups**, **Edit group…**, **Archive group** (when every task in the group is archived), and **Delete group…**. For a task in several groups, the menu lists each group instead, with its own submenu holding **Open group** and **Show only {group}**, then **Group by your groups**. See [Arranging Your Work](/kepler/arranging-your-work).
+On a **Board** card, hover the group chip to see a summary of the group's tasks, or of each group's when the task is in several groups. Click the chip for the **Groups** submenu, **Open group** (when the group has more than 1 task), **Show only {group}**, **Group by your groups** (when the list is grouped another way, such as by status or repository), **Edit group…**, **Archive group** (when every task in the group is archived), and **Delete group…**. For a task in several groups, the menu opens with the **Groups** submenu, then lists each group with its own **Open group** (when that group has more than 1 task) and **Show only {group}**, then **Group by your groups** under the same condition. See [Arranging Your Work](/kepler/arranging-your-work).
 
 When the list is grouped by repository, a task that spans several repositories appears under each of them. When it's grouped by your groups, a task in several groups appears under each of them.
 
@@ -364,14 +364,14 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Rename task** (**F2** on a focused panel)
 - A **Status** submenu. See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
 - A **Usage** submenu, with the task's budget and priority. See [Task Budgets](/kepler/kepler-task-budgets).
-- **Add to group**, or **Groups** for a task already in a group: a checklist with **No group** and a box for each of your groups, then **New group…** and **Manage groups…**. Until you have a group, it holds only **New group…** and **Manage groups…**. A task can be in several groups. See [Your groups](/kepler/arranging-your-work#your-groups).
+- **Add to group**, or **Groups** for a task already in a group, on a task that is not archived: a checklist with **No group** and a box for each of your groups, then **New group…** and **Manage groups…**. Until you have a group, it holds only **New group…** and **Manage groups…**. A task can be in several groups. See [Your groups](/kepler/arranging-your-work#your-groups).
 - **Move up**, **Move down**, and **Move to top of {section}**, while the list is sorted by **Manual**. See [Arranging Your Work](/kepler/arranging-your-work#sort).
 - **Manage resources…**, which opens the task's **Resources** screen, on a task that is not archived
 - **Refresh**, which re-reads the task's worktrees and its linked pull requests and issues
 - **Copy task link** (**Ctrl/⌘ + C** on a focused row), a `kepler://` link to the task
 - **Copy task prompt**
 - **Panel**, a submenu with the panel's own items, on a task open in a panel. See [The side panel](#the-side-panel).
-- **Shut down all agents**, which asks first while an agent is still working or waiting on you
+- **Shut down all agents**, while the task has an agent it can stop, which asks first while an agent is still working or waiting on you
 - **Archive task**, or **Restore task** when the task is already archived
 - **Delete task**
 

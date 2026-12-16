@@ -309,9 +309,10 @@ Kepler opens your Git host's page for a new pull request, and on GitLab, Bitbuck
 1. Open the task's **Resources** screen on its **Pull requests** tab.
 2. Pick the provider in the provider filter, then click **Create pull request** beside it (**Create merge request** on GitLab).
 3. Pick the repository (the **Project** on GitLab), and click **Next**. Each entry names the account Kepler creates the pull request with.
-4. Choose the source and target branches, and add a title and a description. On GitLab, Bitbucket Data Center, and Azure DevOps, select **Create as a draft** to open it as a draft. The option shows only when the host lets the selected account open a draft. On Azure DevOps, the dialog says why when it doesn't.
-5. In **Link to task**, pick the task Kepler attaches the new pull request to. It starts on the task whose **Resources** screen you opened. To leave the pull request out of a task, choose **None**.
-6. Create the pull request.
+4. Choose the source and target branches, and add a title and a description.
+5. In **Link to task**, pick the task Kepler attaches the new pull request to. It starts on the task whose **Resources** screen you opened. To leave the pull request out of a task, choose **None**. On Bitbucket Data Center, this field is at the top of the dialog.
+6. On GitLab, Bitbucket Data Center, and Azure DevOps, select **Create as a draft** to open it as a draft. The option shows only when the host lets the selected account open a draft. On Azure DevOps, the dialog says why when it doesn't.
+7. Create the pull request.
 
 On Azure DevOps, creating and changing pull requests needs an account connected with **Connect**, not a personal access token.
 

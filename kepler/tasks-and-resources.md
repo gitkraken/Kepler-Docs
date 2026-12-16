@@ -171,7 +171,7 @@ Other ways files reach a task:
 
 - When you attach a file to a prompt, Kepler copies it into the task when you send the prompt. That copy is an uploaded copy too.
 - In a window connected to another machine, the **Files** tab also offers **Upload from this machine**, which copies files from the machine you are using.
-- Agents working on the task attach files they make for you, such as a report or a download, to its **Files** group. Code changes stay in the worktree. An agent does not add back a file you archived, or one you removed, unless the file's contents have changed. To bring one back, add it again from **Resources**.
+- Agents working on the task attach files they make for you, such as a report or a download, to its **Files** group. Code changes stay in the worktree. An agent does not add back a file you archived. It adds back a file you removed only if the file's contents have changed. To bring one back, add it again from **Resources**.
 
 To save either kind of file somewhere else, choose **Save as…** from its menu. In a window connected to another machine, the menu offers **Download…** instead, which saves the file on the machine you are using.
 
@@ -483,7 +483,7 @@ To rename, archive, or delete a task, open the **Task actions** (**⋮**) menu o
 |---|---|
 | **Mark as read** / **Mark as unread** | **Mark as read** appears while any of the task's sessions is unread, and marks them all read. Otherwise the menu offers **Mark as unread** |
 | **Rename task** | Turns the name into a field. **Auto-name** suggests a name from the task's prompt and resources |
-| **Add to group** | Opens a checklist of [your groups](/kepler/arranging-your-work#your-groups) to put the task in one or more of them, or in a **New group…**. Once the task has a group, the item reads **Groups**, and **No group** takes the task out of every group. **Manage groups…** opens your groups in Settings |
+| **Add to group** | On a task that is not archived, opens a checklist of [your groups](/kepler/arranging-your-work#your-groups) to put the task in one or more of them, or in a **New group…**. Once the task has a group, the item reads **Groups**, and **No group** takes the task out of every group. **Manage groups…** opens your groups in Settings |
 | **Manage resources…** | Opens the task's **Resources** screen. See [What a task holds](#what-a-task-holds) |
 | **Copy task link** | Copies a Kepler link to the task. **Ctrl/⌘ + C** on a focused task row does the same |
 | **Refresh** | Reads the task's worktrees and its pull requests and issues again |

@@ -148,7 +148,7 @@ See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
 - To reorder groups, drag a row by its grip.
 - To archive or delete a group, use its **⋮** menu. You can archive a group once all its tasks are archived.
 
-Archived groups are listed under **Archived**, where their menu has **Restore group**. When you delete a group, its tasks stay, and a task in no other group becomes ungrouped. When the group has tasks, you can delete them too, even those in other groups: in the confirmation, select **Also delete all *N* of its tasks**. See [Your groups](/kepler/arranging-your-work#your-groups).
+Archived groups are listed under **Archived**, where their menu has **Restore group**. When you delete a group, its tasks stay, and a task in no other group becomes ungrouped. When the group has tasks, you can delete them too, even those in other groups: in the confirmation, select the box to also delete its tasks. See [Your groups](/kepler/arranging-your-work#your-groups).
 
 <figure style="text-align:center">
   <a href="/wp-content/uploads/task-groups-settings-nov-2026-v3@2x.png" target="_blank" rel="noopener noreferrer">

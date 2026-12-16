@@ -318,10 +318,10 @@ To add an archived task to a group, restore the task first.
 | Item | What it does |
 |---|---|
 | **Groups** | Adds this task to other groups or a new one, or takes it out of a group, as in the task's menu |
-| **Open group** | Opens every active task in the group in panels. Offered when the group has more than 1 |
+| **Open group** | Opens the group's active tasks that the list shows, in panels, up to the panel limit. Offered when the list shows more than 1 of them |
 | **Show only {group}** | Sets the **Group** filter to this group |
-| **Group by your groups** | Turns on the **Your groups** switch, keeping the current grouping inside each group |
-| **Edit group…**, **Archive group**, **Delete group…** | Act on the group itself, as from its header. Offered when the task is in 1 group |
+| **Group by your groups** | Turns on the **Your groups** switch, keeping the current grouping inside each group. Offered when the list is grouped another way, such as by status or repository |
+| **Edit group…**, **Archive group**, **Delete group…** | Act on the group itself, as from its header. Offered when the task is in 1 group, with **Archive group** only once every task in the group is archived |
 
 **Group the list by your groups.** Click the **Your groups** button beside **View**, press **Shift + G** from the list, or turn on the **Your groups** switch in the **View** menu. Before you have any groups, the button explains how to make one instead. With your groups on:
 
@@ -346,7 +346,7 @@ To open the group's menu, right-click the header or click its **⋮**. Apart fro
 | **Move group to top**, **Move group up**, **Move group down**, **Move group to bottom** | Moves the group in your order |
 | **Manage groups…** | Opens **Settings → Tasks → Task groups** (below) |
 | **Archive group** | Archives the group. Offered only when every task in it is archived |
-| **Delete group…** | Removes the group after a confirmation, and keeps its tasks unless you select **Also delete all *N* of its tasks**, which shows when the group has tasks. A task in no other group becomes ungrouped |
+| **Delete group…** | Removes the group after a confirmation, and keeps its tasks unless you select the box to also delete them, which shows when the group has tasks. A task in no other group becomes ungrouped |
 
 You can also drag a group's header to move the group before or after another group.
 
@@ -357,7 +357,7 @@ You can also drag a group's header to move the group before or after another gro
   <figcaption style="text-align:center; color:#888">A group header's menu.</figcaption>
 </figure>
 
-**Archive or delete a group.** When a group's work is done and every task in it is archived, archive the group. The group leaves the Dashboard, and you can reuse its name. If you restore one of its tasks, the group comes back too, and the task stays in it. Deleting a group keeps its tasks: a task in other groups stays in them, and the rest become ungrouped. When the group has tasks, you can delete them too, even those in other groups: in the confirmation, select **Also delete all *N* of its tasks**. Kepler then also deletes each task's folder and the files in it. The confirmation then offers the same worktree and branch options as deleting tasks.
+**Archive or delete a group.** When a group's work is done and every task in it is archived, archive the group. The group leaves the Dashboard, and you can reuse its name. If you restore one of its tasks, the group comes back too, and the task stays in it. Deleting a group keeps its tasks: a task in other groups stays in them, and the rest become ungrouped. When the group has tasks, you can delete them too, even those in other groups: in the confirmation, select the box to also delete its tasks. Kepler then also deletes each task's folder and the files in it. The confirmation then offers the same worktree and branch options as deleting tasks.
 
 **Manage every group in Settings.** **Settings → Tasks → Task groups** lists every group, including archived groups. There you can create, edit, reorder, restore, and delete groups. See [Task groups](/kepler/settings-tasks#task-groups).
 
