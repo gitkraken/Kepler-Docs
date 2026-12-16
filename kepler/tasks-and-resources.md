@@ -171,7 +171,7 @@ Other ways files reach a task:
 
 - When you attach a file to a prompt, Kepler copies it into the task when you send the prompt. That copy is an uploaded copy too.
 - In a window connected to another machine, the **Files** tab also offers **Upload from this machine**, which copies files from the machine you are using.
-- Agents working on the task attach files they make for you, such as a report or a download, to its **Files** group. Code changes stay in the worktree. An agent does not add back a file you removed or archived. To bring one back, add it again from **Resources**.
+- Agents working on the task attach files they make for you, such as a report or a download, to its **Files** group. Code changes stay in the worktree. An agent does not add back a file you archived, or one you removed, unless the file's contents have changed. To bring one back, add it again from **Resources**.
 
 To save either kind of file somewhere else, choose **Save as…** from its menu. In a window connected to another machine, the menu offers **Download…** instead, which saves the file on the machine you are using.
 
@@ -366,7 +366,7 @@ To add a note, click **New note** on the **Notes** tab of the **Resources** scre
 
 To rename a note, click its name while you are in the note, press **F2** on the open note, or choose **Rename note** from its right-click menu. The name becomes a field. Press **Enter** to keep the new name, or **Escape** to restore the old one. A note with no name reads **Untitled note**. The task's **Prompt** cannot be renamed.
 
-To edit an open note, click **Edit**, or press **Enter** on the focused note. The note opens in Kepler's code editor, with highlighted Markdown, line numbers, and find. To save, press **Ctrl/⌘ + S**. If the note changes somewhere else while you are editing it, such as when an agent writes to it, Kepler shows a notice that the note changed. Click **Show changes** to see what changed, or **Load latest and discard my edit** to start again from the newest version. To keep your version, click **Save anyway**. The note's history keeps the version it replaces.
+To edit an open note, click **Edit**, or press **Enter** on the focused note. The note opens in Kepler's code editor, with highlighted Markdown, line numbers, and find. To save, press **Ctrl/⌘ + S**. If the note's text changes somewhere else while you are editing it, such as when an agent writes to it, Kepler shows a notice that the note changed. Click **Show changes** to see what changed, or **Load latest and discard my edit** to start again from the newest version. To keep your version, click **Save anyway**. The note's history keeps the version it replaces.
 
 Beside **Edit**, **Copy** copies the note and **Save as…** saves it as a Markdown file. If you leave an edit unsaved, Kepler keeps it as a draft: the note reads **Unsaved draft**, and **Edit** becomes **Resume draft**.
 
@@ -483,7 +483,7 @@ To rename, archive, or delete a task, open the **Task actions** (**⋮**) menu o
 |---|---|
 | **Mark as read** / **Mark as unread** | **Mark as read** appears while any of the task's sessions is unread, and marks them all read. Otherwise the menu offers **Mark as unread** |
 | **Rename task** | Turns the name into a field. **Auto-name** suggests a name from the task's prompt and resources |
-| **Add to group** | Opens a checklist of [your groups](/kepler/arranging-your-work#your-groups) to put the task in one or more of them, or in a **New group…**. Once the task has a group, the item reads **Groups**, and **No group** takes the task out of every group |
+| **Add to group** | Opens a checklist of [your groups](/kepler/arranging-your-work#your-groups) to put the task in one or more of them, or in a **New group…**. Once the task has a group, the item reads **Groups**, and **No group** takes the task out of every group. **Manage groups…** opens your groups in Settings |
 | **Manage resources…** | Opens the task's **Resources** screen. See [What a task holds](#what-a-task-holds) |
 | **Copy task link** | Copies a Kepler link to the task. **Ctrl/⌘ + C** on a focused task row does the same |
 | **Refresh** | Reads the task's worktrees and its pull requests and issues again |
@@ -627,7 +627,7 @@ An agent cannot type into a terminal, or run a command that is not one of the re
 | `issue_list` / `issue_search` / `issue_get` / `pull_request_list` / `pull_request_get` | Find and read issues and pull requests on your connected providers |
 | `issue_create` / `issue_update` / `issue_delete` | Create, edit, close, reopen, or delete an issue on GitHub, GitHub Enterprise, GitLab, Jira, or Azure DevOps, as one of your connected accounts, and a Linear issue, Trello card, or Asana task through an account connected in **Settings → Integrations**, with **Read issues and PRs in this profile** also on for Asana. Deleting one always asks you first, and a deleted item shows as **Deleted** on the task |
 | `issue_relationships` / `issue_relationship_update` | Read a GitHub issue's parent and sub-issues, and change them on GitHub.com. Replacing an issue's existing parent asks you first |
-| `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen (decline only, on Bitbucket Cloud), and merge a pull request on GitHub.com, GitHub Enterprise, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging, deleting, and converting an Azure DevOps pull request to a draft ask you first |
+| `pr_create` / `pr_update` / `pr_merge` / `pr_delete` | Create, edit, close or reopen (decline only, on Bitbucket Cloud), and merge a pull request on GitHub.com, GitHub Enterprise, GitLab, Bitbucket, or Azure DevOps, as one of your connected accounts, and delete one on GitLab or Bitbucket Data Center. Merging, deleting, declining a Bitbucket Cloud pull request, and converting an Azure DevOps pull request to a draft ask you first |
 | `pr_review_list` / `pr_review_submit` / `pr_review_thread_update` / `pr_review_dismiss` / `pr_review_request_options` / `pr_review_request_update` | On GitHub.com and GitHub Enterprise: read a pull request's reviews and review threads, submit a review, reply to a thread or resolve or reopen it, dismiss a review, and request, remove, or re-request reviews. Every change asks you first |
 
 An agent can open a pull request as a draft, except on Bitbucket Cloud and on a host or plan without drafts. It can link the new pull request to its own task, or to another task in [its own work](#what-runs-at-once-and-what-asks-you). On GitHub and Azure DevOps, an agent can also mark a draft ready for review or convert a pull request back to a draft.

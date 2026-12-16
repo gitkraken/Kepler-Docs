@@ -41,9 +41,9 @@ The **Updates** page has these rows:
 | Download progress | While a release downloads, shows its progress and the time left |
 | **New version** | Appears once a release is ready, with **Restart to update** beside it, and how many running agents a restart would stop |
 
-On a Snap or Flatpak install, Kepler cannot update itself, and **Check for updates** does not appear. **Current version** says to update Kepler with Snap or Flatpak. When Kepler knows the package's name, it also shows the command, with **Copy command**.
+On a Snap or Flatpak install, Kepler cannot update itself, and **Check for updates** does not appear. **Current version** says to update Kepler with Snap or Flatpak. When Kepler knows the package's name, it also shows the command, with **Copy command**, unless Flatpak has already installed an update.
 
-On a Flatpak install, **Current version** also says when Flatpak has an update available, and when Flatpak has already installed one. After Flatpak installs an update, quit and reopen Kepler to use it. To quit, you can click **Quit Kepler** in the row. The top bar shows the same as an **Update available** or **Update installed** chip.
+On a Flatpak install, **Current version** instead says when Flatpak has an update available, and when Flatpak has already installed one. After Flatpak installs an update, quit and reopen Kepler to use it. To quit, you can click **Quit Kepler** in the row. The top bar shows the same as an **Update available** or **Update installed** chip.
 
 When an update is ready, a chip also appears in the top bar on every screen. Its popover reads **Update ready to install** and says what a restart does to running work. If agents are in the middle of a tool call when you restart, Kepler waits up to 30 seconds for them to finish. To skip the wait, click **Restart now**, which may interrupt tool calls that are still running. While an update is ready, **About Kepler** also shows **Update ready: v{version}** with **Restart to update**, or **Update and restart** where installing needs admin rights.
 

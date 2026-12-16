@@ -125,7 +125,7 @@ The Automations page lists your automations, each with its runs. **Needs you**, 
   <figcaption style="text-align:center; color:#888">The Automations page, with a finished run selected and a failed run in Needs you.</figcaption>
 </figure>
 
-Click a run to open it beside the list. A run that started a task shows the agent's session, where you answer its questions and approvals as you would in the task. Otherwise you see the run's details, with **Open item** and **Edit automation**.
+Click a run to open it beside the list. A run that started a task shows the agent's session, where you answer its questions and approvals as you would in the task. Otherwise you see the run's details, with **Edit automation**, and **Open item** for a run on an issue or pull request.
 
 With no run selected, the page shows a summary of your runs:
 

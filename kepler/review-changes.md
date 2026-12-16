@@ -469,7 +469,7 @@ To discard changes:
 
 - **Discard changes** on a row, or **Delete** on a focused row (**Backspace** on a Mac), asks first. Your current version goes to the Trash (the Recycle Bin on Windows), so you can get it back. If Kepler cannot use the Trash, the confirmation says the change is permanent.
 - On a file with staged and unstaged changes, discarding removes only the unstaged changes. Discard again to remove the staged ones too.
-- **Discard folder**, in a folder's menu, discards the files under it. In **Files**, a folder offers it only when nothing in it is tracked.
+- **Discard folder**, in a folder's menu, discards the files under it. In **Files**, a folder offers it when it holds untracked files and none of its tracked files has uncommitted changes. It then discards only the untracked files.
 - **Discard** in the tree's toolbar discards the selected files, or every listed file when nothing is selected. Its label says which, and it asks first. To discard every listed file instead of the selection, Alt/⌥ + click it.
 - **Discard** is unavailable on a conflicted file until you resolve the conflicts.
 - **Delete** in the row menu moves the file to the Trash, and Git reports the deletion like any other.

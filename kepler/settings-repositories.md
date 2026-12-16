@@ -99,7 +99,7 @@ Per-repository commands have a **Variables** menu of their own, with 2 more vari
 | A row | Click it to open the repository's **Edit repo** page, or the folder's page |
 | **Add repositories** | Opens the **Add Repositories** page. See below |
 | **Add folder…** | Adds a plain folder |
-| Trash icon | Stops tracking the repository or folder, and leaves the folder on disk |
+| Trash icon | Removes the repository or folder from Kepler after you confirm. A repository also loses its sessions, terminals, and configured commands; the folder on disk stays |
 
 If a folder you added later becomes a Git repository, for example after `git init`, Kepler treats it as a repository from then on.
 
@@ -119,7 +119,7 @@ Removing a repository deletes its sessions, terminals, and configured commands, 
 To add repositories that are already on disk, follow these steps:
 
 1. Click **Add repositories**.
-2. Under **Found repositories**, select the repositories you want. To look in another folder, type its path in **Folder or URL**, or click **Choose a folder to scan**. In a local window of the desktop app, you can also drop a folder onto the field.
+2. Under **Found repositories**, select the repositories you want. To look in another folder, type its path in **Folder or URL**, or click the folder icon in the field (**Browse for a folder**). In a local window of the desktop app, you can also drop a folder onto the field.
 3. To trust the repositories as you add them, select **Trust the repos you’re adding**. The box starts cleared, and repositories you add without it stay untrusted.
 4. Click **Add {count} to Kepler**.
 

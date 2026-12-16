@@ -373,7 +373,7 @@ To silence desktop notifications from one remote machine only, use **Mute notifi
 
 When you open Kepler on your phone through [Remote Access](/kepler/settings-environment#remote-access), its **Settings → Notifications** page adds **Notifications on this phone**. Turn on **Notify this phone**, and Kepler notifies the phone when a session needs you and you're away from your computer. To check that notifications arrive, tap **Send a test**.
 
-With the desktop app, Kepler holds a phone notification while you are using your computer, and sends it once you stop using the computer. Locking your computer's screen sends it at once. If you answer in the meantime, the phone gets nothing. In a browser connected to Kepler, and on Linux when the system does not report idle time, Kepler holds it only while a Kepler window is focused.
+With the desktop app, Kepler holds a phone notification while you are using your computer, and sends it once you stop using the computer. While your computer's screen is locked, Kepler sends it at once. If you answer in the meantime, the phone gets nothing. In a browser connected to Kepler, and on Linux when the system does not report idle time, Kepler holds it for up to a minute while a Kepler window is focused, and otherwise sends it at once.
 
 Phone notifications need the Remote Access link. On an iPhone, add Kepler to your Home Screen from Safari's **Share** menu first, then turn notifications on from the Home Screen app. See [Approve Coding Agent Requests from Your Phone](/kepler/kepler-approve-agent-requests-from-your-phone).
 

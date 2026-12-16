@@ -61,7 +61,7 @@ Right-click a repository in the list, or point to it and click its **⋮** butto
 - **Star**, or **Unstar** for a starred repository.
 - **Start a task…** and **Ask about this repository**, for a trusted repository.
 - **Open in terminal** and **Repository settings**.
-- **Remove repository…**, which asks you to confirm before Kepler stops tracking the repository. Kepler leaves the folder on disk untouched.
+- **Remove repository…**, which asks you to confirm, then removes the repository from Kepler and deletes its sessions, terminals, and configured commands. Its running agent and terminal sessions end. This cannot be undone, but Kepler leaves the folder on disk untouched.
 
 ### The repository panel's header
 

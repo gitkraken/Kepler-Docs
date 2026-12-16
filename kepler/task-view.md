@@ -79,11 +79,11 @@ The **⋮ Task actions** menu holds these items:
 - The task's **Status** submenu.
 - **Resume standby sessions**, while Usage Saver has put, or is putting, one of the task's sessions on standby and the task is not archived.
 - The **Usage** submenu, on a task that is not archived, which sets, changes, or removes the task's budget and sets its **Priority**: **High priority**, **Automatic**, or **Low priority**. A **Low priority** task goes on standby first when a usage limit runs low. See [Task Budgets](/kepler/kepler-task-budgets).
-- **Add to group**, which reads **Groups** once the task has a group. Its checklist adds the task to one or more of your groups, or takes it out of them. See [Your groups](/kepler/arranging-your-work#your-groups).
+- **Add to group**, on a task that is not archived, which reads **Groups** once the task has a group. Its checklist adds the task to one or more of your groups, or takes it out of them. A task with sub-tasks also offers **Group with its {count} sub-tasks**. See [Your groups](/kepler/arranging-your-work#your-groups).
 - **Manage resources…**, on a task that is not archived, which opens the task's **Resources** screen. See [What a task holds](/kepler/tasks-and-resources#what-a-task-holds).
 - **Refresh**, which reads the task's worktrees and its pull requests and issues again.
 - **Copy task link**, which copies a Kepler link that opens this task, and **Copy task prompt**.
-- **Shut down all agents**, while any are running. When an agent is still working, Kepler asks you to confirm first.
+- **Shut down all agents**, while any are running. When an agent is still working or waiting on you, Kepler asks you to confirm first.
 - **Archive task** and **Delete task**. On an already-archived task, **Restore task** replaces **Archive task**.
 
 ### Rename a task

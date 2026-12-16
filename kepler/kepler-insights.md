@@ -73,7 +73,7 @@ Hover a card's (i) for what it counts.
 | **Agents and models** | Time, turns, tokens, and cost for each agent and model |
 | **Pull requests** | Pull requests from Kepler tasks: time to merge, the stages the time went to, and the open ones waiting longest with their stage |
 | **Tasks in progress** | Open tasks, when agents first and last worked on them, their pull requests, and their cost so far |
-| **Closed tasks** | Tasks closed in the period, grouped by how they ended, with their open time, agent hours, tokens, and cost |
+| **Closed tasks** | For tasks closed in the period, the typical agent time and cost per task until 5 have closed. From then on, the tasks grouped by how they ended, with each group's typical open time, agent hours, tokens, and cost, and its total cost |
 | **Waiting on you** | How long agents waited for your answer, and on what |
 | **Approvals** | How often agents asked before running a command, and what you answered |
 | **Tool calls** | Which tools and commands failed or ran slowly |
@@ -81,7 +81,7 @@ Hover a card's (i) for what it counts.
 | **Who started the work** | Agent time and cost by who started it: you, other agents, or automations |
 | **Actions** | How many tasks started with an Action, and which ones |
 | **Rhythm** | When agents, you, and automations were active, by weekday and hour, and how much of the work you started agents did without you |
-| **Context** | How often sessions were compacted and why, and how big a new Claude Code or Codex session is before your first message |
+| **Context** | How often sessions were compacted and why, and how big a new Codex session or Claude Code Terminal session is before your first message |
 
 ### How cost is estimated
 
@@ -101,7 +101,7 @@ To see every card for one task, click the task in the **Tasks** card. A banner s
 
 To talk a card through with an agent, open the card's (i) popover or right-click the card, then click **Discuss with Kepler**. A **Show all** list has the same button beside its search box. Kepler attaches the card as a chip that names the period and filters. If the [Ask Kepler](/kepler/ask-kepler) panel is open on a chat, the chip joins that chat's message box. Otherwise, a new chat opens with the chip.
 
-To discuss the whole view, click **Discuss it with Kepler** in the greeting. That always opens a new chat with the view attached. Click a chip to open the Insights view at that card, or remove it from the message before you send it.
+To discuss the whole view, click **Discuss it with Kepler** in the greeting. That always opens a new chat with the view attached. Click a card's chip to open Insights at that card, or the view's chip to open Insights. You can also remove a chip from the message before you send it.
 
 ***
 

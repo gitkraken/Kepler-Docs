@@ -351,7 +351,7 @@ When a session or a terminal in a task waits on you, the task's title shows in b
 
 Hover a pull request or issue chip to see its card, or click the chip to keep the card open. When the task has more than one link of that kind, the card lists them all. Right-click the chip for the link's menu.
 
-On a **Board** card, hover the group chip to see a summary of the group's tasks. Click the chip for the **Groups** submenu, **Open group**, **Show only {group}**, and the grouping options. See [Arranging Your Work](/kepler/arranging-your-work).
+On a **Board** card, hover the group chip to see a summary of the group's tasks, or of each group's when the task is in several groups. Click the chip for the **Groups** submenu, **Open group** (when the group has more than 1 task), **Show only {group}**, **Group by your groups**, **Edit group…**, **Archive group** (when every task in the group is archived), and **Delete group…**. For a task in several groups, the menu lists each group instead, with its own submenu holding **Open group** and **Show only {group}**, then **Group by your groups**. See [Arranging Your Work](/kepler/arranging-your-work).
 
 When the list is grouped by repository, a task that spans several repositories appears under each of them. When it's grouped by your groups, a task in several groups appears under each of them.
 
@@ -364,14 +364,14 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Rename task** (**F2** on a focused panel)
 - A **Status** submenu. See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
 - A **Usage** submenu, with the task's budget and priority. See [Task Budgets](/kepler/kepler-task-budgets).
-- **Add to group**, or **Groups** for a task already in a group: a checklist with **No group**, a box for each of your groups, **New group…**, and **Manage groups…**. A task can be in several groups. See [Your groups](/kepler/arranging-your-work#your-groups).
+- **Add to group**, or **Groups** for a task already in a group: a checklist with **No group** and a box for each of your groups, then **New group…** and **Manage groups…**. Until you have a group, it holds only **New group…** and **Manage groups…**. A task can be in several groups. See [Your groups](/kepler/arranging-your-work#your-groups).
 - **Move up**, **Move down**, and **Move to top of {section}**, while the list is sorted by **Manual**. See [Arranging Your Work](/kepler/arranging-your-work#sort).
 - **Manage resources…**, which opens the task's **Resources** screen, on a task that is not archived
 - **Refresh**, which re-reads the task's worktrees and its linked pull requests and issues
 - **Copy task link** (**Ctrl/⌘ + C** on a focused row), a `kepler://` link to the task
 - **Copy task prompt**
 - **Panel**, a submenu with the panel's own items, on a task open in a panel. See [The side panel](#the-side-panel).
-- **Shut down all agents**, which asks first while an agent is still working
+- **Shut down all agents**, which asks first while an agent is still working or waiting on you
 - **Archive task**, or **Restore task** when the task is already archived
 - **Delete task**
 
@@ -382,7 +382,7 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Status of {count} tasks**, which sets the status of every selected task
 - **New group with {count} tasks…**
 - **Groups for {count} tasks**, a checklist of your groups, once you have at least 1 group
-- **Shut down agents in {count} tasks**, which asks first while an agent is still working
+- **Shut down agents in {count} tasks**, which asks first while an agent is still working or waiting on you
 - **Archive {count} tasks**
 - **Restore {count} tasks**
 - **Delete {count} tasks**
@@ -558,7 +558,7 @@ Shift + click selects a range from the active panel to the row you click, as it 
 
 If you start a task from **New task** while you're on the list, the new task opens as a panel and the list stays where it was, instead of switching to the task's page. The panel opens beside the one you're reading, or at the end in a grid. To always open it at the end, change **Where a new task opens on the Dashboard** in [Settings → Tasks](/kepler/settings-tasks#task-page-and-panels).
 
-**Open several at once.** Hover a section's header, except **Archived**, for a button that opens that section's rows in panels, up to the panel limit. A group's chip offers **Open group** for its tasks.
+**Open several at once.** Hover a section's header, except **Archived**, for a button that opens that section's rows in panels, up to the panel limit. A group's chip offers **Open group** for its tasks, when the group has more than 1.
 
 **Quick look.** Hover a task row and click **Quick look** (the eye button at the row's end) to read the task in a card over the panels, without replacing them. To keep it, click **Open as panel**. Press **Escape** or click outside the card to close it.
 

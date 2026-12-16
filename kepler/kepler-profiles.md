@@ -132,7 +132,7 @@ Which profiles quit depends on where you choose **Quit**:
 - In the window of another profile, the app menu offers **Quit *profile*** (Ctrl/⌘ + Q), which quits only that profile. **Quit All**, below it, quits every profile.
 - While another profile is running, the tray's **Quit** reads **Quit All**. The tray's **Quit *profile*** quits one profile other than the default.
 
-While **Keep agents and terminals running after Kepler quits or restarts** is on, **Quit & End Sessions** also ends the sessions in every profile. When you quit every profile, Kepler asks once, and any profile with agent sessions still working asks before it quits. When Kepler installs an update, it closes and reopens every profile that was running.
+While **Keep agents and terminals running after Kepler quits or restarts** is on, **Quit & End Sessions** also ends the sessions in every profile. When you quit every profile, Kepler asks once, and any profile with agent sessions still working asks before it quits. While an update is waiting to install, the other profiles quit without asking, so the update can install. When Kepler installs an update, it closes and reopens every profile that was running.
 
 ## Delete a profile
 
