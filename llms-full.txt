@@ -535,7 +535,7 @@ Each task row shows:
 - The title
 - The repository, or every repository when the task spans several
 - The task's pull request and issue as chips, each with its state
-- Its groups, when it's in one or more and the list isn't grouped by your groups: a colored bar on the **List** layout, or a chip on a **Board** card, each showing up to 3 group colors
+- Its groups, when it's in one or more and the list is not grouped by your groups: a colored bar on the **List** layout, or a chip on a **Board** card, each showing up to 3 group colors
 - A status control
 - What the task needs from you
 - Session activity, and a pill for its running terminals
@@ -560,7 +560,7 @@ When a session or a terminal in a task waits on you, the task's title shows in b
 
 Hover a pull request or issue chip to see its card, or click the chip to keep the card open. When the task has more than one link of that kind, the card lists them all. Right-click the chip for the link's menu.
 
-On a **Board** card, hover the group chip to see a summary of the group's tasks, or of each group's when the task is in several groups. Click the chip for the **Groups** submenu, **Open group** (when the group has more than 1 task), **Show only {group}**, **Group by your groups** (when the list is grouped another way, such as by status or repository), **Edit group…**, **Archive group** (when every task in the group is archived), and **Delete group…**. For a task in several groups, the menu opens with the **Groups** submenu, then lists each group with its own **Open group** (when that group has more than 1 task) and **Show only {group}**, then **Group by your groups** under the same condition. See [Arranging Your Work](/kepler/arranging-your-work).
+On a **Board** card, hover the group chip to see a summary of the group's tasks, or of each group's when the task is in several groups. Click the chip for its menu, which adds the task to other groups or takes it out of them, opens a group or filters to it, and turns on **Group by your groups**. When the task is in 1 group, the menu also edits, archives, or deletes that group. For each item and when it shows, see [Your groups](/kepler/arranging-your-work#your-groups).
 
 When the list is grouped by repository, a task that spans several repositories appears under each of them. When it's grouped by your groups, a task in several groups appears under each of them.
 
@@ -573,7 +573,8 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Rename task** (**F2** on a focused panel)
 - A **Status** submenu. See [Set a task's status](/kepler/arranging-your-work#set-a-tasks-status).
 - A **Usage** submenu, with the task's budget and priority. See [Task Budgets](/kepler/kepler-task-budgets).
-- **Add to group**, or **Groups** for a task already in a group, on a task that is not archived: a checklist with **No group** and a box for each of your groups, then **New group…** and **Manage groups…**. Until you have a group, it holds only **New group…** and **Manage groups…**. A task can be in several groups. See [Your groups](/kepler/arranging-your-work#your-groups).
+- **Add to group**, or **Groups** for a task already in a group, on a task that is not archived: a checklist with **No group** and a box for each of your groups that is not archived, then **New group…** and **Manage groups…**. Until you have such a group, it holds only **New group…** and **Manage groups…**. A task can be in several groups. See [Your groups](/kepler/arranging-your-work#your-groups).
+- **Group with its {count} sub-tasks**, on a task with sub-tasks that is not archived. See [Your groups](/kepler/arranging-your-work#your-groups).
 - **Move up**, **Move down**, and **Move to top of {section}**, while the list is sorted by **Manual**. See [Arranging Your Work](/kepler/arranging-your-work#sort).
 - **Manage resources…**, which opens the task's **Resources** screen, on a task that is not archived
 - **Refresh**, which re-reads the task's worktrees and its linked pull requests and issues
@@ -590,7 +591,7 @@ To manage a task, hover its row and open its **⋮** menu, or right-click the ro
 - **Star {count} tasks** or **Unstar {count} tasks**
 - **Status of {count} tasks**, which sets the status of every selected task
 - **New group with {count} tasks…**
-- **Groups for {count} tasks**, a checklist of your groups, once you have at least 1 group
+- **Groups for {count} tasks**, a checklist of your groups, once you have at least 1 group that is not archived
 - **Shut down agents in {count} tasks**, which asks first while an agent is still working or waiting on you
 - **Archive {count} tasks**
 - **Restore {count} tasks**
@@ -731,7 +732,7 @@ Several panels open side by side, each with its own chat.
 
 If you start a task from **New task** while you're on the list, the new task opens as a panel and the list stays where it was, instead of switching to the task's page. The panel opens beside the one you're reading, or at the end in a grid. To always open it at the end, change **Where a new task opens on the Dashboard** in [Settings → Tasks](/kepler/settings-tasks#task-page-and-panels).
 
-**Open several at once.** Hover a section's header, except **Archived**, for a button that opens that section's rows in panels, up to the panel limit. A group's chip offers **Open group** for its tasks, when the group has more than 1.
+**Open several at once.** Hover a section's header, except **Archived**, for a button that opens that section's rows in panels, up to the panel limit. A group's chip offers **Open group** for its active tasks that the list shows, when it shows more than 1 of them.
 
 **Quick look.** Hover a task row and click **Quick look** (the eye button at the row's end) to read the task in a card over the panels, without replacing them. To keep it, click **Open as panel**. Press **Escape** or click outside the card to close it.
 
@@ -1105,7 +1106,7 @@ What you choose in the **View** menu is saved to the view at once. To learn what
 
 The views, and the View, Your groups, search, panel, and refresh controls under them.
 
-To open several tasks at once, use the open button on a section header, or **Open group** on one of [your groups](#your-groups) with more than 1 task.
+To open several tasks at once, use the open button on a section header, or **Open group** on one of [your groups](#your-groups) when the list shows more than 1 of its active tasks.
 
 In a narrow window, the search box becomes a search icon. Click it, or press **Ctrl/⌘ + F**, to open the search box.
 
@@ -1316,16 +1317,16 @@ The New group form.
 **Put tasks in a group.** You can add tasks to a group in these ways:
 
 - **When you start the task.** In the **New task** composer, click **Add to group** in the top row and select one or more groups, or choose **New task in this group** from a group header's menu. See [Create a task](/kepler/create-task#from-the-new-task-composer). When you start a task without picking a group, Kepler can file it under the groups it fits, usually just one. To stop that, turn off **Automatically group new tasks** in [Settings → Tasks](/kepler/settings-tasks).
-- **From a task's menu.** A task's **⋮** and right-click menus, on the Dashboard and on the task page, have **Add to group**, which reads **Groups** once the task has a group. Once you have a group, its submenu is a checklist: **No group**, then your groups with their colors, with the task's groups selected. Select or clear a group to add the task to it or take it out. Select **No group** to take the task out of every group. The checklist stays open while you choose. **New group…** opens the form with this task already in it, and **Manage groups…** opens your groups in Settings. Until you have a group, these two items are all the submenu holds. A task with sub-tasks also offers **Group with its {count} sub-tasks**, which opens the form with the task's name and with the task and its sub-tasks in it.
+- **From a task's menu.** A task's **⋮** and right-click menus, on the Dashboard and on the task page, have **Add to group**, which reads **Groups** once the task has a group. Once you have a group that is not archived, its submenu is a checklist: **No group**, then those groups with their colors, with the task's groups selected. Select or clear a group to add the task to it or take it out. Select **No group** to take the task out of every group. The checklist stays open while you choose. **New group…** opens the form with this task already in it, and **Manage groups…** opens your groups in Settings. Until you have such a group, the submenu holds only these 2 items. A task with sub-tasks also offers **Group with its {count} sub-tasks**, which opens the form with the task's name and with the task and its sub-tasks in it.
 - **By dragging one task onto another.** Hold a dragged task over another task until a pill appears: **Create group**, or **Add to {group}** when that task has a group. Drop the task on the pill. **Create group** opens the form with both tasks in it. From the keyboard, use the menu.
-- **From a selection.** Right-click inside a selection of 2 or more tasks and choose **New group with {count} tasks…**, or, once you have a group, **Groups for {count} tasks** to add them to a group or take them out of one. See [Act on several tasks at once](#act-on-several-tasks-at-once).
+- **From a selection.** Right-click inside a selection of 2 or more tasks and choose **New group with {count} tasks…**, or, once you have a group that is not archived, **Groups for {count} tasks** to add them to a group or take them out of one. See [Act on several tasks at once](#act-on-several-tasks-at-once).
 - **By dropping into a group's section.** With the list grouped by your groups, drag a task from one group's section into another's to move it there. The task leaves only the group you dragged it from and keeps its other groups. Drop it on **Ungrouped** to take it out of every group.
 
 To add an archived task to a group, restore the task first.
 
 The Groups checklist, in a task's menu.
 
-**See a task's groups.** While **Your groups** is off, a task in a group shows its group's color: a bar on the left edge of a **List** row, or a chip with the group's name after a **Board** card's title. A task in several groups shows up to 3 group colors. A **Board** chip adds **+N** for the rest, and a **List** bar adds one gray segment for them. Hover over the bar or chip to see each group's name and a summary of its tasks. Click it to open the group's menu without opening the task. For a task in several groups, the menu has a submenu for each group:
+**See a task's groups.** While **Your groups** is off, a task in a group shows its group's color: a bar on the left edge of a **List** row, or a chip with the group's name after a **Board** card's title. A task in several groups shows up to 3 group colors. A **Board** chip adds **+N** for the rest, and a **List** bar adds one gray segment for them. Hover over the bar or chip to see each group's name and a summary of its tasks. Click it to open the group's menu without opening the task. For a task in several groups, the menu instead has a submenu for each group, with that group's **Open group** and **Show only {group}**. The menu's items:
 
 | Item | What it does |
 |---|---|
@@ -4231,8 +4232,10 @@ If a session cannot continue, its resume bar says what happened and offers the s
 | The agent is not installed or cannot run this session | Fix the install or its path in agent settings, then resume |
 | The worktree or folder was removed, or cleaned up to save disk space | Click **Resume**. Kepler recreates it before the session continues |
 | Another copy of the agent may still be running this conversation | Close the other copy, then resume. If Kepler cannot confirm it stopped, **Resume anyway** asks you to confirm first, because 2 agents would work on the same conversation and files |
-| The agent no longer has this conversation | You can still read it, or archive the session, unless Kepler has nothing saved for it either: then the bar offers only **Delete session**. To go on, click **Continue in new session** on the task page or in a Dashboard group tab, which drafts a new session that reads this conversation first (see [Branching and renaming a session](#branching-and-renaming-a-session)), or click **Start new conversation** elsewhere |
+| The agent no longer has this conversation | You can still read it, or archive the session. If Kepler has nothing saved for it either, the bar offers only **Delete session**. To go on, see the note below this table |
 | A Claude Code Terminal session's restart found Claude's background worker still running the conversation (*To resume this conversation, restart the session again.*) | Restart the session again |
+
+When the agent no longer has a conversation that Kepler saved, click **Continue in new session** to draft a new session that reads it first (see [Branching and renaming a session](#branching-and-renaming-a-session)). This shows where the session is a tab: on the task page, or in a group's session tabs on the Dashboard. Elsewhere, click **Start new conversation**.
 
 If the bar has more detail, it shows **Details**, which opens the **Diagnostics** behind it, with **Copy** for a bug report.
 
@@ -8653,7 +8656,7 @@ Kepler opens your Git host's page for a new pull request, and on GitLab, Bitbuck
 3. Pick the repository (the **Project** on GitLab), and click **Next**. Each entry names the account Kepler creates the pull request with.
 4. Choose the source and target branches, and add a title and a description.
 5. In **Link to task**, pick the task Kepler attaches the new pull request to. It starts on the task whose **Resources** screen you opened. To leave the pull request out of a task, choose **None**. On Bitbucket Data Center, this field is at the top of the dialog.
-6. On GitLab, Bitbucket Data Center, and Azure DevOps, select **Create as a draft** to open it as a draft. The option shows only when the host lets the selected account open a draft. On Azure DevOps, the dialog says why when it doesn't.
+6. On GitLab, Bitbucket Data Center, and Azure DevOps, select **Create as a draft** to open it as a draft. The option shows only when the host lets the selected account open a draft. On Azure DevOps, the dialog says why when it does not.
 7. Create the pull request.
 
 On Azure DevOps, creating and changing pull requests needs an account connected with **Connect**, not a personal access token.
@@ -8674,7 +8677,7 @@ A merge that is not possible yet shows as a locked row that says why, such as **
 
 The actions GitHub allows on an open pull request.
 
-**Review a GitHub pull request in Kepler.** On GitHub and GitHub Enterprise, two items in the **Pull request actions** menu open dialogs. Kepler asks you to confirm each change in them before it sends it:
+**Review a GitHub pull request in Kepler.** On GitHub and GitHub Enterprise, 2 items in the **Pull request actions** menu open dialogs. Kepler asks you to confirm each change in them before it sends it:
 
 - **Reviews and threads** submits a **Comment**, **Approve**, or **Request changes** review. In the same dialog, **Dismiss review** dismisses an approving or changes-requested review, and **Reply**, **Resolve**, and **Reopen** act on review threads. If you authored the pull request, you can only comment. On a closed pull request, you can still answer threads, but not submit or dismiss a review. If you have a pending review on GitHub, submit or discard it there first.
 - **Manage review requests**, on an open pull request, lists the pending requests with **Remove request** and **Re-request review**. To ask someone new, search under **Find reviewers** and click **Request review**. Teams are available only on organization repositories.
