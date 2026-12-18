@@ -1,4 +1,4 @@
----
+--
 title: The Kepler Interface
 description: "The Dashboard in Kepler shows the issues and pull requests that involve you beside your running tasks, so you can hand one to an agent from its row."
 post_date: "2026-08-15 00:37:55"
